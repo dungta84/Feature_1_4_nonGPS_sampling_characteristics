@@ -1,0 +1,30 @@
+% Standalone document for the CGAL / SABD experiments.
+% Build:  python make_tex_tables.py  &&  latexmk -pdf main.tex
+% To use in the manuscript: copy macros.tex, tables/, figures/ and
+% sections/numerical_experiments.tex, then \input{macros} in the preamble and
+% \input{sections/numerical_experiments} where the section should appear.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+\input{macros}
+
+\title{Numerical experiments for the SABD reference-point construction\\
+with a CGAL generalized Voronoi implementation}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+\noindent Section, equation, theorem and definition numbers without a label
+(e.g.\ Theorem~9.6, (5.5)) refer to the manuscript \emph{Soft Area--Brightness
+Descriptors for Forest Canopy Characterization and GNSS-Denied UAV
+Localization}.
+
+\input{sections/numerical_experiments}
+
+\end{document}

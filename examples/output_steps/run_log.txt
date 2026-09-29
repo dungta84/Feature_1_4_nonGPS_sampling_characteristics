@@ -1,0 +1,12 @@
+
+=== region_mode = crowns ===
+STEP 1  C_k : {'K': 106, 'all_valid': True, 'pairwise_disjoint': True, 'area_median_m2': 20.154999999999994, 'canopy_fraction': 0.5200339859469152}
+STEP 2  Vor : {'n_cells': 106, 'n_edges': 6311, 'n_order3_vertices': 180, 'area_balance_rel_err': 7.585285559291326e-16, 'C_k_in_V_k_min_fraction': 0.9999999999999882, 'vertex_on_3_cell_boundaries_max_dist_m': 6.288095384345482e-07, 'n_exact_recomputed_vertices': 1, 'n_exact_recomputed_edge_endpoints': 5} | independent check: {'points_checked': 2994, 'misassigned': 0}
+STEP 3  x*  : {'num_order3_vertices': 180, 'num_stable': 144, 'num_stable_in_domain': 103}
+
+=== region_mode = components ===
+STEP 1  C_k : {'K': 39, 'all_valid': True, 'pairwise_disjoint': True, 'area_median_m2': 6.4850000000000065, 'canopy_fraction': 0.5283141510810866}
+STEP 2  Vor : {'n_cells': 39, 'n_edges': 2146, 'n_order3_vertices': 64, 'area_balance_rel_err': 3.792642779645663e-16, 'C_k_in_V_k_min_fraction': 0.9999999999999951, 'vertex_on_3_cell_boundaries_max_dist_m': 6.180478463025939e-07, 'n_exact_recomputed_vertices': 0, 'n_exact_recomputed_edge_endpoints': 0} | independent check: {'points_checked': 2996, 'misassigned': 0}
+STEP 3  x*  : {'num_order3_vertices': 64, 'num_stable': 59, 'num_stable_in_domain': 51}
+
+Outputs in /home/claude/proj/examples/output_steps

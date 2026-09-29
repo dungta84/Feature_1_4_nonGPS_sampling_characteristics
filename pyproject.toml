@@ -1,0 +1,24 @@
+[build-system]
+requires = ["scikit-build-core>=0.10", "pybind11>=2.12"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "gvd-uav"
+version = "0.1.0"
+description = "CGAL generalized canopy-region Voronoi + SABD for GNSS-denied UAV localization"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "scikit-image>=0.21", "shapely>=2.0", "pillow>=9"]
+
+[project.scripts]
+gvd-uav = "gvd_uav.cli:main"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+plot = ["matplotlib>=3.7"]
+
+[tool.scikit-build]
+wheel.packages = ["python/gvd_uav"]
+cmake.build-type = "Release"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

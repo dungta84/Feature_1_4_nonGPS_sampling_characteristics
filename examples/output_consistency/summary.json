@@ -1,0 +1,110 @@
+{
+  "reference": {
+    "K": 24,
+    "vertices": 36
+  },
+  "part_a": {
+    "ref_vertices_with_disk_in_W": 1219,
+    "recovered_exactly": 1219,
+    "rho_equal": 1219,
+    "kappa_equal": 1219,
+    "margin_not_smaller": 1219,
+    "query_vertices": 2549,
+    "new_vertices_near_border": 760,
+    "new_vertices_core_from_split_region": 364,
+    "new_vertices_core_three_parents": 0
+  },
+  "part_b": {
+    "ref_core_vertices": 213,
+    "recovered_within_0.5m": 159,
+    "recovered_within_1m": 178,
+    "query_vertices": 409,
+    "query_core_vertices": 235,
+    "query_core_matched_1m": 175,
+    "query_border_vertices": 174,
+    "query_border_matched_1m": 61
+  },
+  "part_b_per_variant": {
+    "a0_s1.0": {
+      "core": 23,
+      "rec05": 15,
+      "rec1": 17,
+      "qcore": 25,
+      "qcore_m": 17,
+      "qb": 22,
+      "qb_m": 7
+    },
+    "a37_s1.0": {
+      "core": 25,
+      "rec05": 19,
+      "rec1": 21,
+      "qcore": 23,
+      "qcore_m": 20,
+      "qb": 17,
+      "qb_m": 7
+    },
+    "a90_s1.0": {
+      "core": 23,
+      "rec05": 15,
+      "rec1": 18,
+      "qcore": 24,
+      "qcore_m": 19,
+      "qb": 23,
+      "qb_m": 9
+    },
+    "a143_s1.0": {
+      "core": 23,
+      "rec05": 19,
+      "rec1": 23,
+      "qcore": 27,
+      "qcore_m": 22,
+      "qb": 19,
+      "qb_m": 4
+    },
+    "a251_s1.0": {
+      "core": 25,
+      "rec05": 19,
+      "rec1": 21,
+      "qcore": 31,
+      "qcore_m": 21,
+      "qb": 19,
+      "qb_m": 7
+    },
+    "a0_s0.6": {
+      "core": 23,
+      "rec05": 17,
+      "rec1": 18,
+      "qcore": 24,
+      "qcore_m": 18,
+      "qb": 20,
+      "qb_m": 6
+    },
+    "a0_s1.5": {
+      "core": 23,
+      "rec05": 16,
+      "rec1": 18,
+      "qcore": 23,
+      "qcore_m": 18,
+      "qb": 19,
+      "qb_m": 9
+    },
+    "a65_s0.75": {
+      "core": 23,
+      "rec05": 18,
+      "rec1": 19,
+      "qcore": 33,
+      "qcore_m": 18,
+      "qb": 20,
+      "qb_m": 9
+    },
+    "a310_s1.3": {
+      "core": 25,
+      "rec05": 21,
+      "rec1": 23,
+      "qcore": 25,
+      "qcore_m": 22,
+      "qb": 15,
+      "qb_m": 3
+    }
+  }
+}

@@ -1,0 +1,168 @@
+# gvd_uav — CGAL generalized canopy-region Voronoi + SABD for GNSS-denied UAV localization
+
+Implements the reference-point construction (Sec. 5.4, Def. 9.1, Thm 9.6, Cor. 9.9),
+the SABD descriptor (eqs. 4.2, 5.1, 8.8) and the localization pipeline (Sec. 12) of
+*Soft Area–Brightness Descriptors for Forest Canopy Characterization and GNSS-Denied UAV
+Localization* (`Feature4_leaf_tree_non_GPS202609010_1.pdf`).
+
+The generalized Voronoi diagram (Euclidean distance to closed regions C_k) is computed **only**
+in C++ with `CGAL::Segment_Delaunay_graph_2` over the region boundary segments (each tagged
+with its region id); Python accesses it through the pybind11 module `gvd_uav._gvd_engine`.
+
+## Pipeline order (required by the project PI)
+
+```
+STEP 1  canopy_regions.find_canopy_regions      -> {C_k}: closed, valid, pairwise disjoint, K >= 3
+STEP 2  region_voronoi.generalized_voronoi_of_regions
+                                                 -> Vor{C_k} (CGAL): edges (bisectors of C_i, C_j),
+                                                    order-3 vertices, cells V_k; self-checks
+STEP 3  uav_localization.extract_candidates      -> stability filter, SABD, ranking (uses STEP 1+2)
+```
+
+`python examples\run_pipeline_steps.py` runs the three steps on the Can Gio image for two
+delineations of C_k (`region_mode="crowns"` or `"components"`) and writes step reports,
+GeoJSON of C_k and V_k, and `figure_steps.png` to `examples/output_steps/`.
+Boundary coordinates are snapped to a 2^-24 m grid and checked for crossings before the call
+(CGAL `..._without_intersections` traits); Voronoi vertices built in double precision are verified (equidistance within 1e-6 x diam(Omega))
+and recomputed exactly with CORE::Expr when the check fails.
+
+## Prototype: two-layer reference map + aerial image -> position (CLI)
+
+Input: reference map (orthophoto, known GSD) + aerial image (+ drone parameters).
+Output: image-centre position on the map (m and px), rotation, GSD used, distinctiveness ratio.
+
+```bat
+gvd-uav build-map --image examples\rung-ngap-man-can-gio-viviu-14.jpg --gsd 0.10 --out map_cangio
+gvd-uav localize --map map_cangio --image aerial.jpg --altitude 85 --focal-mm 4.386 --sensor-width-mm 6.17 --out r.json --overlay r.png
+gvd-uav localize --map map_cangio --image DJI_0001.JPG --dji --canopy-height 14 --sensor-width-mm 6.17 --out r.json
+```
+
+The map folder holds two layers: `canopy` (order-3 vertices of Vor{C_k}, C_k = connected
+components of the HSV vegetation mask) and `river` (canopy-river interface points, Def. 9.2),
+plus `canopy_regions.geojson`, `canopy_voronoi_edges.geojson`, `river.geojson`, `entries.npz`, `map.json`.
+Exit code 0 = located, 2 = no candidate or ambiguous (ratio > 0.6).
+`--dji` reads `drone-dji:RelativeAltitude` (above take-off, hence `--canopy-height`) and the
+EXIF focal length; the metadata are copied to the JSON to calibrate the yaw/heading sign.
+Handover notes for the prototype (Vietnamese): `docs/BAN_GIAO_PROTOTYPE.md`.
+
+## Does a test image carry the Voronoi diagram of the map? (window lemma)
+
+A map vertex x* whose empty disk B(x*, rho*) lies inside the test-image window is a vertex of
+the test-image diagram with the same rho*, kappa and a margin that does not decrease; new
+vertices appear only near the window border. The query side therefore keeps only x* with
+dist(x*, border) >= rho* + `core_disk_margin_m` (1 m in the prototype).
+`python examples\run_voronoi_consistency.py` checks it: exact windows 1219/1219 vertices
+recovered; re-segmented rotated/resized test images 83.6 % of core vertices within 1 m
+(`examples/output_consistency/`). Proof in `tex-examples/sections/numerical_experiments.tex`.
+
+## Layout
+
+```
+cpp/generalized_voronoi_engine.{h,cpp}   CGAL engine (order-3 vertices, y_k, kappa, m)
+cpp/bindings.cpp                         pybind11 module _gvd_engine
+python/gvd_uav/data_types.py             dataclasses (Region, GeoRaster, GVDVertices, ...)
+python/gvd_uav/voronoi_wrapper.py        validated Python API over the engine
+python/gvd_uav/uav_localization.py       masks->regions, SABD, filter, ranking, DB, matching
+python/gvd_uav/synthetic.py              deterministic synthetic canopy scenes
+python/gvd_uav/image_io.py               RGB -> (G=ExG, Phi, instance labels, river R)
+python/gvd_uav/canopy_regions.py         STEP 1: validated closed regions C_k (+ GeoJSON)
+python/gvd_uav/region_voronoi.py         STEP 2: Vor{C_k} -- edges, vertices, cells V_k, checks
+examples/run_uav_localization.py         end-to-end demo (writes examples/output/)
+examples/run_real_image.py               real-image self-localization study (examples/output_real/)
+examples/run_crop_rotate_scale.py        crops -> rotate/resize -> segment -> position+heading (examples/output_crops/)
+python/gvd_uav/pose.py                   rotated-partition SABD, pose matching, unknown-scale search
+python/gvd_uav/reference_map.py          prototype: two-layer map build/save/load/localize/overlay
+python/gvd_uav/cli.py                    `gvd-uav build-map | localize`
+python/gvd_uav/drone_meta.py             DJI XMP/EXIF reader (altitude, yaw, focal length)
+examples/run_pipeline_steps.py           STEP 1-3 on the Can Gio image (examples/output_steps/)
+examples/run_voronoi_consistency.py      window-lemma experiment (examples/output_consistency/)
+tests/test_prototype.py                  map layers, save/load, localize with drone params, CLI
+docs/BAN_GIAO_PROTOTYPE.md               handover (Vietnamese)
+tests/test_voronoi_wrapper.py            C++/Python boundary tests
+tests/test_uav_localization.py           descriptor + localization tests
+tests/test_real_image_components.py      rotation (Prop 9.5), interface (Def 9.2), segmentation
+tests/test_regions_then_voronoi.py       STEP 1 / STEP 2 checks incl. independent distance tests
+```
+
+## Real-image test (Can Gio mangrove, `examples/rung-ngap-man-can-gio-viviu-14.jpg`)
+
+```bat
+python examples\run_real_image.py                      :: default GSD 0.10 m/px (assumed)
+python examples\run_real_image.py path\to\img.jpg --gsd 0.08
+```
+
+One un-georeferenced image -> self-localization protocol: the image is the reference map
+(3x3 tiles, p_j = tile centre); queries are perturbed crops (brightness, gamma, blur, noise,
+JPEG) that are **re-segmented independently**. E0 = paper protocol (query footprint = tile
+shifted <= 2 m, 72 queries); E1-E3 = 100 random 30 m crops; E3 rotates queries by 90 deg and
+uses heading search (Prop. 9.5). "x*-refined" = x*_ref - Rot(x*_q - c_q) is an extension,
+not part of the paper (open question 9). Results: `examples/output_real/run_log.txt`.
+
+## Crop / rotate / resize test
+
+```bat
+python examples\run_crop_rotate_scale.py
+```
+
+12 crops (30 m x 30 m) x 9 variants (rotation 0-310 deg, scale 0.6-1.5, photometric noise),
+each re-segmented independently, then located on the map (position + heading). Heading is found
+by rotating the partition theta_i -> theta_i + alpha (Sec. 12), grid 5 deg refined to 0.5 deg.
+Mode A: GSD known (altitude); mode B: GSD unknown, 13 hypotheses (extension). Two
+configurations: `paper`, `entropy0.3` (extension: drop x* whose normalised SABD entropy
+< 0.3) and `entropy0.3+core1m` (also drop query x* whose empty disk is within 1 m of the image
+border). `--veg hsv --regions components` selects the prototype segmentation.
+Results: `examples/output_crops/` (Lab + crowns), `examples/output_crops_hsv_components/`.
+
+## Windows build & run (MSVC 2022, Python >= 3.9, CMake >= 3.24, Git)
+
+Open **"x64 Native Tools Command Prompt for VS 2022"**:
+
+```bat
+:: 1) CGAL (header-only) + GMP/MPFR/Boost via vcpkg, static CRT-dynamic triplet (no DLL issues)
+git clone https://github.com/microsoft/vcpkg D:\tools\vcpkg
+D:\tools\vcpkg\bootstrap-vcpkg.bat
+D:\tools\vcpkg\vcpkg install cgal:x64-windows-static-md
+
+:: 2) Python environment
+cd /d D:\my_projects\publishing\Feature_1_4_nonGPS_sampling_characteristics
+py -3.11 -m venv .venv
+.venv\Scripts\activate
+python -m pip install -U pip
+
+:: 3) Build + install the extension and the package (editable)
+pip install -e .[test,plot] -v ^
+  -Ccmake.define.CMAKE_TOOLCHAIN_FILE=D:/tools/vcpkg/scripts/buildsystems/vcpkg.cmake ^
+  -Ccmake.define.VCPKG_TARGET_TRIPLET=x64-windows-static-md
+
+:: 4) Check, run, test
+python -c "import gvd_uav; print('CGAL', gvd_uav.CGAL_VERSION)"
+python examples\run_uav_localization.py
+pytest -v
+```
+
+Expected: `CGAL 6.x` (vcpkg) / `5.6` (Ubuntu), the example prints Part A
+(`D1 = 0.01178  D2 = 0.18493  p_hat = (100.0, 200.0) m`) and Part B
+(`Tile-level accuracy 100.0% | MedErr 1.38 m | P90Err 1.95 m`), and all tests passing (see `examples/output/pytest_log.txt`).
+Reference logs from the Linux build are in `examples/output/run_log.txt` and
+`examples/output/pytest_log.txt`.
+
+Linux: `sudo apt install libcgal-dev && pip install -e .[test,plot]`.
+
+## Assumptions pending confirmation (open questions)
+
+| # | Topic | Current default |
+|---|-------|-----------------|
+| 2 | Source of C_k | instance label map; boundaries = level-0.5 marching-squares contours, only exactly-collinear vertices removed |
+| 3 | Touching crowns | kept distinct; 1-px symmetric separation (Hausdorff <= 1 px, covered by Thm 9.6) |
+| 4 | Axes | metres, x east, y north, theta CCW from +x; pixel centre (r,c) -> ((c+.5)gsd, (H-r-.5)gsd) |
+| 5 | Cell order | ring-major i = k·Nθ + j, half-open cells (from the Feature-1 paper) |
+| 6 | S_geom, S_SABD | not defined in the paper -> 0; ranking uses U only (alpha=beta=0, gamma=1) |
+| 7 | Parameters | R = 5 m, N_r = 4, N_θ = 16, tau_kappa = 0.1, tau_m = 0.5 m, top_L = 10 |
+| 8 | River interface (Def. 9.2) | band dilate(R) n dilate(C) \ C of half-width 1 m; saliency -abs(f - 1/2), f = canopy fraction in 1 m disk; NMS radius 2.5 m |
+| — | Segmentation (real images) | g = ExG in [0,1]; Phi = logistic(-a*, Otsu) or HSV window H in [55,170] deg, S >= 0.30 (prototype); C_k = connected components (prototype, agreed 29/09) or marker-controlled watershed crowns; R = largest low-ExG, low-saturation component |
+| — | Image border (query) | keep x* with dist(x*, border) >= rho* + 1 m (window lemma, extension) |
+| — | Heading vs drone yaw | alpha = CCW rotation image->map; expected = yaw clockwise from north for a north-up map; to calibrate on the first flight |
+| — | Cell boundaries on pixel grids | half-open rule with 1e-9 snapping, exactly rotation-equivariant |
+| — | Low-information descriptors | optional `min_descriptor_entropy` (default 0 = paper); 0.3 used in the crop test |
+| 9 | Output | p_hat = p_{j*} (paper); min also over query candidates |
+| — | kappa(x*) | eq. (9.4) depends on the order of (i,j,l) (ratio up to the golden ratio); the filter uses the label-invariant max over orderings, `kappa_sorted` keeps the literal value |

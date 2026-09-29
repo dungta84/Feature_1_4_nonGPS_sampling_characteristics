@@ -1,0 +1,102 @@
+{
+  "cgal_version": "5.6",
+  "gsd_m": 0.1,
+  "results": {
+    "crowns": {
+      "step1_regions": {
+        "K": 106,
+        "enough_regions_(K>=3)": true,
+        "all_valid": true,
+        "area_min_m2": 1.5450000000000057,
+        "area_median_m2": 20.154999999999994,
+        "area_max_m2": 601.2450000000002,
+        "canopy_fraction": 0.5200339859469152,
+        "n_multi_component": 0,
+        "n_with_holes": 0,
+        "separation_pixels_removed": 6741,
+        "pairwise_overlaps": 0,
+        "pairwise_disjoint": true,
+        "min_gap_between_neighbouring_regions_m": 0.0707106781186501
+      },
+      "step2_voronoi": {
+        "n_edges": 6311,
+        "n_region_pairs_adjacent": 281,
+        "n_order3_vertices": 180,
+        "n_unbounded_parabolas_skipped": 0,
+        "n_unreliable_vertices_dropped": 0,
+        "n_exact_recomputed_vertices": 1,
+        "n_exact_recomputed_edge_endpoints": 5,
+        "n_unreliable_edges_skipped": 0,
+        "n_faces": 106,
+        "n_unlabelled_faces": 0,
+        "n_cells": 106,
+        "area_balance_rel_err": 7.585285559291326e-16,
+        "C_k_in_V_k_min_fraction": 0.9999999999999882,
+        "vertex_on_3_cell_boundaries_max_dist_m": 6.288095384345482e-07,
+        "points_checked": 2994,
+        "misassigned": 0
+      },
+      "step3_candidates": {
+        "num_regions": 106,
+        "num_sites": 8205,
+        "num_sdg_faces": 32714,
+        "num_order3_vertices": 180,
+        "num_stable": 144,
+        "num_stable_in_domain": 103,
+        "num_after_core_filter": 103,
+        "num_interface": 0,
+        "num_removed_low_entropy": 0,
+        "num_retained": 103,
+        "num_retained_voronoi": 103
+      }
+    },
+    "components": {
+      "step1_regions": {
+        "K": 39,
+        "enough_regions_(K>=3)": true,
+        "all_valid": true,
+        "area_min_m2": 1.5450000000000057,
+        "area_median_m2": 6.4850000000000065,
+        "area_max_m2": 2055.260000000002,
+        "canopy_fraction": 0.5283141510810866,
+        "n_multi_component": 0,
+        "n_with_holes": 3,
+        "separation_pixels_removed": 0,
+        "pairwise_overlaps": 0,
+        "pairwise_disjoint": true,
+        "min_gap_between_neighbouring_regions_m": 0.10000000000000142
+      },
+      "step2_voronoi": {
+        "n_edges": 2146,
+        "n_region_pairs_adjacent": 97,
+        "n_order3_vertices": 64,
+        "n_unbounded_parabolas_skipped": 0,
+        "n_unreliable_vertices_dropped": 0,
+        "n_exact_recomputed_vertices": 0,
+        "n_exact_recomputed_edge_endpoints": 0,
+        "n_unreliable_edges_skipped": 0,
+        "n_faces": 39,
+        "n_unlabelled_faces": 0,
+        "n_cells": 39,
+        "area_balance_rel_err": 3.792642779645663e-16,
+        "C_k_in_V_k_min_fraction": 0.9999999999999951,
+        "vertex_on_3_cell_boundaries_max_dist_m": 6.180478463025939e-07,
+        "points_checked": 2996,
+        "misassigned": 0
+      },
+      "step3_candidates": {
+        "num_regions": 39,
+        "num_sites": 7566,
+        "num_sdg_faces": 30191,
+        "num_order3_vertices": 64,
+        "num_stable": 59,
+        "num_stable_in_domain": 51,
+        "num_after_core_filter": 51,
+        "num_interface": 0,
+        "num_removed_low_entropy": 0,
+        "num_retained": 51,
+        "num_retained_voronoi": 51
+      }
+    }
+  }
+}

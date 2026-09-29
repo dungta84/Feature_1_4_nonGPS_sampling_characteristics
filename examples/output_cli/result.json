@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "position_m": [
+    51.70256362853762,
+    32.022911794490355
+  ],
+  "position_px": [
+    516.5256362853761,
+    774.2708820550965
+  ],
+  "heading_deg": 41.0,
+  "gsd_used_m": 0.1333333333333333,
+  "scale_searched": false,
+  "descriptor_distance": 0.016068788192245977,
+  "ratio_to_second": 0.12598133130292719,
+  "matched_layer": "river",
+  "matched_map_point_m": [
+    53.650000000000006,
+    27.150000000000002
+  ],
+  "n_query_candidates": 7,
+  "message": "",
+  "time_s": 0.515
+}
