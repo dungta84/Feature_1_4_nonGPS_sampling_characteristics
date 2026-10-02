@@ -19,9 +19,13 @@ No generalized-Voronoi computation happens here (that is CGAL's job).
 from __future__ import annotations
 
 from dataclasses import dataclass
+import json
+from operator import index
+from pathlib import Path
 from typing import Optional
 
 import numpy as np
+from PIL import Image
 from scipy import ndimage as ndi
 from skimage import color, filters, io, measure, morphology, segmentation, transform
 
@@ -86,6 +90,54 @@ def load_rgb(path: str, scale: float = 1.0) -> np.ndarray:
     if scale != 1.0:
         im = transform.rescale(im, scale, channel_axis=-1, anti_aliasing=True)
     return np.clip(im, 0, 1)
+
+
+def generate_query(reference_path, x0: int, y0: int, width: int, height: int,
+                   query_path) -> dict:
+    """Save a plain crop of an 8-bit RGB reference as PNG plus a JSON sidecar.
+
+    Coordinates are integer pixel offsets from the reference's upper-left
+    corner. The window is reference[y0:y0+height, x0:x0+width]; centres use
+    pixel-edge coordinates (x0 + width/2, y0 + height/2), not pixel indices.
+    The sidecar is evaluation-only ground truth. No segmentation, labels or
+    georeferenced raster are constructed or passed to localization here.
+
+    Returns the same metadata saved in query_path.with_suffix('.json').
+    Existing output files and the reference image are never overwritten.
+    """
+    values = []
+    for name, value in (("x0", x0), ("y0", y0), ("width", width), ("height", height)):
+        if isinstance(value, (bool, np.bool_)):
+            raise ValueError(f"{name} must be an integer pixel value")
+        try:
+            values.append(index(value))
+        except TypeError as exc:
+            raise ValueError(f"{name} must be an integer pixel value") from exc
+    x0, y0, width, height = values
+    if x0 < 0 or y0 < 0 or width <= 0 or height <= 0:
+        raise ValueError("crop offsets must be non-negative and dimensions positive")
+
+    output = Path(query_path)
+    if output.suffix.lower() != ".png":
+        raise ValueError("query_path must end in .png for lossless RGB output")
+    if output.resolve() == Path(reference_path).resolve():
+        raise ValueError("query_path must differ from the reference image")
+    sidecar = output.with_suffix(".json")
+    for path in (output, sidecar):
+        if path.exists():
+            raise FileExistsError(f"output already exists: {path}")
+
+    rgb = load_rgb(str(reference_path))
+    h, w = rgb.shape[:2]
+    if x0 + width > w or y0 + height > h:
+        raise ValueError(f"crop extends outside the {w} x {h} pixel reference")
+    crop = np.rint(rgb[y0:y0 + height, x0:x0 + width] * 255).astype(np.uint8)
+    metadata = {"x0": x0, "y0": y0, "width": width, "height": height,
+                "center_x": x0 + width / 2.0, "center_y": y0 + height / 2.0}
+    output.parent.mkdir(parents=True, exist_ok=True)
+    Image.fromarray(crop).save(output, format="PNG")
+    sidecar.write_text(json.dumps(metadata, indent=2) + "\n", encoding="utf-8")
+    return metadata
 
 
 def excess_green(rgb: np.ndarray) -> np.ndarray:
