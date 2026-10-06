@@ -59,7 +59,7 @@ commit and publication of the personal branch. Local environments, build
 directories, tool installations and generated artifacts are excluded by the new
 `.gitignore`; historical tracked outputs remain unchanged.
 
-## 2. What to Do Tomorrow — 3 October 2026
+## 2. What to Do next
 
 **Next task:** Implement and verify the fixed-heading translation-only localization
 path and candidate-level Top-5 output using the existing pipeline.
