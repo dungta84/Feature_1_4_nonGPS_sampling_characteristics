@@ -39,3 +39,4 @@ CMakeCache.txt
 .env
 .env.*
 !.env.example
+/.claude/
