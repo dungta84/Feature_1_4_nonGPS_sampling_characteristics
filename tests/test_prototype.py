@@ -83,15 +83,21 @@ def test_read_dji_metadata(tmp_path):
     assert meta["FlightYawDegree"] == pytest.approx(-11.9)
 
 
-def test_cli_build_and_localize(tmp_path):
+@pytest.mark.parametrize("fixed", [False, True])
+def test_cli_build_and_localize(tmp_path, fixed):
     from gvd_uav.cli import main
     rgb = forest_rgb(seed=2)
     mp = tmp_path / "map.png"; Image.fromarray((rgb * 255).astype(np.uint8)).save(mp)
     qp = tmp_path / "q.png"; Image.fromarray((rgb[100:400, 120:420] * 255).astype(np.uint8)).save(qp)
     assert main(["build-map", "--image", str(mp), "--gsd", "0.1", "--out", str(tmp_path / "m")]) == 0
     rc = main(["localize", "--map", str(tmp_path / "m"), "--image", str(qp), "--gsd", "0.1",
-               "--out", str(tmp_path / "r.json"), "--overlay", str(tmp_path / "r.png")])
+               "--out", str(tmp_path / "r.json"), "--overlay", str(tmp_path / "r.png")]
+              + (["--fixed-heading-zero"] if fixed else []))
     r = json.loads((tmp_path / "r.json").read_text())
     gt = np.array([(120 + 150) * 0.1, (500 - (100 + 150)) * 0.1])
     assert rc == 0 and np.linalg.norm(np.array(r["position_m"]) - gt) < 1.0
     assert (tmp_path / "r.png").exists()
+    assert r["selected_query_candidate"]["candidate_type"] in ("voronoi", "canopy_river")
+    assert len(r["top_reference_matches"]) == 5
+    if fixed:
+        assert r["heading_deg"] == 0.0

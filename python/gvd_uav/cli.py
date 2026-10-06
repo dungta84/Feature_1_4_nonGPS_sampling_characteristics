@@ -38,6 +38,8 @@ def main(argv=None) -> int:
     loc.add_argument("--sensor-width-mm", type=float)
     loc.add_argument("--heading", type=float, help="prior on the image rotation (deg, CCW)")
     loc.add_argument("--heading-tol", type=float, default=180.0)
+    loc.add_argument("--fixed-heading-zero", action="store_true",
+                     help="fix heading at exactly 0 degrees; overrides heading priors")
     loc.add_argument("--canopy-height", type=float, default=0.0,
                      help="m, subtracted from the DJI RelativeAltitude (take-off level) "
                           "to get the altitude above the canopy")
@@ -69,7 +71,7 @@ def main(argv=None) -> int:
             a.focal_mm = meta["FocalLength_mm"]
     drone = DroneParams(gsd_m=a.gsd, altitude_m=a.altitude, focal_mm=a.focal_mm,
                         sensor_width_mm=a.sensor_width_mm, heading_deg=a.heading,
-                        heading_tol_deg=a.heading_tol)
+                        heading_tol_deg=a.heading_tol, fixed_heading_zero=a.fixed_heading_zero)
     rgb = load_rgb(a.image)
     res = m.localize(rgb, drone)
     out = asdict(res)

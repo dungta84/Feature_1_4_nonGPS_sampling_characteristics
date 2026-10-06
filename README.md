@@ -45,6 +45,52 @@ Exit code 0 = located, 2 = no candidate or ambiguous (ratio > 0.6).
 EXIF focal length; the metadata are copied to the JSON to calibrate the yaw/heading sign.
 Handover notes for the prototype (Vietnamese): `docs/BAN_GIAO_PROTOTYPE.md`.
 
+## Fixed-heading RGB crop milestone
+
+Run from the Feature directory using the configured Python environment and a
+fresh output directory:
+
+```powershell
+.\.venv312\Scripts\python.exe -B examples/evaluate_fixed_heading.py --out results/fixed_heading
+```
+
+This builds a Lab/Otsu + watershed reference map, generates four lossless RGB
+crops (including a non-square crop), and segments each query independently.
+The experimental GSD is **assumed 0.10 m/px**. SABD uses R=6 m, 4 rings and
+16 sectors; descriptors are L1-normalized and matched by L2 distance.
+The reference retains all filtered candidates; each query retains its top 10
+ranked candidates. Existing stability/full-disk filters apply, together with
+entropy >= 0.3 and the query's 1 m core-disk margin.
+
+The fixed-heading estimator chooses the globally best query/reference pair,
+then returns up to five reference candidates for that selected query point.
+Ties use query rank, reference ID, then database order. IDs refer to entries in
+the saved map; query IDs refer to the deterministic retained-candidate order.
+`selected_query_candidate` and `top_reference_matches` include IDs, types
+(`voronoi` or `canopy_river`) and metre coordinates; reference records also
+include L2 distance. Query coordinates are local, with lower-left origin.
+
+Ground truth is read after localization. Results include a saved map,
+`summary.json`, per-query `result.json`, canopy/river masks, segmentation plots,
+and `localization.png` showing the query point, Top-5, and both footprints.
+`position_px` retains pixel-centre indices; evaluation adds 0.5 on each axis to
+compare with sidecar pixel-edge centres. Missing candidates produce no estimate;
+ambiguous matches retain their estimate and diagnostics with `success=false`.
+The example exits normally after recording these expected experimental outcomes.
+
+For an existing crop, add `--query path/to/query.png --gt path/to/query.json`.
+To use the opt-in mode with an existing saved map:
+
+```powershell
+.\.venv312\Scripts\python.exe -B -m gvd_uav.cli localize --map results/fixed_heading/map --image results/fixed_heading/queries/non_square.png --gsd 0.10 --fixed-heading-zero --out results/fixed_result.json
+```
+
+Python callers use `DroneParams(gsd_m=0.10, fixed_heading_zero=True)` or
+`match_pose(..., fixed_heading_zero=True)`. The flag overrides heading priors
+and skips coarse search and fine refinement. Heading search remains the default;
+provide GSD to avoid scale search. See `tracker_task/REPORT_4_OCTOBER.md` for
+measured results and remaining work against the 10-day plan.
+
 ## Does a test image carry the Voronoi diagram of the map? (window lemma)
 
 A map vertex x* whose empty disk B(x*, rho*) lies inside the test-image window is a vertex of

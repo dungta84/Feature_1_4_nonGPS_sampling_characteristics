@@ -35,7 +35,8 @@ from shapely.geometry import mapping, shape
 from .canopy_regions import find_canopy_regions
 from .data_types import FilterConfig, ReferenceEntry, SABDConfig
 from .image_io import SegmentationParams, load_rgb, segment_rgb
-from .pose import PoseResult, localize_pose, localize_unknown_scale
+from .pose import (CandidatePoint, ReferenceCandidateMatch, PoseResult,
+                   localize_pose, localize_unknown_scale)
 from .region_voronoi import generalized_voronoi_of_regions
 from .uav_localization import extract_candidates
 
@@ -76,6 +77,7 @@ class DroneParams:
     sensor_width_mm: Optional[float] = None
     heading_deg: Optional[float] = None       # prior on alpha (e.g. yaw), degrees
     heading_tol_deg: float = 180.0            # +- search window around the prior
+    fixed_heading_zero: bool = False          # bypass coarse search and refinement
 
     def gsd(self, image_width_px: int) -> Optional[float]:
         if self.gsd_m:
@@ -99,6 +101,8 @@ class LocalizationResult:
     matched_map_point_m: Optional[List[float]]
     n_query_candidates: int
     message: str = ""
+    selected_query_candidate: Optional[CandidatePoint] = None
+    top_reference_matches: List[ReferenceCandidateMatch] = field(default_factory=list)
 
 
 # ------------------------------------------------------------------ the map
@@ -197,7 +201,8 @@ class ReferenceMap:
         rgb = load_rgb(image) if isinstance(image, (str, Path)) else np.asarray(image, float)
         h, w = rgb.shape[:2]
         gsd = drone.gsd(w)
-        kw = dict(heading_prior_deg=drone.heading_deg, heading_tol_deg=drone.heading_tol_deg)
+        kw = dict(heading_prior_deg=drone.heading_deg, heading_tol_deg=drone.heading_tol_deg,
+                  fixed_heading_zero=drone.fixed_heading_zero)
         seg_fn = lambda im, g: segment_rgb(im, g, self.seg)
         searched = gsd is None
         if searched:
@@ -208,7 +213,8 @@ class ReferenceMap:
             res = localize_pose(seg_fn(rgb, gsd).raster, self.entries, self.sabd, fcfg, **kw)
         if res is None:
             return LocalizationResult(False, None, None, None, gsd, searched, None, None, None, None,
-                                      0, "no reference-point candidate in the image")
+                                      0, "empty reference database" if not self.entries else
+                                      "no reference-point candidate in the query image")
         H = self.shape[0]
         px = [float(res.position[0] / self.gsd - 0.5), float(H - res.position[1] / self.gsd - 0.5)]
         inside = 0 <= px[0] < self.shape[1] and 0 <= px[1] < H
@@ -218,7 +224,8 @@ class ReferenceMap:
         return LocalizationResult(ok, [float(v) for v in res.position], px, float(res.heading_deg),
                                   float(res.gsd), searched, float(res.distance), float(res.ratio),
                                   "canopy" if res.ref_kind == "voronoi" else "river",
-                                  [float(v) for v in res.ref_x], int(res.n_query_candidates), msg)
+                                  [float(v) for v in res.ref_x], int(res.n_query_candidates), msg,
+                                  res.selected_query_candidate, res.top_reference_matches)
 
     # ---------------------------------------------------------- overlay
     def overlay(self, result: LocalizationResult, query_shape_px, path, map_rgb=None) -> None:
