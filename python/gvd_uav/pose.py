@@ -18,7 +18,7 @@ tile-level rule p_hat = p_{j*} is the special case of a coarse database.
 """
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import List, Optional, Sequence
 
 import numpy as np
@@ -67,6 +67,28 @@ def _normalize_rows(A: np.ndarray) -> np.ndarray:
 
 
 @dataclass
+class CandidatePoint:
+    """Candidate coordinates in metres (query-local or reference-map frame).
+
+    Type is unknown only for direct coordinate-only ``match_pose`` calls;
+    ``localize_pose`` fills it from the extracted query candidate.
+    """
+    candidate_id: str
+    candidate_type: Optional[str]
+    position_m: List[float]
+
+
+@dataclass
+class ReferenceCandidateMatch(CandidatePoint):
+    """One reference entry and its L2 distance to the selected query descriptor."""
+    distance: float
+
+
+def candidate_type(kind: str) -> str:
+    return "canopy_river" if kind == "interface" else kind
+
+
+@dataclass
 class PoseResult:
     position: np.ndarray            # estimated query-image centre (map frame, metres)
     heading_deg: float              # alpha_hat in [0, 360)
@@ -77,19 +99,49 @@ class PoseResult:
     ref_kind: str
     n_query_candidates: int
     gsd: float                      # GSD used for the query (known or estimated)
+    query_index: int = 0
+    selected_query_candidate: Optional[CandidatePoint] = None
+    top_reference_matches: List[ReferenceCandidateMatch] = field(default_factory=list)
 
 
 def match_pose(query: GeoRaster, query_x: np.ndarray, db: Sequence[ReferenceEntry],
                cfg: SABDConfig, n_coarse: int = 72, refine_step_deg: float = 0.5,
                sep_m: float = 3.0, heading_prior_deg: Optional[float] = None,
-               heading_tol_deg: float = 180.0) -> Optional[PoseResult]:
+               heading_tol_deg: float = 180.0,
+               fixed_heading_zero: bool = False) -> Optional[PoseResult]:
     """argmin over (query candidate, heading theta0, map entry) of the SABD distance.
     With ``heading_prior_deg`` (e.g. from the compass / IMU) only headings within
-    +-``heading_tol_deg`` of the prior are searched."""
+    +-``heading_tol_deg`` of the prior are searched.
+
+    ``fixed_heading_zero`` overrides heading priors and bypasses both searches.
+    Its ties use query rank, reference ID, then database order. Top-5 refers
+    to individual database entries for the selected query point at the final
+    heading, without the spatial suppression used by the distinctiveness ratio.
+    """
     if len(query_x) == 0 or len(db) == 0:
         return None
     R = np.stack([e.W_hat for e in db])                                     # (M, N)
     Rn = (R ** 2).sum(-1)
+    if fixed_heading_zero:
+        # Direct differences preserve zero distances without cancellation from
+        # the dot-product identity used by the larger heading search.
+        Q = np.stack([_normalize_rows(sabd_headings(query, x, cfg, np.array([0.0])))[0]
+                      for x in query_x])
+        distances = np.linalg.norm(Q[:, None, :] - R[None, :, :], axis=-1)
+        ci = int(np.argmin(distances.min(axis=1)))
+        D = distances[ci:ci + 1]
+        t = 0
+        m = min(range(len(db)), key=lambda i: (D[0, i], db[i].image_id, i))
+        alpha = 0.0
+    else:
+        return _match_searched_pose(query, query_x, db, cfg, n_coarse,
+                                    refine_step_deg, sep_m, heading_prior_deg,
+                                    heading_tol_deg, R, Rn)
+    return _pose_result(query, query_x, db, ci, alpha, D[t], m, sep_m)
+
+
+def _match_searched_pose(query, query_x, db, cfg, n_coarse, refine_step_deg,
+                         sep_m, heading_prior_deg, heading_tol_deg, R, Rn):
     thetas = np.arange(n_coarse) * (TWO_PI / n_coarse)
     if heading_prior_deg is not None and heading_tol_deg < 180.0:
         dev = np.rad2deg(np.angle(np.exp(1j * (thetas - np.deg2rad(heading_prior_deg)))))
@@ -111,19 +163,30 @@ def match_pose(query: GeoRaster, query_x: np.ndarray, db: Sequence[ReferenceEntr
     D = np.sqrt(np.maximum((Q ** 2).sum(-1)[:, None] + Rn[None, :] - 2 * Q @ R.T, 0))
     t, m = np.unravel_index(int(np.argmin(D)), D.shape)
     alpha = float(np.mod(fine[t], TWO_PI))
+    return _pose_result(query, query_x, db, ci, alpha, D[t], m, sep_m)
+
+
+def _pose_result(query, query_x, db, ci, alpha, distances, m, sep_m):
     ref = db[m]
     # distinctiveness: best distance to any map point farther than sep_m from the match
     far = np.array([np.linalg.norm(e.x_star - ref.x_star) > sep_m for e in db])
-    d2nd = float(D[t][far].min()) if far.any() else np.inf
+    d2nd = float(distances[far].min()) if far.any() else np.inf
     H, W = query.shape
     c_q = np.array([query.origin[0] + W * query.gsd / 2, query.origin[1] + H * query.gsd / 2])
     v = c_q - np.asarray(query_x[ci])
     ca, sa = np.cos(-alpha), np.sin(-alpha)
     p = ref.x_star + np.array([ca * v[0] - sa * v[1], sa * v[0] + ca * v[1]])
-    return PoseResult(position=p, heading_deg=float(np.rad2deg(alpha)), distance=float(D[t, m]),
-                      ratio=float(D[t, m] / d2nd) if np.isfinite(d2nd) and d2nd > 0 else 0.0,
+    order = sorted(range(len(db)), key=lambda i: (distances[i], db[i].image_id, i))[:5]
+    matches = [ReferenceCandidateMatch(db[i].image_id, candidate_type(db[i].kind),
+                                       db[i].x_star.tolist(), float(distances[i])) for i in order]
+    return PoseResult(position=p, heading_deg=float(np.rad2deg(alpha)), distance=float(distances[m]),
+                      ratio=float(distances[m] / d2nd) if np.isfinite(d2nd) and d2nd > 0 else 0.0,
                       ref_x=ref.x_star.copy(), query_x=np.asarray(query_x[ci]).copy(),
-                      ref_kind=ref.kind, n_query_candidates=len(query_x), gsd=query.gsd)
+                      ref_kind=ref.kind, n_query_candidates=len(query_x), gsd=query.gsd,
+                      query_index=ci,
+                      selected_query_candidate=CandidatePoint(f"q{ci:04d}", None,
+                                                               np.asarray(query_x[ci]).tolist()),
+                      top_reference_matches=matches)
 
 
 def localize_pose(query: GeoRaster, db: Sequence[ReferenceEntry], cfg: SABDConfig,
@@ -131,7 +194,10 @@ def localize_pose(query: GeoRaster, db: Sequence[ReferenceEntry], cfg: SABDConfi
     """Candidates (CGAL Voronoi + interface) in the query, then ``match_pose``."""
     cands, _ = extract_candidates(query, cfg, fcfg)
     xs = np.array([c.x for c in cands]) if cands else np.zeros((0, 2))
-    return match_pose(query, xs, db, cfg, **kw)
+    result = match_pose(query, xs, db, cfg, **kw)
+    if result is not None:
+        result.selected_query_candidate.candidate_type = candidate_type(cands[result.query_index].kind)
+    return result
 
 
 def localize_unknown_scale(rgb: np.ndarray, gsd_hypotheses: Sequence[float], segment_fn,
