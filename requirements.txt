@@ -1,0 +1,14 @@
+# Personal Python setup for Nghia; pyproject.toml remains the source of truth.
+# Direct runtime + test/plot dependencies, pinned to the verified .venv312.
+numpy==2.5.3
+scipy==1.18.1
+scikit-image==0.26.0
+shapely==2.1.2
+pillow==12.3.0
+pytest==9.1.1
+matplotlib==3.11.2
+
+# Build requirements already declared in pyproject.toml. Editable installs use
+# an isolated build environment; these do not install MSVC, the SDK or CGAL.
+scikit-build-core>=0.10
+pybind11>=2.12
