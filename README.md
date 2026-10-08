@@ -1,5 +1,7 @@
 # gvd_uav — CGAL generalized canopy-region Voronoi + SABD for GNSS-denied UAV localization
 
+> Current priorities (2026-10-08): [Task02: convex processing](docs/Task02_Convex_and_Algo1/CONVEX_PARTITION_SPEC.md) first; [Task02: Algorithm 1](docs/Task02_Convex_and_Algo1/ALGORITHM1_SPEC.md) later. Previous UAV Feature 4 work is preserved under [Task01](docs/Task01_UAV_Feature4/); see the [documentation index](docs/README.md). See [repository instructions](AGENTS.md), [paper authority and discrepancies](docs/PAPER_NOTES.md), and [verified Windows setup](docs/WINDOWS_SETUP_NGHIA.md). The implementation described below is the legacy normalized SABD prototype; it does not yet implement the latest manuscript's two-block Algorithm 1.
+
 Implements the reference-point construction (Sec. 5.4, Def. 9.1, Thm 9.6, Cor. 9.9),
 the SABD descriptor (eqs. 4.2, 5.1, 8.8) and the localization pipeline (Sec. 12) of
 *Soft Area–Brightness Descriptors for Forest Canopy Characterization and GNSS-Denied UAV
@@ -43,7 +45,7 @@ plus `canopy_regions.geojson`, `canopy_voronoi_edges.geojson`, `river.geojson`, 
 Exit code 0 = located, 2 = no candidate or ambiguous (ratio > 0.6).
 `--dji` reads `drone-dji:RelativeAltitude` (above take-off, hence `--canopy-height`) and the
 EXIF focal length; the metadata are copied to the JSON to calibrate the yaw/heading sign.
-Handover notes for the prototype (Vietnamese): `docs/BAN_GIAO_PROTOTYPE.md`.
+Previous work and historical reports: [Task01 UAV Feature 4](docs/Task01_UAV_Feature4/). The historical handover document was intentionally deleted and is not restored.
 
 ## Fixed-heading RGB crop milestone
 
@@ -88,7 +90,7 @@ To use the opt-in mode with an existing saved map:
 Python callers use `DroneParams(gsd_m=0.10, fixed_heading_zero=True)` or
 `match_pose(..., fixed_heading_zero=True)`. The flag overrides heading priors
 and skips coarse search and fine refinement. Heading search remains the default;
-provide GSD to avoid scale search. See `tracker_task/REPORT_4_OCTOBER.md` for
+provide GSD to avoid scale search. See `docs/Task01_UAV_Feature4/REPORT_4_OCTOBER.md` for
 measured results and remaining work against the 10-day plan.
 
 ## Does a test image carry the Voronoi diagram of the map? (window lemma)
@@ -123,7 +125,7 @@ python/gvd_uav/drone_meta.py             DJI XMP/EXIF reader (altitude, yaw, foc
 examples/run_pipeline_steps.py           STEP 1-3 on the Can Gio image (examples/output_steps/)
 examples/run_voronoi_consistency.py      window-lemma experiment (examples/output_consistency/)
 tests/test_prototype.py                  map layers, save/load, localize with drone params, CLI
-docs/BAN_GIAO_PROTOTYPE.md               handover (Vietnamese)
+docs/README.md                          documentation index (Task01, Task02, shared notes)
 tests/test_voronoi_wrapper.py            C++/Python boundary tests
 tests/test_uav_localization.py           descriptor + localization tests
 tests/test_real_image_components.py      rotation (Prop 9.5), interface (Def 9.2), segmentation
