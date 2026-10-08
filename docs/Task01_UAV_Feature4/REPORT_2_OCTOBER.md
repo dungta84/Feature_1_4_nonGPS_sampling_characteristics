@@ -26,8 +26,8 @@ into `tracker_task/` without changing its contents.
 - Successfully built `gvd_uav` and its CGAL/pybind11 extension; import reports
   CGAL version `6.2.1-I-900`.
 - Verified the original **57 tests**.
-- Added personal [requirements.txt](../requirements.txt) and
-  [Windows setup notes](../docs/WINDOWS_SETUP_NGHIA.md), preserving the owner's
+- Added personal [requirements.txt](../../requirements.txt) and
+  [Windows setup notes](../WINDOWS_SETUP_NGHIA.md), preserving the owner's
   build configuration and dependency declarations.
 - Implemented `image_io.generate_query()` using the existing `load_rgb` utility.
   It crops decoded RGB directly, checks bounds, supports non-square windows,

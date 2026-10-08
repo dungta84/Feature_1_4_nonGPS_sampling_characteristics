@@ -106,3 +106,7 @@ The existing `LocalizationResult.position_px` uses pixel-centre indices; add
 The sidecar is **evaluation-only ground truth**. Independently segment the PNG
 in a local query frame; do not pass its crop offsets or ground-truth centre to
 localization. Read metadata only after an estimate has been produced.
+
+## Documentation organization
+
+Previous UAV Feature 4 work is preserved under [Task01](Task01_UAV_Feature4/). Both current deliverables belong under [Task02](Task02_Convex_and_Algo1/): [Convex Partition](Task02_Convex_and_Algo1/CONVEX_PARTITION_SPEC.md) first, then [Algorithm 1](Task02_Convex_and_Algo1/ALGORITHM1_SPEC.md). See the [documentation index](README.md).
