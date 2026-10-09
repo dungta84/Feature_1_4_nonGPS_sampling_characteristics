@@ -1,6 +1,10 @@
 # gvd_uav — CGAL generalized canopy-region Voronoi + SABD for GNSS-denied UAV localization
 
-> Current priorities (2026-10-08): [Task02: convex processing](docs/Task02_Convex_and_Algo1/CONVEX_PARTITION_SPEC.md) first; [Task02: Algorithm 1](docs/Task02_Convex_and_Algo1/ALGORITHM1_SPEC.md) later. Previous UAV Feature 4 work is preserved under [Task01](docs/Task01_UAV_Feature4/); see the [documentation index](docs/README.md). See [repository instructions](AGENTS.md), [paper authority and discrepancies](docs/PAPER_NOTES.md), and [verified Windows setup](docs/WINDOWS_SETUP_NGHIA.md). The implementation described below is the legacy normalized SABD prototype; it does not yet implement the latest manuscript's two-block Algorithm 1.
+> Current priorities (2026-10-08): [Task02: convex processing](docs/Task01_Convex_and_Algo1/IMPLEMENTATION_PLAN.md#step-b-contract-and-acceptance) first; [Task02: Algorithm 1](docs/Task01_Convex_and_Algo1/IMPLEMENTATION_PLAN.md#algorithm-1-decisions-and-validation) later. The owner intentionally deleted the historical UAV Feature 4 documentation (`Task01_UAV_Feature4`); its historical references remain as plain text; see the [documentation index](docs/README.md). See [repository instructions](AGENTS.md), [paper authority and discrepancies](docs/PAPER_NOTES.md), and [verified Windows setup](docs/WINDOWS_SETUP_NGHIA.md). The implementation described below is the legacy normalized SABD prototype; it does not yet implement the latest manuscript's two-block Algorithm 1.
+
+[Task02 Step A](docs/Task01_Convex_and_Algo1/convex/check_convex/TECHNICAL_REPORT.md#initial-step-a-record-2026-10-08) provides CGAL convexity detection for the historical 106 crowns. [Step B convex partition](docs/Task01_Convex_and_Algo1/convex/partition/README.md), executed 2026-10-09, verifies all 106 crowns: Greene primary produces 4,115 convex pieces; HM comparison produces 4,417. The full suite has 306 passing tests. See the [Step B CLI demo](docs/Task01_Convex_and_Algo1/convex/partition/CLI_DEMO.md) and [measured complexity/fragmentation report](docs/Task01_Convex_and_Algo1/convex/partition/TECHNICAL_REPORT.md). Pieces retain original parent IDs and do not enter the Voronoi engine.
+
+The [convexity detection technical handoff](docs/Task01_Convex_and_Algo1/README.md) traces image/GeoJSON provenance, native validation, current datasets/tests and reproducible CLI commands. It distinguishes the saved historical dataset from a newly generated segmentation.
 
 Implements the reference-point construction (Sec. 5.4, Def. 9.1, Thm 9.6, Cor. 9.9),
 the SABD descriptor (eqs. 4.2, 5.1, 8.8) and the localization pipeline (Sec. 12) of
@@ -45,7 +49,7 @@ plus `canopy_regions.geojson`, `canopy_voronoi_edges.geojson`, `river.geojson`, 
 Exit code 0 = located, 2 = no candidate or ambiguous (ratio > 0.6).
 `--dji` reads `drone-dji:RelativeAltitude` (above take-off, hence `--canopy-height`) and the
 EXIF focal length; the metadata are copied to the JSON to calibrate the yaw/heading sign.
-Previous work and historical reports: [Task01 UAV Feature 4](docs/Task01_UAV_Feature4/). The historical handover document was intentionally deleted and is not restored.
+Previous work and historical reports: Task01 UAV Feature 4 (intentionally deleted by owner; historical reference: `Task01_UAV_Feature4`). The historical handover document was intentionally deleted and is not restored.
 
 ## Fixed-heading RGB crop milestone
 
