@@ -43,7 +43,7 @@ The repository also contains an identical copy of the primary PDF (SHA-256 `F489
 | Border handling | Descriptor domain is disk intersect Omega | Default full-disk/core-margin filtering | Document policy and candidate recall implications before integration |
 | Can Gio evidence | Ten disk sites, 2048x1536, 160-px radius, 128D | 106/39 polygon sites, 876x1095, 5/6-m radius, normalized 64D | Different experiments; old results cannot reproduce the new tables |
 
-Task02's [English plan](Task02_Convex_and_Algo1/UAV_Feature4_Task_Plan_English_2026-10-08.md) occasionally names older section locations: Algorithm 1 is actually in Section 3 on p. 8, and the discussion is Section 5 on p. 15. Its main technical distinctions agree with the primary text; use physical page/definition references above.
+Task02's [English plan](Task01_Convex_and_Algo1/IMPLEMENTATION_PLAN.md) occasionally names older section locations: Algorithm 1 is actually in Section 3 on p. 8, and the discussion is Section 5 on p. 15. Its main technical distinctions agree with the primary text; use physical page/definition references above.
 
 ## Decisions and approval boundary
 

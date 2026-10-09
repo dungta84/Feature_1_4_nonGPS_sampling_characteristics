@@ -1,0 +1,1768 @@
+{
+  "authorized_date": "2026-10-09",
+  "scope": "Delete previous log files only within check_convex and partition, per owner request",
+  "removed_log_count": 28,
+  "removed_logs": [
+    {
+      "path": "check_convex\\demo_run_convex\\metrics\\synthetic_cli.log",
+      "bytes": 1060,
+      "sha256": "cf580e1900ce7bf38bb83bdd10ac2eaa56a194479b257e8d01c7efa0c9fbb5e8",
+      "modified_at": "2026-10-09T12:27:04.0179807+07:00",
+      "first_lines": [
+        "{",
+        "  \"counts\": {"
+      ],
+      "last_lines": [
+        "  }",
+        "}"
+      ]
+    },
+    {
+      "path": "check_convex\\demo_run_non_convex\\metrics\\real_cli.log",
+      "bytes": 1042,
+      "sha256": "97598db08477a78256e40b05cd963fc903f3621791601d10cd326c233fe5571b",
+      "modified_at": "2026-10-09T12:15:17.3473986+07:00",
+      "first_lines": [
+        "{",
+        "  \"counts\": {"
+      ],
+      "last_lines": [
+        "  }",
+        "}"
+      ]
+    },
+    {
+      "path": "check_convex\\documentation_audit_2026_10_09\\metrics\\full_pytest.log",
+      "bytes": 34552,
+      "sha256": "f46fc12103aab95cb02b2469c4db5c39c439c29ab8b356be7d032f7ea2aa2ffe",
+      "modified_at": "2026-10-09T00:57:44.4671273+07:00",
+      "first_lines": [
+        "============================= test session starts =============================",
+        "platform win32 -- Python 3.12.13, pytest-9.1.1, pluggy-1.6.0 -- C:\\Personal\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\.venv312\\Scripts\\python.exe"
+      ],
+      "last_lines": [
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "====================== 160 passed, 8 warnings in 15.20s ======================="
+      ]
+    },
+    {
+      "path": "check_convex\\documentation_audit_2026_10_09\\metrics\\real_cli.log",
+      "bytes": 1108,
+      "sha256": "2eaecd43d8d806dabb2d261818abbfb401a421509ac1833a9ce218dae91e5a53",
+      "modified_at": "2026-10-09T00:57:26.0503284+07:00",
+      "first_lines": [
+        "{",
+        "  \"counts\": {"
+      ],
+      "last_lines": [
+        "  }",
+        "}"
+      ]
+    },
+    {
+      "path": "check_convex\\documentation_audit_2026_10_09\\metrics\\synthetic_cli.log",
+      "bytes": 1132,
+      "sha256": "caf449a260c9ab14e05cf99e56673f4316574a5628c8a7d05a071d85a54f96c0",
+      "modified_at": "2026-10-09T00:57:27.3526583+07:00",
+      "first_lines": [
+        "{",
+        "  \"counts\": {"
+      ],
+      "last_lines": [
+        "  }",
+        "}"
+      ]
+    },
+    {
+      "path": "partition\\preparation\\metrics\\build.log",
+      "bytes": 10973,
+      "sha256": "d84b2c96635743dee42c56c6a1582fcc5770e4bf2377697b7d944127fc414216",
+      "modified_at": "2026-10-08T22:26:18.7324912+07:00",
+      "first_lines": [
+        "Using pip 26.2.1 from C:\\Personal\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\.venv312\\Lib\\site-packages\\pip (python 3.12)",
+        "Obtaining file:///C:/Personal/Work/IVS/Task04_UAVSeg/Task01_Convex_and_Algo1/Feature_1_4_nonGPS_sampling_characteristics"
+      ],
+      "last_lines": [
+        "      Successfully uninstalled gvd-uav-0.1.0",
+        "Successfully installed gvd-uav-0.1.0"
+      ]
+    },
+    {
+      "path": "partition\\preparation\\metrics\\partition_headers_probe.log",
+      "bytes": 29,
+      "sha256": "8f985f2e1088cef7793513c23218b4c905ebae244364931de906bc9963a4eed9",
+      "modified_at": "2026-10-08T22:31:07.0922509+07:00",
+      "first_lines": [
+        "partition_headers_probe.cpp"
+      ],
+      "last_lines": [
+        "partition_headers_probe.cpp"
+      ]
+    },
+    {
+      "path": "partition\\preparation\\metrics\\pytest.log",
+      "bytes": 20192,
+      "sha256": "0d1de627c87cd876442aaf6198f530f97ac053d572708581acf633cce7a1c9ab",
+      "modified_at": "2026-10-08T22:26:47.0497375+07:00",
+      "first_lines": [
+        "============================= test session starts =============================",
+        "platform win32 -- Python 3.12.13, pytest-9.1.1, pluggy-1.6.0 -- C:\\Personal\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\.venv312\\Scripts\\python.exe"
+      ],
+      "last_lines": [
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "======================= 93 passed, 8 warnings in 12.95s ======================="
+      ]
+    },
+    {
+      "path": "partition\\reorganization_verification_2026_10_09\\run_1.log",
+      "bytes": 595,
+      "sha256": "e77b83a6e4c6877db718ad8890f6df9c782d20006995b1ccfece59a40d15f6a0",
+      "modified_at": "2026-10-09T13:49:48.5323121+07:00",
+      "first_lines": [
+        "{",
+        "  \"counts\": {"
+      ],
+      "last_lines": [
+        "  }",
+        "}"
+      ]
+    },
+    {
+      "path": "partition\\reorganization_verification_2026_10_09\\run_2.log",
+      "bytes": 607,
+      "sha256": "ecd292cbbed65abd12b9a5825ef879beee9e0da738f179fd2143577bb9e72117",
+      "modified_at": "2026-10-09T13:49:49.7791971+07:00",
+      "first_lines": [
+        "{",
+        "  \"counts\": {"
+      ],
+      "last_lines": [
+        "  }",
+        "}"
+      ]
+    },
+    {
+      "path": "partition\\reorganization_verification_2026_10_09\\run_3.log",
+      "bytes": 146,
+      "sha256": "1fd8ede1fbe317d830fcd43c916154d4c4b7be77420ff9f43fdb6a1e1f1e90b0",
+      "modified_at": "2026-10-09T13:49:51.4077410+07:00",
+      "first_lines": [
+        "Saved synthetic overview: results\\convex_partition\\check_convex\\reorganization_demo_2026_10_09\\synthetic\\figures\\01_synthetic_convex_dataset.png"
+      ],
+      "last_lines": [
+        "Saved synthetic overview: results\\convex_partition\\check_convex\\reorganization_demo_2026_10_09\\synthetic\\figures\\01_synthetic_convex_dataset.png"
+      ]
+    },
+    {
+      "path": "partition\\reorganization_verification_2026_10_09\\run_4.log",
+      "bytes": 367,
+      "sha256": "e7c97b3404e0acd42c658517bed5a1ae7484a7cee11654288c897a6192f93d25",
+      "modified_at": "2026-10-09T13:49:54.6588934+07:00",
+      "first_lines": [
+        "{\"algorithm\": \"greene\", \"counts\": {\"total_regions\": 2, \"valid_inputs\": 2, \"successful_partitions\": 2, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 7, \"tiny_pieces\": 0}}",
+        "{\"algorithm\": \"hertel_mehlhorn\", \"counts\": {\"total_regions\": 2, \"valid_inputs\": 2, \"successful_partitions\": 2, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 5, \"tiny_pieces\": 0}}"
+      ],
+      "last_lines": [
+        "{\"algorithm\": \"greene\", \"counts\": {\"total_regions\": 2, \"valid_inputs\": 2, \"successful_partitions\": 2, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 7, \"tiny_pieces\": 0}}",
+        "{\"algorithm\": \"hertel_mehlhorn\", \"counts\": {\"total_regions\": 2, \"valid_inputs\": 2, \"successful_partitions\": 2, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 5, \"tiny_pieces\": 0}}"
+      ]
+    },
+    {
+      "path": "partition\\reorganization_verification_2026_10_09\\run_5.log",
+      "bytes": 101,
+      "sha256": "084e6a69f89c140d16721a71eb4d89f55ee3cc6dded09a34e896145d07d811ff",
+      "modified_at": "2026-10-09T13:50:01.9846505+07:00",
+      "first_lines": [
+        ".......................................                                  [100%]",
+        "39 passed in 7.03s"
+      ],
+      "last_lines": [
+        ".......................................                                  [100%]",
+        "39 passed in 7.03s"
+      ]
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\logs\\build_release.log",
+      "bytes": 25300,
+      "sha256": "63976da9382cddca67938a4daf1d994b3e7380b38861a0e52ab86bf23c1bac90",
+      "modified_at": "2026-10-09T12:30:24.5790840+07:00",
+      "first_lines": [
+        "Using pip 26.2.1 from C:\\Personal\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\.venv312\\Lib\\site-packages\\pip (python 3.12)",
+        "Obtaining file:///C:/Personal/Work/IVS/Task04_UAVSeg/Task01_Convex_and_Algo1/Feature_1_4_nonGPS_sampling_characteristics"
+      ],
+      "last_lines": [
+        "      Successfully uninstalled gvd-uav-0.1.0",
+        "Successfully installed gvd-uav-0.1.0"
+      ]
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\logs\\build_verified.log",
+      "bytes": 12079,
+      "sha256": "db6c6f8a366d275d04051c78278eec8684678d6982d83fdce264c96d1418dfa8",
+      "modified_at": "2026-10-09T12:45:09.6330078+07:00",
+      "first_lines": [
+        "Using pip 26.2.1 from C:\\Personal\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\.venv312\\Lib\\site-packages\\pip (python 3.12)",
+        "Obtaining file:///C:/Personal/Work/IVS/Task04_UAVSeg/Task01_Convex_and_Algo1/Feature_1_4_nonGPS_sampling_characteristics"
+      ],
+      "last_lines": [
+        "  You can safely remove it manually.",
+        "Successfully installed gvd-uav-0.1.0"
+      ]
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\logs\\convex_controls.log",
+      "bytes": 5760,
+      "sha256": "f811322e9dbe92fa6cbf272d0c5cde18710b7c055e8ddd4de29232e06887c2e4",
+      "modified_at": "2026-10-09T12:34:34.5725468+07:00",
+      "first_lines": [
+        "greene: region 1, 3 vertices, 1 pieces, median 0.147 us",
+        "greene: region 2, 3 vertices, 1 pieces, median 0.148 us"
+      ],
+      "last_lines": [
+        "{\"algorithm\": \"greene\", \"counts\": {\"total_regions\": 20, \"valid_inputs\": 20, \"successful_partitions\": 20, \"failures\": 0, \"unchanged_convex\": 20, \"total_pieces\": 20, \"tiny_pieces\": 0}}",
+        "{\"algorithm\": \"hertel_mehlhorn\", \"counts\": {\"total_regions\": 20, \"valid_inputs\": 20, \"successful_partitions\": 20, \"failures\": 0, \"unchanged_convex\": 20, \"total_pieces\": 20, \"tiny_pieces\": 0}}"
+      ]
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\logs\\crowns_all.log",
+      "bytes": 28820,
+      "sha256": "80be64920da36435c1cb7846b78e2480ad95d020b8c245f413423988bf9f0e02",
+      "modified_at": "2026-10-09T12:34:12.3771111+07:00",
+      "first_lines": [
+        "greene: region 1, 36 vertices, 17 pieces, median 38.682 us",
+        "greene: region 2, 312 vertices, 165 pieces, median 336.209 us"
+      ],
+      "last_lines": [
+        "{\"algorithm\": \"greene\", \"counts\": {\"total_regions\": 106, \"valid_inputs\": 106, \"successful_partitions\": 106, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 4115, \"tiny_pieces\": 926}}",
+        "{\"algorithm\": \"hertel_mehlhorn\", \"counts\": {\"total_regions\": 106, \"valid_inputs\": 106, \"successful_partitions\": 106, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 4417, \"tiny_pieces\": 1082}}"
+      ]
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\logs\\pytest_full.log",
+      "bytes": 64108,
+      "sha256": "cdf9994cf37d92f51117f3a018eac0fdff7ce8a7bd73099a33784c1e51893969",
+      "modified_at": "2026-10-09T12:31:14.6059264+07:00",
+      "first_lines": [
+        "============================= test session starts =============================",
+        "platform win32 -- Python 3.12.13, pytest-9.1.1, pluggy-1.6.0 -- C:\\Personal\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\.venv312\\Scripts\\python.exe"
+      ],
+      "last_lines": [
+        "- generated xml file: C:\\Personal\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\results\\convex_partition\\step_b_2026_10_09\\evidence\\pytest.xml -",
+        "====================== 306 passed, 8 warnings in 35.68s ======================="
+      ]
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\logs\\region_2.log",
+      "bytes": 1020,
+      "sha256": "3e99f8d72931732e7ca37b4d573629d147a9206c46684ba09c117b12412c9c88",
+      "modified_at": "2026-10-09T12:29:18.2947911+07:00",
+      "first_lines": [
+        "greene: region 2, 312 vertices, 165 pieces, median 340.837 us",
+        "hertel_mehlhorn: region 2, 312 vertices, 185 pieces, median 2327.725 us"
+      ],
+      "last_lines": [
+        "{\"algorithm\": \"greene\", \"counts\": {\"total_regions\": 1, \"valid_inputs\": 1, \"successful_partitions\": 1, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 165, \"tiny_pieces\": 77}}",
+        "{\"algorithm\": \"hertel_mehlhorn\", \"counts\": {\"total_regions\": 1, \"valid_inputs\": 1, \"successful_partitions\": 1, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 185, \"tiny_pieces\": 99}}"
+      ]
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\logs\\region_27.log",
+      "bytes": 992,
+      "sha256": "53ba62e6a573ae79774255ebbf0e9ce54aa711ae81a7052e896053c3c066a1ce",
+      "modified_at": "2026-10-09T12:28:31.0055720+07:00",
+      "first_lines": [
+        "greene: region 27, 12 vertices, 3 pieces, median 8.250 us",
+        "hertel_mehlhorn: region 27, 12 vertices, 3 pieces, median 14.097 us"
+      ],
+      "last_lines": [
+        "{\"algorithm\": \"greene\", \"counts\": {\"total_regions\": 1, \"valid_inputs\": 1, \"successful_partitions\": 1, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 3, \"tiny_pieces\": 0}}",
+        "{\"algorithm\": \"hertel_mehlhorn\", \"counts\": {\"total_regions\": 1, \"valid_inputs\": 1, \"successful_partitions\": 1, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 3, \"tiny_pieces\": 0}}"
+      ]
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\logs\\region_64.log",
+      "bytes": 1004,
+      "sha256": "900768913159513eb7ac087eb4f5e3fa63a8424cfc5e6b5c74cd36bf1e7d583c",
+      "modified_at": "2026-10-09T12:28:39.4228409+07:00",
+      "first_lines": [
+        "greene: region 64, 61 vertices, 27 pieces, median 56.610 us",
+        "hertel_mehlhorn: region 64, 61 vertices, 35 pieces, median 165.906 us"
+      ],
+      "last_lines": [
+        "{\"algorithm\": \"greene\", \"counts\": {\"total_regions\": 1, \"valid_inputs\": 1, \"successful_partitions\": 1, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 27, \"tiny_pieces\": 3}}",
+        "{\"algorithm\": \"hertel_mehlhorn\", \"counts\": {\"total_regions\": 1, \"valid_inputs\": 1, \"successful_partitions\": 1, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 35, \"tiny_pieces\": 4}}"
+      ]
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\logs\\region_8.log",
+      "bytes": 1020,
+      "sha256": "1265363ef18ff1311dc2168d298a2ece31d91870b025396e443ebba7d14be8e4",
+      "modified_at": "2026-10-09T12:29:28.7702710+07:00",
+      "first_lines": [
+        "greene: region 8, 361 vertices, 192 pieces, median 398.816 us",
+        "hertel_mehlhorn: region 8, 361 vertices, 194 pieces, median 2325.000 us"
+      ],
+      "last_lines": [
+        "{\"algorithm\": \"greene\", \"counts\": {\"total_regions\": 1, \"valid_inputs\": 1, \"successful_partitions\": 1, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 192, \"tiny_pieces\": 65}}",
+        "{\"algorithm\": \"hertel_mehlhorn\", \"counts\": {\"total_regions\": 1, \"valid_inputs\": 1, \"successful_partitions\": 1, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 194, \"tiny_pieces\": 73}}"
+      ]
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\logs\\region_88.log",
+      "bytes": 1006,
+      "sha256": "57b87292cb8c7b18a5b6dbd9dd2d39f72a0bd02bc4bf58936b4d0e66ba6deddb",
+      "modified_at": "2026-10-09T12:29:07.7252364+07:00",
+      "first_lines": [
+        "greene: region 88, 98 vertices, 51 pieces, median 108.265 us",
+        "hertel_mehlhorn: region 88, 98 vertices, 53 pieces, median 306.284 us"
+      ],
+      "last_lines": [
+        "{\"algorithm\": \"greene\", \"counts\": {\"total_regions\": 1, \"valid_inputs\": 1, \"successful_partitions\": 1, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 51, \"tiny_pieces\": 7}}",
+        "{\"algorithm\": \"hertel_mehlhorn\", \"counts\": {\"total_regions\": 1, \"valid_inputs\": 1, \"successful_partitions\": 1, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 53, \"tiny_pieces\": 8}}"
+      ]
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\logs\\region_90.log",
+      "bytes": 1004,
+      "sha256": "d0f757f2a6b8a9c0575e1d784bec40779996dce0f13741b7412c26f5229eb218",
+      "modified_at": "2026-10-09T12:28:57.6618341+07:00",
+      "first_lines": [
+        "greene: region 90, 82 vertices, 52 pieces, median 92.704 us",
+        "hertel_mehlhorn: region 90, 82 vertices, 45 pieces, median 258.364 us"
+      ],
+      "last_lines": [
+        "{\"algorithm\": \"greene\", \"counts\": {\"total_regions\": 1, \"valid_inputs\": 1, \"successful_partitions\": 1, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 52, \"tiny_pieces\": 8}}",
+        "{\"algorithm\": \"hertel_mehlhorn\", \"counts\": {\"total_regions\": 1, \"valid_inputs\": 1, \"successful_partitions\": 1, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 45, \"tiny_pieces\": 2}}"
+      ]
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\logs\\region_97.log",
+      "bytes": 1004,
+      "sha256": "29214e00ba84ac5d5fbe791b5bdf76756155e6a0642a88407a249aea21e4e0f7",
+      "modified_at": "2026-10-09T12:28:48.4736369+07:00",
+      "first_lines": [
+        "greene: region 97, 88 vertices, 46 pieces, median 93.049 us",
+        "hertel_mehlhorn: region 97, 88 vertices, 41 pieces, median 254.831 us"
+      ],
+      "last_lines": [
+        "{\"algorithm\": \"greene\", \"counts\": {\"total_regions\": 1, \"valid_inputs\": 1, \"successful_partitions\": 1, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 46, \"tiny_pieces\": 5}}",
+        "{\"algorithm\": \"hertel_mehlhorn\", \"counts\": {\"total_regions\": 1, \"valid_inputs\": 1, \"successful_partitions\": 1, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 41, \"tiny_pieces\": 2}}"
+      ]
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\logs\\scaling.log",
+      "bytes": 8146,
+      "sha256": "28e20d131507b46c94f165c2e554fe8587ccd9de7e396299b83cc32534c02fc3",
+      "modified_at": "2026-10-09T12:36:07.7886551+07:00",
+      "first_lines": [
+        "greene shallow_sawtooth: n=32, pieces=17, median=45.024 us, p90=45.762 us",
+        "greene shallow_sawtooth: n=64, pieces=33, median=103.205 us, p90=106.582 us"
+      ],
+      "last_lines": [
+        "hertel_mehlhorn alternating_star: n=4096, pieces=2643, median=113641.400 us, p90=114273.800 us",
+        "Scaling complete; failed cases: 0"
+      ]
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\logs\\scaling_smoke.log",
+      "bytes": 356,
+      "sha256": "c9d53baff2d7a8ab703965bddb074775b8d24e73f2a08f818c80647231e8210f",
+      "modified_at": "2026-10-09T12:44:54.9277658+07:00",
+      "first_lines": [
+        "greene shallow_sawtooth: n=32, pieces=17, median=44.763 us, p90=44.925 us",
+        "Scaling complete; failed cases: 0"
+      ],
+      "last_lines": [
+        "Conflict exit=2",
+        "benchmark error: refusing to overwrite existing output directory: C:\\Personal\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\results\\convex_partition\\step_b_2026_10_09\\scaling_smoke"
+      ]
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\logs\\teaching_L_U.log",
+      "bytes": 1228,
+      "sha256": "39b7e414f4670c6f6ffc47e307ac3c9c91af4d0240a0d9dedd89d86386caddaa",
+      "modified_at": "2026-10-09T12:28:22.7506135+07:00",
+      "first_lines": [
+        "greene: region 1, 6 vertices, 3 pieces, median 5.996 us",
+        "greene: region 2, 8 vertices, 4 pieces, median 8.008 us"
+      ],
+      "last_lines": [
+        "{\"algorithm\": \"greene\", \"counts\": {\"total_regions\": 2, \"valid_inputs\": 2, \"successful_partitions\": 2, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 7, \"tiny_pieces\": 0}}",
+        "{\"algorithm\": \"hertel_mehlhorn\", \"counts\": {\"total_regions\": 2, \"valid_inputs\": 2, \"successful_partitions\": 2, \"failures\": 0, \"unchanged_convex\": 0, \"total_pieces\": 5, \"tiny_pieces\": 0}}"
+      ]
+    }
+  ],
+  "preserved_artifact_count": 274,
+  "preserved_artifacts": [
+    {
+      "path": "check_convex\\demo_run_convex\\synthetic\\figures\\02_regions_classified.png",
+      "bytes": 197284,
+      "sha256": "3c37a3dbb9556d4af32fffc7655b0e2700c3abcc27a0cf8c6ed85586ff1410d7"
+    },
+    {
+      "path": "check_convex\\demo_run_convex\\synthetic\\metrics\\convexity_classification.csv",
+      "bytes": 1513,
+      "sha256": "9c25b31575df7af7e13192f1364eb0046c7268a7d91531a914cb0802900bd365"
+    },
+    {
+      "path": "check_convex\\demo_run_convex\\synthetic\\metrics\\convexity_summary.json",
+      "bytes": 7877,
+      "sha256": "f6dd624b58280d48f7965cca790f4b2ab3b53970f507b819301abc2fe0b1f71c"
+    },
+    {
+      "path": "check_convex\\demo_run_non_convex\\real\\figures\\02_regions_classified.png",
+      "bytes": 4860007,
+      "sha256": "80273b04d10a47664badf5560026818e81c2feb40d37b89fa171a2f2fba20df8"
+    },
+    {
+      "path": "check_convex\\demo_run_non_convex\\real\\metrics\\convexity_classification.csv",
+      "bytes": 7875,
+      "sha256": "9c3ad61f7c479e5797deffca879ee23bf926c34256cf144e4f8489cc508d12e3"
+    },
+    {
+      "path": "check_convex\\demo_run_non_convex\\real\\metrics\\convexity_summary.json",
+      "bytes": 23530,
+      "sha256": "346411313f0af5470be12193e1618d4cee7aaf2b40be5b3333179416955c96c3"
+    },
+    {
+      "path": "check_convex\\documentation_audit_2026_10_09\\metrics\\audit_verification.json",
+      "bytes": 1640,
+      "sha256": "22258dc234b7a6869c7a39aaea94377d1d4c6265deab48a8890b70bd19dbced5"
+    },
+    {
+      "path": "check_convex\\documentation_audit_2026_10_09\\real\\figures\\02_regions_classified.png",
+      "bytes": 4860007,
+      "sha256": "80273b04d10a47664badf5560026818e81c2feb40d37b89fa171a2f2fba20df8"
+    },
+    {
+      "path": "check_convex\\documentation_audit_2026_10_09\\real\\metrics\\convexity_classification.csv",
+      "bytes": 7870,
+      "sha256": "fdd8e7c1ddd15df020c4b200511787b85730c8f9711059c1858a7fe2b98b594c"
+    },
+    {
+      "path": "check_convex\\documentation_audit_2026_10_09\\real\\metrics\\convexity_summary.json",
+      "bytes": 23662,
+      "sha256": "a0525d05789874ab24b6f55a791822535e5d4701ae25cb1786066995dfdb4ea7"
+    },
+    {
+      "path": "check_convex\\documentation_audit_2026_10_09\\synthetic\\figures\\01_synthetic_convex_dataset.png",
+      "bytes": 611891,
+      "sha256": "94b84c930efb2f56be67d9ca0e2a3dda8c44b05084121540ed65ff9db7f1528f"
+    },
+    {
+      "path": "check_convex\\documentation_audit_2026_10_09\\synthetic\\figures\\02_regions_classified.png",
+      "bytes": 197284,
+      "sha256": "3c37a3dbb9556d4af32fffc7655b0e2700c3abcc27a0cf8c6ed85586ff1410d7"
+    },
+    {
+      "path": "check_convex\\documentation_audit_2026_10_09\\synthetic\\metrics\\convexity_classification.csv",
+      "bytes": 1514,
+      "sha256": "486632a7056661a3768482f5e30a84ff2d4c820c8ca5dc45c83a155afe514c1b"
+    },
+    {
+      "path": "check_convex\\documentation_audit_2026_10_09\\synthetic\\metrics\\convexity_summary.json",
+      "bytes": 7929,
+      "sha256": "77c7f62bd5436f1066a77fe3655ba1b2d3c04b462d33eba98edfec1ade10e2f0"
+    },
+    {
+      "path": "check_convex\\label_colors_2026_10_09\\real\\figures\\02_regions_classified.png",
+      "bytes": 4778071,
+      "sha256": "2ec456a066c000f781410e028b0876c669e2b980fa34541bbc07c31de2b60f96"
+    },
+    {
+      "path": "check_convex\\label_colors_2026_10_09\\real\\metrics\\convexity_classification.csv",
+      "bytes": 7870,
+      "sha256": "79daf514c76d02b6505ad6e89d21d1c14a44880f29df3e727c3abaea5f54e23c"
+    },
+    {
+      "path": "check_convex\\label_colors_2026_10_09\\real\\metrics\\convexity_summary.json",
+      "bytes": 23516,
+      "sha256": "e5dbdfcd2a876cb5d4ba428cc6b2ef978aa6e1205b7025305cf996c22ae3cd71"
+    },
+    {
+      "path": "check_convex\\label_colors_2026_10_09\\synthetic\\figures\\02_regions_classified.png",
+      "bytes": 196732,
+      "sha256": "2851b65e9e9c213889f61941343de9b11370200f70574c92fc063a53a221cc5d"
+    },
+    {
+      "path": "check_convex\\label_colors_2026_10_09\\synthetic\\metrics\\convexity_classification.csv",
+      "bytes": 1515,
+      "sha256": "e854b2d9d29ae489abeeb4368a3f27b9cb67e6f157c993e18ab6fe5ade19e388"
+    },
+    {
+      "path": "check_convex\\label_colors_2026_10_09\\synthetic\\metrics\\convexity_summary.json",
+      "bytes": 7980,
+      "sha256": "160107a2c14a850805864927196eb84ccf7339169dbda835202ca3647c528709"
+    },
+    {
+      "path": "check_convex\\metrics\\convexity_classification.csv",
+      "bytes": 7871,
+      "sha256": "39c4a07f52a151655c89f00e10fd3286bdddaefc6e1a4f5740f63e4403919373"
+    },
+    {
+      "path": "check_convex\\metrics\\convexity_summary.json",
+      "bytes": 23838,
+      "sha256": "9a6b35cd1ce2dd232e20e8d133858744f7be431a583ded8a7d7a44ea0295c2bc"
+    },
+    {
+      "path": "check_convex\\reorganization_demo_2026_10_09\\real\\figures\\02_regions_classified.png",
+      "bytes": 4860007,
+      "sha256": "80273b04d10a47664badf5560026818e81c2feb40d37b89fa171a2f2fba20df8"
+    },
+    {
+      "path": "check_convex\\reorganization_demo_2026_10_09\\real\\metrics\\convexity_classification.csv",
+      "bytes": 7868,
+      "sha256": "0a8831c608d9706d0ac16535fd8459ab4762ca9adf96febaacddbf62b3a459fe"
+    },
+    {
+      "path": "check_convex\\reorganization_demo_2026_10_09\\real\\metrics\\convexity_summary.json",
+      "bytes": 23457,
+      "sha256": "246fe32249c80a3411b5f4393273bed39ea3d156b714ecc56dd0bc8c35b2cb36"
+    },
+    {
+      "path": "check_convex\\reorganization_demo_2026_10_09\\synthetic\\figures\\01_synthetic_convex_dataset.png",
+      "bytes": 611891,
+      "sha256": "94b84c930efb2f56be67d9ca0e2a3dda8c44b05084121540ed65ff9db7f1528f"
+    },
+    {
+      "path": "check_convex\\reorganization_demo_2026_10_09\\synthetic\\figures\\02_regions_classified.png",
+      "bytes": 197284,
+      "sha256": "3c37a3dbb9556d4af32fffc7655b0e2700c3abcc27a0cf8c6ed85586ff1410d7"
+    },
+    {
+      "path": "check_convex\\reorganization_demo_2026_10_09\\synthetic\\metrics\\convexity_classification.csv",
+      "bytes": 1513,
+      "sha256": "6e244d97c8c6c21bc13afd2f48e624fc5c01af59277a6b16affa5c08dca75c28"
+    },
+    {
+      "path": "check_convex\\reorganization_demo_2026_10_09\\synthetic\\metrics\\convexity_summary.json",
+      "bytes": 7955,
+      "sha256": "17363649be541fbfc3df4b0c344030f6bebc6c1aa17d1b813d9b3a9343db3daa"
+    },
+    {
+      "path": "partition\\label_colors_2026_10_09\\convex\\figures\\01_regions_original.png",
+      "bytes": 61253,
+      "sha256": "336f67f275761f53487af152384f27ae362068981a3e5d7ffcb273309d840d4a"
+    },
+    {
+      "path": "partition\\label_colors_2026_10_09\\convex\\figures\\02_regions_classified.png",
+      "bytes": 61253,
+      "sha256": "336f67f275761f53487af152384f27ae362068981a3e5d7ffcb273309d840d4a"
+    },
+    {
+      "path": "partition\\label_colors_2026_10_09\\convex\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 60851,
+      "sha256": "0984c417d11198694d9d4aa0210f0063ef726042648c487ea0e4e52c7bff3002"
+    },
+    {
+      "path": "partition\\label_colors_2026_10_09\\convex\\figures\\04_before_after_comparison.png",
+      "bytes": 94305,
+      "sha256": "f73d9aee102eb38c5f03db8e1247b3d314879be92eefa3ba3213f0864bfc8bb7"
+    },
+    {
+      "path": "partition\\label_colors_2026_10_09\\convex\\figures\\zoom_region_001.png",
+      "bytes": 107661,
+      "sha256": "d8b59e0244e50a384cd9ab84524c9a634fa7f4dbda6b92420e3663a8656c74be"
+    },
+    {
+      "path": "partition\\label_colors_2026_10_09\\convex\\geometry\\convex_pieces.geojson",
+      "bytes": 726,
+      "sha256": "c35932f34985d3381207a0d41b0d80d1078b3888171213dc62cf1447bb793a90"
+    },
+    {
+      "path": "partition\\label_colors_2026_10_09\\convex\\metrics\\partition_regions.csv",
+      "bytes": 1034,
+      "sha256": "d90733197602895c697abfb09178b105d661dbfeef826c6dd5458836808cc65a"
+    },
+    {
+      "path": "partition\\label_colors_2026_10_09\\convex\\metrics\\partition_summary.json",
+      "bytes": 4571,
+      "sha256": "7b130d2bcf0a7169b25fe57b8eedf518d771adb738978423618bcbfdb35d11a8"
+    },
+    {
+      "path": "partition\\label_colors_2026_10_09\\nonconvex\\figures\\01_regions_original.png",
+      "bytes": 58361,
+      "sha256": "bd0526bf7e514540ecb9764259f7250b0694dfd3c7828299e214b9b5a538a87e"
+    },
+    {
+      "path": "partition\\label_colors_2026_10_09\\nonconvex\\figures\\02_regions_classified.png",
+      "bytes": 58361,
+      "sha256": "bd0526bf7e514540ecb9764259f7250b0694dfd3c7828299e214b9b5a538a87e"
+    },
+    {
+      "path": "partition\\label_colors_2026_10_09\\nonconvex\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 62483,
+      "sha256": "c14a742b4e47b2f5fbab56c5ca2aa9fdfb28139c1a1f48549cf059a63b747c92"
+    },
+    {
+      "path": "partition\\label_colors_2026_10_09\\nonconvex\\figures\\04_before_after_comparison.png",
+      "bytes": 90394,
+      "sha256": "5960e5e4d0e52e5048710b4a80382db6fd7b828bde68994e47c0afe18bb662d0"
+    },
+    {
+      "path": "partition\\label_colors_2026_10_09\\nonconvex\\figures\\zoom_region_001.png",
+      "bytes": 106948,
+      "sha256": "490e51e03fb9afb7cac9e4aa3f0c71faf28d4eb3eb59642a95e8e2825fe5ff0d"
+    },
+    {
+      "path": "partition\\label_colors_2026_10_09\\nonconvex\\figures\\zoom_region_002.png",
+      "bytes": 117335,
+      "sha256": "d9948280646b3860b2d4f95e39428a1d186e3e1ea836d2c43dbe10ecbbba91c6"
+    },
+    {
+      "path": "partition\\label_colors_2026_10_09\\nonconvex\\geometry\\convex_pieces.geojson",
+      "bytes": 4917,
+      "sha256": "323dec037a3053976e7ca55acf2b157f877698ebb55c2807d59a52445f0b8f07"
+    },
+    {
+      "path": "partition\\label_colors_2026_10_09\\nonconvex\\metrics\\partition_regions.csv",
+      "bytes": 1280,
+      "sha256": "5fc21bd66d611d4cea047173a5f328d9b8d596447c5a77e99ac429825738c7e3"
+    },
+    {
+      "path": "partition\\label_colors_2026_10_09\\nonconvex\\metrics\\partition_summary.json",
+      "bytes": 8874,
+      "sha256": "279a93e4a96dfa55680b1261caae598c4d8e320dd2258dac21bbb737c1273709"
+    },
+    {
+      "path": "partition\\preparation\\metrics\\environment.json",
+      "bytes": 1891,
+      "sha256": "ac5c364319c22582157cb3fac2a82ccbffdbd2dcd5f98bdc95d67827e9c95f96"
+    },
+    {
+      "path": "partition\\preparation\\metrics\\partition_headers_probe.cpp",
+      "bytes": 124,
+      "sha256": "bdbe9c8a4149e1177a5b2196a8ea7a55e2b0e94f9786a5b64bb86cc6fb65ea4a"
+    },
+    {
+      "path": "partition\\preparation\\metrics\\preparation_summary.md",
+      "bytes": 1831,
+      "sha256": "1a7725db8229df12e9aea7048d9b144f24dde4ccfb46f2189d59d708427092b0"
+    },
+    {
+      "path": "partition\\preparation\\metrics\\paper_review\\primary_page_13.png",
+      "bytes": 597324,
+      "sha256": "14216b2e149288219bec6b24e03903543242d8af68de17d6ed7152161bde7133"
+    },
+    {
+      "path": "partition\\preparation\\metrics\\paper_review\\primary_page_14.png",
+      "bytes": 121309,
+      "sha256": "ad96001bfdbbfa7f04cbe5d227dc093e5fc840132af418995f229f6d3615c9b3"
+    },
+    {
+      "path": "partition\\preparation\\metrics\\paper_review\\primary_page_8.png",
+      "bytes": 134856,
+      "sha256": "c0097fe93088e3a0ceef3758371483afb87af4fcf53f6f2d52af5e11f6a80798"
+    },
+    {
+      "path": "partition\\preparation\\metrics\\paper_review\\supporting_page_1.png",
+      "bytes": 198293,
+      "sha256": "4fc9a2e8af73b5fe007a5e5eb0074d24bdb1505feab37957b67239e1e56b5c38"
+    },
+    {
+      "path": "partition\\preparation\\metrics\\paper_review\\supporting_page_2.png",
+      "bytes": 180918,
+      "sha256": "ec72f89f808253d756466e990211825f2259c527c05b8a4cbc8e1c76d608ffd8"
+    },
+    {
+      "path": "partition\\preparation\\metrics\\paper_review\\supporting_page_7.png",
+      "bytes": 194184,
+      "sha256": "76cb581ab0b7de904c94dc84b52b5ad2c5a2c01acd28fbfca34b8c7410d7a972"
+    },
+    {
+      "path": "partition\\reorganization_demo_2026_10_09\\greene\\figures\\01_regions_original.png",
+      "bytes": 58405,
+      "sha256": "b52027fdfd28a66f2540631da0b34af7cf582775402ba82d43488655da0d200c"
+    },
+    {
+      "path": "partition\\reorganization_demo_2026_10_09\\greene\\figures\\02_regions_classified.png",
+      "bytes": 58405,
+      "sha256": "b52027fdfd28a66f2540631da0b34af7cf582775402ba82d43488655da0d200c"
+    },
+    {
+      "path": "partition\\reorganization_demo_2026_10_09\\greene\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 62596,
+      "sha256": "74b317b522a1f9c795846976d7b1c200fe9c978079193dc16dd5caad854d3ac6"
+    },
+    {
+      "path": "partition\\reorganization_demo_2026_10_09\\greene\\figures\\04_before_after_comparison.png",
+      "bytes": 90760,
+      "sha256": "b4ca42362bc99e105b184cf688a687e3ad620ef4da30f0050eef9a2e588e58a2"
+    },
+    {
+      "path": "partition\\reorganization_demo_2026_10_09\\greene\\figures\\zoom_region_001.png",
+      "bytes": 106948,
+      "sha256": "490e51e03fb9afb7cac9e4aa3f0c71faf28d4eb3eb59642a95e8e2825fe5ff0d"
+    },
+    {
+      "path": "partition\\reorganization_demo_2026_10_09\\greene\\figures\\zoom_region_002.png",
+      "bytes": 117335,
+      "sha256": "d9948280646b3860b2d4f95e39428a1d186e3e1ea836d2c43dbe10ecbbba91c6"
+    },
+    {
+      "path": "partition\\reorganization_demo_2026_10_09\\greene\\geometry\\convex_pieces.geojson",
+      "bytes": 4917,
+      "sha256": "323dec037a3053976e7ca55acf2b157f877698ebb55c2807d59a52445f0b8f07"
+    },
+    {
+      "path": "partition\\reorganization_demo_2026_10_09\\greene\\metrics\\partition_regions.csv",
+      "bytes": 1277,
+      "sha256": "acb5d4bd0f9a1c84ea124e53440b288e840c53211883fe705147a384aa7326d4"
+    },
+    {
+      "path": "partition\\reorganization_demo_2026_10_09\\greene\\metrics\\partition_summary.json",
+      "bytes": 8875,
+      "sha256": "726fac0b24fe8aef18ae6b92ce6bcad776a4ba22d18005162f843c9ea6c96e79"
+    },
+    {
+      "path": "partition\\reorganization_demo_2026_10_09\\hertel_mehlhorn\\figures\\01_regions_original.png",
+      "bytes": 58405,
+      "sha256": "b52027fdfd28a66f2540631da0b34af7cf582775402ba82d43488655da0d200c"
+    },
+    {
+      "path": "partition\\reorganization_demo_2026_10_09\\hertel_mehlhorn\\figures\\02_regions_classified.png",
+      "bytes": 58405,
+      "sha256": "b52027fdfd28a66f2540631da0b34af7cf582775402ba82d43488655da0d200c"
+    },
+    {
+      "path": "partition\\reorganization_demo_2026_10_09\\hertel_mehlhorn\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 61003,
+      "sha256": "0f9d5e5e3b4a0bc7bf7b42b104859b54f7aed61f2f58279f37d5e023cd0dde17"
+    },
+    {
+      "path": "partition\\reorganization_demo_2026_10_09\\hertel_mehlhorn\\figures\\04_before_after_comparison.png",
+      "bytes": 91275,
+      "sha256": "0365256c2f05e38d5ce05bb18aa0d8f100a6b169cb4f7cbfadede06104060658"
+    },
+    {
+      "path": "partition\\reorganization_demo_2026_10_09\\hertel_mehlhorn\\figures\\zoom_region_001.png",
+      "bytes": 106573,
+      "sha256": "9f9e98265bdb80506d44e4619955ad12a3991d8fd53ae069529dab9fd622a249"
+    },
+    {
+      "path": "partition\\reorganization_demo_2026_10_09\\hertel_mehlhorn\\figures\\zoom_region_002.png",
+      "bytes": 115714,
+      "sha256": "51e5b7963f03fc4a170d4909a15e991c21b5deb41979c5084d14898ed4a7b03c"
+    },
+    {
+      "path": "partition\\reorganization_demo_2026_10_09\\hertel_mehlhorn\\geometry\\convex_pieces.geojson",
+      "bytes": 3774,
+      "sha256": "1be84fa6269e4504cd622c992da95100794c2aaa57050185bad852547a99ace7"
+    },
+    {
+      "path": "partition\\reorganization_demo_2026_10_09\\hertel_mehlhorn\\metrics\\partition_regions.csv",
+      "bytes": 1295,
+      "sha256": "78cfda0e05fc8f03e8bb4034b8542cc4696f651645b41efd08e3b8964574c223"
+    },
+    {
+      "path": "partition\\reorganization_demo_2026_10_09\\hertel_mehlhorn\\metrics\\partition_summary.json",
+      "bytes": 8241,
+      "sha256": "14cbc3113a06e4492a3af028450ad107855c49790dc631842d8036a7d26a7151"
+    },
+    {
+      "path": "partition\\reorganization_verification_2026_10_09\\before.json",
+      "bytes": 55458,
+      "sha256": "e3a2fd54a281a42dd4026ffc74aa6c695fb1452285b79ee5bc1f5568a0582be2"
+    },
+    {
+      "path": "partition\\reorganization_verification_2026_10_09\\documentation_links.json",
+      "bytes": 82,
+      "sha256": "ad178bbc628bd68cfd869d90198d04aabbc5e617474956dae63ff627f10b411c"
+    },
+    {
+      "path": "partition\\reorganization_verification_2026_10_09\\executed_commands.json",
+      "bytes": 3609,
+      "sha256": "b43767aced54856d4b92d8a71e0d897cddd66da82caca3f2d6b9572745add4b8"
+    },
+    {
+      "path": "partition\\reorganization_verification_2026_10_09\\git_status.txt",
+      "bytes": 1955,
+      "sha256": "22472966dff937d2c178d09138c8f1155fa299319d804e266c75626ddce21637"
+    },
+    {
+      "path": "partition\\reorganization_verification_2026_10_09\\migration_hashes.csv",
+      "bytes": 81358,
+      "sha256": "85ef5630ca5e5004038a1b64008e9f59c0b0d908e93c6776da5dc9b9b9e7ca02"
+    },
+    {
+      "path": "partition\\reorganization_verification_2026_10_09\\verification_summary.json",
+      "bytes": 1143,
+      "sha256": "4ca21a0a5aee4b83ea72aa02f877bb35627758a71626e122aa8e876d41287f00"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\EXECUTION_SUMMARY.md",
+      "bytes": 3845,
+      "sha256": "24160618b11c9d5f76467d7f2f36b780b875ced1ed78a51762bab2145acc3319"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\convex_controls\\greene\\figures\\01_regions_original.png",
+      "bytes": 176208,
+      "sha256": "c6729c5ae2d5f3493d77fff5d912b75264f4a3915d1206bde0faa67ebe174766"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\convex_controls\\greene\\figures\\02_regions_classified.png",
+      "bytes": 176208,
+      "sha256": "c6729c5ae2d5f3493d77fff5d912b75264f4a3915d1206bde0faa67ebe174766"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\convex_controls\\greene\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 186256,
+      "sha256": "97e3e98a58cfda632fd995a8924fe3142e2204b09c074f59440e21072b8439de"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\convex_controls\\greene\\figures\\04_before_after_comparison.png",
+      "bytes": 302081,
+      "sha256": "3d1f0b709f14e61a6fb28f19d6c3f9473791ca92443f5ba823080b5b8943fbfc"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\convex_controls\\greene\\figures\\zoom_region_002.png",
+      "bytes": 135899,
+      "sha256": "ae7baad7738e8a74adecc7cb01a8919f0b4e2be99f9984a8d5c92e25de67e655"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\convex_controls\\greene\\figures\\zoom_region_008.png",
+      "bytes": 172837,
+      "sha256": "77969cc539ff8a92ba940c2a58271b9fe1c408ba575ee1d2750e67200f496df7"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\convex_controls\\greene\\geometry\\convex_pieces.geojson",
+      "bytes": 43194,
+      "sha256": "34237dd5cff18359527b07fbeb3dd42f11690e1fa59d6fc7165519de7be654c0"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\convex_controls\\greene\\metrics\\partition_regions.csv",
+      "bytes": 7710,
+      "sha256": "502d1abfb2389f4e594b7d4a01d1dc47cedbad3757f062dc12de9e1f59df3668"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\convex_controls\\greene\\metrics\\partition_summary.json",
+      "bytes": 101963,
+      "sha256": "bdff4b83e6ed48c218868da8386adfaac4de117e651f6933fcac9d20acc2bb2c"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\convex_controls\\hertel_mehlhorn\\figures\\01_regions_original.png",
+      "bytes": 176208,
+      "sha256": "c6729c5ae2d5f3493d77fff5d912b75264f4a3915d1206bde0faa67ebe174766"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\convex_controls\\hertel_mehlhorn\\figures\\02_regions_classified.png",
+      "bytes": 176208,
+      "sha256": "c6729c5ae2d5f3493d77fff5d912b75264f4a3915d1206bde0faa67ebe174766"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\convex_controls\\hertel_mehlhorn\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 186256,
+      "sha256": "97e3e98a58cfda632fd995a8924fe3142e2204b09c074f59440e21072b8439de"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\convex_controls\\hertel_mehlhorn\\figures\\04_before_after_comparison.png",
+      "bytes": 302867,
+      "sha256": "13ae37e58c111539659a7e8cd4c305bf80dda9e10fc17f617ffc87d4e41fe5e0"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\convex_controls\\hertel_mehlhorn\\figures\\zoom_region_002.png",
+      "bytes": 135899,
+      "sha256": "ae7baad7738e8a74adecc7cb01a8919f0b4e2be99f9984a8d5c92e25de67e655"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\convex_controls\\hertel_mehlhorn\\figures\\zoom_region_008.png",
+      "bytes": 172837,
+      "sha256": "77969cc539ff8a92ba940c2a58271b9fe1c408ba575ee1d2750e67200f496df7"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\convex_controls\\hertel_mehlhorn\\geometry\\convex_pieces.geojson",
+      "bytes": 43374,
+      "sha256": "d1477f2da457d0ce8f5f17ac2f73321aae9d76805b85c49046223fc16819e532"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\convex_controls\\hertel_mehlhorn\\metrics\\partition_regions.csv",
+      "bytes": 7873,
+      "sha256": "2600baed792121ac3153f2757d84db6ca9f2db84af2a6da0eebe8fd104357a4e"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\convex_controls\\hertel_mehlhorn\\metrics\\partition_summary.json",
+      "bytes": 102210,
+      "sha256": "e1edd593786f8f98b0ab5d06e417851d4a3c5b8a8772184a92fbe61fdec382a9"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\greene\\figures\\01_regions_original.png",
+      "bytes": 4430213,
+      "sha256": "8565bbee34604ae7aff902aa7553264dc456c88d656102864ea016c058d4f23d"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\greene\\figures\\02_regions_classified.png",
+      "bytes": 4430213,
+      "sha256": "8565bbee34604ae7aff902aa7553264dc456c88d656102864ea016c058d4f23d"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\greene\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 4575817,
+      "sha256": "1badbeb07b96cf89353e04e0fb87a7c0342bb7ff9e7a605130eade07480c61e1"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\greene\\figures\\04_before_after_comparison.png",
+      "bytes": 5452223,
+      "sha256": "3c7778a2fc7cddf293e0a5dc44600014d470a83954dc57003fb67058b3754d32"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\greene\\figures\\zoom_region_002.png",
+      "bytes": 2520735,
+      "sha256": "cd9154350911cbf81ea64543e88f0ac2fd36094c60b0ad6da2d4d0acf3a753ab"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\greene\\figures\\zoom_region_008.png",
+      "bytes": 801447,
+      "sha256": "a9adbf00cca9d81e922d8c7bef72c796759b2e848c4f0d2f13eb12ec29db6e1e"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\greene\\figures\\zoom_region_027.png",
+      "bytes": 136972,
+      "sha256": "fd28f6ca1b3cfe3df6d38daed57387fcc16998998b7da54688af8fb7046f1b57"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\greene\\figures\\zoom_region_064.png",
+      "bytes": 249116,
+      "sha256": "3103aa4d770b877a959b52a92b538faf905976ff8e604b246d022e9e0493a469"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\greene\\figures\\zoom_region_088.png",
+      "bytes": 255756,
+      "sha256": "b7fdeac9544779143c3bb1a25a3e5493b88556582db4f99dc300ad5480812f67"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\greene\\figures\\zoom_region_090.png",
+      "bytes": 249818,
+      "sha256": "79b32415eecdef75d0e9c4d1bbba5fdcacab9e292702de3d1fe523ca6f802c3f"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\greene\\figures\\zoom_region_097.png",
+      "bytes": 252155,
+      "sha256": "a1539f7f8d2c80eeedae79d5c3188786f196cdc7786635d3cfe7aa0044f51ace"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\greene\\geometry\\convex_pieces.geojson",
+      "bytes": 3330309,
+      "sha256": "63ee5debcbe1d8cfbeff4745a6a652fe3711f1f528a88871bd7c2090855d9fcd"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\greene\\metrics\\partition_regions.csv",
+      "bytes": 41427,
+      "sha256": "433a742ff60b05244aec36f10c336767a8d4ef102e1d10572c8803acfbdd5086"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\greene\\metrics\\partition_summary.json",
+      "bytes": 2571613,
+      "sha256": "e9590ef00b2589b4dedd7dad262eb7a55693b82c5e82570a248cf762a878f61a"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\hertel_mehlhorn\\figures\\01_regions_original.png",
+      "bytes": 4430213,
+      "sha256": "8565bbee34604ae7aff902aa7553264dc456c88d656102864ea016c058d4f23d"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\hertel_mehlhorn\\figures\\02_regions_classified.png",
+      "bytes": 4430213,
+      "sha256": "8565bbee34604ae7aff902aa7553264dc456c88d656102864ea016c058d4f23d"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\hertel_mehlhorn\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 5059994,
+      "sha256": "5a166f34b8f245fb9d085e0762b434aead79b343a12dc5f054de315f88e184ec"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\hertel_mehlhorn\\figures\\04_before_after_comparison.png",
+      "bytes": 5773427,
+      "sha256": "baa31ff043cf2024a0b4032a70f3da2432123416570fab043b3b8f5723cd21c9"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\hertel_mehlhorn\\figures\\zoom_region_002.png",
+      "bytes": 2653271,
+      "sha256": "19a551c763cb0bca9fb693fbcd4c6f692b577713b2805e6246c0e6726fa87657"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\hertel_mehlhorn\\figures\\zoom_region_008.png",
+      "bytes": 1012239,
+      "sha256": "178459605389b11d2d853134c8b9cb371c7134554483e0d00d9e69a4b38943fd"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\hertel_mehlhorn\\figures\\zoom_region_027.png",
+      "bytes": 136856,
+      "sha256": "6d14ee0574e5ac8d94a6309b8a91856c9ca74f74c639c9cd5dda3f813d21c628"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\hertel_mehlhorn\\figures\\zoom_region_064.png",
+      "bytes": 330267,
+      "sha256": "644ca0e2ad41b7e86cd7d336da7bf5ef8919ab4c4462f77c09e09a3d9bae1959"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\hertel_mehlhorn\\figures\\zoom_region_088.png",
+      "bytes": 283194,
+      "sha256": "469095a23748c05bdfb798dde7e12daf4127c77ddc5a9deca72359a3e912e05a"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\hertel_mehlhorn\\figures\\zoom_region_090.png",
+      "bytes": 280752,
+      "sha256": "6483cb82d7668427bf0ce29e0e68fc2e9087d93b943ee4daa20e3aed3611ada9"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\hertel_mehlhorn\\figures\\zoom_region_097.png",
+      "bytes": 274793,
+      "sha256": "d6452470255d80c3572bd5432a6517bd2d62a4d293ae623104bb985d5700bf86"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\hertel_mehlhorn\\geometry\\convex_pieces.geojson",
+      "bytes": 3566860,
+      "sha256": "af576b3d2ba51776c1d32eb0126a4bbb68d74cc280cd2a7d010d4d5d6ab9054b"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\hertel_mehlhorn\\metrics\\partition_regions.csv",
+      "bytes": 41922,
+      "sha256": "e9f28f8155ba56495252c5ed7f1cef32588d668c54ba88637002ec938f541b54"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\crowns_all\\hertel_mehlhorn\\metrics\\partition_summary.json",
+      "bytes": 2686654,
+      "sha256": "47f1395be552e758ee52392030b87efc59165d4c09bf383df6c51d6fcad32cc9"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\evidence\\additive_native_diff.txt",
+      "bytes": 4902,
+      "sha256": "3afe9241b90c8e83ec3dab6b31f1868c1dc32a4749329f7d204ffa7c8efdf1b3"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\evidence\\build_status.json",
+      "bytes": 772,
+      "sha256": "0e32f57fdc5312a59a08dd33e4ed0e8f52c89e4f78b81380e6c5bdf964a76499"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\evidence\\documentation_links.json",
+      "bytes": 1400,
+      "sha256": "6de239755094d30249fac63d446c3e47a5035cd899b41a7bbcc44a20965cb83c"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\evidence\\git_diff_check.txt",
+      "bytes": 216,
+      "sha256": "bc835f9f8f992a4941190b80eb8484976554ce2babf3ec4f3bdb834e57349977"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\evidence\\git_status.txt",
+      "bytes": 1674,
+      "sha256": "72018f660cc668c22c1f6f44ba6e6a7f65497ecfd35dbbcb9413c7b70ec8a71b"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\evidence\\hardware.json",
+      "bytes": 148,
+      "sha256": "7979bd4ee89f3c784146322b879b6aa0279286d52d479037286646da556acb56"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\evidence\\preservation.json",
+      "bytes": 2751,
+      "sha256": "8ecfabd06d2ef3b32b8d4e25c0b16ca35eb53ce08b642191f1681068277687ac"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\evidence\\pytest.xml",
+      "bytes": 37918,
+      "sha256": "7d21d0567df9ddbb3e1a76085ec723edceecd035c1c54378d2878c4ef0e0daa0"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\evidence\\scaling_smoke_input.geojson",
+      "bytes": 958,
+      "sha256": "42b6a73b39dc4fe735685dc85ac9748a0676a702be941704ab9fe038511864f9"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\evidence\\source_manifest.json",
+      "bytes": 1731,
+      "sha256": "952494391a3e6e73633b59672790c2b76bffb89b402df336d03c3049ebd16ce1"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_2\\greene\\figures\\01_regions_original.png",
+      "bytes": 4437437,
+      "sha256": "565eefcb9fdfe7529860b56c164a9a6be9b7c24fb4ad9e959b25a54bc20db9ea"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_2\\greene\\figures\\02_regions_classified.png",
+      "bytes": 4437437,
+      "sha256": "565eefcb9fdfe7529860b56c164a9a6be9b7c24fb4ad9e959b25a54bc20db9ea"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_2\\greene\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 4457384,
+      "sha256": "1828343ee2f8d3c08726a80750334e62f8356c9c58d218523ec16bb627ea1be0"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_2\\greene\\figures\\04_before_after_comparison.png",
+      "bytes": 4055998,
+      "sha256": "5013a77af102af91138e1959c9b72cd3f1c6134be17a64cd40510f87f0f57f6d"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_2\\greene\\figures\\zoom_region_002.png",
+      "bytes": 2520735,
+      "sha256": "cd9154350911cbf81ea64543e88f0ac2fd36094c60b0ad6da2d4d0acf3a753ab"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_2\\greene\\geometry\\convex_pieces.geojson",
+      "bytes": 133259,
+      "sha256": "65d8d4e8e0efa0267d3a1773c4a0dd7e8a32d8c96e9f6352610e803e7b127434"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_2\\greene\\metrics\\partition_regions.csv",
+      "bytes": 1255,
+      "sha256": "949b1a6916bdbbcc2522a71f93ae26de0e626f1f462e4b6a12f871342188f940"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_2\\greene\\metrics\\partition_summary.json",
+      "bytes": 95682,
+      "sha256": "d27dfa7bfd4d2dddca0337398452be3cf598f31b1cda165a3363b11d1552e3c9"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_2\\hertel_mehlhorn\\figures\\01_regions_original.png",
+      "bytes": 4437437,
+      "sha256": "565eefcb9fdfe7529860b56c164a9a6be9b7c24fb4ad9e959b25a54bc20db9ea"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_2\\hertel_mehlhorn\\figures\\02_regions_classified.png",
+      "bytes": 4437437,
+      "sha256": "565eefcb9fdfe7529860b56c164a9a6be9b7c24fb4ad9e959b25a54bc20db9ea"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_2\\hertel_mehlhorn\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 4523346,
+      "sha256": "2f9919aead6c029540bdbbcebe3d528c4c9fbdd4f112a45a2b09a1f5e8d5c5c7"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_2\\hertel_mehlhorn\\figures\\04_before_after_comparison.png",
+      "bytes": 4101637,
+      "sha256": "e83420bd4086f613bad684319ce32a27a4cc004c02e43d29772501839f61e714"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_2\\hertel_mehlhorn\\figures\\zoom_region_002.png",
+      "bytes": 2653271,
+      "sha256": "19a551c763cb0bca9fb693fbcd4c6f692b577713b2805e6246c0e6726fa87657"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_2\\hertel_mehlhorn\\geometry\\convex_pieces.geojson",
+      "bytes": 148474,
+      "sha256": "8d1c84847eaccb0d95c9660123b1f80a4b8822222ca948c5a2b44630731bc5fe"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_2\\hertel_mehlhorn\\metrics\\partition_regions.csv",
+      "bytes": 1269,
+      "sha256": "715c10a0aded4b0a1877c99487751b43b5d6ba40a35dd6468a3a915fffa0085a"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_2\\hertel_mehlhorn\\metrics\\partition_summary.json",
+      "bytes": 103974,
+      "sha256": "0d1ae07ca21b35e7437e26ac327fa9c4105697e34a3f639d4159e60287b85833"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_27\\greene\\figures\\01_regions_original.png",
+      "bytes": 4460541,
+      "sha256": "f9c541d4f1a15268f4a83e930a8eedf7fa292e6982d0052f53a705e57199f9e0"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_27\\greene\\figures\\02_regions_classified.png",
+      "bytes": 4460541,
+      "sha256": "f9c541d4f1a15268f4a83e930a8eedf7fa292e6982d0052f53a705e57199f9e0"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_27\\greene\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 4460673,
+      "sha256": "2ba520279db210a0eb7ed3ab6d19f08099c37091d53e7c824888ed80415a19ae"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_27\\greene\\figures\\04_before_after_comparison.png",
+      "bytes": 3494328,
+      "sha256": "ccaf76c56e3f8b849e386b9b89c0cce891d48586fe0d2d1ba74b7eafbc985d04"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_27\\greene\\figures\\zoom_region_027.png",
+      "bytes": 136972,
+      "sha256": "fd28f6ca1b3cfe3df6d38daed57387fcc16998998b7da54688af8fb7046f1b57"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_27\\greene\\geometry\\convex_pieces.geojson",
+      "bytes": 2783,
+      "sha256": "46d28ed97a409b56c19eeb80c5d7bad35b991554564f4f208cb63c1c98dea6cc"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_27\\greene\\metrics\\partition_regions.csv",
+      "bytes": 1256,
+      "sha256": "7673d417c6a2e367acf9eb0fc4885ae7c38b9d8623b8a3f35a2818bb529a6794"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_27\\greene\\metrics\\partition_summary.json",
+      "bytes": 7771,
+      "sha256": "f40ef57230668ddf270670e2a2fdcc234d43eb15f419740823f7e970342c955d"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_27\\hertel_mehlhorn\\figures\\01_regions_original.png",
+      "bytes": 4460541,
+      "sha256": "f9c541d4f1a15268f4a83e930a8eedf7fa292e6982d0052f53a705e57199f9e0"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_27\\hertel_mehlhorn\\figures\\02_regions_classified.png",
+      "bytes": 4460541,
+      "sha256": "f9c541d4f1a15268f4a83e930a8eedf7fa292e6982d0052f53a705e57199f9e0"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_27\\hertel_mehlhorn\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 4460689,
+      "sha256": "8ab13b77eb7ae1cb07346cd30fdb84333ab61c8e00a59d13266978777872f627"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_27\\hertel_mehlhorn\\figures\\04_before_after_comparison.png",
+      "bytes": 3495061,
+      "sha256": "478a4ddf408bc54e168ef7b131ec6f35d39a8c98c5196381ad448254a3b90228"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_27\\hertel_mehlhorn\\figures\\zoom_region_027.png",
+      "bytes": 136856,
+      "sha256": "6d14ee0574e5ac8d94a6309b8a91856c9ca74f74c639c9cd5dda3f813d21c628"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_27\\hertel_mehlhorn\\geometry\\convex_pieces.geojson",
+      "bytes": 2813,
+      "sha256": "4dd60c4441f9d652ff499fc0a662143c79bc2552db35e02d3619fea3b5de1733"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_27\\hertel_mehlhorn\\metrics\\partition_regions.csv",
+      "bytes": 1265,
+      "sha256": "91f42ed466b7839b4f6bfc9869ebc7179a217e8fb5e253df327aae89de8f30bb"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_27\\hertel_mehlhorn\\metrics\\partition_summary.json",
+      "bytes": 7814,
+      "sha256": "64def3485459fed8bc51ec86703e6146c941307024114dfd43e3526af593a4e3"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_64\\greene\\figures\\01_regions_original.png",
+      "bytes": 4458732,
+      "sha256": "0be9a80ec008b17d9a41a7f5f8bae7346cc7498ce724443ac4034ca042d4f4b8"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_64\\greene\\figures\\02_regions_classified.png",
+      "bytes": 4458732,
+      "sha256": "0be9a80ec008b17d9a41a7f5f8bae7346cc7498ce724443ac4034ca042d4f4b8"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_64\\greene\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 4460165,
+      "sha256": "d2bf9be17c893bd68749f0951035500b78b9166a3b6c9277e7985b0e1328fd25"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_64\\greene\\figures\\04_before_after_comparison.png",
+      "bytes": 3857525,
+      "sha256": "7386ef9bf8b6d04862a662b766068674d79053b474e32115077caf346bf205a4"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_64\\greene\\figures\\zoom_region_064.png",
+      "bytes": 249116,
+      "sha256": "3103aa4d770b877a959b52a92b538faf905976ff8e604b246d022e9e0493a469"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_64\\greene\\geometry\\convex_pieces.geojson",
+      "bytes": 22483,
+      "sha256": "d4c03105736d274f85c0d35bb544c99f9453fa031d31bd95e59702295d95cfb6"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_64\\greene\\metrics\\partition_regions.csv",
+      "bytes": 1260,
+      "sha256": "349a358ef4846597917553b72b6be86e6b245c825f0493b26a7de4a1979d8a69"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_64\\greene\\metrics\\partition_summary.json",
+      "bytes": 21089,
+      "sha256": "678d9f25b40b480703ab1a33f561701db289aca22e8919b2a7f30e92d37225d6"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_64\\hertel_mehlhorn\\figures\\01_regions_original.png",
+      "bytes": 4458732,
+      "sha256": "0be9a80ec008b17d9a41a7f5f8bae7346cc7498ce724443ac4034ca042d4f4b8"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_64\\hertel_mehlhorn\\figures\\02_regions_classified.png",
+      "bytes": 4458732,
+      "sha256": "0be9a80ec008b17d9a41a7f5f8bae7346cc7498ce724443ac4034ca042d4f4b8"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_64\\hertel_mehlhorn\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 4463974,
+      "sha256": "510fa219e8fcd657b2a14c0372c82f912398d37fc807039b9b1fba95ce81dbcf"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_64\\hertel_mehlhorn\\figures\\04_before_after_comparison.png",
+      "bytes": 3860968,
+      "sha256": "f8f31e8cfe2f6b1e391735f503205b695464f86cdc40364aa12c0fea86b169c5"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_64\\hertel_mehlhorn\\figures\\zoom_region_064.png",
+      "bytes": 330267,
+      "sha256": "644ca0e2ad41b7e86cd7d336da7bf5ef8919ab4c4462f77c09e09a3d9bae1959"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_64\\hertel_mehlhorn\\geometry\\convex_pieces.geojson",
+      "bytes": 27805,
+      "sha256": "4a5463a31c955ceabab200795dd94eea21ab8590fe113eea426c046fa7763878"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_64\\hertel_mehlhorn\\metrics\\partition_regions.csv",
+      "bytes": 1269,
+      "sha256": "2f7cb342172ff59b86ffa056f4f9f6fa2802d364036b1794ef34e1f16c25001a"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_64\\hertel_mehlhorn\\metrics\\partition_summary.json",
+      "bytes": 24100,
+      "sha256": "ea6fd9c833093dee3af3c69f3ce8de977d9ae5fc515020c3d7276421f86b17df"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_8\\greene\\figures\\01_regions_original.png",
+      "bytes": 4449532,
+      "sha256": "7a3994238b076745802943fe0ba28d77fe1ad0aee92d99758e4365144dbbecde"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_8\\greene\\figures\\02_regions_classified.png",
+      "bytes": 4449532,
+      "sha256": "7a3994238b076745802943fe0ba28d77fe1ad0aee92d99758e4365144dbbecde"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_8\\greene\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 4449083,
+      "sha256": "a244e52ba4d7b2d0ac31642308e9319fdb14261d8e8ade530a02ffc9038f8db6"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_8\\greene\\figures\\04_before_after_comparison.png",
+      "bytes": 3967671,
+      "sha256": "4731ea82490885f34b18667729704227fe4c84ab26892d33716c2d3180f1148a"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_8\\greene\\figures\\zoom_region_008.png",
+      "bytes": 801447,
+      "sha256": "a9adbf00cca9d81e922d8c7bef72c796759b2e848c4f0d2f13eb12ec29db6e1e"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_8\\greene\\geometry\\convex_pieces.geojson",
+      "bytes": 154649,
+      "sha256": "f6f8b241de2a5628ddc7977adc5947fe0af3dddc2111a397db070e7c78b524f9"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_8\\greene\\metrics\\partition_regions.csv",
+      "bytes": 1259,
+      "sha256": "f0412bf44e02776dd033bcc2bd3627e7cc73ea62ea232c8a948abd00054299fd"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_8\\greene\\metrics\\partition_summary.json",
+      "bytes": 110208,
+      "sha256": "293dc831660f77db8ab67d0f74132a7001b00d02570bc87be2c7236bfd4705aa"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_8\\hertel_mehlhorn\\figures\\01_regions_original.png",
+      "bytes": 4449532,
+      "sha256": "7a3994238b076745802943fe0ba28d77fe1ad0aee92d99758e4365144dbbecde"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_8\\hertel_mehlhorn\\figures\\02_regions_classified.png",
+      "bytes": 4449532,
+      "sha256": "7a3994238b076745802943fe0ba28d77fe1ad0aee92d99758e4365144dbbecde"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_8\\hertel_mehlhorn\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 4523418,
+      "sha256": "458654f9f8792315bcc42a3f18daeb141c1db9b8a92aa3e3af12096bd388abaa"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_8\\hertel_mehlhorn\\figures\\04_before_after_comparison.png",
+      "bytes": 4013790,
+      "sha256": "a3353b21fdea6e5e3c0010bd5172cb316ad5d86bcd5117bc09dc4e73126bc3d8"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_8\\hertel_mehlhorn\\figures\\zoom_region_008.png",
+      "bytes": 1012239,
+      "sha256": "178459605389b11d2d853134c8b9cb371c7134554483e0d00d9e69a4b38943fd"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_8\\hertel_mehlhorn\\geometry\\convex_pieces.geojson",
+      "bytes": 156450,
+      "sha256": "de75bfff788c541fc439b6654c71b750c71a0cdb3ebca5bf846e87151a2ee214"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_8\\hertel_mehlhorn\\metrics\\partition_regions.csv",
+      "bytes": 1268,
+      "sha256": "0563ebfbdf5da927b939c2f6337755dd85c2549c913dc56c1dcd2c59306d9f8b"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_8\\hertel_mehlhorn\\metrics\\partition_summary.json",
+      "bytes": 110056,
+      "sha256": "d6d15385b339dbb3b971dc2cd9c8dcb03792287fc8b7fe4025da38f7eec9b359"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_88\\greene\\figures\\01_regions_original.png",
+      "bytes": 4460019,
+      "sha256": "3546c36b2bdd13717c07a6586e8ba9af0da6e56d9288612023aaeec951cc81a4"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_88\\greene\\figures\\02_regions_classified.png",
+      "bytes": 4460019,
+      "sha256": "3546c36b2bdd13717c07a6586e8ba9af0da6e56d9288612023aaeec951cc81a4"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_88\\greene\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 4461398,
+      "sha256": "4035856cef60226cb8ec6bbb66183c638edfa7f530f3bc07b628cac3ddc96b17"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_88\\greene\\figures\\04_before_after_comparison.png",
+      "bytes": 3856997,
+      "sha256": "00d9d940b9740fa2a40aed0dc38acadeea1f555a05a7592128dc7e2e49dd95d8"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_88\\greene\\figures\\zoom_region_088.png",
+      "bytes": 255756,
+      "sha256": "b7fdeac9544779143c3bb1a25a3e5493b88556582db4f99dc300ad5480812f67"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_88\\greene\\geometry\\convex_pieces.geojson",
+      "bytes": 40281,
+      "sha256": "e2fe9f4ed4108e8780a410aab62a8e0db579bfe448a3f16a1887d7a60122c245"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_88\\greene\\metrics\\partition_regions.csv",
+      "bytes": 1285,
+      "sha256": "8ece87827bee65fa871673fbc35fb36d8ca2abfe2c47ef49f7745e71ca292704"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_88\\greene\\metrics\\partition_summary.json",
+      "bytes": 32922,
+      "sha256": "ce6f7045aec04b18491b38c33e63e852b3cab5e2ae6c57c20e9dc49ba3fe4298"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_88\\hertel_mehlhorn\\figures\\01_regions_original.png",
+      "bytes": 4460019,
+      "sha256": "3546c36b2bdd13717c07a6586e8ba9af0da6e56d9288612023aaeec951cc81a4"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_88\\hertel_mehlhorn\\figures\\02_regions_classified.png",
+      "bytes": 4460019,
+      "sha256": "3546c36b2bdd13717c07a6586e8ba9af0da6e56d9288612023aaeec951cc81a4"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_88\\hertel_mehlhorn\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 4463606,
+      "sha256": "9487513d86e98be8ced8ce0bc5e25f22fd1196aad730cb5614a97f9b12ebd041"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_88\\hertel_mehlhorn\\figures\\04_before_after_comparison.png",
+      "bytes": 3859138,
+      "sha256": "25db0b0cc6eccd398cf3ee04ce8a84d4994963972cac591413343e7846377dcf"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_88\\hertel_mehlhorn\\figures\\zoom_region_088.png",
+      "bytes": 283194,
+      "sha256": "469095a23748c05bdfb798dde7e12daf4127c77ddc5a9deca72359a3e912e05a"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_88\\hertel_mehlhorn\\geometry\\convex_pieces.geojson",
+      "bytes": 41852,
+      "sha256": "67a8e1f1245061a008f4dd565e86f76e3af2850fdabfbda659fb62c187a918a1"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_88\\hertel_mehlhorn\\metrics\\partition_regions.csv",
+      "bytes": 1251,
+      "sha256": "e8fc3a7664f5c367ef7d02ad3158e58aefbf5df59f33a27918da5e0177cb0615"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_88\\hertel_mehlhorn\\metrics\\partition_summary.json",
+      "bytes": 33524,
+      "sha256": "de5b1f8aa161f3e21aa1ae5570c7fa338c5bb47db0919bf83a6588674e319c46"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_90\\greene\\figures\\01_regions_original.png",
+      "bytes": 4460234,
+      "sha256": "4f52201d9f4cd17d7fc49bbba7f83aac6f49952fefb6e9d08b1660657823b84e"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_90\\greene\\figures\\02_regions_classified.png",
+      "bytes": 4460234,
+      "sha256": "4f52201d9f4cd17d7fc49bbba7f83aac6f49952fefb6e9d08b1660657823b84e"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_90\\greene\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 4461276,
+      "sha256": "ddd6a877305f73919d5bd007f935d15225d3fc8617205ee97da57c5ae63027e3"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_90\\greene\\figures\\04_before_after_comparison.png",
+      "bytes": 3855370,
+      "sha256": "5755f5432d5452865c26bf72281a82ae808ddf82114772f2b76f6bd5141867a9"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_90\\greene\\figures\\zoom_region_090.png",
+      "bytes": 249818,
+      "sha256": "79b32415eecdef75d0e9c4d1bbba5fdcacab9e292702de3d1fe523ca6f802c3f"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_90\\greene\\geometry\\convex_pieces.geojson",
+      "bytes": 40131,
+      "sha256": "46356afa426f8826d83f960f478dae106bae5c01d3cd22dd2f0036e75da5f3c5"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_90\\greene\\metrics\\partition_regions.csv",
+      "bytes": 1248,
+      "sha256": "ff770f73053df9077412e0aa625a0e9b1c26a268feed80f7f6648e8e21f6fe03"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_90\\greene\\metrics\\partition_summary.json",
+      "bytes": 32315,
+      "sha256": "c39d8c913657eb0147232ec2bddebc5fa10dbb1018aed46b74313d15b4fa48b3"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_90\\hertel_mehlhorn\\figures\\01_regions_original.png",
+      "bytes": 4460234,
+      "sha256": "4f52201d9f4cd17d7fc49bbba7f83aac6f49952fefb6e9d08b1660657823b84e"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_90\\hertel_mehlhorn\\figures\\02_regions_classified.png",
+      "bytes": 4460234,
+      "sha256": "4f52201d9f4cd17d7fc49bbba7f83aac6f49952fefb6e9d08b1660657823b84e"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_90\\hertel_mehlhorn\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 4463174,
+      "sha256": "2b773a38158a5408ae6e1cdf99cc6a24143c1ac6f10f6f95d4aab2a7bcba0d58"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_90\\hertel_mehlhorn\\figures\\04_before_after_comparison.png",
+      "bytes": 3857027,
+      "sha256": "994f5ac9f2d9e53d2e943b8c8a1d0ef69f837d59a865b5734cf61ecfdd3da2d8"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_90\\hertel_mehlhorn\\figures\\zoom_region_090.png",
+      "bytes": 280752,
+      "sha256": "6483cb82d7668427bf0ce29e0e68fc2e9087d93b943ee4daa20e3aed3611ada9"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_90\\hertel_mehlhorn\\geometry\\convex_pieces.geojson",
+      "bytes": 35657,
+      "sha256": "780f68328e9f50d0b486a3f26c292edc9b7cf3b6dc642ecf160e325a44206805"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_90\\hertel_mehlhorn\\metrics\\partition_regions.csv",
+      "bytes": 1251,
+      "sha256": "8833062d548a0420d4af6fc2cb7e3c081fca70017119948ad1737307035ce55b"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_90\\hertel_mehlhorn\\metrics\\partition_summary.json",
+      "bytes": 29419,
+      "sha256": "4254e11d09e7ec3627bb3937753e031c506d4a6d5d727b895494971a26391de5"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_97\\greene\\figures\\01_regions_original.png",
+      "bytes": 4459996,
+      "sha256": "ea8b93849e933cd475cda16ca4463f97f4abf1757bf90b56563f7ce03db79fb2"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_97\\greene\\figures\\02_regions_classified.png",
+      "bytes": 4459996,
+      "sha256": "ea8b93849e933cd475cda16ca4463f97f4abf1757bf90b56563f7ce03db79fb2"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_97\\greene\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 4462603,
+      "sha256": "fd7e6c64fe8f90697117d8e793a43ebb61f4fe763e4c94dc61d9870e2adb0645"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_97\\greene\\figures\\04_before_after_comparison.png",
+      "bytes": 3856988,
+      "sha256": "ec47dbf5b807333f617c892afe7d5bb2f6e19a57ff38759452e3aaf8f4ad862d"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_97\\greene\\figures\\zoom_region_097.png",
+      "bytes": 252155,
+      "sha256": "a1539f7f8d2c80eeedae79d5c3188786f196cdc7786635d3cfe7aa0044f51ace"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_97\\greene\\geometry\\convex_pieces.geojson",
+      "bytes": 37396,
+      "sha256": "2fd09b289b34247d5fa398a5b5d2bc6cc596b78f7da65e4683da012c6c752e35"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_97\\greene\\metrics\\partition_regions.csv",
+      "bytes": 1265,
+      "sha256": "07a7479415952bcf966297057db07a8affd72932382dbcae840f86e230b40c44"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_97\\greene\\metrics\\partition_summary.json",
+      "bytes": 30982,
+      "sha256": "bba277c125950fb3a761e73ec0b40075d87f3d4998338a34cca39efb137ef235"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_97\\hertel_mehlhorn\\figures\\01_regions_original.png",
+      "bytes": 4459996,
+      "sha256": "ea8b93849e933cd475cda16ca4463f97f4abf1757bf90b56563f7ce03db79fb2"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_97\\hertel_mehlhorn\\figures\\02_regions_classified.png",
+      "bytes": 4459996,
+      "sha256": "ea8b93849e933cd475cda16ca4463f97f4abf1757bf90b56563f7ce03db79fb2"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_97\\hertel_mehlhorn\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 4462780,
+      "sha256": "6f5db86ddadaf3985a30b990e8abd99d3d08f9eb53130e8022d8159066812e00"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_97\\hertel_mehlhorn\\figures\\04_before_after_comparison.png",
+      "bytes": 3857854,
+      "sha256": "24f7343494da35729ad8df26157f61d0529ecffec09178ef348cb9d285ee5ef8"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_97\\hertel_mehlhorn\\figures\\zoom_region_097.png",
+      "bytes": 274793,
+      "sha256": "d6452470255d80c3572bd5432a6517bd2d62a4d293ae623104bb985d5700bf86"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_97\\hertel_mehlhorn\\geometry\\convex_pieces.geojson",
+      "bytes": 34331,
+      "sha256": "97980ab7dda34dff4c955072e315e13447f0cf6f62785f002faacda00214959f"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_97\\hertel_mehlhorn\\metrics\\partition_regions.csv",
+      "bytes": 1271,
+      "sha256": "001530d62a4d37b89e064f133cfebb1f92c658084a8da34ec58240d9bc81b4db"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\individual\\region_97\\hertel_mehlhorn\\metrics\\partition_summary.json",
+      "bytes": 28973,
+      "sha256": "7c1a8234ed82930d4c50e1a2659243bf0ee24dfa17b0520c364fe88870d0a2cc"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\scaling\\figures\\05_scaling_and_doubling.png",
+      "bytes": 219218,
+      "sha256": "7103950fd7074d96aa79ccb22feb3e0f8d80fcb1c804d08602ab7283c4394630"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\scaling\\figures\\06_normalized_scaling.png",
+      "bytes": 260584,
+      "sha256": "679f14993df2e937189b22dc9e18f008082f904e4e8ab8b1aead1bc704ab5fb5"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\scaling\\metrics\\scaling.csv",
+      "bytes": 12953,
+      "sha256": "a5dbae561824974d470b058ab000c9a0763dbec48ffd1935ad05c4325e2dfba9"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\scaling\\metrics\\scaling_summary.json",
+      "bytes": 79113,
+      "sha256": "6a2518662d620271cac58b97d54858b1af17cc87fc37e79e7d21b65cc83b630e"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\scaling_smoke\\figures\\05_scaling_and_doubling.png",
+      "bytes": 66985,
+      "sha256": "8327c83ae18a6ff462f3c2d6a61b013a6a2c31e5b8ab9702a197da102e78da0c"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\scaling_smoke\\figures\\06_normalized_scaling.png",
+      "bytes": 66883,
+      "sha256": "1b522bba483da1efab491040a64a1165582324824a322f6aa6ab6bc4a3243504"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\scaling_smoke\\metrics\\scaling.csv",
+      "bytes": 620,
+      "sha256": "ec75a5022f52d6b7e46986c8b7d06d58174620b7cbc643e27077fab258ec0214"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\scaling_smoke\\metrics\\scaling_summary.json",
+      "bytes": 2693,
+      "sha256": "b45b99f5aa71a89fff4f098c740ef8d792159d0323a836773b636a33942f6799"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\teaching_L_U\\greene\\figures\\01_regions_original.png",
+      "bytes": 58405,
+      "sha256": "b52027fdfd28a66f2540631da0b34af7cf582775402ba82d43488655da0d200c"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\teaching_L_U\\greene\\figures\\02_regions_classified.png",
+      "bytes": 58405,
+      "sha256": "b52027fdfd28a66f2540631da0b34af7cf582775402ba82d43488655da0d200c"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\teaching_L_U\\greene\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 62596,
+      "sha256": "74b317b522a1f9c795846976d7b1c200fe9c978079193dc16dd5caad854d3ac6"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\teaching_L_U\\greene\\figures\\04_before_after_comparison.png",
+      "bytes": 90760,
+      "sha256": "b4ca42362bc99e105b184cf688a687e3ad620ef4da30f0050eef9a2e588e58a2"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\teaching_L_U\\greene\\figures\\zoom_region_001.png",
+      "bytes": 106948,
+      "sha256": "490e51e03fb9afb7cac9e4aa3f0c71faf28d4eb3eb59642a95e8e2825fe5ff0d"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\teaching_L_U\\greene\\figures\\zoom_region_002.png",
+      "bytes": 117335,
+      "sha256": "d9948280646b3860b2d4f95e39428a1d186e3e1ea836d2c43dbe10ecbbba91c6"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\teaching_L_U\\greene\\geometry\\convex_pieces.geojson",
+      "bytes": 4917,
+      "sha256": "323dec037a3053976e7ca55acf2b157f877698ebb55c2807d59a52445f0b8f07"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\teaching_L_U\\greene\\metrics\\partition_regions.csv",
+      "bytes": 1437,
+      "sha256": "9e97bbb2e1899a64f97dd7ae5889505650530391337ab4b0214c8fe0f553b744"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\teaching_L_U\\greene\\metrics\\partition_summary.json",
+      "bytes": 11391,
+      "sha256": "8367969e1e2b93a7a076e3e5a804564989e281bfb14ec1cf82e2fff18f947e5a"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\teaching_L_U\\hertel_mehlhorn\\figures\\01_regions_original.png",
+      "bytes": 58405,
+      "sha256": "b52027fdfd28a66f2540631da0b34af7cf582775402ba82d43488655da0d200c"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\teaching_L_U\\hertel_mehlhorn\\figures\\02_regions_classified.png",
+      "bytes": 58405,
+      "sha256": "b52027fdfd28a66f2540631da0b34af7cf582775402ba82d43488655da0d200c"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\teaching_L_U\\hertel_mehlhorn\\figures\\03_regions_convex_partitioned.png",
+      "bytes": 61003,
+      "sha256": "0f9d5e5e3b4a0bc7bf7b42b104859b54f7aed61f2f58279f37d5e023cd0dde17"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\teaching_L_U\\hertel_mehlhorn\\figures\\04_before_after_comparison.png",
+      "bytes": 91275,
+      "sha256": "0365256c2f05e38d5ce05bb18aa0d8f100a6b169cb4f7cbfadede06104060658"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\teaching_L_U\\hertel_mehlhorn\\figures\\zoom_region_001.png",
+      "bytes": 106573,
+      "sha256": "9f9e98265bdb80506d44e4619955ad12a3991d8fd53ae069529dab9fd622a249"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\teaching_L_U\\hertel_mehlhorn\\figures\\zoom_region_002.png",
+      "bytes": 115714,
+      "sha256": "51e5b7963f03fc4a170d4909a15e991c21b5deb41979c5084d14898ed4a7b03c"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\teaching_L_U\\hertel_mehlhorn\\geometry\\convex_pieces.geojson",
+      "bytes": 3774,
+      "sha256": "1be84fa6269e4504cd622c992da95100794c2aaa57050185bad852547a99ace7"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\teaching_L_U\\hertel_mehlhorn\\metrics\\partition_regions.csv",
+      "bytes": 1456,
+      "sha256": "966e7cfd9f404eca58dc107141c420a55b2b08c830ec629d60a9c94dec998cda"
+    },
+    {
+      "path": "partition\\step_b_2026_10_09\\teaching_L_U\\hertel_mehlhorn\\metrics\\partition_summary.json",
+      "bytes": 10780,
+      "sha256": "63425220223f7d6f4241535b196c4f8a15a416c087aec9a99a4408e96f52e43c"
+    }
+  ]
+}

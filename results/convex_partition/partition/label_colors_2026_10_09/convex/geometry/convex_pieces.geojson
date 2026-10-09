@@ -1,0 +1,40 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "area": 54.0,
+        "parent_region_id": 1,
+        "piece_id": 1,
+        "display_id": "1.1",
+        "is_convex": true,
+        "algorithm": "greene",
+        "units": "m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.0,
+              7.0
+            ],
+            [
+              17.0,
+              7.0
+            ],
+            [
+              5.0,
+              16.0
+            ],
+            [
+              5.0,
+              7.0
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

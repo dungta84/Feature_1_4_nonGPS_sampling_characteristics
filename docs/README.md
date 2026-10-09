@@ -2,20 +2,34 @@
 
 ## Task01 - UAV Feature 4 (previous work)
 
-Original UAV Feature 4 implementation, 10-day plan and historical reports. Their dates, measurements, historical paths and narrative remain intact.
+The owner confirmed intentional deletion of the four historical Task01 documents
+on 2026-10-09. Do not restore the folder. The references and dated migration
+verification record below describe the prior documents and prior state.
 
-- [10-day plan](Task01_UAV_Feature4/UAV_Feature4_10_Day_Plan.md)
-- [2 October report](Task01_UAV_Feature4/REPORT_2_OCTOBER.md)
-- [4 October report](Task01_UAV_Feature4/REPORT_4_OCTOBER.md)
-- [7 October progress report](Task01_UAV_Feature4/BAO_CAO_TIEN_DO_07_10_2026.md)
+- 10-day plan (intentionally deleted by owner; historical reference: `UAV_Feature4_10_Day_Plan.md`)
+- 2 October report (intentionally deleted by owner; historical reference: `REPORT_2_OCTOBER.md`)
+- 4 October report (intentionally deleted by owner; historical reference: `REPORT_4_OCTOBER.md`)
+- 7 October progress report (intentionally deleted by owner; historical reference: `BAO_CAO_TIEN_DO_07_10_2026.md`)
 
 ## Task02 - Convex Partition and Algorithm 1 (current work)
 
-- [English task plan](Task02_Convex_and_Algo1/UAV_Feature4_Task_Plan_English_2026-10-08.md)
-- [Deliverable 1: Convex Partition](Task02_Convex_and_Algo1/CONVEX_PARTITION_SPEC.md): convexity detection, partition, validation, complexity, benchmarking and before/after figures. This is Mr. Huu's immediate priority.
-- [Deliverable 2: Algorithm 1](Task02_Convex_and_Algo1/ALGORITHM1_SPEC.md): generalized Voronoi of potentially non-convex sets and UAV experiments, following Prof. An's latest manuscript; deferred until deliverable 1.
+- [README](Task01_Convex_and_Algo1/README.md): overview, stack and Step A/B/Algorithm 1 status.
+- [DATA_PIPELINE](Task01_Convex_and_Algo1/convex/check_convex/DATA_PIPELINE.md): image-to-polygon provenance, datasets and limitations.
+- [TECHNICAL_REPORT](Task01_Convex_and_Algo1/convex/check_convex/TECHNICAL_REPORT.md): CGAL API, complexity, tests and measurements.
+- [CLI_DEMO](Task01_Convex_and_Algo1/convex/check_convex/CLI_DEMO.md): tested PowerShell, outputs and supervisor demonstration.
+- [IMPLEMENTATION_PLAN](Task01_Convex_and_Algo1/IMPLEMENTATION_PLAN.md): convex partition and Algorithm 1 contracts, roadmap, acceptance and original 8 October commitments.
 
-Future Task02 progress reports and task-specific notes belong in `Task02_Convex_and_Algo1/`. Both deliverables remain unimplemented by this documentation migration.
+Consolidated to five documents on **2026-10-09** at the owner's request. Step A guides are now grouped under `Task01_Convex_and_Algo1/convex/check_convex/`; the overview and combined implementation plan remain at the Task02 root.
+The English plan and both specifications are now incorporated in
+IMPLEMENTATION_PLAN; the initial Step A and later test records are incorporated
+in TECHNICAL_REPORT. Step A and [Step B convex partition](Task01_Convex_and_Algo1/convex/partition/README.md)
+are implemented; Algorithm 1 remains deferred. Step B adds its report and CLI
+under `convex/partition/`. The 8 October migration table below records paths and hashes **at that
+earlier migration**, not the current file layout.
+
+Step B uses the same three guide roles: [CLI_DEMO](Task01_Convex_and_Algo1/convex/partition/CLI_DEMO.md),
+[DATA_PIPELINE](Task01_Convex_and_Algo1/convex/partition/DATA_PIPELINE.md) and
+[TECHNICAL_REPORT](Task01_Convex_and_Algo1/convex/partition/TECHNICAL_REPORT.md).
 
 ## Shared documentation
 
@@ -24,6 +38,8 @@ Future Task02 progress reports and task-specific notes belong in `Task02_Convex_
 - [Repository instructions](../AGENTS.md)
 
 The owner intentionally deleted `BAN_GIAO_PROTOTYPE.md`; it is excluded from this structure and must not be automatically restored. Historical reports retain its filename as plain text; no link to the deleted file remains.
+
+Current folder name: `docs/Task01_Convex_and_Algo1/`, retained at the owner's request.
 
 ## Migration verification - 2026-10-08
 
