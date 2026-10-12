@@ -1,0 +1,214 @@
+{
+  "raw": {
+    "n_valid_regions": 106,
+    "n_overlapping_pairs": 16,
+    "n_touching_pairs": 0,
+    "pairwise_disjoint": false,
+    "sum_pair_overlap_area_m2": 2.435077789956786,
+    "excess_multiplicity_area_m2": 2.4350777899553577,
+    "pairs": [
+      {
+        "region_a": 1,
+        "region_b": 3,
+        "relation": "overlap",
+        "area_m2": 0.9811671428571431
+      },
+      {
+        "region_a": 2,
+        "region_b": 35,
+        "relation": "overlap",
+        "area_m2": 0.02369878547833389
+      },
+      {
+        "region_a": 2,
+        "region_b": 52,
+        "relation": "overlap",
+        "area_m2": 0.01820506748756849
+      },
+      {
+        "region_a": 6,
+        "region_b": 46,
+        "relation": "overlap",
+        "area_m2": 0.20132947976880813
+      },
+      {
+        "region_a": 8,
+        "region_b": 25,
+        "relation": "overlap",
+        "area_m2": 0.001637931034482727
+      },
+      {
+        "region_a": 8,
+        "region_b": 67,
+        "relation": "overlap",
+        "area_m2": 0.006660809207925536
+      },
+      {
+        "region_a": 19,
+        "region_b": 21,
+        "relation": "overlap",
+        "area_m2": 0.20634172992869174
+      },
+      {
+        "region_a": 19,
+        "region_b": 23,
+        "relation": "overlap",
+        "area_m2": 0.466435722979874
+      },
+      {
+        "region_a": 29,
+        "region_b": 32,
+        "relation": "overlap",
+        "area_m2": 0.004880952380952477
+      },
+      {
+        "region_a": 32,
+        "region_b": 47,
+        "relation": "overlap",
+        "area_m2": 0.11571256266102231
+      },
+      {
+        "region_a": 41,
+        "region_b": 59,
+        "relation": "overlap",
+        "area_m2": 0.10298304805793303
+      },
+      {
+        "region_a": 42,
+        "region_b": 60,
+        "relation": "overlap",
+        "area_m2": 0.133880983814966
+      },
+      {
+        "region_a": 44,
+        "region_b": 51,
+        "relation": "overlap",
+        "area_m2": 0.0007738586764188558
+      },
+      {
+        "region_a": 47,
+        "region_b": 48,
+        "relation": "overlap",
+        "area_m2": 0.08977708978328139
+      },
+      {
+        "region_a": 48,
+        "region_b": 50,
+        "relation": "overlap",
+        "area_m2": 0.01989152012744251
+      },
+      {
+        "region_a": 66,
+        "region_b": 79,
+        "relation": "overlap",
+        "area_m2": 0.06170110571194166
+      }
+    ]
+  },
+  "guarded": {
+    "status": "ok",
+    "iterations": 2,
+    "n_valid_regions": 106,
+    "n_overlapping_pairs": 0,
+    "n_touching_pairs": 0,
+    "pairwise_disjoint": true,
+    "sum_pair_overlap_area_m2": 0,
+    "excess_multiplicity_area_m2": 0.0,
+    "pairs": []
+  },
+  "restored": {
+    "1": [
+      "overlap_with_region_3"
+    ],
+    "2": [
+      "overlap_with_region_35",
+      "overlap_with_region_52"
+    ],
+    "3": [
+      "overlap_with_region_1"
+    ],
+    "6": [
+      "overlap_with_region_46"
+    ],
+    "8": [
+      "overlap_with_region_25",
+      "overlap_with_region_67"
+    ],
+    "19": [
+      "overlap_with_region_21",
+      "overlap_with_region_23"
+    ],
+    "21": [
+      "overlap_with_region_19"
+    ],
+    "23": [
+      "overlap_with_region_19"
+    ],
+    "25": [
+      "overlap_with_region_8"
+    ],
+    "29": [
+      "overlap_with_region_32"
+    ],
+    "32": [
+      "overlap_with_region_29",
+      "overlap_with_region_47"
+    ],
+    "35": [
+      "overlap_with_region_2"
+    ],
+    "41": [
+      "overlap_with_region_59"
+    ],
+    "42": [
+      "overlap_with_region_60"
+    ],
+    "44": [
+      "overlap_with_region_51"
+    ],
+    "46": [
+      "overlap_with_region_6"
+    ],
+    "47": [
+      "overlap_with_region_32",
+      "overlap_with_region_48"
+    ],
+    "48": [
+      "overlap_with_region_47",
+      "overlap_with_region_50"
+    ],
+    "50": [
+      "overlap_with_region_48"
+    ],
+    "51": [
+      "overlap_with_region_44"
+    ],
+    "52": [
+      "overlap_with_region_2"
+    ],
+    "59": [
+      "overlap_with_region_41"
+    ],
+    "60": [
+      "overlap_with_region_42"
+    ],
+    "66": [
+      "overlap_with_region_79"
+    ],
+    "67": [
+      "overlap_with_region_8"
+    ],
+    "79": [
+      "overlap_with_region_66"
+    ],
+    "12": [
+      "overlap_with_region_8"
+    ],
+    "22": [
+      "overlap_with_region_25"
+    ],
+    "28": [
+      "overlap_with_region_6"
+    ]
+  }
+}

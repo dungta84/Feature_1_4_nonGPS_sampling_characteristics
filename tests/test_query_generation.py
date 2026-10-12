@@ -99,7 +99,7 @@ def test_ground_truth_is_separate_from_rgb_processing(reference, tmp_path, monke
 
 def test_generate_query_cli(reference, tmp_path, capsys):
     path, rgb = reference
-    script = Path(__file__).resolve().parents[1] / "examples" / "generate_query.py"
+    script = Path(__file__).resolve().parents[1] / "experiments" / "algorithm_1" / "phase_01_input" / "code" / "generate_query.py"
     main = runpy.run_path(str(script))["main"]
     output = tmp_path / "query.png"
     assert main(["--reference", str(path), "--x0", "2", "--y0", "3",

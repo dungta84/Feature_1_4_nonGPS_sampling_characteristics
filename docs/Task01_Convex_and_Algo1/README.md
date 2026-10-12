@@ -65,12 +65,12 @@ installed extension imports/tests work. See [Windows setup](../WINDOWS_SETUP_NGH
 ## Input and evidence
 
 Results now mirror the two stages:
-`results/convex_partition/check_convex/` for classification, and
-`results/convex_partition/partition/` for partition pieces, benchmarks,
+`experiments/convex_partition/check_convex/` for classification, and
+`experiments/convex_partition/partition/` for partition pieces, benchmarks,
 before/after figures and preparation evidence. Partition convex controls stay
-in the partition stage. See [the output index](../../results/convex_partition/README.md).
+in the partition stage. See [the output index](../../experiments/convex_partition/README.md).
 
-Classification reads `examples/output_steps/C_k_crowns.geojson` and the
+Classification reads `experiments/algorithm_1/phase_08_localization/results/output_steps/C_k_crowns.geojson` and the
 unchanged `examples/rung-ngap-man-can-gio-viviu-14.jpg` for its overlay.
 It does not rerun segmentation or compute localization candidates.
 The 876×1095 image uses domain `(0,87.6,0,109.5)`, x right/y up, with

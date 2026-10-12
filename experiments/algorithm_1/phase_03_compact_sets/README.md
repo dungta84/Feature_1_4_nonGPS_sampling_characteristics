@@ -1,0 +1,7 @@
+# Phase 03 — Compact sets C_k
+
+> **Phase 03: Compact sets C_k.** Xem [contract](docs/CONTRACT.md), [code](code/), [config](configs/phase.json) và [phase index](../README.md). Algorithm 1 chưa được triển khai; script hiện có là baseline legacy.
+
+Mỗi lượt mới vào `runs/<run_id>/{figures,metrics,geometry,logs}/`; không ghi đè archive.
+
+C?c nh?nh kh?o s?t ri?ng ???c d?ng ? phase n?y: [Convex Hull / RDP](../../polygon_boundary_preprocessing/docs/README.md), [convex classification / partition](../../convex_partition/README.md). C?c package n?y gi? v? tr? ri?ng; partition kh?ng ph?i b??c b?t bu?c c?a Algorithm 1. Audit g?c n?m trong [runs/run_20261011_114057_5157](runs/run_20261011_114057_5157/); `code/audit_compact_sets.py` l? b?n source l?y t? log g?c v? ??i sang output l??t m?i.

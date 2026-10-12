@@ -1,5 +1,7 @@
 # Documentation index
 
+Experiment/output policy updated **2026-10-11**: see [experiments](../experiments/README.md) for current locations, fresh runs and regression artifacts. Algorithm 1 is organized in [eight experiment phases](../experiments/algorithm_1/README.md). Historical paths in dated reports describe their original execution locations. Production implementation/reorganization follows the owner's explicit finalization.
+
 ## Task01 - UAV Feature 4 (previous work)
 
 The owner confirmed intentional deletion of the four historical Task01 documents

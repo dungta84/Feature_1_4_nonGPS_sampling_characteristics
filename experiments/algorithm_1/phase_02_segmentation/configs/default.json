@@ -1,0 +1,10 @@
+﻿{
+  "image": "examples/rung-ngap-man-can-gio-viviu-14.jpg",
+  "gsd_m_per_px": 0.1,
+  "gsd_note": "Assumed for comparison; not independently measured",
+  "methods": {
+    "hsv_components": {"title": "HSV + Components", "veg_feature": "hsv", "region_mode": "components"},
+    "lab_components": {"title": "Lab + Components", "veg_feature": "lab", "region_mode": "components"},
+    "lab_watershed": {"title": "Lab + Watershed", "veg_feature": "lab", "region_mode": "crowns"}
+  }
+}

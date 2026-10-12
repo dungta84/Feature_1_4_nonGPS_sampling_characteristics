@@ -233,8 +233,8 @@ New implementation:
 [polygon_partition.cpp](../../../../cpp/polygon_partition.cpp),
 [Python adapter/CLI](../../../../python/gvd_uav/polygon_partition.py),
 [partition tests](../../../../tests/test_polygon_partition.py),
-[fixture generator](../../../../examples/generate_partition_fixtures.py),
-[benchmark CLI](../../../../examples/benchmark_convex_partition.py),
+[fixture generator](../../../../experiments/convex_partition/code/generate_partition_fixtures.py),
+[benchmark CLI](../../../../experiments/convex_partition/code/benchmark_convex_partition.py),
 [fixture](../../../../tests/fixtures/partition/partition_cases.geojson).
 Existing CMake target and bindings gain additive partition entries.
 

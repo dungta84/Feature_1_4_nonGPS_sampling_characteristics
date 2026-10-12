@@ -1,0 +1,11 @@
+/build/
+/dist/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+*.pyd
+*.obj
+*.lib
+*.dll
+*.log
+b/

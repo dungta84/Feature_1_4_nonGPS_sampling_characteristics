@@ -19,7 +19,7 @@ values, not an ideal transcendental circle. Coordinates use a synthetic metre
 frame, without aerial provenance. Closure is stored once.
 
 Generated deterministically by
-[generate_partition_fixtures.py](../../../examples/generate_partition_fixtures.py).
+[generate_partition_fixtures.py](../../../experiments/convex_partition/code/generate_partition_fixtures.py).
 The generator refuses to overwrite its output. Generate into a fresh path
 to reproduce and compare bytes; do not alter the historical crown dataset.
 

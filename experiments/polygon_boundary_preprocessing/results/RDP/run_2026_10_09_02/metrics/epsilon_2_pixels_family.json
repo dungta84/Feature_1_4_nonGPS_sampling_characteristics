@@ -1,0 +1,61 @@
+{
+  "raw": {
+    "n_valid_regions": 106,
+    "n_overlapping_pairs": 3,
+    "n_touching_pairs": 0,
+    "pairwise_disjoint": false,
+    "sum_pair_overlap_area_m2": 0.015941868541573725,
+    "excess_multiplicity_area_m2": 0.015941868539812276,
+    "pairs": [
+      {
+        "region_a": 6,
+        "region_b": 28,
+        "relation": "overlap",
+        "area_m2": 0.012128712871289494
+      },
+      {
+        "region_a": 16,
+        "region_b": 18,
+        "relation": "overlap",
+        "area_m2": 0.0037444079928406386
+      },
+      {
+        "region_a": 68,
+        "region_b": 77,
+        "relation": "overlap",
+        "area_m2": 6.874767744359285e-05
+      }
+    ]
+  },
+  "guarded": {
+    "status": "ok",
+    "iterations": 1,
+    "n_valid_regions": 106,
+    "n_overlapping_pairs": 0,
+    "n_touching_pairs": 0,
+    "pairwise_disjoint": true,
+    "sum_pair_overlap_area_m2": 0,
+    "excess_multiplicity_area_m2": 0.0,
+    "pairs": []
+  },
+  "restored": {
+    "6": [
+      "overlap_with_region_28"
+    ],
+    "16": [
+      "overlap_with_region_18"
+    ],
+    "18": [
+      "overlap_with_region_16"
+    ],
+    "28": [
+      "overlap_with_region_6"
+    ],
+    "68": [
+      "overlap_with_region_77"
+    ],
+    "77": [
+      "overlap_with_region_68"
+    ]
+  }
+}
