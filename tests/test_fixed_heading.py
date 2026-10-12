@@ -91,7 +91,7 @@ def test_selected_query_type_is_exposed(monkeypatch):
 
 
 def evaluation_module():
-    return runpy.run_path(str(Path(__file__).resolve().parents[1] / "examples/evaluate_fixed_heading.py"))
+    return runpy.run_path(str(Path(__file__).resolve().parents[1] / "experiments/algorithm_1/phase_08_localization/code/evaluate_fixed_heading.py"))
 
 
 def test_evaluation_uses_pixel_edges_and_validates_sidecar():

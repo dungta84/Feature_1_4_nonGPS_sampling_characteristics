@@ -1,0 +1,28 @@
+{
+  "phase_id": 5,
+  "title": "Candidate extraction",
+  "paper_steps": [
+    3
+  ],
+  "roadmap": "B3",
+  "algorithm_1_status": "not_implemented",
+  "inputs": "GVD/distance fields, C_k, optional prescribed boundary Γ.",
+  "outputs": "Candidates với x,y,type,active_region_ids,tie_residual; candidate overlay.",
+  "acceptance": "Interior ties có 3 ID gốc khác nhau, ngoài union; Γ candidates là nearest pairwise ties; kiểm tra residual và degeneracies.",
+  "production_sources": [
+    {
+      "file": "python/gvd_uav/uav_localization.py",
+      "symbols": "extract_candidates; interface_candidates; stability_filter; inside_domain"
+    },
+    {
+      "file": "python/gvd_uav/voronoi_wrapper.py",
+      "symbols": "region_voronoi_vertices"
+    }
+  ],
+  "planned_files": [
+    "code/interior_candidates.py",
+    "code/boundary_candidates.py",
+    "code/candidate_validation.py"
+  ],
+  "baseline_tasks": {}
+}

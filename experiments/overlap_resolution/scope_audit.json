@@ -1,0 +1,7 @@
+{
+  "outside_files_before": 181905,
+  "outside_files_after": 181905,
+  "changed_outside_paths": [],
+  "passed": true,
+  "method": "file path, size and nanosecond mtime; not a content-hash audit"
+}

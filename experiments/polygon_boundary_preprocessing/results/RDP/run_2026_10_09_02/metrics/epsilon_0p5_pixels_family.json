@@ -1,0 +1,23 @@
+{
+  "raw": {
+    "n_valid_regions": 106,
+    "n_overlapping_pairs": 0,
+    "n_touching_pairs": 0,
+    "pairwise_disjoint": true,
+    "sum_pair_overlap_area_m2": 0,
+    "excess_multiplicity_area_m2": 0.0,
+    "pairs": []
+  },
+  "guarded": {
+    "status": "ok",
+    "iterations": 0,
+    "n_valid_regions": 106,
+    "n_overlapping_pairs": 0,
+    "n_touching_pairs": 0,
+    "pairwise_disjoint": true,
+    "sum_pair_overlap_area_m2": 0,
+    "excess_multiplicity_area_m2": 0.0,
+    "pairs": []
+  },
+  "restored": {}
+}

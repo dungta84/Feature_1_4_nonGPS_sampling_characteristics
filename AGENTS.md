@@ -1,5 +1,12 @@
 # Repository instructions
 
+## Commit workflow
+
+- The owner requested on 2026-10-12 that every completed prompt and every completed feature change ends with a Git commit of all task-related changes, after applicable validation. Do this automatically without asking again. If a prompt produces no file changes, report that there is nothing to commit; never create an empty or artificial commit.
+- Use the owner's established Git author and committer identity. Inspect Git configuration and existing user-authored commits; clarify only if identity is missing or ambiguous. Never use an assistant identity or add AI co-author trailers.
+- Review the staged diff before committing. Include completed task changes and preserve unrelated edits, secrets, local settings, environments, and ignored generated outputs.
+- Report the actual commit hash and author. Push only when explicitly authorized; the owner's 2026-10-12 request authorizes committing the currently existing feature work and pushing it to the GitHub repository on the current branch.
+
 ## Priorities and scope
 
 1. Task01 - UAV Feature 4: the owner confirmed the intentional deletion of `docs/Task01_UAV_Feature4/` during the output reorganization on 2026-10-09. Preserve that deletion; do not restore its four historical documents. Retain historical references as plain text.
@@ -23,5 +30,7 @@ The owner authorized Task02 Step B convex partition implementation on 2026-10-09
 - Follow `docs/WINDOWS_SETUP_NGHIA.md` for the MSVC/vcpkg build. Reinstall the editable package after moving the checkout or changing native sources. Do not patch `sys.path`, set `PYTHONPATH`, or redirect `TEMP`/`TMP` to make imports/tests pass.
 - The backend manages `build/{wheel_tag}` from `pyproject.toml`; do not reuse relocated `build_skbuild` caches or set `SKBUILD_BUILD_DIR` manually.
 - Run the existing suite with `.venv312/Scripts/python.exe -B -m pytest -v` after native/build changes. Add meaningful geometry tests when implementation is authorized.
-- Store classification outputs under `results/convex_partition/check_convex/` and partition outputs under `results/convex_partition/partition/`, including partition convex controls. Use fresh per-run subdirectories, with figures, metrics, geometry and logs separated; never overwrite historical outputs. These generated paths are ignored by Git.
+- The owner requested consolidation under `experiments/` on 2026-10-11. Keep all new experiment scripts, configurations, figures, metrics, geometry, logs and test artifacts there. Classification belongs under `experiments/convex_partition/check_convex/`; partition belongs under `experiments/convex_partition/partition/`, including convex controls. Use fresh per-run subdirectories; never overwrite historical outputs. See `experiments/README.md`. Algorithm 1 experiments are organized into eight engineering phases under `experiments/algorithm_1/`; use its `phases.json` and per-phase contracts. Keep new phase code/config/docs/runs in the corresponding phase. Folder creation and legacy baselines do not establish Algorithm 1 compliance.
+- Develop and compare proposed changes inside `experiments/` first. Modify or reorganize production files only after the owner explicitly finalizes the approach. Relocation-related script/config/test/link repairs are authorized; geometry algorithms remain unchanged.
+- Run new regression checks with `.venv312/Scripts/python.exe -B experiments/run_tests.py`; it keeps pytest logs, JUnit metrics, cache and temporary test files in a fresh `experiments/regression/runs/` directory without changing TEMP/TMP.
 - Stage only intended source/docs. Preserve pre-existing working-tree changes. Report units, tolerances, failures and limitations; same-image crops do not establish flight accuracy.

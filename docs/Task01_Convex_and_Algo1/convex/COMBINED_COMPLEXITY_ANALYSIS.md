@@ -212,10 +212,10 @@ kết quả hữu hạn này không chứng minh Big-O. Chứng cứ quyết đ�
 duyệt đỉnh–cạnh trong mã đúng phiên bản đang dùng.
 
 Chứng cứ mới:
-[JSON](../../../results/convex_partition/partition/complexity_audit/run_2026_10_09_01/metrics/hausdorff_scaling.json),
-[CSV](../../../results/convex_partition/partition/complexity_audit/run_2026_10_09_01/metrics/hausdorff_scaling.csv),
-[script](../../../results/convex_partition/partition/complexity_audit/run_2026_10_09_01/probe_verification.py),
-[log](../../../results/convex_partition/partition/complexity_audit/run_2026_10_09_01/logs/hausdorff_probe.log).
+[JSON](../../../experiments/convex_partition/partition/complexity_audit/run_2026_10_09_01/metrics/hausdorff_scaling.json),
+[CSV](../../../experiments/convex_partition/partition/complexity_audit/run_2026_10_09_01/metrics/hausdorff_scaling.csv),
+[script](../../../experiments/convex_partition/partition/complexity_audit/run_2026_10_09_01/probe_verification.py),
+[log](../../../experiments/convex_partition/partition/complexity_audit/run_2026_10_09_01/logs/hausdorff_probe.log).
 
 Để đo tiếp phần check + Greene, tăng n theo các family độc lập, đo riêng
 validation/convexity/generation/certificate và tổng cùng phạm vi; ghi

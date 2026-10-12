@@ -1,0 +1,25 @@
+[build-system]
+requires = ["scikit-build-core>=0.10", "pybind11>=2.12", "ninja>=1.11"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "uav-convex-hull-experiment"
+version = "0.1.0"
+description = "Independent CGAL Melkman canopy-boundary experiment"
+requires-python = ">=3.12"
+dependencies = ["gvd-uav>=0.1.0", "numpy>=1.24", "shapely>=2.0", "matplotlib>=3.7", "pillow>=9"]
+
+[project.scripts]
+uav-convex-hull-experiment = "uav_convex_hull_experiment.cli:main"
+
+[project.optional-dependencies]
+test = ["pytest>=7", "shapely>=2.0"]
+
+[tool.scikit-build]
+wheel.packages = ["python/uav_convex_hull_experiment"]
+cmake.build-type = "Release"
+build-dir = "b"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib"

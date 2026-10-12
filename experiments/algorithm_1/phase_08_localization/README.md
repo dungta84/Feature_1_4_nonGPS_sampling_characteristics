@@ -1,0 +1,28 @@
+> **Phase 08: Map position và evaluation.** Xem [contract](docs/CONTRACT.md), [code](code/), [config](configs/phase.json) và [phase index](../README.md). Algorithm 1 chưa được triển khai; script hiện có là baseline legacy.
+
+# UAV / pipeline experiments
+
+`code/` chứa các script thử nghiệm trước đây nằm trong `examples/`. Ảnh nguồn vẫn ở `../../../examples/`.
+
+| Script | Output mới mặc định |
+|---|---|
+| `code/evaluate_fixed_heading.py` | `runs/fixed_heading/<run_id>/` |
+| `code/run_pipeline_steps.py` | `runs/pipeline_steps/<run_id>/` |
+| `code/run_real_image.py` | `runs/real_image/<run_id>/` |
+| `code/run_crop_rotate_scale.py` | `runs/crop_rotate_scale[_<veg>_<regions>]/<run_id>/` |
+| `code/run_uav_localization.py` | `runs/synthetic_localization/<run_id>/` |
+| `code/run_voronoi_consistency.py` | `runs/voronoi_consistency/<run_id>/` |
+| `code/generate_query.py` | Đường dẫn `--out` do người chạy chọn dưới `experiments/` |
+
+Ví dụ từ repository root:
+
+```powershell
+.\.venv312\Scripts\python.exe -B experiments/algorithm_1/phase_08_localization/code/evaluate_fixed_heading.py
+.\.venv312\Scripts\python.exe -B experiments/algorithm_1/phase_08_localization/code/run_pipeline_steps.py
+```
+
+Các kết quả đã có được chuyển nguyên nội dung vào [results](results/): `output*` và `fixed_heading*`. Bộ LaTeX gồm nguồn, bảng, hình và PDF nằm ở [tex-examples](tex-examples/README.md); generator đọc archive trong `results/`. Không chạy generator vào báo cáo lịch sử để ghi đè: nếu cần báo cáo mới, sao chép bộ nguồn vào một lượt mới rồi cập nhật nguồn dữ liệu cho lượt đó.
+
+Đây là các thử nghiệm trên dữ liệu hiện có, gồm cả same-image crops; kết quả không thiết lập độ chính xác bay thực tế. Thuật toán production giữ nguyên trong lần gom thư mục này.
+
+Query preparation script: [phase 01/generate_query.py](../phase_01_input/code/generate_query.py). To?n b? script hi?n c? ? ??y l? baseline/evaluation xuy?n nhi?u phase.

@@ -1,0 +1,29 @@
+{
+  "phase_id": 3,
+  "title": "Compact sets C_k",
+  "paper_steps": [
+    1
+  ],
+  "roadmap": "B1 (regions)",
+  "algorithm_1_status": "not_implemented",
+  "inputs": "Labels/masks từ phase 02 và observation domain Ω.",
+  "outputs": "C_k theo ID gốc, labels sau xử lý, compact-set GeoJSON và topology report.",
+  "acceptance": "Nonempty compact sets; ID gốc được giữ; báo cáo holes/components/separation và diện tích bị đổi.",
+  "production_sources": [
+    {
+      "file": "python/gvd_uav/canopy_regions.py",
+      "symbols": "find_canopy_regions; region_geometry; CanopyRegions"
+    },
+    {
+      "file": "python/gvd_uav/uav_localization.py",
+      "symbols": "separate_touching; masks_to_regions"
+    }
+  ],
+  "planned_files": [
+    "code/compact_sets.py",
+    "code/validate_regions.py"
+  ],
+  "baseline_tasks": {
+    "audit_compact_sets": "phase_03_compact_sets/code/audit_compact_sets.py"
+  }
+}
