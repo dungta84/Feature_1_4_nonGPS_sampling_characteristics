@@ -28,7 +28,7 @@ from gvd_uav.image_io import load_rgb, segment_rgb, SegmentationParams
 from gvd_uav.canopy_regions import find_canopy_regions
 
 ROOT = Path(__file__).resolve().parents[4]
-PHASE = Path(__file__).resolve().parents[1]
+RUNS = ROOT / "experiments/algorithm_1/testing/runs"
 IMAGE = ROOT / "examples/rung-ngap-man-can-gio-viviu-14.jpg"
 GSD = 0.10
 DOMAIN_TOL_M = 1e-10
@@ -204,12 +204,12 @@ def render_comparison(path, rgb, outputs, compact):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--out", type=Path, help="New directory inside phase_03_compact_sets/runs")
+    parser.add_argument("--out", type=Path, help="New directory inside algorithm_1/testing/runs")
     args = parser.parse_args()
     now = datetime.now(SAIGON)
-    run = args.out.resolve() if args.out else PHASE/"runs"/("run_"+now.strftime("%Y%m%d_%H%M%S_%f"))
-    if not run.resolve().is_relative_to((PHASE/"runs").resolve()):
-        parser.error("--out must be inside phase_03_compact_sets/runs")
+    run = args.out.resolve() if args.out else RUNS/("run_"+now.strftime("%Y%m%d_%H%M%S_%f"))
+    if not run.resolve().is_relative_to(RUNS.resolve()):
+        parser.error("--out must be inside algorithm_1/testing/runs")
     run.mkdir(parents=True, exist_ok=False)
     def note(message):
         print(message, flush=True)
@@ -274,7 +274,7 @@ def main():
     warning_messages = sorted(set(str(w.message) for w in captured))
     write_json(run/"warnings.json", warning_messages)
     regression_command = [sys.executable, "-B", "experiments/run_tests.py", "tests/test_query_generation.py",
-                          "experiments/algorithm_1/phase_03_compact_sets/code/test_phase_01_03.py"]
+                          "experiments/algorithm_1/testing/code/test_phase_01_03.py"]
     note("REGRESSION COMMAND: "+subprocess.list2cmdline(regression_command))
     existing = set((ROOT/"experiments/regression/runs").glob("run_*"))
     result = subprocess.run(regression_command, cwd=ROOT, capture_output=True, text=True)

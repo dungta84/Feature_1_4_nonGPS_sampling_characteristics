@@ -1,8 +1,12 @@
 # Phase 03 — Compact sets C_k
 
-2026-10-14: [Phase 01-03 validation report](docs/PHASE_01_03_VALIDATION.md) and
+2026-10-14: [Phase 01-03 validation report](../testing/docs/PHASE_01_03_VALIDATION.md) and
 [reproducible line-1 audit](code/validate_phase_01_03.py). Components pass all
 three input contracts; crowns have a documented canopy-coverage failure.
+
+New Phase 01-03 validation outputs and regression source are kept in
+[`../testing/`](../testing/README.md), alongside this phase. Existing historical
+archives retain their original locations.
 
 > **Phase 03: Compact sets C_k.** Xem [contract](docs/CONTRACT.md), [code](code/), [config](configs/phase.json) và [phase index](../README.md). Algorithm 1 chưa được triển khai; script hiện có là baseline legacy.
 

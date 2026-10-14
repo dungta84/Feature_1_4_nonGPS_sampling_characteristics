@@ -10,12 +10,12 @@ From the repository root, using the verified environment:
 
 ```powershell
 .venv312/Scripts/python.exe -B experiments/algorithm_1/phase_03_compact_sets/code/validate_phase_01_03.py
-.venv312/Scripts/python.exe -B experiments/run_tests.py tests/test_query_generation.py experiments/algorithm_1/phase_03_compact_sets/code/test_phase_01_03.py
+.venv312/Scripts/python.exe -B experiments/run_tests.py tests/test_query_generation.py experiments/algorithm_1/testing/code/test_phase_01_03.py
 ```
 
-The first command creates a fresh timestamped run under this phase, saves both modes and runs the selected regression checks automatically. It returns **1** while the crowns coverage acceptance fails, even when audit regression tests pass. It never executes GVD, candidates, descriptors, matching or localization. No `sys.path`, `PYTHONPATH`, TEMP/TMP or build configuration changes are used.
+The first command creates a fresh timestamped run under `experiments/algorithm_1/testing/runs/`, saves both modes and runs the selected regression checks automatically. It returns **1** while the crowns coverage acceptance fails, even when audit regression tests pass. It never executes GVD, candidates, descriptors, matching or localization. No `sys.path`, `PYTHONPATH`, TEMP/TMP or build configuration changes are used.
 
-Observed run: `run_20261014_213914_123480` (UTC+07:00). One new Phase 03 run was created. The initial run and test logs remain intact; `summary.md` includes the subsequent validation review. Generated runs are ignored and retained locally; this report, runner and tests are versioned.
+Observed run: `run_20261014_213914_123480` (UTC+07:00). One new Phase 03 run was created and subsequently moved unchanged to `experiments/algorithm_1/testing/runs/` at the owner's request on 2026-10-14. Original execution paths in its evidence identify the location at execution time. The initial run and test logs remain intact; `summary.md` includes the subsequent validation review. Generated runs are ignored and retained locally; this report, runner and tests are versioned.
 
 Reusable functions: `load_rgb`, `segment_rgb`, `SegmentationParams`, `find_canopy_regions`, its GeoJSON exporter and `GeoRaster.pixel_to_world`. Independent audit logic supplements the existing report with all-pair intersection/gap checks, per-ID area change and retained pixel-centre coverage. The old compact-set audit script was inspected but not executed because it also computes later phases.
 
