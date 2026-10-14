@@ -2,6 +2,12 @@
 
 Mở **[RUN_INDEX.md](RUN_INDEX.md)** để kiểm tra tất cả lượt chạy, báo cáo, metrics và hình ảnh.
 
+## So sánh cả 4 phương pháp
+
+[Hình tổng quan có input và bảng số liệu](phase_03_compact_sets/runs/run_20261014_221051_783415_four_segmentations/figures/segmentation_overview.png) ·
+[Hình đối chiếu 4 ô](phase_03_compact_sets/runs/run_20261014_221051_783415_four_segmentations/figures/four_segmentations_comparison.png) ·
+[Ghi chú báo cáo](docs/FOUR_SEGMENTATIONS_COMPARISON.md).
+
 ## HSV + crowns vừa chạy
 
 [Báo cáo](docs/HSV_CROWNS_VALIDATION.md) ·
