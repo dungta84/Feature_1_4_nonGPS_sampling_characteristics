@@ -118,7 +118,7 @@ Vì $n_i \le N$ nên $\log_2 n_i \le \log_2 N$. Suy ra $T_{\mathrm{flow}}(N)=O(N
 
 `n` là số đỉnh của một vùng, bỏ tọa độ đóng vòng lặp lại đỉnh đầu; `N = sum(n_i)` là tổng đỉnh toàn tập. Hai tập chứa đa giác đơn không có lỗ. Số vùng, số đỉnh và số mảnh là ba đại lượng khác nhau.
 
-- Tập rừng: [C_k_crowns.geojson](../algorithm_1/phase_08_localization/results/output_steps/C_k_crowns.geojson).
+- Tập rừng: [C_k_crowns.geojson](../algorithm_1/testing/phase_08_localization/results/output_steps/C_k_crowns.geojson).
 - Tập lồi dùng chung cho các lượt: [synthetic_convex_polygons.geojson](check_convex/check_convex_convex/run_2026_10_09_01/geometry/synthetic_convex_polygons.geojson).
 - Python 3.12.13; Windows-11-10.0.26200-SP0.
 - Bộ xử lý ghi trong kết quả: `Intel64 Family 6 Model 183 Stepping 1, GenuineIntel`; 28 CPU logic.

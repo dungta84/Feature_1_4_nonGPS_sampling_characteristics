@@ -2,7 +2,7 @@
 
 Lượt đã kiểm tra: **run_2026_10_09_01**. Tập: 106 vùng rừng không lồi.
 
-[Nguồn GeoJSON](../../../algorithm_1/phase_08_localization/results/output_steps/C_k_crowns.geojson) · [Chỉ mục chung](../../README.md)
+[Nguồn GeoJSON](../../../algorithm_1/testing/phase_08_localization/results/output_steps/C_k_crowns.geojson) · [Chỉ mục chung](../../README.md)
 
 
 ## greene

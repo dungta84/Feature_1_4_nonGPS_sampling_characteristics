@@ -37,7 +37,7 @@ results/convex_partition/
         └── logs/
 ```
 
-Tập rừng là [C_k_crowns.geojson](../algorithm_1/phase_08_localization/results/output_steps/C_k_crowns.geojson),
+Tập rừng là [C_k_crowns.geojson](../algorithm_1/testing/phase_08_localization/results/output_steps/C_k_crowns.geojson),
 106 đa giác, ID 1–106, 8.205 đỉnh; nền ảnh là
 [rừng Cần Giờ](../../examples/rung-ngap-man-can-gio-viviu-14.jpg).
 Tập lồi có 20 đa giác, ID 1–20, 420 đỉnh, gồm CW, CCW và đỉnh thẳng hàng.

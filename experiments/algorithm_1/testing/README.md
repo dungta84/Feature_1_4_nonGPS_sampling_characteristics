@@ -1,26 +1,55 @@
-# Testing Algorithm 1
+﻿# Testing Algorithm 1
 
-Thư mục này ngang cấp với `phase_03_compact_sets/`, tách output kiểm thử khỏi code phase theo yêu cầu ngày 2026-10-14.
+Mở **[RUN_INDEX.md](RUN_INDEX.md)** để kiểm tra tất cả lượt chạy, báo cáo, metrics và hình ảnh.
 
-- `code/`: regression tests Phase 01-03.
-- `docs/`: [báo cáo validation Phase 01-03](docs/PHASE_01_03_VALIDATION.md).
-- `runs/`: output từng lượt chạy, gồm hình so sánh, masks, fields, labels, metrics, GeoJSON và logs. Các output này được Git ignore.
+## Lượt Phase 01-03 vừa kiểm tra
 
-Lượt vừa chạy đã chuyển nguyên vẹn vào `runs/run_20261014_213914_123480/`:
+- [Báo cáo kỹ thuật](docs/PHASE_01_03_VALIDATION.md)
+- [Summary](phase_03_compact_sets/runs/run_20261014_213914_123480/summary.md)
+- [So sánh segmentation](phase_03_compact_sets/runs/run_20261014_213914_123480/segmentation_comparison.png)
+- [So sánh compact sets](phase_03_compact_sets/runs/run_20261014_213914_123480/compact_sets_comparison.png)
 
-- [Hình so sánh segmentation](runs/run_20261014_213914_123480/segmentation_comparison.png)
-- [Hình so sánh compact sets](runs/run_20261014_213914_123480/compact_sets_comparison.png)
-- [Summary](runs/run_20261014_213914_123480/summary.md)
+Components PASS; crowns FAIL Phase 02 vì 1158 canopy pixels chưa có label. Kết quả không thay đổi khi sắp xếp thư mục.
 
-Mỗi mode `crowns/` và `components/` chứa mask, hình Phi/g/labels, segmentation overlay và dữ liệu NPZ. Toàn bộ output giữ nguyên nội dung; đường dẫn trong execution evidence vẫn là đường dẫn ở thời điểm chạy. Các archive lịch sử khác không di chuyển.
+## Cấu trúc
 
-Code chạy experiment vẫn ở [phase 03](../phase_03_compact_sets/code/validate_phase_01_03.py), nhưng những lượt mới ghi vào `testing/runs/`:
-
-```powershell
-.venv312/Scripts/python.exe -B experiments/algorithm_1/phase_03_compact_sets/code/validate_phase_01_03.py
-.venv312/Scripts/python.exe -B experiments/run_tests.py tests/test_query_generation.py experiments/algorithm_1/testing/code/test_phase_01_03.py
+```text
+testing/
+  README.md                         hướng dẫn
+  RUN_INDEX.md                      mục lục kết quả
+  code/                             tests, công cụ cập nhật mục lục
+  docs/                             báo cáo, manifest di chuyển
+  phase_01_input/runs/
+  phase_02_segmentation/runs/
+  phase_03_compact_sets/runs/
+  phase_04_gvd/runs/
+  phase_05_candidates/runs/
+  phase_06_descriptor/runs/
+  phase_07_matching/runs/
+  phase_08_localization/
+    runs/<experiment>/<run_id>/
+    results/<historical_result>/
 ```
 
-Kết quả validation không thay đổi: components PASS; crowns FAIL Phase 02 do 1158 canopy pixels không có instance label. Không chạy GVD hoặc các phase sau.
+Code, configs và contracts giữ ở các phase ngang cấp. Output phân theo phase gốc; mỗi lượt giữ hình ảnh, geometry, metrics và logs cùng nhau. Run Phase 01-03 đặt dưới phase 03 vì đây là bước xuất compact sets cuối cùng.
 
-Kiểm tra sau di chuyển: 27 output files khớp SHA-256 với manifest cũ; regression **31 passed, 1 xfailed**, không có unexpected failure. Logs ở `experiments/regression/runs/run_1a49aac40c/`; đường dẫn output mới và các link tài liệu đã được kiểm tra.
+`runs/` luôn dùng thư mục mới, không ghi đè. `results/` giữ nguyên tên và nội dung kết quả lịch sử. Đường dẫn trong log/JSON lịch sử vẫn phản ánh vị trí lúc thực thi. Generated runs được Git ignore; artifact lịch sử đã tracked vẫn được Git theo dõi.
+
+## Sử dụng
+
+Từ repository root:
+
+```powershell
+.venv312/Scripts/python.exe -B experiments/algorithm_1/run_phase.py --list
+.venv312/Scripts/python.exe -B experiments/algorithm_1/phase_03_compact_sets/code/validate_phase_01_03.py
+.venv312/Scripts/python.exe -B experiments/run_tests.py tests/test_query_generation.py experiments/algorithm_1/testing/code/test_phase_01_03.py
+.venv312/Scripts/python.exe -B experiments/algorithm_1/testing/code/index_results.py
+```
+
+Scripts phase 02, 03 và 08 ghi output mặc định vào `testing/<phase>/runs/`. Phase 01 yêu cầu `--out`: dùng `testing/phase_01_input/runs/<run_id>/query.png`. Phase 04-07 chưa có task standalone. Regression logs vẫn ở `experiments/regression/runs/`.
+
+## Kiểm tra di chuyển
+
+Ngày 2026-10-14: chuyển 14 thư mục/lượt, **205 file**; tất cả SHA-256 khớp. Có 58 artifact lịch sử đã tracked. [OUTPUT_RELOCATION.json](docs/OUTPUT_RELOCATION.json) ghi đường dẫn cũ → mới, kích thước, hash và kết quả kiểm tra.
+
+Regression repository: **306 passed** (`experiments/regression/runs/run_2809f0ecb8/`). Tests Phase 01-03: **9 passed, 1 xfailed** (`experiments/regression/runs/run_e21b6f5b3b/`), giữ nguyên lỗi crown coverage đã biết. Links, syntax và việc không còn output folders trong các phase đã được kiểm tra.

@@ -17,6 +17,6 @@ Chạy từ repository root:
 .\.venv312\Scripts\python.exe -B experiments/algorithm_1/phase_02_segmentation/code/compare_segmentations.py
 ```
 
-Mỗi lần chạy tạo một thư mục mới trong `runs/`, không ghi đè kết quả cũ.
+Mỗi lần chạy tạo thư mục mới trong `../testing/phase_02_segmentation/runs/`, không ghi đè kết quả cũ.
 Trong mỗi run có ảnh gốc, hai ảnh comparison, ba method subfolders và metadata.
 Mỗi method có overlay trực tiếp trên ảnh gốc, mask, labels, compact-set GeoJSON và parameters/metrics.

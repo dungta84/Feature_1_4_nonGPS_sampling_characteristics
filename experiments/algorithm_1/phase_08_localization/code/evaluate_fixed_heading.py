@@ -27,7 +27,7 @@ from gvd_uav.reference_map import (DroneParams, ReferenceMap, default_map_filter
 from gvd_uav.uav_localization import extract_candidates
 
 ROOT = Path(__file__).resolve().parents[4]
-EXPERIMENT = ROOT / "experiments/algorithm_1/phase_08_localization"
+EXPERIMENT = ROOT / "experiments/algorithm_1/testing/phase_08_localization"
 RUN_ID = datetime.now().strftime("run_%Y%m%d_%H%M%S_%f")
 HERE = ROOT / "examples"
 WINDOWS = {
