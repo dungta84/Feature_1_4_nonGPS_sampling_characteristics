@@ -5,3 +5,5 @@
 Mỗi lượt mới vào `../testing/phase_05_candidates/runs/<run_id>/`; không ghi đè archive.
 
 Thử nghiệm được yêu cầu 2026-10-14: [Lab/Otsu crowns → convex hull → EDT → Voronoi](docs/LAB_HULL_EDT.md).
+
+Lọc 173 candidate gốc tại **20/40/60/120 px**: [cách gom cụm, medoid và bảng so sánh](docs/CANDIDATE_CLUSTERING.md).
