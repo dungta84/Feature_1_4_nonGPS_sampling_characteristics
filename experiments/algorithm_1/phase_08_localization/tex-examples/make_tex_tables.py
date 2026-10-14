@@ -21,7 +21,7 @@ from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-EX = HERE.parent / "results"
+EX = HERE.parents[1] / "testing/phase_08_localization/results"
 TAB = HERE / "tables"
 FIG = HERE / "figures"
 

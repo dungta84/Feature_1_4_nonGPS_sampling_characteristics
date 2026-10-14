@@ -34,7 +34,7 @@ def main():
     if manifest.exists() or any(path.exists() for path in paths.values()):
         parser.error("choose a new run-name; an output already exists")
     sources = [ROOT / name for name in (
-        "experiments/algorithm_1/phase_08_localization/results/output_steps/C_k_crowns.geojson",
+        "experiments/algorithm_1/testing/phase_08_localization/results/output_steps/C_k_crowns.geojson",
         "examples/rung-ngap-man-can-gio-viviu-14.jpg",
         "tests/fixtures/convexity/synthetic_convex_polygons.geojson",
         "tests/fixtures/convexity/coordinate_canvas.png",

@@ -31,4 +31,7 @@ Chạy từ repository root bằng môi trường đã kiểm chứng:
 
 `run_tests.py` tạo lượt mới với ID ngắn `run_<id>` để các đường dẫn lồng sâu không vượt giới hạn Windows, rồi truyền `--basetemp`, `--junitxml`, `cache_dir` cho pytest. Mọi output do bộ test sinh qua pytest nằm trong lượt đó; không thay `TEMP`/`TMP`, `PYTHONPATH` hoặc import path. Với CLI yêu cầu `--out`, luôn truyền đường dẫn mới dưới `experiments/`.
 
-Lượt so sánh segmentation hiện có: [ảnh segmentation trên ảnh gốc](algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/comparison/segmentation_comparison.png) và [compact sets trên ảnh gốc](algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/comparison/compact_set_comparison.png).
+Lượt so sánh segmentation hiện có: [ảnh segmentation trên ảnh gốc](algorithm_1/testing/phase_02_segmentation/runs/run_20261011_120015_004940/comparison/segmentation_comparison.png) và [compact sets trên ảnh gốc](algorithm_1/testing/phase_02_segmentation/runs/run_20261011_120015_004940/comparison/compact_set_comparison.png).
+
+
+Algorithm 1 (2026-10-14): all phase outputs are centralized in [testing](algorithm_1/testing/README.md), under `testing/<phase>/runs/` and `testing/<phase>/results/`. Open the [run index](algorithm_1/testing/RUN_INDEX.md). Code/config/contracts remain in their phase folders.

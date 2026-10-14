@@ -120,11 +120,11 @@ then `region_geometry()` and `CanopyRegions.to_geojson()`:
    metadata is embedded in these GeoJSON files.
 
 The selected artifact is
-[`examples/output_steps/C_k_crowns.geojson`](../../../../experiments/algorithm_1/phase_08_localization/results/output_steps/C_k_crowns.geojson):
+[`examples/output_steps/C_k_crowns.geojson`](../../../../experiments/algorithm_1/testing/phase_08_localization/results/output_steps/C_k_crowns.geojson):
 **106 hole-free single Polygon features, IDs 1..106, 8,205 vertices excluding
 closure**. Minimum/median/maximum per-region counts are **12 / 61 / 361**.
 The comparison
-[`C_k_components.geojson`](../../../../experiments/algorithm_1/phase_08_localization/results/output_steps/C_k_components.geojson)
+[`C_k_components.geojson`](../../../../experiments/algorithm_1/testing/phase_08_localization/results/output_steps/C_k_components.geojson)
 has 39 regions and 7,566 vertices across exterior/interior rings; three regions
 contain holes. It is not an interchangeable input for the initial hole-free
 Step A classifier.
@@ -154,16 +154,16 @@ resize the photograph or change polygon coordinates to bypass an image check.
 
 ### What historical provenance establishes
 
-[`steps_report.json`](../../../../experiments/algorithm_1/phase_08_localization/results/output_steps/steps_report.json) records
+[`steps_report.json`](../../../../experiments/algorithm_1/testing/phase_08_localization/results/output_steps/steps_report.json) records
 CGAL 5.6, GSD 0.1, 106 crowns/8,205 boundary sites and 6,741 separation pixels
 removed; the components count is 39. The
-[saved run log](../../../../experiments/algorithm_1/phase_08_localization/results/output_steps/run_log.txt) agrees with the
+[saved run log](../../../../experiments/algorithm_1/testing/phase_08_localization/results/output_steps/run_log.txt) agrees with the
 region counts and records the original output location under a Linux checkout.
 The source entry point explains the route and current default parameters.
 These are verifiable historical evidence, not a newly reproduced segmentation.
 
 The later
-[`results/fixed_heading_2026_10_04_verified/map/canopy_regions.geojson`](../../../../experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/map/canopy_regions.geojson)
+[`results/fixed_heading_2026_10_04_verified/map/canopy_regions.geojson`](../../../../experiments/algorithm_1/testing/phase_08_localization/results/fixed_heading_2026_10_04_verified/map/canopy_regions.geojson)
 has 106 regions but **8,203** vertices, with 6,729 separation pixels removed in
 its map report. Its geometry matches the other two saved fixed-heading maps
 byte-for-byte, but differs from the selected historical crown file. The
@@ -249,15 +249,15 @@ All entries below are GeoJSON FeatureCollections. Counts exclude repeated closin
 
 | Dataset | Polygons / IDs | Exterior vertices | Hole vertices / holes | Role |
 |---|---:|---:|---:|---|
-| [examples/output_steps/C_k_crowns.geojson](../../../../experiments/algorithm_1/phase_08_localization/results/output_steps/C_k_crowns.geojson) | 106 / 1–106 | 8,205 | 0 / 0 | Exact historical Step A input. |
-| [examples/output_steps/C_k_components.geojson](../../../../experiments/algorithm_1/phase_08_localization/results/output_steps/C_k_components.geojson) | 39 / 1–39 | 6,556 | 1,010 / 20 | Connected-component alternative; whole holed regions are unsupported. |
-| [examples/output_steps/V_k_crowns.geojson](../../../../experiments/algorithm_1/phase_08_localization/results/output_steps/V_k_crowns.geojson) | 106 / 1–106 | 25,301 | 0 / 0 | Voronoi output, not canopy input. |
-| [examples/output_steps/V_k_components.geojson](../../../../experiments/algorithm_1/phase_08_localization/results/output_steps/V_k_components.geojson) | 39 / 1–39 | 10,671 | 0 / 0 | Voronoi output, not canopy input. |
-| [results/fixed_heading_2026_10_04/map/canopy_regions.geojson](../../../../experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04/map/canopy_regions.geojson) | 106 / 1–106 | 8,203 | 0 / 0 | Different canopy export; do not replace the historical input. |
-| [results/fixed_heading_2026_10_04/map/river.geojson](../../../../experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04/map/river.geojson) | 1 / no region ID | 3,573 | 226 / 2 | Holed river geometry; unsupported whole set and missing required ID. |
+| [examples/output_steps/C_k_crowns.geojson](../../../../experiments/algorithm_1/testing/phase_08_localization/results/output_steps/C_k_crowns.geojson) | 106 / 1–106 | 8,205 | 0 / 0 | Exact historical Step A input. |
+| [examples/output_steps/C_k_components.geojson](../../../../experiments/algorithm_1/testing/phase_08_localization/results/output_steps/C_k_components.geojson) | 39 / 1–39 | 6,556 | 1,010 / 20 | Connected-component alternative; whole holed regions are unsupported. |
+| [examples/output_steps/V_k_crowns.geojson](../../../../experiments/algorithm_1/testing/phase_08_localization/results/output_steps/V_k_crowns.geojson) | 106 / 1–106 | 25,301 | 0 / 0 | Voronoi output, not canopy input. |
+| [examples/output_steps/V_k_components.geojson](../../../../experiments/algorithm_1/testing/phase_08_localization/results/output_steps/V_k_components.geojson) | 39 / 1–39 | 10,671 | 0 / 0 | Voronoi output, not canopy input. |
+| [results/fixed_heading_2026_10_04/map/canopy_regions.geojson](../../../../experiments/algorithm_1/testing/phase_08_localization/results/fixed_heading_2026_10_04/map/canopy_regions.geojson) | 106 / 1–106 | 8,203 | 0 / 0 | Different canopy export; do not replace the historical input. |
+| [results/fixed_heading_2026_10_04/map/river.geojson](../../../../experiments/algorithm_1/testing/phase_08_localization/results/fixed_heading_2026_10_04/map/river.geojson) | 1 / no region ID | 3,573 | 226 / 2 | Holed river geometry; unsupported whole set and missing required ID. |
 | [tests/fixtures/convexity/synthetic_convex_polygons.geojson](../../../../tests/fixtures/convexity/synthetic_convex_polygons.geojson) | 20 / 1–20 | 420 | 0 / 0 | Independent convex positive controls. |
 
-The fixed-heading canopy and river files each have two byte-identical copies at [results/fixed_heading_2026_10_04_verified/map/](../../../../experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/map) and [results/fixed_heading_single_2026_10_04/map/](../../../../experiments/algorithm_1/phase_08_localization/results/fixed_heading_single_2026_10_04/map). All six exact paths remain separate saved experiment artifacts. The three canopy copies share one hash and differ from the 8,205-vertex historical crown dataset. Do not identify dataset versions by polygon count or IDs alone.
+The fixed-heading canopy and river files each have two byte-identical copies at [results/fixed_heading_2026_10_04_verified/map/](../../../../experiments/algorithm_1/testing/phase_08_localization/results/fixed_heading_2026_10_04_verified/map) and [results/fixed_heading_single_2026_10_04/map/](../../../../experiments/algorithm_1/testing/phase_08_localization/results/fixed_heading_single_2026_10_04/map). All six exact paths remain separate saved experiment artifacts. The three canopy copies share one hash and differ from the 8,205-vertex historical crown dataset. Do not identify dataset versions by polygon count or IDs alone.
 
 Component holes occur in region **1 (11 holes), 5 (5 holes) and 30 (4 holes)**. Thus 36 components have no holes and three require explicit unsupported status if processed as whole regions. Passing only a holed exterior would change the represented set.
 

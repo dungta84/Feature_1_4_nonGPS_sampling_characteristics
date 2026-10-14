@@ -70,7 +70,7 @@ Results now mirror the two stages:
 before/after figures and preparation evidence. Partition convex controls stay
 in the partition stage. See [the output index](../../experiments/convex_partition/README.md).
 
-Classification reads `experiments/algorithm_1/phase_08_localization/results/output_steps/C_k_crowns.geojson` and the
+Classification reads `experiments/algorithm_1/testing/phase_08_localization/results/output_steps/C_k_crowns.geojson` and the
 unchanged `examples/rung-ngap-man-can-gio-viviu-14.jpg` for its overlay.
 It does not rerun segmentation or compute localization candidates.
 The 876×1095 image uses domain `(0,87.6,0,109.5)`, x right/y up, with

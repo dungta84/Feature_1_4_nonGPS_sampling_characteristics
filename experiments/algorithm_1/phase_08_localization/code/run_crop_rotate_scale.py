@@ -43,7 +43,7 @@ from gvd_uav.image_io import SegmentationParams, load_rgb, segment_rgb
 from gvd_uav.pose import build_map_database, localize_pose, localize_unknown_scale
 
 ROOT = Path(__file__).resolve().parents[4]
-EXPERIMENT = ROOT / "experiments/algorithm_1/phase_08_localization"
+EXPERIMENT = ROOT / "experiments/algorithm_1/testing/phase_08_localization"
 RUN_ID = datetime.now().strftime("run_%Y%m%d_%H%M%S_%f")
 HERE = ROOT / "examples"
 OUT = EXPERIMENT / "runs/crop_rotate_scale" / RUN_ID

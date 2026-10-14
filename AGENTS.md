@@ -34,3 +34,7 @@ The owner authorized Task02 Step B convex partition implementation on 2026-10-09
 - Develop and compare proposed changes inside `experiments/` first. Modify or reorganize production files only after the owner explicitly finalizes the approach. Relocation-related script/config/test/link repairs are authorized; geometry algorithms remain unchanged.
 - Run new regression checks with `.venv312/Scripts/python.exe -B experiments/run_tests.py`; it keeps pytest logs, JUnit metrics, cache and temporary test files in a fresh `experiments/regression/runs/` directory without changing TEMP/TMP.
 - Stage only intended source/docs. Preserve pre-existing working-tree changes. Report units, tolerances, failures and limitations; same-image crops do not establish flight accuracy.
+
+## Algorithm 1 output location (2026-10-14)
+
+The owner now requires all Algorithm 1 phase outputs under `experiments/algorithm_1/testing/<phase>/runs/`, with existing historical archives under `testing/<phase>/results/`. This supersedes the per-phase `runs/` location above. Keep code/config/contracts in the phase folders; keep run contents unchanged during relocation. Use `testing/README.md` and refresh `testing/RUN_INDEX.md` with `testing/code/index_results.py` after new runs.
