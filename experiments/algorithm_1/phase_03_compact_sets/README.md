@@ -11,4 +11,4 @@ New Phase 01-03 validation outputs and regression source are kept in
 
 Mỗi lượt mới vào `../testing/phase_03_compact_sets/runs/<run_id>/`; không ghi đè archive.
 
-C?c nh?nh kh?o s?t ri?ng ???c d?ng ? phase n?y: [Convex Hull / RDP](../../polygon_boundary_preprocessing/docs/README.md), [convex classification / partition](../../convex_partition/README.md). C?c package n?y gi? v? tr? ri?ng; partition kh?ng ph?i b??c b?t bu?c c?a Algorithm 1. Audit g?c n?m trong [runs/run_20261011_114057_5157](../testing/phase_03_compact_sets/runs/run_20261011_114057_5157); `code/audit_compact_sets.py` l? b?n source l?y t? log g?c v? ??i sang output l??t m?i.
+C?c nh?nh kh?o s?t ri?ng ???c d?ng ? phase n?y: [Convex Hull / RDP](../../polygon_boundary_preprocessing/docs/README.md), [convex classification / partition](../../convex_partition/README.md). C?c package n?y gi? v? tr? ri?ng; partition kh?ng ph?i b??c b?t bu?c c?a Algorithm 1. Audit g?c n?m trong [runs/run_20261011_114057_5157](../testing/phase_03_compact_sets/runs/segmentation_comparison/sources/baseline); `code/audit_compact_sets.py` l? b?n source l?y t? log g?c v? ??i sang output l??t m?i.

@@ -115,7 +115,7 @@ def main():
     summary = {'image':str(image), 'sha256':hashlib.sha256(image.read_bytes()).hexdigest(),
                'image_shape_hwc':list(rgb.shape), 'gsd_m_per_px':gsd, 'gsd_note':config['gsd_note'], 'methods':{}}
     method_outputs=[]
-    audit = ROOT / 'experiments' / 'algorithm_1' / 'testing' / 'phase_03_compact_sets' / 'runs' / 'run_20261011_114057_5157'
+    audit = ROOT / 'experiments/algorithm_1/testing/phase_03_compact_sets/runs/segmentation_comparison/sources/baseline'
     audit_names={'hsv_components':'hsv_components','lab_components':'lab_components','lab_watershed':'lab_crowns'}
     previous=json.loads((audit/'metrics'/'audit.json').read_text(encoding='utf8')) if (audit/'metrics'/'audit.json').exists() else None
     for method, values in config['methods'].items():
