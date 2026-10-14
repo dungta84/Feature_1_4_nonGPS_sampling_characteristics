@@ -27,7 +27,7 @@ Danh sách phản ánh output có trên máy; có folder không đồng nghĩa �
 
 | Nhóm / lượt | Báo cáo và metrics | Hình ảnh |
 |---|---|---|
-| Chưa có output | - | - |
+| [runs/run_20261014_223525_799297_colored_gvd](phase_04_gvd/runs/run_20261014_223525_799297_colored_gvd/) | [metrics/summary.json](phase_04_gvd/runs/run_20261014_223525_799297_colored_gvd/metrics/summary.json) · [summary.md](phase_04_gvd/runs/run_20261014_223525_799297_colored_gvd/summary.md) | [figures/colored_gvd_comparison.png](phase_04_gvd/runs/run_20261014_223525_799297_colored_gvd/figures/colored_gvd_comparison.png) · [figures/highlighted_candidates.png](phase_04_gvd/runs/run_20261014_223525_799297_colored_gvd/figures/highlighted_candidates.png) |
 
 ## phase_05_candidates
 
