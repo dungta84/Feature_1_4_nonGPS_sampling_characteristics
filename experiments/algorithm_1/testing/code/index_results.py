@@ -19,7 +19,7 @@ def main():
             for item in sorted(parent.iterdir(), reverse=True):
                 if not item.is_dir():
                     continue
-                children = sorted(item.glob("run_*"), reverse=True)
+                children = sorted((p for p in item.glob("run_*") if p.is_dir()), reverse=True)
                 runs = children if children else [item]
                 for run in runs:
                     found = True

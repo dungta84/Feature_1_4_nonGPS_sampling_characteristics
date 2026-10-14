@@ -2,6 +2,13 @@
 
 Mở **[RUN_INDEX.md](RUN_INDEX.md)** để kiểm tra tất cả lượt chạy, báo cáo, metrics và hình ảnh.
 
+## HSV + crowns vừa chạy
+
+[Báo cáo](docs/HSV_CROWNS_VALIDATION.md) ·
+[Hình so sánh](phase_03_compact_sets/runs/run_20261014_220330_693067_hsv_crowns/figures/hsv_crowns_comparison.png) ·
+[Input gốc](phase_03_compact_sets/runs/run_20261014_220330_693067_hsv_crowns/figures/input.jpg).
+Input và toàn bộ hình kết quả cùng nằm trong `figures/`. Có 99 compact sets hợp lệ; Phase 02 FAIL vì 202 canopy pixels chưa có label.
+
 ## Lượt Phase 01-03 vừa kiểm tra
 
 - [Báo cáo kỹ thuật](docs/PHASE_01_03_VALIDATION.md)

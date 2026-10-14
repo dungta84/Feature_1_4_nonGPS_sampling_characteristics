@@ -33,10 +33,10 @@ def test_real_input_pixel_values_coordinates_and_no_resize(real_input):
     np.testing.assert_allclose(meta["omega_xyxy_m"], [0,0,87.6,109.5])
 
 
-@pytest.mark.parametrize("mode", ["crowns", "components"])
-def test_real_image_audit_and_raw_ring_validity(real_input, mode):
+@pytest.mark.parametrize("feature,mode", [("lab", "crowns"), ("lab", "components"), ("hsv", "crowns")])
+def test_real_image_audit_and_raw_ring_validity(real_input, feature, mode):
     rgb, _ = real_input
-    params = SegmentationParams(region_mode=mode, veg_feature="lab")
+    params = SegmentationParams(region_mode=mode, veg_feature=feature)
     seg = segment_rgb(rgb, .1, params)
     report = AUDIT["segmentation_metrics"](seg, params)
     if mode == "crowns":
@@ -51,10 +51,11 @@ def test_real_image_audit_and_raw_ring_validity(real_input, mode):
     assert all(shapely.Polygon(r).is_valid for reg in family.regions for r in reg.rings)
 
 
-@pytest.mark.xfail(strict=True, reason="Observed production watershed drops six canopy components; no production fix authorized")
-def test_crowns_full_canopy_coverage_acceptance(real_input):
+@pytest.mark.parametrize("feature", ["lab", "hsv"])
+@pytest.mark.xfail(strict=True, reason="Observed watershed leaves unlabelled canopy pixels; no production fix authorized")
+def test_crowns_full_canopy_coverage_acceptance(real_input, feature):
     rgb, _ = real_input
-    seg = segment_rgb(rgb, .1, SegmentationParams(region_mode="crowns"))
+    seg = segment_rgb(rgb, .1, SegmentationParams(region_mode="crowns", veg_feature=feature))
     assert np.array_equal(seg.canopy, seg.raster.labels > 0)
 
 
