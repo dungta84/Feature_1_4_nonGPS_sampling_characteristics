@@ -23,8 +23,9 @@ from shapely.geometry.polygon import orient
 TESTING = Path(__file__).resolve().parents[1]
 ROOT = TESTING.parents[2]
 RUNS = TESTING/"phase_03_compact_sets/runs"
-OLD = RUNS/"run_20261011_114057_5157"
-HSV = RUNS/"run_20261014_220330_693067_hsv_crowns"
+BUNDLE = RUNS/"segmentation_comparison"
+OLD = BUNDLE/"sources/baseline"
+HSV = BUNDLE/"sources/hsv_crowns"
 AUDIT = runpy.run_path(str(TESTING.parent/"phase_03_compact_sets/code/validate_phase_01_03.py"))
 
 

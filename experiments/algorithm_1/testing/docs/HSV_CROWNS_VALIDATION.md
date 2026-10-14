@@ -6,7 +6,7 @@
 .venv312/Scripts/python.exe -B experiments/algorithm_1/phase_03_compact_sets/code/run_hsv_crowns.py
 ```
 
-Lượt mới: `testing/phase_03_compact_sets/runs/run_20261014_220330_693067_hsv_crowns/`. Không sửa lượt lịch sử. Command trả exit code 1 vì kiểm tra canopy coverage FAIL, không phải lỗi thực thi.
+Lượt mới: `testing/phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/`. Không sửa lượt lịch sử. Command trả exit code 1 vì kiểm tra canopy coverage FAIL, không phải lỗi thực thi.
 
 Ảnh gốc `examples/rung-ngap-man-can-gio-viviu-14.jpg`, 876 × 1095 × 3 RGB, không resize. GSD 0,10 m/pixel là giả định, không phải ground truth. `figures/input.jpg` là bản sao byte-identical của JPEG nguồn; `figures/input_rgb.png` lưu RGB đã decode không mất thêm dữ liệu. Cả hai đều nằm cùng các hình kết quả trong `figures/`.
 
@@ -40,11 +40,11 @@ Không dùng Lab/Otsu. Appearance g, morphology, watershed và polygon conversio
 
 ## Mở output
 
-- [Input JPEG](../phase_03_compact_sets/runs/run_20261014_220330_693067_hsv_crowns/figures/input.jpg)
-- [Hình so sánh input / labels / compact sets](../phase_03_compact_sets/runs/run_20261014_220330_693067_hsv_crowns/figures/hsv_crowns_comparison.png)
-- [HSV + crowns overlay](../phase_03_compact_sets/runs/run_20261014_220330_693067_hsv_crowns/figures/hsv_crowns.png)
-- [Compact sets overlay](../phase_03_compact_sets/runs/run_20261014_220330_693067_hsv_crowns/figures/compact_sets_hsv_crowns.png)
-- [Summary](../phase_03_compact_sets/runs/run_20261014_220330_693067_hsv_crowns/summary.md)
+- [Input JPEG](../phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/figures/input.jpg)
+- [Hình so sánh input / labels / compact sets](../phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/figures/hsv_crowns_comparison.png)
+- [HSV + crowns overlay](../phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/figures/hsv_crowns.png)
+- [Compact sets overlay](../phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/figures/compact_sets_hsv_crowns.png)
+- [Summary](../phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/summary.md)
 
 Metrics, GeoJSON, NPZ và log đi cùng lượt chạy. Các hình đã kiểm tra trực quan; file input đối chiếu hash/RGB thành công. Dependency phát sinh scikit-image/NumPy deprecation warning, không làm dừng chạy. Tests đã thêm HSV + crowns vào audit geometry và expected-failure canopy coverage; expected failure không làm phase PASS.
 
