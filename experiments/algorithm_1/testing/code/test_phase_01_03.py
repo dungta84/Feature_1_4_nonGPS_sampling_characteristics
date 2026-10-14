@@ -11,7 +11,8 @@ from gvd_uav.data_types import GeoRaster, Region
 from gvd_uav.image_io import SegmentationParams, segment_rgb
 from gvd_uav.uav_localization import separate_touching
 
-AUDIT = runpy.run_path(str(Path(__file__).with_name("validate_phase_01_03.py")))
+AUDIT = runpy.run_path(str(Path(__file__).resolve().parents[2] /
+                          "phase_03_compact_sets/code/validate_phase_01_03.py"))
 
 
 def raster(labels):

@@ -1,5 +1,8 @@
 # Algorithm 1 — quản lý theo phase
 
+2026-10-14: [Testing](testing/README.md) chứa output so sánh và báo cáo của lượt
+validation Phase 01-03; code chạy giữ ở phase 03, output mới ghi vào `testing/runs/`.
+
 Sắp xếp ngày **2026-10-11** theo yêu cầu chủ repository. Tám phase dưới đây là cách chia công việc/code; manuscript có **10 bước Algorithm 1**, không có tám phase được đánh số như ở đây. Đối chiếu paper steps và implementation plan nằm trong từng `configs/phase.json` và `docs/CONTRACT.md`.
 
 | Phase | Nhiệm vụ | Paper steps | Code thử nghiệm hiện có |
