@@ -20,7 +20,7 @@ Danh sách phản ánh output có trên máy; có folder không đồng nghĩa �
 
 | Nhóm / lượt | Báo cáo và metrics | Hình ảnh |
 |---|---|---|
-| [runs/segmentation_comparison](phase_03_compact_sets/runs/segmentation_comparison/) | [sources/baseline/metrics/audit.json](phase_03_compact_sets/runs/segmentation_comparison/sources/baseline/metrics/audit.json) · [sources/hsv_crowns/metrics/compact_sets_metrics.json](phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/metrics/compact_sets_metrics.json) · [sources/hsv_crowns/summary.md](phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/summary.md) · [summary.md](phase_03_compact_sets/runs/segmentation_comparison/summary.md) | [figures/four_segmentations_comparison.png](phase_03_compact_sets/runs/segmentation_comparison/figures/four_segmentations_comparison.png) · [sources/hsv_crowns/figures/hsv_crowns_comparison.png](phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/figures/hsv_crowns_comparison.png) · [figures/input_rgb.png](phase_03_compact_sets/runs/segmentation_comparison/figures/input_rgb.png) |
+| [runs/segmentation_comparison](phase_03_compact_sets/runs/segmentation_comparison/) | [README.md](phase_03_compact_sets/runs/segmentation_comparison/README.md) · [sources/baseline/metrics/audit.json](phase_03_compact_sets/runs/segmentation_comparison/sources/baseline/metrics/audit.json) · [sources/hsv_crowns/metrics/compact_sets_metrics.json](phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/metrics/compact_sets_metrics.json) · [sources/hsv_crowns/summary.md](phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/summary.md) | [figures/four_segmentations_comparison.png](phase_03_compact_sets/runs/segmentation_comparison/figures/four_segmentations_comparison.png) · [sources/hsv_crowns/figures/hsv_crowns_comparison.png](phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/figures/hsv_crowns_comparison.png) · [figures/input_rgb.png](phase_03_compact_sets/runs/segmentation_comparison/figures/input_rgb.png) |
 | [runs/run_20261014_213914_123480](phase_03_compact_sets/runs/run_20261014_213914_123480/) | [compact_sets_metrics.json](phase_03_compact_sets/runs/run_20261014_213914_123480/compact_sets_metrics.json) · [summary.md](phase_03_compact_sets/runs/run_20261014_213914_123480/summary.md) | [compact_sets_comparison.png](phase_03_compact_sets/runs/run_20261014_213914_123480/compact_sets_comparison.png) · [segmentation_comparison.png](phase_03_compact_sets/runs/run_20261014_213914_123480/segmentation_comparison.png) · [components/Phi.png](phase_03_compact_sets/runs/run_20261014_213914_123480/components/Phi.png) |
 
 ## phase_04_gvd
@@ -33,7 +33,7 @@ Danh sách phản ánh output có trên máy; có folder không đồng nghĩa �
 
 | Nhóm / lượt | Báo cáo và metrics | Hình ảnh |
 |---|---|---|
-| Chưa có output | - | - |
+| [runs/run_20261014_222936_729740_lab_hull_edt](phase_05_candidates/runs/run_20261014_222936_729740_lab_hull_edt/) | [metrics/summary.json](phase_05_candidates/runs/run_20261014_222936_729740_lab_hull_edt/metrics/summary.json) · [summary.md](phase_05_candidates/runs/run_20261014_222936_729740_lab_hull_edt/summary.md) | [figures/pipeline_comparison.png](phase_05_candidates/runs/run_20261014_222936_729740_lab_hull_edt/figures/pipeline_comparison.png) · [figures/voronoi_candidates.png](phase_05_candidates/runs/run_20261014_222936_729740_lab_hull_edt/figures/voronoi_candidates.png) |
 
 ## phase_06_descriptor
 

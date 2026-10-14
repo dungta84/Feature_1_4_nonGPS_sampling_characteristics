@@ -1,0 +1,8 @@
+{
+  "image": "examples/rung-ngap-man-can-gio-viviu-14.jpg",
+  "gsd_m_per_px": 0.1,
+  "segmentation": {"veg_feature": "lab", "region_mode": "crowns"},
+  "ambiguity_px": 2.0,
+  "handoff_inset_px": 0.05,
+  "tie_tolerance_px": 0.001
+}
