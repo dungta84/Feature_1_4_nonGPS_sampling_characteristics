@@ -1,0 +1,69 @@
+{
+  "cleaned_at": "2026-10-15T09:53:03.814913+07:00",
+  "scope": "experiments/algorithm_1/testing/phase_05_candidates",
+  "policy": "Remove only byte-identical files from superseded numeric run; preserve unique NMS outputs and established baselines.",
+  "removed_file_count": 10,
+  "removed_bytes": 1096299,
+  "files": [
+    {
+      "removed": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094348_313743_hull_distance_no_edt/geometry/candidates.geojson",
+      "kept": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094735_784843_hull_distance_no_edt/geometry/candidates.geojson",
+      "sha256": "a40ea451a3d68780c7830b4084a17854835cb4515f1fa8f1b02aea5735a74648",
+      "bytes": 152093
+    },
+    {
+      "removed": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094348_313743_hull_distance_no_edt/geometry/hulls_no_edt.geojson",
+      "kept": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094735_784843_hull_distance_no_edt/geometry/hulls_no_edt.geojson",
+      "sha256": "c41682b640ff67a29a8821248f077c6ded4d0b5d0806c2854c4a108087b59296",
+      "bytes": 184241
+    },
+    {
+      "removed": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094348_313743_hull_distance_no_edt/geometry/nearest_hull_owners_0.5px.npz",
+      "kept": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094735_784843_hull_distance_no_edt/geometry/nearest_hull_owners_0.5px.npz",
+      "sha256": "85d09e9dec43e36ab2406a9613e40d853d809e2ad61f9e2786aae69614f0683a",
+      "bytes": 123505
+    },
+    {
+      "removed": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094348_313743_hull_distance_no_edt/geometry/nearest_hull_owners_1px.npz",
+      "kept": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094735_784843_hull_distance_no_edt/geometry/nearest_hull_owners_1px.npz",
+      "sha256": "6fecab559da42c6295c7f5c1d4915085c627368ddb7e77580a8b903f31a32ef5",
+      "bytes": 47750
+    },
+    {
+      "removed": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094348_313743_hull_distance_no_edt/geometry/nearest_hull_owners_2px.npz",
+      "kept": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094735_784843_hull_distance_no_edt/geometry/nearest_hull_owners_2px.npz",
+      "sha256": "46e49e66f94b353258a1140f4eedab72105a63eeb53c1ce01009fe93660f5feb",
+      "bytes": 19641
+    },
+    {
+      "removed": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094348_313743_hull_distance_no_edt/logs/command.json",
+      "kept": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094735_784843_hull_distance_no_edt/logs/command.json",
+      "sha256": "291c1df14019597b0f8a6fd379f56043563f8b6fa69a076231268e3bb999ab7d",
+      "bytes": 512
+    },
+    {
+      "removed": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094348_313743_hull_distance_no_edt/metrics/candidates.json",
+      "kept": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094735_784843_hull_distance_no_edt/metrics/candidates.json",
+      "sha256": "c4b2cdd4f16ca70bcfda520303640db58cfdabf0d06e744f51ecac0cb35631c8",
+      "bytes": 103617
+    },
+    {
+      "removed": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094348_313743_hull_distance_no_edt/metrics/refinement_0.5px.json",
+      "kept": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094735_784843_hull_distance_no_edt/metrics/refinement_0.5px.json",
+      "sha256": "2246eb1d3502d938995acb147a6776e1d8a824a8559b0bad962f1c0babf7c2e1",
+      "bytes": 155033
+    },
+    {
+      "removed": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094348_313743_hull_distance_no_edt/metrics/refinement_1px.json",
+      "kept": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094735_784843_hull_distance_no_edt/metrics/refinement_1px.json",
+      "sha256": "2dfd35b6e2b7d3f21dfc88588adaeafe02e35841bc011c91dcaecce32442f1fe",
+      "bytes": 155353
+    },
+    {
+      "removed": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094348_313743_hull_distance_no_edt/metrics/refinement_2px.json",
+      "kept": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094735_784843_hull_distance_no_edt/metrics/refinement_2px.json",
+      "sha256": "5c0c8d193f3430b6eefeff257a9388dcf2157949b968d9011d8b9a06bf465de7",
+      "bytes": 154554
+    }
+  ]
+}

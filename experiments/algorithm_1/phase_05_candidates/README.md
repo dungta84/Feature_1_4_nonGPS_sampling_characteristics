@@ -11,3 +11,7 @@ Lọc 173 candidate gốc tại **20/40/60/120 px**: [cách gom cụm, medoid v�
 Thử nghiệm thay thế, giữ nguyên CC + medoid: [Quality-aware Spatial NMS](docs/SPATIAL_NMS.md).
 So sánh cùng 173 input hợp lệ: tại 60 px, CC giữ 40 điểm, NMS giữ 70 điểm;
 chưa đánh giá descriptor hoặc độ chính xác định vị.
+
+Sinh candidate **giữ convex hull, bỏ EDT, chưa lọc tau_s/NMS**:
+[HULL_NO_EDT.md](docs/HULL_NO_EDT.md). Kết quả hiện tại: 171 candidate nghiệm số;
+CGAL hiện tại không hỗ trợ trực tiếp các hull còn giao nhau.
