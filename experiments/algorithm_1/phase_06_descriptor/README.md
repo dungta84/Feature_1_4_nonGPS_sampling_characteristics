@@ -25,6 +25,17 @@ Select 1–3 specific original IDs with `--candidate-ids 30 141 67`, or use
 `--count 1` / `2` / `3` for deterministic spatially separated previews, preferring complete disks.
 `--source-run` selects another compatible Phase 05 clustering run.
 
+Generate for every retained tau_s=60 px candidate, including border points:
+
+```powershell
+.venv312/Scripts/python.exe -B experiments/algorithm_1/phase_06_descriptor/code/run_partition_preview.py --radius-px 40 --all-candidates
+```
+
+`--all-candidates`, `--candidate-ids` and `--count` are mutually exclusive.
+Each run also includes `figure_partition_overview.png` showing every generated
+partition together with original candidate IDs. Border disks are clipped to RGB;
+their 64 defined cells may include cells with no sampled pixels.
+
 All Algorithm 1 outputs, including this preview, belong under
 `../testing/phase_06_descriptor/runs/run_<timestamp>_partition_preview/`.
 The owner reaffirmed this location on 2026-10-15; phase-local `runs/` folders

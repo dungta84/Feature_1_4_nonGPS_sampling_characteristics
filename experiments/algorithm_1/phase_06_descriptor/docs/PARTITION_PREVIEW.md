@@ -92,3 +92,17 @@ Independent membership validation reports zero gaps, overlaps and label errors.
 Focused regression: **15 passed** (`experiments/regression/runs/run_878eb7ef76/`).
 No integrals, W_geom, W_app or S are calculated. Fixed heading, pixel-center
 sampling and assumed source GSD limitations remain as above.
+
+## All tau_s=60 px candidates, R=40 px - 2026-10-15
+
+Command: `.venv312/Scripts/python.exe -B experiments/algorithm_1/phase_06_descriptor/code/run_partition_preview.py --radius-px 40 --all-candidates`.
+
+[Run summary](../../testing/phase_06_descriptor/runs/run_20261015_091147_334135_partition_preview/summary.md) and [combined partition overview](../../testing/phase_06_descriptor/runs/run_20261015_091147_334135_partition_preview/figure_partition_overview.png).
+
+All **40/40** retained source IDs are included, with **64 defined cells each** (2560 total cell definitions). Each candidate has its own RGB overlay, signed label map, PNG view and cell JSON.
+
+Image-clipped candidate IDs: `[4, 5, 73, 92, 100, 171, 172, 176, 177]`. Candidates with empty sampled cells: `[100, 171, 172, 176, 177]`. Border candidates are retained; sampling uses disk intersect RGB extent.
+
+Every saved label map was reloaded and independently validated: every r<40 pixel center is assigned once, every r>=40 pixel is -1, no within-partition overlaps or membership errors. PNG labels and JSON counts agree. Disks of different candidates may overlap.
+
+Focused regression: **16 passed**, evidence `experiments/regression/runs/run_193347ffaa/`. Previous runs are preserved. No field integrals, W_geom, W_app or S are computed.

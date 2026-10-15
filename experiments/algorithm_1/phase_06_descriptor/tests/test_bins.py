@@ -94,3 +94,13 @@ def test_40px_partition_and_radius_dependent_selection():
     records = [dict(candidate_id=1, center_px=[5, 5]),
                dict(candidate_id=2, center_px=[50, 50])]
     assert choose_candidates(records, (100, 100), count=1, radius=40) == [records[1]]
+
+
+def test_all_candidates_preserves_border_points_and_original_ids():
+    records = [dict(candidate_id=i, center_px=p) for i, p in
+               [(9, [50, 50]), (3, [1, 1]), (7, [99, 99]), (1, [40, 40])]]
+    selected = choose_candidates(records, (100, 100), radius=40, all_candidates=True)
+    assert [r['candidate_id'] for r in selected] == [1, 3, 7, 9]
+    assert selected[1] is records[1]
+    with pytest.raises(ValueError):
+        choose_candidates(records, (100, 100), ids=[9], all_candidates=True)
