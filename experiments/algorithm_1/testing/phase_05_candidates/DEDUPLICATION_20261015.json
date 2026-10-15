@@ -65,5 +65,27 @@
       "sha256": "5c0c8d193f3430b6eefeff257a9388dcf2157949b968d9011d8b9a06bf465de7",
       "bytes": 154554
     }
-  ]
+  ],
+  "requested_nms_removal": {
+    "verified_at": "2026-10-15T10:07:19.038708+07:00",
+    "status": "already_absent_at_execution",
+    "note": "The entire superseded 09:43 draft directory was already absent before this execution. No deletion was performed or original artifact hashes invented.",
+    "files": [
+      "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094348_313743_hull_distance_no_edt/figures/nms_tau_60px.png",
+      "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094348_313743_hull_distance_no_edt/geometry/nms_tau_60px.geojson",
+      "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094348_313743_hull_distance_no_edt/metrics/nms_tau_60px.json"
+    ],
+    "protected_runs": [
+      {
+        "run": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094735_784843_hull_distance_no_edt",
+        "file_count": 13,
+        "tree_sha256": "a24a1e9c7ede61c27bdb05fb2c250f330e92f5d305a829abdfac64ba313c951c"
+      },
+      {
+        "run": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms",
+        "file_count": 24,
+        "tree_sha256": "b66ab19ec0a87d53ee996054b7de4f1cc1c8bf773d64926d64475709688f0591"
+      }
+    ]
+  }
 }
