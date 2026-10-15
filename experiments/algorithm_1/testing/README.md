@@ -1,5 +1,9 @@
 # Testing Algorithm 1
 
+Từ 2026-10-15, xác nhận lại: tất cả run Algorithm 1, kể cả preview/debug,
+phải nằm trong `testing/<phase>/runs/`. Không tạo `runs/` tại thư mục phase
+chứa code. Code/config/docs vẫn giữ ở thư mục phase tương ứng.
+
 Mở **[RUN_INDEX.md](RUN_INDEX.md)** để kiểm tra tất cả lượt chạy, báo cáo, metrics và hình ảnh.
 
 ## So sánh cả 4 phương pháp

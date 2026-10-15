@@ -29,4 +29,4 @@ r>=160 has label -1. The center uses theta=0. Border handling is disk intersect
 the rectangular RGB extent. See [preview usage](../README.md) for frame and outputs.
 
 No Phi/g integration, W_geom, W_app, S or production/earlier-phase logic changes.
-The explicit task output location is this phase's `runs/`, using a fresh timestamp.
+Output location reaffirmed 2026-10-15: `experiments/algorithm_1/testing/phase_06_descriptor/runs/`, using a fresh timestamp, including preview/debug runs. This supersedes the earlier phase-local output request.

@@ -21,7 +21,7 @@ else:
 
 ROOT = Path(__file__).resolve().parents[4]
 DEFAULT_SOURCE = ROOT / 'experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261014_224719_348455_candidate_clustering'
-DEFAULT_OUTPUT = ROOT / 'experiments/algorithm_1/phase_06_descriptor/runs'
+DEFAULT_OUTPUT = ROOT / 'experiments/algorithm_1/testing/phase_06_descriptor/runs'
 
 
 def write_json(path, value):
