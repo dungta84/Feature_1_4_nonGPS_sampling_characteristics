@@ -36,6 +36,12 @@ Danh sách phản ánh output có trên máy; có folder không đồng nghĩa �
 | [runs/run_20261014_224719_348455_candidate_clustering](phase_05_candidates/runs/run_20261014_224719_348455_candidate_clustering/) | [metrics/summary.json](phase_05_candidates/runs/run_20261014_224719_348455_candidate_clustering/metrics/summary.json) · [summary.md](phase_05_candidates/runs/run_20261014_224719_348455_candidate_clustering/summary.md) | [figures/candidate_filter_comparison.png](phase_05_candidates/runs/run_20261014_224719_348455_candidate_clustering/figures/candidate_filter_comparison.png) · [figures/tau_120px.png](phase_05_candidates/runs/run_20261014_224719_348455_candidate_clustering/figures/tau_120px.png) · [figures/tau_20px.png](phase_05_candidates/runs/run_20261014_224719_348455_candidate_clustering/figures/tau_20px.png) |
 | [runs/run_20261014_222936_729740_lab_hull_edt](phase_05_candidates/runs/run_20261014_222936_729740_lab_hull_edt/) | [metrics/summary.json](phase_05_candidates/runs/run_20261014_222936_729740_lab_hull_edt/metrics/summary.json) · [summary.md](phase_05_candidates/runs/run_20261014_222936_729740_lab_hull_edt/summary.md) | [figures/pipeline_comparison.png](phase_05_candidates/runs/run_20261014_222936_729740_lab_hull_edt/figures/pipeline_comparison.png) · [figures/voronoi_candidates.png](phase_05_candidates/runs/run_20261014_222936_729740_lab_hull_edt/figures/voronoi_candidates.png) |
 
+## phase_06_descriptor (phase-local preview outputs)
+
+| Nhóm / lượt | Báo cáo và metrics | Hình ảnh |
+|---|---|---|
+| [runs/run_20261015_083714_510855_partition_preview](../phase_06_descriptor/runs/run_20261015_083714_510855_partition_preview/) | [summary.json](../phase_06_descriptor/runs/run_20261015_083714_510855_partition_preview/summary.json) · [summary.md](../phase_06_descriptor/runs/run_20261015_083714_510855_partition_preview/summary.md) | [candidate_141/labels_cell_plus_one.png](../phase_06_descriptor/runs/run_20261015_083714_510855_partition_preview/candidate_141/labels_cell_plus_one.png) · [candidate_141/overlay.png](../phase_06_descriptor/runs/run_20261015_083714_510855_partition_preview/candidate_141/overlay.png) · [candidate_30/labels_cell_plus_one.png](../phase_06_descriptor/runs/run_20261015_083714_510855_partition_preview/candidate_30/labels_cell_plus_one.png) |
+
 ## phase_06_descriptor
 
 | Nhóm / lượt | Báo cáo và metrics | Hình ảnh |
