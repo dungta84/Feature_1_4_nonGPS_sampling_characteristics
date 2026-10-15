@@ -1,0 +1,183 @@
+"""Preview A_i only from a Phase 05 tau_60px GeoJSON; no field integration."""
+import argparse
+from datetime import datetime, timedelta, timezone
+import hashlib
+import json
+from pathlib import Path
+import shlex
+import sys
+
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from matplotlib.patches import Circle
+import numpy as np
+from PIL import Image
+
+if __package__:
+    from .bins import R_EDGES, N_THETA, partition_labels, validate_partition
+else:
+    from bins import R_EDGES, N_THETA, partition_labels, validate_partition
+
+ROOT = Path(__file__).resolve().parents[4]
+DEFAULT_SOURCE = ROOT / 'experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261014_224719_348455_candidate_clustering'
+DEFAULT_OUTPUT = ROOT / 'experiments/algorithm_1/phase_06_descriptor/runs'
+
+
+def write_json(path, value):
+    path.write_text(json.dumps(value, indent=2, allow_nan=False) + '\n', encoding='utf-8')
+
+
+def sha256(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def load_source(source):
+    """Use source image provenance and its fixed lower-left (0,0) world frame."""
+    summary_path = source / 'metrics/summary.json'
+    summary = json.loads(summary_path.read_text(encoding='utf-8'))
+    geometry = source / 'geometry/tau_60px.geojson'
+    upstream = ROOT / summary['config']['source_run'] / 'metrics/summary.json'
+    if sha256(upstream) != summary['input_sha256'][upstream.relative_to(ROOT).as_posix()]:
+        raise ValueError('Upstream summary hash mismatch')
+    original = json.loads(upstream.read_text(encoding='utf-8'))
+    image = ROOT / original['config']['image']
+    if sha256(image) != original['image_sha256'] or sha256(image) != summary['input_sha256'][original['config']['image']]:
+        raise ValueError('RGB source hash mismatch')
+    gsd = float(summary['gsd_m_per_px'])
+    if not np.isfinite(gsd) or gsd <= 0 or gsd != original['config']['gsd_m_per_px']:
+        raise ValueError('Invalid/inconsistent source GSD')
+    rgb = np.asarray(Image.open(image).convert('RGB'))
+    records = []
+    for feature in json.loads(geometry.read_text(encoding='utf-8'))['features']:
+        p = feature['properties']
+        if p.get('retained') is not True or p.get('valid') is not True or feature['geometry']['type'] != 'Point':
+            raise ValueError('Expected valid retained Point candidates only')
+        xy = np.asarray(feature['geometry']['coordinates'], dtype=float)
+        if xy.shape != (2,) or not np.isfinite(xy).all() or not np.array_equal(xy, [p['x_m'], p['y_m']]):
+            raise ValueError('Invalid/inconsistent candidate coordinates')
+        records.append(dict(candidate_id=p['index'], center_px=(xy / gsd).tolist(),
+                            source_properties=p))
+    if not records or len({r['candidate_id'] for r in records}) != len(records):
+        raise ValueError('Empty or duplicate candidate IDs')
+    stats = next(t for t in summary['thresholds'] if t['threshold_px'] == 60)
+    if stats['retained_count'] != len(records):
+        raise ValueError('tau_60px candidate count disagrees with summary')
+    paths = [summary_path, geometry, upstream, image]
+    return rgb, records, gsd, {str(p.relative_to(ROOT)): sha256(p) for p in paths}
+
+
+def choose_candidates(records, shape, count=3, ids=None):
+    if ids is not None:
+        if not 1 <= len(ids) <= 3 or len(set(ids)) != len(ids):
+            raise ValueError('Choose 1-3 distinct candidate IDs')
+        lookup = {r['candidate_id']: r for r in records}
+        if any(i not in lookup for i in ids):
+            raise ValueError('Requested ID absent from tau_60px retained candidates')
+        return [lookup[i] for i in ids]
+    h, w = shape
+    # Prefer complete disks, then deterministic spatially separated examples.
+    pool = [r for r in records if 160 <= r['center_px'][0] <= w-160
+            and 160 <= r['center_px'][1] <= h-160] or records
+    pool = sorted(pool, key=lambda r: r['candidate_id'])
+    selected = [pool.pop(0)]
+    while pool and len(selected) < count:
+        best = max(pool, key=lambda r: min(np.linalg.norm(np.array(r['center_px']) - s['center_px']) for s in selected))
+        selected.append(best)
+        pool.remove(best)
+    return selected
+
+
+def save_overlay(rgb, labels, center, candidate_id, path):
+    h, w = labels.shape
+    fig, axes = plt.subplots(1, 2, figsize=(14, 7), constrained_layout=True)
+    for ax in axes:
+        ax.imshow(rgb, extent=(0, w, 0, h), origin='upper')
+        ax.imshow(np.ma.masked_less(labels, 0), extent=(0, w, 0, h), origin='upper',
+                  cmap='turbo', vmin=0, vmax=63, alpha=.35, interpolation='nearest')
+        for radius in R_EDGES[1:]:
+            ax.add_patch(Circle(center, radius, fill=False, color='white', linewidth=1.2))
+        for sector in range(N_THETA):
+            angle = sector * 2*np.pi/N_THETA
+            ax.plot([center[0], center[0]+160*np.cos(angle)],
+                    [center[1], center[1]+160*np.sin(angle)], color='white', linewidth=.8)
+            angle += np.pi/N_THETA
+            for ring in range(4):
+                radius = (R_EDGES[ring] + R_EDGES[ring+1])/2
+                if ax is axes[1]:
+                    ax.text(center[0]+radius*np.cos(angle), center[1]+radius*np.sin(angle),
+                            str(ring*16+sector), color='black', fontsize=7, ha='center', va='center',
+                            bbox=dict(facecolor='white', alpha=.7, edgecolor='none', pad=.2))
+        ax.plot(*center, 'r+', markersize=10)
+        ax.set(aspect='equal', xlabel='x (px, right)', ylabel='y (px, up)')
+    axes[0].set(xlim=(0, w), ylim=(0, h), title='Original RGB + partition')
+    axes[1].set(xlim=(max(0,center[0]-175), min(w,center[0]+175)),
+                ylim=(max(0,center[1]-175), min(h,center[1]+175)), title='Cell IDs: ring * 16 + sector')
+    fig.suptitle(f'Candidate {candidate_id}: 4 rings x 16 sectors; R=160 px; CCW from +x')
+    fig.savefig(path, dpi=150)
+    plt.close(fig)
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--source-run', type=Path, default=DEFAULT_SOURCE)
+    parser.add_argument('--out-root', type=Path, default=DEFAULT_OUTPUT)
+    parser.add_argument('--candidate-ids', type=int, nargs='+')
+    parser.add_argument('--count', type=int, choices=(1, 2, 3), default=3)
+    args = parser.parse_args(argv)
+    rgb, records, gsd, hashes = load_source(args.source_run.resolve())
+    selected = choose_candidates(records, rgb.shape[:2], args.count, args.candidate_ids)
+    run = args.out_root.resolve() / datetime.now(timezone(timedelta(hours=7))).strftime('run_%Y%m%d_%H%M%S_%f_partition_preview')
+    run.mkdir(parents=True, exist_ok=False)
+    results = []
+    for record in selected:
+        cid, center = record['candidate_id'], record['center_px']
+        folder = run / f'candidate_{cid}'
+        folder.mkdir()
+        labels = partition_labels(rgb.shape[:2], center)
+        validation, counts = validate_partition(labels, center)
+        if validation['cell_count'] != 64 or not validation['passed']:
+            raise RuntimeError(f'Partition validation failed: {validation}')
+        np.save(folder / 'labels.npy', labels, allow_pickle=False)
+        # Signed NPY is authoritative; PNG is a convenient view with outside=0, cell+1.
+        Image.fromarray((labels + 1).astype(np.uint8)).save(folder / 'labels_cell_plus_one.png')
+        cells = [dict(cell_id=i, ring_id=i//16, sector_id=i%16,
+                      r_min_px=R_EDGES[i//16], r_max_px=R_EDGES[i//16+1],
+                      theta_min_rad=(i%16)*2*np.pi/16, theta_max_rad=(i%16+1)*2*np.pi/16,
+                      pixel_count=counts[i]) for i in range(64)]
+        clipped = not (160 <= center[0] <= rgb.shape[1]-160 and 160 <= center[1] <= rgb.shape[0]-160)
+        metadata = dict(record, r_edges_px=R_EDGES, n_theta=16, clipped_by_image=clipped,
+                        validation=validation, cells=cells)
+        write_json(folder / 'cells.json', metadata)
+        save_overlay(rgb, labels, center, cid, folder / 'overlay.png')
+        results.append(metadata)
+    summary = dict(scope='A_i partition preview only', command=shlex.join([sys.executable, '-B', *sys.argv]),
+                   source_run=str(args.source_run.resolve()), tau_s_px=60, source_candidate_count=len(records),
+                   image_shape=list(rgb.shape), assumed_gsd_m_per_px=gsd, input_sha256=hashes,
+                   coordinates='Lower-left image corner (0,0); pixel centers (col+.5,H-row-.5); +y up; CCW from +x',
+                   intervals='Half-open radii and angles; r>=160 -> -1; center theta=0; no snapping tolerance',
+                   candidates=results)
+    write_json(run / 'summary.json', summary)
+    lines = ['# Phase 06 partition preview', '', f'Command: `{summary["command"]}`', '',
+             f'Source: `{args.source_run.resolve()}`; tau_s=60 px; {len(records)} retained candidates.',
+             '', summary['coordinates'], summary['intervals'], '',
+             '| Candidate ID | Center (px) | Cells / nonempty | Inside pixels | Clipped | Validation |',
+             '|---|---|---|---|---|---|']
+    for r in results:
+        v = r['validation']
+        lines.append(f'| {r["candidate_id"]} | {r["center_px"]} | 64 / {v["nonempty_cell_count"]} | {v["inside_pixels"]} | {r["clipped_by_image"]} | PASS |')
+    lines += ['', 'Each candidate folder: overlay.png, labels.npy (signed cell IDs, outside=-1),',
+              'labels_cell_plus_one.png (outside=0), cells.json (all 64 cells and independent membership checks).',
+              '', 'Validation: zero unassigned/invalid inside, assigned outside, overlapping memberships,',
+              'membership errors or label mismatches. All checks cover every RGB pixel center.',
+              '', 'Limitations: image-clipped disks; pixel-center sampling, no fractional coverage; fixed heading;',
+              f'assumed GSD {gsd} m/px used only for input conversion; source RGB is not the exact manuscript image.',
+              'No Phi/g integrals, W_geom, W_app, S, matching or flight-accuracy evaluation.']
+    (run / 'summary.md').write_text('\n'.join(lines)+'\n', encoding='utf-8')
+    print(run)
+    print('Candidate IDs:', [r['candidate_id'] for r in selected])
+    return 0
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

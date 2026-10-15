@@ -18,3 +18,15 @@ Các module sẽ triển khai trong experiment sau khi chốt contract: `code/bi
 - [data_types.py](../../../../python/gvd_uav/data_types.py): `SABDConfig`.
 
 Production functions chỉ được liên kết ở đây, không sao chép hoặc tách thuật toán trong lần sắp xếp này.
+
+## Authorized partition preview — 2026-10-15
+
+Only A_i construction is implemented in experiment code; the full descriptor
+contract above remains future work. Use retained tau_s=60 px Phase 05 candidates,
+radial edges [0,40,80,120,160] px and 16 CCW sectors, ring-major IDs 0–63.
+Half-open cells cover every sampled pixel center with r<160 exactly once;
+r>=160 has label -1. The center uses theta=0. Border handling is disk intersect
+the rectangular RGB extent. See [preview usage](../README.md) for frame and outputs.
+
+No Phi/g integration, W_geom, W_app, S or production/earlier-phase logic changes.
+The explicit task output location is this phase's `runs/`, using a fresh timestamp.

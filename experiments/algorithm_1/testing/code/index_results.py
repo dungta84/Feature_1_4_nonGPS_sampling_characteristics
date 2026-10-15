@@ -1,5 +1,6 @@
 """Build a local Markdown index of all Algorithm 1 outputs; never edit a run."""
 from pathlib import Path
+import os
 
 HERE = Path(__file__).resolve().parents[1]
 
@@ -8,8 +9,12 @@ def main():
     lines = ["# Mục lục kết quả Algorithm 1", "", "[Hướng dẫn testing](README.md)", "",
              "Danh sách phản ánh output có trên máy; có folder không đồng nghĩa đã PASS hay tuân thủ Algorithm 1.", ""]
     count = 0
-    for phase in sorted(HERE.glob("phase_*")):
-        lines += [f"## {phase.name}", "", "| Nhóm / lượt | Báo cáo và metrics | Hình ảnh |", "|---|---|---|"]
+    phases = sorted(set(HERE.glob("phase_*")) | {
+        p for p in HERE.parent.glob("phase_*") if (p/"runs").is_dir()
+    }, key=lambda p: (p.name, str(p)))
+    for phase in phases:
+        title = phase.name + (" (phase-local preview outputs)" if phase.parent != HERE else "")
+        lines += [f"## {title}", "", "| Nhóm / lượt | Báo cáo và metrics | Hình ảnh |", "|---|---|---|"]
         found = False
         for kind in ("runs", "results"):
             parent = phase/kind
@@ -29,8 +34,8 @@ def main():
                     figures = [p for p in files if p.suffix.lower() == ".png"]
                     figures.sort(key=lambda p: ("comparison" not in p.name, not p.name.startswith("figure"), p.as_posix()))
                     def links(paths):
-                        return " · ".join(f"[{p.relative_to(run).as_posix()}]({p.relative_to(HERE).as_posix()})" for p in paths)
-                    folder = run.relative_to(HERE).as_posix()
+                        return " · ".join(f"[{p.relative_to(run).as_posix()}]({Path(os.path.relpath(p, HERE)).as_posix()})" for p in paths)
+                    folder = Path(os.path.relpath(run, HERE)).as_posix()
                     lines.append(f"| [{run.relative_to(phase).as_posix()}]({folder}/) | {links(reports[:4]) or '-'} | {links(figures[:3]) or '-'} |")
         if not found:
             lines.append("| Chưa có output | - | - |")
