@@ -1,0 +1,11 @@
+{
+  "source_run": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261014_222936_729740_lab_hull_edt",
+  "baseline_run": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261014_224719_348455_candidate_clustering",
+  "tie_tolerance_px": 0.001,
+  "residual_tie_tolerance_px": 0.000001,
+  "thresholds_px": [20, 40, 60, 120],
+  "primary_threshold_px": 60,
+  "benchmark_warmups": 3,
+  "benchmark_repetitions": 31,
+  "coverage_grid_shape": [4, 4]
+}

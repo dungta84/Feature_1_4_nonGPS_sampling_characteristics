@@ -7,3 +7,7 @@ Mỗi lượt mới vào `../testing/phase_05_candidates/runs/<run_id>/`; không
 Thử nghiệm được yêu cầu 2026-10-14: [Lab/Otsu crowns → convex hull → EDT → Voronoi](docs/LAB_HULL_EDT.md).
 
 Lọc 173 candidate gốc tại **20/40/60/120 px**: [cách gom cụm, medoid và bảng so sánh](docs/CANDIDATE_CLUSTERING.md).
+
+Thử nghiệm thay thế, giữ nguyên CC + medoid: [Quality-aware Spatial NMS](docs/SPATIAL_NMS.md).
+So sánh cùng 173 input hợp lệ: tại 60 px, CC giữ 40 điểm, NMS giữ 70 điểm;
+chưa đánh giá descriptor hoặc độ chính xác định vị.
