@@ -15,6 +15,12 @@ No Phi/g integrals, W_geom, W_app or S are computed. Production and phases 01–
 
 Defaults use `geometry/tau_60px.geojson` from Phase 05 run
 `run_20261014_224719_348455_candidate_clustering` (40 retained candidates).
+The preview runner now defaults to **R=40 px**, using radial boundaries
+`[0,10,20,30,40]` px and 16 sectors (64 cells), per the owner's 2026-10-15 request.
+Set `--radius-px 160` to reproduce the manuscript-sized partition. The reusable
+`bins.py` API retains its paper-example default edges `[0,40,80,120,160]`;
+the runner passes its selected edges explicitly to assignment and validation.
+
 Select 1–3 specific original IDs with `--candidate-ids 30 141 67`, or use
 `--count 1` / `2` / `3` for deterministic spatially separated previews, preferring complete disks.
 `--source-run` selects another compatible Phase 05 clustering run.
@@ -33,7 +39,7 @@ The run includes `summary.md` and `summary.json`, source hashes and command prov
 Coordinates use the source pipeline's zero lower-left origin, x right and y up.
 Candidate metres are divided by the recorded assumed GSD (0.1 m/px here).
 Pixel centers are `(col+0.5, H-row-0.5)`. Angles run counterclockwise from +x.
-Bins use half-open radii `[0,40,80,120,160]` px and 16 sectors; the center
+Bins use half-open radii (four equal-width rings) and 16 sectors; the center
 belongs to sector 0. No tolerance or snapping is applied. The sampled domain
 is disk intersect RGB extent; clipped disks may contain empty cells.
 
