@@ -67,7 +67,11 @@ def load_source(source):
     return rgb, records, gsd, {str(p.relative_to(ROOT)): sha256(p) for p in paths}
 
 
-def choose_candidates(records, shape, count=3, ids=None, radius=160):
+def choose_candidates(records, shape, count=3, ids=None, radius=160, all_candidates=False):
+    if all_candidates:
+        if ids is not None:
+            raise ValueError('Use either all candidates or explicit IDs')
+        return sorted(records, key=lambda r: r['candidate_id'])
     if ids is not None:
         if not 1 <= len(ids) <= 3 or len(set(ids)) != len(ids):
             raise ValueError('Choose 1-3 distinct candidate IDs')
@@ -124,8 +128,10 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-run', type=Path, default=DEFAULT_SOURCE)
     parser.add_argument('--out-root', type=Path, default=DEFAULT_OUTPUT)
-    parser.add_argument('--candidate-ids', type=int, nargs='+')
-    parser.add_argument('--count', type=int, choices=(1, 2, 3), default=3)
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument('--candidate-ids', type=int, nargs='+')
+    selection.add_argument('--count', type=int, choices=(1, 2, 3), default=3)
+    selection.add_argument('--all-candidates', action='store_true', help='Generate partitions for every retained tau_60px candidate, including border candidates')
     parser.add_argument('--radius-px', type=float, default=40, help='Outer radius in pixels; four equal-width rings (default: 40)')
     args = parser.parse_args(argv)
     if not np.isfinite(args.radius_px) or args.radius_px <= 0:
@@ -133,9 +139,11 @@ def main(argv=None):
     radius = args.radius_px
     r_edges = np.linspace(0, radius, 5).tolist()
     rgb, records, gsd, hashes = load_source(args.source_run.resolve())
-    selected = choose_candidates(records, rgb.shape[:2], args.count, args.candidate_ids, radius=radius)
+    selected = choose_candidates(records, rgb.shape[:2], args.count, args.candidate_ids,
+                                 radius=radius, all_candidates=args.all_candidates)
     run = args.out_root.resolve() / datetime.now(timezone(timedelta(hours=7))).strftime('run_%Y%m%d_%H%M%S_%f_partition_preview')
     run.mkdir(parents=True, exist_ok=False)
+    print(run, flush=True)
     results = []
     for record in selected:
         cid, center = record['candidate_id'], record['center_px']
@@ -158,16 +166,39 @@ def main(argv=None):
         write_json(folder / 'cells.json', metadata)
         save_overlay(rgb, labels, center, cid, folder / 'overlay.png', r_edges)
         results.append(metadata)
+        print(f'Candidate {cid}: PASS ({len(results)}/{len(selected)})', flush=True)
+    # Show all generated partitions together; each label map remains per candidate.
+    h, w = rgb.shape[:2]
+    fig, ax = plt.subplots(figsize=(10, 12), constrained_layout=True)
+    ax.imshow(rgb, extent=(0, w, 0, h), origin='upper')
+    for record in selected:
+        center = record['center_px']
+        for edge in r_edges[1:]:
+            ax.add_patch(Circle(center, edge, fill=False, color='white', linewidth=.6))
+        for sector in range(N_THETA):
+            angle = sector * 2*np.pi/N_THETA
+            ax.plot([center[0], center[0]+radius*np.cos(angle)],
+                    [center[1], center[1]+radius*np.sin(angle)], color='white', linewidth=.4)
+        ax.plot(*center, 'r+', markersize=5)
+        ax.annotate(str(record['candidate_id']), center, xytext=(3, 3), textcoords='offset points',
+                    fontsize=7, color='yellow', bbox=dict(facecolor='black', alpha=.5, pad=.3))
+    ax.set(xlim=(0, w), ylim=(0, h), aspect='equal', xlabel='x (px, right)', ylabel='y (px, up)',
+           title=f'{len(selected)} candidates from tau_s=60 px; R={radius:g} px; 64 cells each')
+    fig.savefig(run / 'figure_partition_overview.png', dpi=170)
+    plt.close(fig)
     summary = dict(scope='A_i partition preview only', command=shlex.join([sys.executable, '-B', *sys.argv]),
                    source_run=str(args.source_run.resolve()), tau_s_px=60, source_candidate_count=len(records),
                    image_shape=list(rgb.shape), assumed_gsd_m_per_px=gsd, input_sha256=hashes,
                    radius_px=radius, r_edges_px=r_edges, n_theta=N_THETA,
+                   selected_candidate_count=len(selected), all_candidates=args.all_candidates,
                    coordinates='Lower-left image corner (0,0); pixel centers (col+.5,H-row-.5); +y up; CCW from +x',
                    intervals=f'Half-open radii {r_edges} px and 16 angular sectors; r>={radius:g} -> -1; center theta=0; no snapping tolerance',
                    candidates=results)
     write_json(run / 'summary.json', summary)
     lines = ['# Phase 06 partition preview', '', f'Command: `{summary["command"]}`', '',
              f'Source: `{args.source_run.resolve()}`; tau_s=60 px; {len(records)} retained candidates.',
+             f'Generated: {len(selected)} candidates; outer radius {radius:g} px.',
+             '', '![Partition overview](figure_partition_overview.png)',
              '', summary['coordinates'], summary['intervals'], '',
              '| Candidate ID | Center (px) | Cells / nonempty | Inside pixels | Clipped | Validation |',
              '|---|---|---|---|---|---|']
