@@ -62,3 +62,33 @@ The implementation samples disk intersect RGB extent, so explicitly selected
 border candidates can have empty cells (all 64 definitions still exist).
 The GSD is assumed, and this RGB is not the exact 2048×1536 manuscript image.
 No complete descriptor, matching, localization or flight-accuracy claim follows.
+
+## 40 px preview — 2026-10-15
+
+The owner requested reducing the outer radius to 40 px on the tau_s=60 px
+filtered candidate set. For direct comparison, this run uses the same three
+original candidate IDs 30, 141 and 67, rather than all 40 retained candidates.
+The runner now defaults to R=40 px, with four equal-width rings at
+`[0,10,20,30,40]` px and 16 sectors. `--radius-px 160` reproduces the earlier size.
+
+```powershell
+.venv312/Scripts/python.exe -B experiments/algorithm_1/phase_06_descriptor/code/run_partition_preview.py --radius-px 40 --candidate-ids 30 141 67
+.venv312/Scripts/python.exe -B experiments/run_tests.py experiments/algorithm_1/phase_06_descriptor/tests
+.venv312/Scripts/python.exe -B experiments/algorithm_1/testing/code/index_results.py
+```
+
+[40 px run summary](../../testing/phase_06_descriptor/runs/run_20261015_084609_999040_partition_preview/summary.md)
+and [JSON metadata](../../testing/phase_06_descriptor/runs/run_20261015_084609_999040_partition_preview/summary.json).
+The earlier 160 px run is preserved unchanged.
+
+| Candidate ID | Inside pixels | Nonempty cells | Clipped | Validation |
+|---|---|---|---|---|
+| 30 | 5033 | 64 | No | PASS |
+| 141 | 5036 | 64 | No | PASS |
+| 67 | 5023 | 64 | No | PASS |
+
+Every RGB pixel center with r<40 is assigned once; r>=40 has label -1.
+Independent membership validation reports zero gaps, overlaps and label errors.
+Focused regression: **15 passed** (`experiments/regression/runs/run_878eb7ef76/`).
+No integrals, W_geom, W_app or S are calculated. Fixed heading, pixel-center
+sampling and assumed source GSD limitations remain as above.

@@ -15,9 +15,9 @@ import numpy as np
 from PIL import Image
 
 if __package__:
-    from .bins import R_EDGES, N_THETA, partition_labels, validate_partition
+    from .bins import N_THETA, partition_labels, validate_partition
 else:
-    from bins import R_EDGES, N_THETA, partition_labels, validate_partition
+    from bins import N_THETA, partition_labels, validate_partition
 
 ROOT = Path(__file__).resolve().parents[4]
 DEFAULT_SOURCE = ROOT / 'experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261014_224719_348455_candidate_clustering'
@@ -67,7 +67,7 @@ def load_source(source):
     return rgb, records, gsd, {str(p.relative_to(ROOT)): sha256(p) for p in paths}
 
 
-def choose_candidates(records, shape, count=3, ids=None):
+def choose_candidates(records, shape, count=3, ids=None, radius=160):
     if ids is not None:
         if not 1 <= len(ids) <= 3 or len(set(ids)) != len(ids):
             raise ValueError('Choose 1-3 distinct candidate IDs')
@@ -77,8 +77,8 @@ def choose_candidates(records, shape, count=3, ids=None):
         return [lookup[i] for i in ids]
     h, w = shape
     # Prefer complete disks, then deterministic spatially separated examples.
-    pool = [r for r in records if 160 <= r['center_px'][0] <= w-160
-            and 160 <= r['center_px'][1] <= h-160] or records
+    pool = [r for r in records if radius <= r['center_px'][0] <= w-radius
+            and radius <= r['center_px'][1] <= h-radius] or records
     pool = sorted(pool, key=lambda r: r['candidate_id'])
     selected = [pool.pop(0)]
     while pool and len(selected) < count:
@@ -88,22 +88,24 @@ def choose_candidates(records, shape, count=3, ids=None):
     return selected
 
 
-def save_overlay(rgb, labels, center, candidate_id, path):
+def save_overlay(rgb, labels, center, candidate_id, path, r_edges):
     h, w = labels.shape
+    outer_radius = r_edges[-1]
+    zoom_radius = outer_radius * 1.1
     fig, axes = plt.subplots(1, 2, figsize=(14, 7), constrained_layout=True)
     for ax in axes:
         ax.imshow(rgb, extent=(0, w, 0, h), origin='upper')
         ax.imshow(np.ma.masked_less(labels, 0), extent=(0, w, 0, h), origin='upper',
                   cmap='turbo', vmin=0, vmax=63, alpha=.35, interpolation='nearest')
-        for radius in R_EDGES[1:]:
+        for radius in r_edges[1:]:
             ax.add_patch(Circle(center, radius, fill=False, color='white', linewidth=1.2))
         for sector in range(N_THETA):
             angle = sector * 2*np.pi/N_THETA
-            ax.plot([center[0], center[0]+160*np.cos(angle)],
-                    [center[1], center[1]+160*np.sin(angle)], color='white', linewidth=.8)
+            ax.plot([center[0], center[0]+outer_radius*np.cos(angle)],
+                    [center[1], center[1]+outer_radius*np.sin(angle)], color='white', linewidth=.8)
             angle += np.pi/N_THETA
             for ring in range(4):
-                radius = (R_EDGES[ring] + R_EDGES[ring+1])/2
+                radius = (r_edges[ring] + r_edges[ring+1])/2
                 if ax is axes[1]:
                     ax.text(center[0]+radius*np.cos(angle), center[1]+radius*np.sin(angle),
                             str(ring*16+sector), color='black', fontsize=7, ha='center', va='center',
@@ -111,9 +113,9 @@ def save_overlay(rgb, labels, center, candidate_id, path):
         ax.plot(*center, 'r+', markersize=10)
         ax.set(aspect='equal', xlabel='x (px, right)', ylabel='y (px, up)')
     axes[0].set(xlim=(0, w), ylim=(0, h), title='Original RGB + partition')
-    axes[1].set(xlim=(max(0,center[0]-175), min(w,center[0]+175)),
-                ylim=(max(0,center[1]-175), min(h,center[1]+175)), title='Cell IDs: ring * 16 + sector')
-    fig.suptitle(f'Candidate {candidate_id}: 4 rings x 16 sectors; R=160 px; CCW from +x')
+    axes[1].set(xlim=(max(0,center[0]-zoom_radius), min(w,center[0]+zoom_radius)),
+                ylim=(max(0,center[1]-zoom_radius), min(h,center[1]+zoom_radius)), title='Cell IDs: ring * 16 + sector')
+    fig.suptitle(f'Candidate {candidate_id}: 4 rings x 16 sectors; R={outer_radius:g} px; CCW from +x')
     fig.savefig(path, dpi=150)
     plt.close(fig)
 
@@ -124,9 +126,14 @@ def main(argv=None):
     parser.add_argument('--out-root', type=Path, default=DEFAULT_OUTPUT)
     parser.add_argument('--candidate-ids', type=int, nargs='+')
     parser.add_argument('--count', type=int, choices=(1, 2, 3), default=3)
+    parser.add_argument('--radius-px', type=float, default=40, help='Outer radius in pixels; four equal-width rings (default: 40)')
     args = parser.parse_args(argv)
+    if not np.isfinite(args.radius_px) or args.radius_px <= 0:
+        parser.error('--radius-px must be finite and positive')
+    radius = args.radius_px
+    r_edges = np.linspace(0, radius, 5).tolist()
     rgb, records, gsd, hashes = load_source(args.source_run.resolve())
-    selected = choose_candidates(records, rgb.shape[:2], args.count, args.candidate_ids)
+    selected = choose_candidates(records, rgb.shape[:2], args.count, args.candidate_ids, radius=radius)
     run = args.out_root.resolve() / datetime.now(timezone(timedelta(hours=7))).strftime('run_%Y%m%d_%H%M%S_%f_partition_preview')
     run.mkdir(parents=True, exist_ok=False)
     results = []
@@ -134,28 +141,29 @@ def main(argv=None):
         cid, center = record['candidate_id'], record['center_px']
         folder = run / f'candidate_{cid}'
         folder.mkdir()
-        labels = partition_labels(rgb.shape[:2], center)
-        validation, counts = validate_partition(labels, center)
+        labels = partition_labels(rgb.shape[:2], center, r_edges)
+        validation, counts = validate_partition(labels, center, r_edges)
         if validation['cell_count'] != 64 or not validation['passed']:
             raise RuntimeError(f'Partition validation failed: {validation}')
         np.save(folder / 'labels.npy', labels, allow_pickle=False)
         # Signed NPY is authoritative; PNG is a convenient view with outside=0, cell+1.
         Image.fromarray((labels + 1).astype(np.uint8)).save(folder / 'labels_cell_plus_one.png')
         cells = [dict(cell_id=i, ring_id=i//16, sector_id=i%16,
-                      r_min_px=R_EDGES[i//16], r_max_px=R_EDGES[i//16+1],
+                      r_min_px=r_edges[i//16], r_max_px=r_edges[i//16+1],
                       theta_min_rad=(i%16)*2*np.pi/16, theta_max_rad=(i%16+1)*2*np.pi/16,
                       pixel_count=counts[i]) for i in range(64)]
-        clipped = not (160 <= center[0] <= rgb.shape[1]-160 and 160 <= center[1] <= rgb.shape[0]-160)
-        metadata = dict(record, r_edges_px=R_EDGES, n_theta=16, clipped_by_image=clipped,
+        clipped = not (radius <= center[0] <= rgb.shape[1]-radius and radius <= center[1] <= rgb.shape[0]-radius)
+        metadata = dict(record, r_edges_px=r_edges, n_theta=16, clipped_by_image=clipped,
                         validation=validation, cells=cells)
         write_json(folder / 'cells.json', metadata)
-        save_overlay(rgb, labels, center, cid, folder / 'overlay.png')
+        save_overlay(rgb, labels, center, cid, folder / 'overlay.png', r_edges)
         results.append(metadata)
     summary = dict(scope='A_i partition preview only', command=shlex.join([sys.executable, '-B', *sys.argv]),
                    source_run=str(args.source_run.resolve()), tau_s_px=60, source_candidate_count=len(records),
                    image_shape=list(rgb.shape), assumed_gsd_m_per_px=gsd, input_sha256=hashes,
+                   radius_px=radius, r_edges_px=r_edges, n_theta=N_THETA,
                    coordinates='Lower-left image corner (0,0); pixel centers (col+.5,H-row-.5); +y up; CCW from +x',
-                   intervals='Half-open radii and angles; r>=160 -> -1; center theta=0; no snapping tolerance',
+                   intervals=f'Half-open radii {r_edges} px and 16 angular sectors; r>={radius:g} -> -1; center theta=0; no snapping tolerance',
                    candidates=results)
     write_json(run / 'summary.json', summary)
     lines = ['# Phase 06 partition preview', '', f'Command: `{summary["command"]}`', '',

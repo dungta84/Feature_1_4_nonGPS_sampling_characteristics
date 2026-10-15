@@ -30,3 +30,11 @@ the rectangular RGB extent. See [preview usage](../README.md) for frame and outp
 
 No Phi/g integration, W_geom, W_app, S or production/earlier-phase logic changes.
 Output location reaffirmed 2026-10-15: `experiments/algorithm_1/testing/phase_06_descriptor/runs/`, using a fresh timestamp, including preview/debug runs. This supersedes the earlier phase-local output request.
+
+### Radius adjustment — 2026-10-15
+
+The owner requested a 40 px outer radius for previews on tau_s=60 px candidates.
+The runner defaults to `[0,10,20,30,40]` px with 16 sectors, preserving 64 cells.
+It accepts `--radius-px` for four equal-width rings; `--radius-px 160` retains
+the manuscript example. All validation and outside=-1 semantics use the chosen
+radius. This changes experiment preview configuration only; no field integration.

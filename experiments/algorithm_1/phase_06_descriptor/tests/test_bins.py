@@ -79,3 +79,18 @@ def test_candidate_selection_preserves_ids_and_rejects_absent_ids():
     assert choose_candidates(records, (800, 800), ids=[2]) == [records[0]]
     with pytest.raises(ValueError):
         choose_candidates(records, (800, 800), ids=[99])
+
+
+def test_40px_partition_and_radius_dependent_selection():
+    edges = [0, 10, 20, 30, 40]
+    ring, _, cells = assign_bins([0, 10, 20, 30, np.nextafter(40., 0), 40], 0, (0, 0), edges)
+    np.testing.assert_array_equal(ring, [0, 1, 2, 3, 3, -1])
+    np.testing.assert_array_equal(cells, [0, 16, 32, 48, 48, -1])
+    center = (50.5, 50.5)
+    labels = partition_labels((102, 102), center, edges)
+    result, _ = validate_partition(labels, center, edges)
+    assert result['passed'] and result['nonempty_cell_count'] == 64
+    assert labels[51, 90] == -1  # Exactly 40 px to the right.
+    records = [dict(candidate_id=1, center_px=[5, 5]),
+               dict(candidate_id=2, center_px=[50, 50])]
+    assert choose_candidates(records, (100, 100), count=1, radius=40) == [records[1]]
