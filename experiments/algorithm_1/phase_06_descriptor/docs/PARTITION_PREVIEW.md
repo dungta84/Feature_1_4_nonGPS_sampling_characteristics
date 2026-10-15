@@ -23,9 +23,10 @@ This contains 40 retained candidates. Original IDs are preserved.
 The RGB hash is checked against upstream and Phase 05 provenance; candidate
 metres use the recorded assumed GSD 0.1 m/px and zero lower-left origin.
 
-Output: [run summary](../runs/run_20261015_083714_510855_partition_preview/summary.md)
-and [JSON metadata](../runs/run_20261015_083714_510855_partition_preview/summary.json),
-in a fresh phase-local run as explicitly requested for this task.
+Output: [run summary](../../testing/phase_06_descriptor/runs/run_20261015_083714_510855_partition_preview/summary.md)
+and [JSON metadata](../../testing/phase_06_descriptor/runs/run_20261015_083714_510855_partition_preview/summary.json),
+relocated unchanged to `testing/phase_06_descriptor/runs/` on 2026-10-15
+following the owner's reaffirmed output-location instruction.
 Run files remain Git-ignored local artifacts.
 
 | Candidate ID | Center x,y (px; y up) | Inside pixels | Nonempty cells | Clipped |

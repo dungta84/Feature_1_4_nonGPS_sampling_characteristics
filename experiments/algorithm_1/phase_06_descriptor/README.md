@@ -19,10 +19,11 @@ Select 1–3 specific original IDs with `--candidate-ids 30 141 67`, or use
 `--count 1` / `2` / `3` for deterministic spatially separated previews, preferring complete disks.
 `--source-run` selects another compatible Phase 05 clustering run.
 
-For this preview the owner's task explicitly requests fresh outputs in
-`runs/run_<timestamp>_partition_preview/` beneath this phase, overriding the
-standing `testing/phase_06_descriptor/runs/` convention. Runs remain ignored by Git.
-The testing index includes both locations. `--out-root` can select another destination.
+All Algorithm 1 outputs, including this preview, belong under
+`../testing/phase_06_descriptor/runs/run_<timestamp>_partition_preview/`.
+The owner reaffirmed this location on 2026-10-15; phase-local `runs/` folders
+are no longer used. Runs remain ignored by Git and appear in the testing index.
+If using `--out-root`, keep the destination under Algorithm 1 `testing/`.
 
 Each candidate has an RGB overlay (overview + numbered close-up), signed int32
 `labels.npy` (0–63; outside=-1), `labels_cell_plus_one.png` (0 outside, 1–64 inside),
