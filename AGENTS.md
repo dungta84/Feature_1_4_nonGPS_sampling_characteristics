@@ -42,3 +42,7 @@ The owner now requires all Algorithm 1 phase outputs under `experiments/algorith
 ## Algorithm 1 runs - reaffirmed 2026-10-15
 
 All Algorithm 1 runs, including preview/debug runs, must be stored under `experiments/algorithm_1/testing/<phase>/runs/`. Do not create phase-local `runs/` folders. The owner reaffirmed this rule; it supersedes the earlier Phase 06 preview task output location. Phase 06 partition previews belong in `testing/phase_06_descriptor/runs/`. Keep run contents unchanged during relocation, update script defaults and documentation links, and regenerate `testing/RUN_INDEX.md`. Code/config/docs remain in their phase folders.
+
+## Approved flow and trials — 2026-10-16
+
+The owner approved the Lab/Otsu crowns -> 106 convex hulls without EDT -> 171 numerical candidates -> CC medoids tau_s=80 px -> 21 centers -> raw W_geom/W_app and 128D S at R=80 px flow. `experiments/algorithm_1/testing/APPROVED_FLOW.json` identifies selected Phase 03/05/06 output bundles. Keep only those approved bundles directly under phase `runs/`; new experiments, comparisons, validation and previews default to `runs/trials/` in fresh subdirectories. Historical Phase 08 results are under `results/trials/`. Preserve complete historical run bytes and source provenance. Matching remains outside this approved flow. See `testing/docs/APPROVED_FLOW.md` and its relocation manifest. No geometry changes are authorized by this organization.

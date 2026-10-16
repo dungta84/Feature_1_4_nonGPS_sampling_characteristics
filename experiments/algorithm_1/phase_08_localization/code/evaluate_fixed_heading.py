@@ -136,7 +136,7 @@ def main(argv=None):
     ap.add_argument("--reference", type=Path, default=HERE / "rung-ngap-man-can-gio-viviu-14.jpg")
     ap.add_argument("--query", type=Path)
     ap.add_argument("--gt", type=Path, help="evaluation-only crop sidecar")
-    ap.add_argument("--out", type=Path, default=EXPERIMENT / "runs/fixed_heading" / RUN_ID)
+    ap.add_argument("--out", type=Path, default=EXPERIMENT / "runs/trials/fixed_heading" / RUN_ID)
     a = ap.parse_args(argv)
     if bool(a.query) != bool(a.gt):
         ap.error("--query and --gt must be supplied together")

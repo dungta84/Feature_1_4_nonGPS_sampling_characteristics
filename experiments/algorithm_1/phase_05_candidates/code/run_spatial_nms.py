@@ -184,7 +184,7 @@ def main(argv=None):
     if len(cfg['coverage_grid_shape']) != 2 or any(not isinstance(v, int) or v <= 0 for v in cfg['coverage_grid_shape']):
         raise ValueError('Invalid coverage grid')
     rgb, raw, checked, valid, gsd, geoms, extent, hashes, protected = load_inputs(cfg, args.config.resolve())
-    run = ROOT / 'experiments/algorithm_1/testing/phase_05_candidates/runs' / datetime.now(
+    run = ROOT / 'experiments/algorithm_1/testing/phase_05_candidates/runs/trials' / datetime.now(
         timezone(timedelta(hours=7))).strftime('run_%Y%m%d_%H%M%S_%f_spatial_nms')
     run.mkdir(parents=True, exist_ok=False)
     for name in ('figures', 'geometry', 'metrics', 'logs'):

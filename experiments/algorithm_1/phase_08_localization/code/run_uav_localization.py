@@ -4,7 +4,7 @@ Part A reproduces the worked example of Sec. 11.4 of the SABD paper.
 Part B runs the full pipeline (Sec. 12) on a deterministic synthetic forest:
 16 georeferenced 30 m x 30 m reference tiles and 16 perturbed UAV queries.
 
-Outputs (experiments/algorithm_1/testing/phase_08_localization/results/output/): results.json, candidates_T11.csv,
+Outputs (experiments/algorithm_1/testing/phase_08_localization/results/trials/output/): results.json, candidates_T11.csv,
 localization.csv, figure_pipeline.png (if matplotlib is installed).
 """
 from __future__ import annotations
@@ -25,7 +25,7 @@ from gvd_uav.uav_localization import (build_reference_database, extract_candidat
 ROOT = Path(__file__).resolve().parents[4]
 EXPERIMENT = ROOT / "experiments/algorithm_1/testing/phase_08_localization"
 RUN_ID = datetime.now().strftime("run_%Y%m%d_%H%M%S_%f")
-OUT = EXPERIMENT / "runs/synthetic_localization" / RUN_ID
+OUT = EXPERIMENT / "runs/trials/synthetic_localization" / RUN_ID
 SEED = 0
 
 

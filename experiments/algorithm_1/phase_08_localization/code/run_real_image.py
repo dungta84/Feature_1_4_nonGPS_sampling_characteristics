@@ -45,7 +45,7 @@ ROOT = Path(__file__).resolve().parents[4]
 EXPERIMENT = ROOT / "experiments/algorithm_1/testing/phase_08_localization"
 RUN_ID = datetime.now().strftime("run_%Y%m%d_%H%M%S_%f")
 HERE = ROOT / "examples"
-OUT = EXPERIMENT / "runs/real_image" / RUN_ID
+OUT = EXPERIMENT / "runs/trials/real_image" / RUN_ID
 SEED = 0
 
 

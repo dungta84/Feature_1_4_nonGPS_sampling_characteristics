@@ -171,7 +171,7 @@ def main(argv=None):
     rgb, records, gsd, hashes = load_source(cfg)
     hashes[str(long_path(args.config))] = sha256(args.config)
     phi, g = paper_example_fields(rgb)
-    run = long_path(ROOT/'experiments/algorithm_1/testing/phase_06_descriptor/runs'/datetime.now(
+    run = long_path(ROOT/'experiments/algorithm_1/testing/phase_06_descriptor/runs/trials'/datetime.now(
         timezone(timedelta(hours=7))).strftime('run_%Y%m%d_%H%M%S_%f_integral_tau80'))
     run.mkdir(parents=True, exist_ok=False)
     print(str(run), flush=True)

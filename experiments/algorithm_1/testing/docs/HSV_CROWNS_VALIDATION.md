@@ -40,11 +40,11 @@ Không dùng Lab/Otsu. Appearance g, morphology, watershed và polygon conversio
 
 ## Mở output
 
-- [Input JPEG](../phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/figures/input.jpg)
-- [Hình so sánh input / labels / compact sets](../phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/figures/hsv_crowns_comparison.png)
-- [HSV + crowns overlay](../phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/figures/hsv_crowns.png)
-- [Compact sets overlay](../phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/figures/compact_sets_hsv_crowns.png)
-- [Summary](../phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/summary.md)
+- [Input JPEG](../phase_03_compact_sets/runs/trials/segmentation_comparison/sources/hsv_crowns/figures/input.jpg)
+- [Hình so sánh input / labels / compact sets](../phase_03_compact_sets/runs/trials/segmentation_comparison/sources/hsv_crowns/figures/hsv_crowns_comparison.png)
+- [HSV + crowns overlay](../phase_03_compact_sets/runs/trials/segmentation_comparison/sources/hsv_crowns/figures/hsv_crowns.png)
+- [Compact sets overlay](../phase_03_compact_sets/runs/trials/segmentation_comparison/sources/hsv_crowns/figures/compact_sets_hsv_crowns.png)
+- [Summary](../phase_03_compact_sets/runs/trials/segmentation_comparison/sources/hsv_crowns/summary.md)
 
 Metrics, GeoJSON, NPZ và log đi cùng lượt chạy. Các hình đã kiểm tra trực quan; file input đối chiếu hash/RGB thành công. Dependency phát sinh scikit-image/NumPy deprecation warning, không làm dừng chạy. Tests đã thêm HSV + crowns vào audit geometry và expected-failure canopy coverage; expected failure không làm phase PASS.
 

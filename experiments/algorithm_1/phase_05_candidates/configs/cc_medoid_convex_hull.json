@@ -1,6 +1,6 @@
 {
-  "source_run": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_094735_784843_hull_distance_no_edt",
-  "thresholds_px": [20, 40, 60, 80, 100, 120],
+  "source_run": "experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261015_094735_784843_hull_distance_no_edt",
+  "thresholds_px": [80],
   "tie_tolerance_px": 0.001,
   "benchmark_warmups": 3,
   "benchmark_repetitions": 31

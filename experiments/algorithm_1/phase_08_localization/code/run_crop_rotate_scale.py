@@ -46,7 +46,7 @@ ROOT = Path(__file__).resolve().parents[4]
 EXPERIMENT = ROOT / "experiments/algorithm_1/testing/phase_08_localization"
 RUN_ID = datetime.now().strftime("run_%Y%m%d_%H%M%S_%f")
 HERE = ROOT / "examples"
-OUT = EXPERIMENT / "runs/crop_rotate_scale" / RUN_ID
+OUT = EXPERIMENT / "runs/trials/crop_rotate_scale" / RUN_ID
 IMAGE = HERE / "rung-ngap-man-can-gio-viviu-14.jpg"
 GSD = 0.10
 Q_M = 30.0
@@ -105,7 +105,7 @@ def main():
     args = ap.parse_args()
     SEG_BASE = dict(veg_feature=args.veg, region_mode=args.regions)
     if (args.veg, args.regions) != ("lab", "crowns"):
-        OUT = EXPERIMENT / f"runs/crop_rotate_scale_{args.veg}_{args.regions}" / RUN_ID
+        OUT = EXPERIMENT / f"runs/trials/crop_rotate_scale_{args.veg}_{args.regions}" / RUN_ID
     OUT.mkdir(parents=True, exist_ok=True)
     print(f"segmentation: veg_feature={args.veg}, region_mode={args.regions}")
     allsum = {}

@@ -1,6 +1,8 @@
 {
-  "source_run": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_100607_826001_cc_medoid_convex_hull_no_edt",
+  "source_run": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261016_105021_979654_approved_flow",
   "tau_s_px": 80,
-  "radii_px": [40, 80, 120, 160],
+  "radii_px": [
+    80
+  ],
   "primary_radius_px": 80
 }

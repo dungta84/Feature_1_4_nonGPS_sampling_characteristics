@@ -137,7 +137,7 @@ def main():
     if cfg['benchmark_warmups']<0 or cfg['benchmark_repetitions']<1:
         raise ValueError('Invalid timing repetition count')
     rgb,hulls,raw,checked,gsd,extent,protected,hashes = load_inputs(cfg,args.config.resolve())
-    run = ROOT/'experiments/algorithm_1/testing/phase_05_candidates/runs'/datetime.now(
+    run = ROOT/'experiments/algorithm_1/testing/phase_05_candidates/runs/trials'/datetime.now(
         timezone(timedelta(hours=7))).strftime('run_%Y%m%d_%H%M%S_%f_cc_medoid_convex_hull_no_edt')
     print(run,flush=True)
     # Explicit Windows extended path syntax keeps descriptive filenames usable

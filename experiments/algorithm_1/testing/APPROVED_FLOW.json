@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "flow_id": "run_20261016_105021_979654_approved_flow",
+  "selected": {
+    "tau_s_px": 80,
+    "radius_px": 80,
+    "ring_edges_px": [
+      0,
+      20,
+      40,
+      60,
+      80
+    ],
+    "sectors": 16,
+    "pixel_area": 1,
+    "normalized": false
+  },
+  "phase_runs": {
+    "3": "experiments/algorithm_1/testing/phase_03_compact_sets/runs/run_20261016_105021_979654_approved_flow",
+    "5": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261016_105021_979654_approved_flow",
+    "6": "experiments/algorithm_1/testing/phase_06_descriptor/runs/run_20261016_105021_979654_approved_flow"
+  },
+  "image": "examples/rung-ngap-man-can-gio-viviu-14.jpg",
+  "image_sha256": "a887e13365ee9d3366bf62581de5f28232bd6be6414cb72556c2a3646b349589",
+  "stage": "descriptor_computed_matching_not_implemented",
+  "archive_manifest": "experiments/algorithm_1/testing/docs/APPROVED_FLOW_RELOCATION.json"
+}

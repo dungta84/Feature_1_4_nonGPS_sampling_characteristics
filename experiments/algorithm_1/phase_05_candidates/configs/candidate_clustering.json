@@ -1,5 +1,5 @@
 {
-  "source_run": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261014_222936_729740_lab_hull_edt",
+  "source_run": "experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261014_222936_729740_lab_hull_edt",
   "tie_tolerance_px": 0.001,
   "thresholds_px": [20, 40, 60, 120],
   "expected_counts": {"20": 122, "40": 88, "60": 40, "120": 7}

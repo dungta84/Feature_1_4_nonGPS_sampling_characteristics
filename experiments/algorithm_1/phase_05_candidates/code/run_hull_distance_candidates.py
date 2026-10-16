@@ -27,7 +27,7 @@ from experiments.overlap_resolution.common import load_geometries
 from experiments.overlap_resolution.metrics import family_report
 
 ROOT = Path(__file__).resolve().parents[4]
-OUTPUT_ROOT = ROOT/'experiments/algorithm_1/testing/phase_05_candidates/runs'
+OUTPUT_ROOT = ROOT/'experiments/algorithm_1/testing/phase_05_candidates/runs/trials'
 
 
 def snapshot(paths):

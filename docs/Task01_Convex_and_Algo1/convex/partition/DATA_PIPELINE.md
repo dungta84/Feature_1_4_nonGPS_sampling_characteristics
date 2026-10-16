@@ -36,7 +36,7 @@ No Voronoi diagram, candidate extraction or Algorithm 1 is called here.
 
 | Input | Inventory | Purpose |
 |---|---|---|
-| [Historical crowns](../../../../experiments/algorithm_1/testing/phase_08_localization/results/output_steps/C_k_crowns.geojson) | 106 simple hole-free Polygon features, IDs 1–106; 8,205 vertices excluding closure; all validated nonconvex | Actual full partition experiment |
+| [Historical crowns](../../../../experiments/algorithm_1/testing/phase_08_localization/results/trials/output_steps/C_k_crowns.geojson) | 106 simple hole-free Polygon features, IDs 1–106; 8,205 vertices excluding closure; all validated nonconvex | Actual full partition experiment |
 | [Original aerial image](../../../../examples/rung-ngap-man-can-gio-viviu-14.jpg) | RGB JPEG, 876×1095 | Same before/after background |
 | [Convex controls](../../../../tests/fixtures/convexity/synthetic_convex_polygons.geojson) | 20 known convex polygons, 420 vertices, 10 CW / 10 CCW | Verify that convex input remains one identical represented polygon |
 | [Partition fixtures](../../../../tests/fixtures/partition/partition_cases.geojson) | 26 known concave polygons: L, U, plus 3 families × 8 sizes | Correctness teaching examples and scaling |
@@ -145,7 +145,7 @@ A same-total-area negative test proves that area equality alone is insufficient.
 ## 5. Outputs and how to read them
 
 All partition outputs belong under
-[results/convex_partition/partition](../../../../experiments/convex_partition/partition/).
+[results/convex_partition/partition](../../../../experiments/trials/convex_partition/partition/).
 Classification-only output belongs under its sibling check_convex directory.
 **Partition convex_controls remains here**: it tests partition behavior on
 convex input, not merely classification.

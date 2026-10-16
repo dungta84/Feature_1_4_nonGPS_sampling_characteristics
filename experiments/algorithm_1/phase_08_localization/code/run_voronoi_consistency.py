@@ -19,7 +19,7 @@ scale with s, kappa is unchanged.
 Part A checks the lemma exactly (geometric windows, no image resampling).
 Part B measures what survives in real test images: crops of the reference
 image that are rotated, resized, perturbed and segmented again.
-Outputs: experiments/algorithm_1/testing/phase_08_localization/results/output_consistency/.
+Outputs: experiments/algorithm_1/testing/phase_08_localization/results/trials/output_consistency/.
 """
 from __future__ import annotations
 
@@ -43,7 +43,7 @@ ROOT = Path(__file__).resolve().parents[4]
 EXPERIMENT = ROOT / "experiments/algorithm_1/testing/phase_08_localization"
 RUN_ID = datetime.now().strftime("run_%Y%m%d_%H%M%S_%f")
 HERE = ROOT / "examples"
-OUT = EXPERIMENT / "runs/voronoi_consistency" / RUN_ID
+OUT = EXPERIMENT / "runs/trials/voronoi_consistency" / RUN_ID
 IMAGE = HERE / "rung-ngap-man-can-gio-viviu-14.jpg"
 GSD = 0.10
 Q_M = 30.0

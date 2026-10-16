@@ -13,10 +13,10 @@ summary, original RGB and consumed upstream summaries are hash-checked.
 Historical source runs now under `runs/trials/` are resolved by unique basename;
 their original JSON and stored paths are preserved.
 
-Current result: [run summary](../../testing/phase_06_descriptor/runs/run_20261016_102125_241657_integral_tau80/summary.md),
-[metrics](../../testing/phase_06_descriptor/runs/run_20261016_102125_241657_integral_tau80/metrics/summary.json),
-[R=80 overview](../../testing/phase_06_descriptor/runs/run_20261016_102125_241657_integral_tau80/figures/overview_R80.png),
-[candidate 2 detail](../../testing/phase_06_descriptor/runs/run_20261016_102125_241657_integral_tau80/figures/candidate_2.png).
+Current result: [run summary](../../testing/phase_06_descriptor/runs/trials/run_20261016_102125_241657_integral_tau80/summary.md),
+[metrics](../../testing/phase_06_descriptor/runs/trials/run_20261016_102125_241657_integral_tau80/metrics/summary.json),
+[R=80 overview](../../testing/phase_06_descriptor/runs/trials/run_20261016_102125_241657_integral_tau80/figures/overview_R80.png),
+[candidate 2 detail](../../testing/phase_06_descriptor/runs/trials/run_20261016_102125_241657_integral_tau80/figures/candidate_2.png).
 The earlier `run_20261016_102034_020258_integral_tau80` is a preserved development
 run; the linked run uses the final float64 handling for empty/outside ROIs.
 Generated run files remain ignored by Git; implementation/config/report are committed.
