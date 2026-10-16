@@ -1,0 +1,24 @@
+[build-system]
+requires = ["scikit-build-core>=0.10", "pybind11>=2.12", "ninja>=1.11"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "uav-rdp-experiment"
+version = "0.1.0"
+description = "Independent OpenCV polygon boundary RDP experiment"
+requires-python = ">=3.12"
+dependencies = ["gvd-uav>=0.1.0", "numpy>=1.24", "shapely>=2.0", "matplotlib>=3.7", "pillow>=9"]
+
+[project.scripts]
+uav-rdp-experiment = "uav_rdp_experiment.cli:main"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.scikit-build]
+wheel.packages = ["python/uav_rdp_experiment"]
+cmake.build-type = "Release"
+build-dir = "b"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

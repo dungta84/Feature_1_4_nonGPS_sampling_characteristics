@@ -1,0 +1,50 @@
+# Local Python environments and caches
+/.venv*/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local tool installations and Windows/CMake build outputs
+/.tools/
+/.tmp_build/
+/build/
+/build_*/
+/dist/
+*.egg-info/
+*.pyd
+*.obj
+*.o
+*.lib
+*.dll
+*.exe
+CMakeFiles/
+CMakeCache.txt
+*.log
+
+# Generated personal data/maps/results; existing tracked examples stay tracked
+/data/
+/map_*/
+/results/
+/examples/output*/
+
+# Fresh experiment runs; source/configuration/docs remain reviewable
+/experiments/**/runs/
+/experiments/compact_set_audit/run_*/
+/experiments/algorithm_1/phase_08_localization/results/fixed_heading*/
+/experiments/algorithm_1/phase_08_localization/results/output_verification_*/
+/experiments/algorithm_1/testing/**/results/fixed_heading*/
+/experiments/algorithm_1/testing/**/results/output_verification_*/
+
+# Local editor settings and credentials
+/.vscode/
+/.idea/
+.env
+.env.*
+!.env.example
+/.claude/

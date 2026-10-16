@@ -1,0 +1,3835 @@
+{
+  "scope": "Task02 Deliverable 1 Step B; no Algorithm 1/Voronoi integration",
+  "generated_at_utc": "2026-10-09T07:58:04.215297+00:00",
+  "algorithm": "hertel_mehlhorn",
+  "selected_as_primary": false,
+  "provenance": {
+    "geojson": "C:\\Personal\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\results\\convex_partition\\check_convex\\check_convex_convex\\run_2026_10_09_01\\geometry\\synthetic_convex_polygons.geojson",
+    "geojson_sha256": "c4a3dd5518266a4e7c2de35532b61fafcc56bcc54521bdf74faaba61ce1c3128",
+    "image": null,
+    "image_sha256": null,
+    "selected_region_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ]
+  },
+  "coordinates": {
+    "units": "m",
+    "axes": "x right, y up; local non-geographic frame",
+    "image_extent": null,
+    "image_origin": null,
+    "assumed_gsd_m_per_px": null
+  },
+  "backend": {
+    "cgal_version": "6.2.1-I-900",
+    "kernel": "CGAL::Exact_predicates_exact_constructions_kernel",
+    "compiler": "MSVC",
+    "compiler_version": "195136260",
+    "cpp_standard": 201703,
+    "build_type": "Release (NDEBUG)",
+    "clock": "std::chrono::steady_clock"
+  },
+  "runtime": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel"
+  },
+  "counts": {
+    "total_regions": 20,
+    "valid_inputs": 20,
+    "successful_partitions": 20,
+    "failures": 0,
+    "unchanged_convex": 20,
+    "total_pieces": 20,
+    "tiny_pieces": 0
+  },
+  "tolerances": {
+    "area_absolute": 1e-09,
+    "area_relative": 1e-10,
+    "boundary": 1e-08,
+    "tiny_piece_fraction": 0.001,
+    "note": "Reporting checks only; exact CGAL validator must also pass."
+  },
+  "timings": {
+    "parse_ms": 0.24580000001606095,
+    "first_pass_ms": 11.055900000087604,
+    "benchmark_wall_ms": 11313.839199999962,
+    "samples": 31,
+    "warmups": 5,
+    "min_sample_ms": 10.0,
+    "boundary": "native algorithm plus CGAL piece construction/destruction; validation, verification, bindings and export excluded",
+    "csv_geojson_figures_export_ms": 1731.4752999999428
+  },
+  "failures": [],
+  "complexity": {
+    "primary_bound": "O(n) after triangulation; full-call O(n log n) not established",
+    "exact_arithmetic": "Bit complexity is additional; finite timing data does not prove Big-O.",
+    "manual": "https://doc.cgal.org/latest/Partition_2/index.html",
+    "reference": "https://doc.cgal.org/latest/Partition_2/group__PkgPartition2Ref.html"
+  },
+  "piece_area_statistics": {
+    "min": 54.0,
+    "median": 116.54827006174607,
+    "max": 153.83677391488396
+  },
+  "per_region": [
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 3,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 54.0,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CCW",
+      "orientation_reversed": false,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 4.8,
+      "convexity_time_us": 0.1,
+      "preparation_time_us": 0.4,
+      "partition_time_us": 0.4,
+      "verification_time_us": 31.3,
+      "native_export_time_us": 1.8,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              5.0,
+              7.0
+            ],
+            [
+              17.0,
+              7.0
+            ],
+            [
+              5.0,
+              16.0
+            ]
+          ],
+          "area": 54.0,
+          "parent_region_id": 1,
+          "piece_id": 1,
+          "display_id": "1.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 52.39999995865219,
+      "binding_and_uninstrumented_us": 13.599999958652191,
+      "region_id": 1,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 0.0,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 5.4e-09,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.32140000007530034,
+      "n_pieces": 1,
+      "minimum_piece_area": 54.0,
+      "median_piece_area": 54.0,
+      "maximum_piece_area": 54.0,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 0,
+      "partition_median_us": 0.32079315185546875,
+      "partition_p90_us": 0.324554443359375,
+      "iterations_per_sample": 131072,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          0.14941024780273438,
+          0.148675537109375,
+          0.146063232421875,
+          0.14742431640625,
+          0.324554443359375,
+          0.3529075622558594,
+          0.319952392578125,
+          0.31948394775390626,
+          0.32079315185546875,
+          0.31961517333984374,
+          0.3202392578125,
+          0.3206329345703125,
+          0.319952392578125,
+          0.320166015625,
+          0.319793701171875,
+          0.3231666564941406,
+          0.32048492431640624,
+          0.31917800903320315,
+          0.320208740234375,
+          0.3213409423828125,
+          0.3209228515625,
+          0.32345046997070315,
+          0.32492599487304685,
+          0.32350845336914064,
+          0.32256240844726564,
+          0.32159957885742185,
+          0.3324951171875,
+          0.3211151123046875,
+          0.32197418212890627,
+          0.32123260498046874,
+          0.3220481872558594
+        ],
+        "iterations_per_sample": 131072,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 0.32079315185546875,
+        "p90_us": 0.324554443359375,
+        "wall_ms": 1337.2962
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 3,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 57.5,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CW",
+      "orientation_reversed": true,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 8.9,
+      "convexity_time_us": 0.1,
+      "preparation_time_us": 0.3,
+      "partition_time_us": 0.3,
+      "verification_time_us": 12.0,
+      "native_export_time_us": 1.9,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              27.0,
+              7.0
+            ],
+            [
+              39.0,
+              8.0
+            ],
+            [
+              32.0,
+              17.0
+            ]
+          ],
+          "area": 57.5,
+          "parent_region_id": 2,
+          "piece_id": 1,
+          "display_id": "2.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 32.09999999853608,
+      "binding_and_uninstrumented_us": 8.599999998536077,
+      "region_id": 2,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 0.0,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 5.75e-09,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.18459999989772768,
+      "n_pieces": 1,
+      "minimum_piece_area": 57.5,
+      "median_piece_area": 57.5,
+      "maximum_piece_area": 57.5,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 1,
+      "partition_median_us": 0.32140274047851564,
+      "partition_p90_us": 0.32520217895507814,
+      "iterations_per_sample": 131072,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          0.14685440063476562,
+          0.14661483764648436,
+          0.14757308959960938,
+          0.14863357543945313,
+          0.3192298889160156,
+          0.3225250244140625,
+          0.3272743225097656,
+          0.32140274047851564,
+          0.3247230529785156,
+          0.32491455078125,
+          0.31961593627929685,
+          0.3189056396484375,
+          0.3213981628417969,
+          0.3236076354980469,
+          0.325994873046875,
+          0.32520217895507814,
+          0.3217308044433594,
+          0.3224037170410156,
+          0.3233482360839844,
+          0.3204490661621094,
+          0.32502059936523436,
+          0.31920394897460935,
+          0.3226715087890625,
+          0.32389068603515625,
+          0.32100830078125,
+          0.32085189819335935,
+          0.3317626953125,
+          0.3215309143066406,
+          0.3205085754394531,
+          0.32070388793945315,
+          0.31855621337890627
+        ],
+        "iterations_per_sample": 131072,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 0.32140274047851564,
+        "p90_us": 0.32520217895507814,
+        "wall_ms": 1335.652
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 4,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 112.0,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CCW",
+      "orientation_reversed": false,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 15.4,
+      "convexity_time_us": 0.2,
+      "preparation_time_us": 0.6,
+      "partition_time_us": 0.5,
+      "verification_time_us": 26.4,
+      "native_export_time_us": 3.7,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              48.0,
+              7.0
+            ],
+            [
+              62.0,
+              7.0
+            ],
+            [
+              62.0,
+              15.0
+            ],
+            [
+              48.0,
+              15.0
+            ]
+          ],
+          "area": 112.0,
+          "parent_region_id": 3,
+          "piece_id": 1,
+          "display_id": "3.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 59.60000009963551,
+      "binding_and_uninstrumented_us": 12.800000099635511,
+      "region_id": 3,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 0.0,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 1.1200000000000001e-08,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.13290000003962632,
+      "n_pieces": 1,
+      "minimum_piece_area": 112.0,
+      "median_piece_area": 112.0,
+      "maximum_piece_area": 112.0,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 2,
+      "partition_median_us": 0.30992889404296875,
+      "partition_p90_us": 0.3156951904296875,
+      "iterations_per_sample": 65536,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          0.17557220458984374,
+          0.17324066162109375,
+          0.175494384765625,
+          0.17370452880859374,
+          0.30891876220703124,
+          0.3082733154296875,
+          0.3151458740234375,
+          0.3212066650390625,
+          0.31075897216796877,
+          0.3148345947265625,
+          0.31474151611328127,
+          0.3114105224609375,
+          0.31155548095703123,
+          0.3156951904296875,
+          0.31651458740234373,
+          0.31134033203125,
+          0.30992889404296875,
+          0.3109405517578125,
+          0.31038360595703124,
+          0.31025390625,
+          0.31289215087890626,
+          0.3072540283203125,
+          0.31690826416015627,
+          0.30963287353515623,
+          0.30778045654296876,
+          0.3078765869140625,
+          0.30799407958984376,
+          0.30775146484375,
+          0.30965423583984375,
+          0.308148193359375,
+          0.3075775146484375
+        ],
+        "iterations_per_sample": 65536,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 0.30992889404296875,
+        "p90_us": 0.3156951904296875,
+        "wall_ms": 643.2408
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 4,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 56.0,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CW",
+      "orientation_reversed": true,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 8.1,
+      "convexity_time_us": 0.2,
+      "preparation_time_us": 0.4,
+      "partition_time_us": 0.3,
+      "verification_time_us": 16.2,
+      "native_export_time_us": 2.9,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              70.0,
+              9.0
+            ],
+            [
+              84.0,
+              9.0
+            ],
+            [
+              84.0,
+              13.0
+            ],
+            [
+              70.0,
+              13.0
+            ]
+          ],
+          "area": 56.0,
+          "parent_region_id": 4,
+          "piece_id": 1,
+          "display_id": "4.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 34.700000014709076,
+      "binding_and_uninstrumented_us": 6.600000014709078,
+      "region_id": 4,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 0.0,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 5.6000000000000005e-09,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.08330000002843008,
+      "n_pieces": 1,
+      "minimum_piece_area": 56.0,
+      "median_piece_area": 56.0,
+      "maximum_piece_area": 56.0,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 3,
+      "partition_median_us": 0.309423828125,
+      "partition_p90_us": 0.31259002685546877,
+      "iterations_per_sample": 65536,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          0.17350921630859376,
+          0.17472076416015625,
+          0.1732391357421875,
+          0.17401123046875,
+          0.3100189208984375,
+          0.30901031494140624,
+          0.30850677490234374,
+          0.30762786865234376,
+          0.31171112060546874,
+          0.3087158203125,
+          0.3131378173828125,
+          0.311199951171875,
+          0.30830535888671873,
+          0.30814971923828127,
+          0.309423828125,
+          0.31259002685546877,
+          0.31589508056640625,
+          0.30706634521484377,
+          0.310491943359375,
+          0.3105560302734375,
+          0.30970458984375,
+          0.310699462890625,
+          0.31063079833984375,
+          0.3095245361328125,
+          0.30848388671875,
+          0.3071868896484375,
+          0.310260009765625,
+          0.31993865966796875,
+          0.3113006591796875,
+          0.307464599609375,
+          0.3064605712890625
+        ],
+        "iterations_per_sample": 65536,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 0.309423828125,
+        "p90_us": 0.31259002685546877,
+        "wall_ms": 641.2937
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 5,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 116.50443055040998,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CCW",
+      "orientation_reversed": false,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 13.2,
+      "convexity_time_us": 0.1,
+      "preparation_time_us": 0.5,
+      "partition_time_us": 0.2,
+      "verification_time_us": 27.5,
+      "native_export_time_us": 5.4,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              18.0,
+              33.0
+            ],
+            [
+              13.163119,
+              39.657396
+            ],
+            [
+              5.336881,
+              37.114497
+            ],
+            [
+              5.336881,
+              28.885503
+            ],
+            [
+              13.163119,
+              26.342604
+            ]
+          ],
+          "area": 116.50443055040998,
+          "parent_region_id": 5,
+          "piece_id": 1,
+          "display_id": "5.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 53.10000005920301,
+      "binding_and_uninstrumented_us": 6.200000059203013,
+      "region_id": 5,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 0.0,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 1.1650443055040999e-08,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.08509999997841078,
+      "n_pieces": 1,
+      "minimum_piece_area": 116.50443055040998,
+      "median_piece_area": 116.50443055040998,
+      "maximum_piece_area": 116.50443055040998,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 4,
+      "partition_median_us": 0.2032989501953125,
+      "partition_p90_us": 0.206964111328125,
+      "iterations_per_sample": 65536,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          0.20190582275390626,
+          0.20542449951171876,
+          0.2043212890625,
+          0.2026580810546875,
+          0.20460662841796876,
+          0.20832366943359376,
+          0.20370025634765626,
+          0.20117645263671874,
+          0.20251922607421874,
+          0.20196075439453126,
+          0.20520477294921874,
+          0.203521728515625,
+          0.2032989501953125,
+          0.20217437744140626,
+          0.20239715576171874,
+          0.20516815185546874,
+          0.20279083251953126,
+          0.2019073486328125,
+          0.2022613525390625,
+          0.201959228515625,
+          0.20496978759765624,
+          0.2043121337890625,
+          0.20269622802734374,
+          0.20406646728515626,
+          0.20782470703125,
+          0.206964111328125,
+          0.2103759765625,
+          0.20213623046875,
+          0.204364013671875,
+          0.2022552490234375,
+          0.202105712890625
+        ],
+        "iterations_per_sample": 65536,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 0.2032989501953125,
+        "p90_us": 0.206964111328125,
+        "wall_ms": 440.83209999999997
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 5,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 116.50443055040998,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CW",
+      "orientation_reversed": true,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 11.9,
+      "convexity_time_us": 0.1,
+      "preparation_time_us": 0.5,
+      "partition_time_us": 0.2,
+      "verification_time_us": 27.9,
+      "native_export_time_us": 5.3,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              39.657396,
+              35.163119
+            ],
+            [
+              33.0,
+              40.0
+            ],
+            [
+              26.342604,
+              35.163119
+            ],
+            [
+              28.885503,
+              27.336881
+            ],
+            [
+              37.114497,
+              27.336881
+            ]
+          ],
+          "area": 116.50443055040998,
+          "parent_region_id": 6,
+          "piece_id": 1,
+          "display_id": "6.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 52.20000002736924,
+      "binding_and_uninstrumented_us": 6.300000027369244,
+      "region_id": 6,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 1.4210854715202004e-14,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 1.1650443055040999e-08,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.08279999997284904,
+      "n_pieces": 1,
+      "minimum_piece_area": 116.50443055040998,
+      "median_piece_area": 116.50443055040998,
+      "maximum_piece_area": 116.50443055040998,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 5,
+      "partition_median_us": 0.2016143798828125,
+      "partition_p90_us": 0.203265380859375,
+      "iterations_per_sample": 65536,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          0.20423736572265624,
+          0.20119781494140626,
+          0.20457305908203124,
+          0.2019134521484375,
+          0.2018829345703125,
+          0.203265380859375,
+          0.20123291015625,
+          0.202545166015625,
+          0.2016143798828125,
+          0.2021087646484375,
+          0.202850341796875,
+          0.203057861328125,
+          0.20140228271484376,
+          0.20118865966796876,
+          0.2008209228515625,
+          0.20019989013671874,
+          0.20149993896484375,
+          0.20080718994140626,
+          0.2012969970703125,
+          0.2000885009765625,
+          0.20246734619140624,
+          0.2021759033203125,
+          0.20064849853515626,
+          0.20076141357421876,
+          0.201104736328125,
+          0.20036773681640624,
+          0.20143585205078124,
+          0.20208892822265626,
+          0.20250701904296875,
+          0.20271453857421876,
+          0.20433349609375
+        ],
+        "iterations_per_sample": 65536,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 0.2016143798828125,
+        "p90_us": 0.203265380859375,
+        "wall_ms": 436.7552
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 6,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 127.30573800000002,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CCW",
+      "orientation_reversed": false,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 13.1,
+      "convexity_time_us": 0.2,
+      "preparation_time_us": 0.5,
+      "partition_time_us": 0.2,
+      "verification_time_us": 30.9,
+      "native_export_time_us": 5.9,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              62.0,
+              33.0
+            ],
+            [
+              58.5,
+              39.062178
+            ],
+            [
+              51.5,
+              39.062178
+            ],
+            [
+              48.0,
+              33.0
+            ],
+            [
+              51.5,
+              26.937822
+            ],
+            [
+              58.5,
+              26.937822
+            ]
+          ],
+          "area": 127.30573800000002,
+          "parent_region_id": 7,
+          "piece_id": 1,
+          "display_id": "7.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 56.39999994855316,
+      "binding_and_uninstrumented_us": 5.599999948553162,
+      "region_id": 7,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 0.0,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 1.2730573800000003e-08,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.09039999997639825,
+      "n_pieces": 1,
+      "minimum_piece_area": 127.30573800000002,
+      "median_piece_area": 127.30573800000002,
+      "maximum_piece_area": 127.30573800000002,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 6,
+      "partition_median_us": 0.22960662841796875,
+      "partition_p90_us": 0.2322998046875,
+      "iterations_per_sample": 65536,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          0.2273223876953125,
+          0.23188018798828125,
+          0.229486083984375,
+          0.230999755859375,
+          0.22876129150390626,
+          0.22768096923828124,
+          0.2322998046875,
+          0.22921295166015626,
+          0.23039093017578124,
+          0.22960662841796875,
+          0.22879486083984374,
+          0.22812042236328126,
+          0.23047943115234376,
+          0.22953338623046876,
+          0.22945709228515626,
+          0.2318695068359375,
+          0.2303985595703125,
+          0.2314178466796875,
+          0.22762908935546874,
+          0.2278289794921875,
+          0.226715087890625,
+          0.23790130615234376,
+          0.23156280517578126,
+          0.2297607421875,
+          0.23284759521484374,
+          0.23030242919921876,
+          0.23083953857421874,
+          0.22954559326171875,
+          0.233685302734375,
+          0.2287628173828125,
+          0.2293182373046875
+        ],
+        "iterations_per_sample": 65536,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 0.22960662841796875,
+        "p90_us": 0.2322998046875,
+        "wall_ms": 497.8155
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 6,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 127.30573800000006,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CW",
+      "orientation_reversed": true,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 13.3,
+      "convexity_time_us": 0.2,
+      "preparation_time_us": 0.6,
+      "partition_time_us": 0.2,
+      "verification_time_us": 31.1,
+      "native_export_time_us": 6.0,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              83.062178,
+              36.5
+            ],
+            [
+              77.0,
+              40.0
+            ],
+            [
+              70.937822,
+              36.5
+            ],
+            [
+              70.937822,
+              29.5
+            ],
+            [
+              77.0,
+              26.0
+            ],
+            [
+              83.062178,
+              29.5
+            ]
+          ],
+          "area": 127.30573800000006,
+          "parent_region_id": 8,
+          "piece_id": 1,
+          "display_id": "8.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 57.50000002535671,
+      "binding_and_uninstrumented_us": 6.100000025356707,
+      "region_id": 8,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 0.0,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 1.2730573800000006e-08,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.09309999995821272,
+      "n_pieces": 1,
+      "minimum_piece_area": 127.30573800000006,
+      "median_piece_area": 127.30573800000006,
+      "maximum_piece_area": 127.30573800000006,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 7,
+      "partition_median_us": 0.2305633544921875,
+      "partition_p90_us": 0.23387298583984376,
+      "iterations_per_sample": 65536,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          0.239678955078125,
+          0.2285430908203125,
+          0.230810546875,
+          0.2305633544921875,
+          0.2299224853515625,
+          0.229681396484375,
+          0.23121185302734376,
+          0.23000640869140626,
+          0.235174560546875,
+          0.23086395263671874,
+          0.23169403076171874,
+          0.230322265625,
+          0.23387298583984376,
+          0.2304595947265625,
+          0.23031005859375,
+          0.2293060302734375,
+          0.23213653564453124,
+          0.2318634033203125,
+          0.22959747314453124,
+          0.228863525390625,
+          0.229534912109375,
+          0.23834075927734374,
+          0.23087005615234374,
+          0.23069000244140625,
+          0.2293243408203125,
+          0.2295745849609375,
+          0.22849273681640625,
+          0.23104095458984375,
+          0.22764434814453124,
+          0.2316925048828125,
+          0.23075103759765625
+        ],
+        "iterations_per_sample": 65536,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 0.2305633544921875,
+        "p90_us": 0.23387298583984376,
+        "wall_ms": 500.01570000000004
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 5,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 103.5,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CCW",
+      "orientation_reversed": false,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 9.9,
+      "convexity_time_us": 0.2,
+      "preparation_time_us": 0.5,
+      "partition_time_us": 0.1,
+      "verification_time_us": 22.4,
+      "native_export_time_us": 4.2,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              5.0,
+              51.0
+            ],
+            [
+              15.0,
+              50.0
+            ],
+            [
+              18.0,
+              56.0
+            ],
+            [
+              13.0,
+              61.0
+            ],
+            [
+              6.0,
+              59.0
+            ]
+          ],
+          "area": 103.5,
+          "parent_region_id": 9,
+          "piece_id": 1,
+          "display_id": "9.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 43.100000084450585,
+      "binding_and_uninstrumented_us": 5.800000084450588,
+      "region_id": 9,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 0.0,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 1.035e-08,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.08300000001781882,
+      "n_pieces": 1,
+      "minimum_piece_area": 103.5,
+      "median_piece_area": 103.5,
+      "maximum_piece_area": 103.5,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 8,
+      "partition_median_us": 0.2030731201171875,
+      "partition_p90_us": 0.20635223388671875,
+      "iterations_per_sample": 65536,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          0.20293426513671875,
+          0.204083251953125,
+          0.2013214111328125,
+          0.206463623046875,
+          0.2028533935546875,
+          0.2014068603515625,
+          0.2006805419921875,
+          0.20025177001953126,
+          0.204400634765625,
+          0.20457916259765624,
+          0.20227203369140626,
+          0.20577850341796874,
+          0.2032745361328125,
+          0.20216064453125,
+          0.20690460205078126,
+          0.2030731201171875,
+          0.20257568359375,
+          0.2029144287109375,
+          0.20635223388671875,
+          0.2046112060546875,
+          0.210321044921875,
+          0.202850341796875,
+          0.2010009765625,
+          0.2024169921875,
+          0.20601806640625,
+          0.20395050048828126,
+          0.20246429443359376,
+          0.2032501220703125,
+          0.20446929931640626,
+          0.20428009033203126,
+          0.20219268798828124
+        ],
+        "iterations_per_sample": 65536,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 0.2030731201171875,
+        "p90_us": 0.20635223388671875,
+        "wall_ms": 440.45709999999997
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 7,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 116.5,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CW",
+      "orientation_reversed": true,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 13.3,
+      "convexity_time_us": 0.2,
+      "preparation_time_us": 0.6,
+      "partition_time_us": 0.2,
+      "verification_time_us": 33.6,
+      "native_export_time_us": 7.8,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              26.0,
+              53.0
+            ],
+            [
+              29.0,
+              50.0
+            ],
+            [
+              35.0,
+              49.0
+            ],
+            [
+              39.0,
+              53.0
+            ],
+            [
+              38.0,
+              59.0
+            ],
+            [
+              33.0,
+              61.0
+            ],
+            [
+              27.0,
+              59.0
+            ]
+          ],
+          "area": 116.5,
+          "parent_region_id": 10,
+          "piece_id": 1,
+          "display_id": "10.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 61.30000008397474,
+      "binding_and_uninstrumented_us": 5.600000083974734,
+      "region_id": 10,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 0.0,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 1.165e-08,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.09169999998448475,
+      "n_pieces": 1,
+      "minimum_piece_area": 116.5,
+      "median_piece_area": 116.5,
+      "maximum_piece_area": 116.5,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 9,
+      "partition_median_us": 0.26107177734375,
+      "partition_p90_us": 0.26466064453125,
+      "iterations_per_sample": 65536,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          0.26096954345703127,
+          0.2590057373046875,
+          0.258740234375,
+          0.26492156982421877,
+          0.2598480224609375,
+          0.26042327880859373,
+          0.2616241455078125,
+          0.263458251953125,
+          0.26324920654296874,
+          0.26715850830078125,
+          0.26466064453125,
+          0.25864410400390625,
+          0.26107177734375,
+          0.2625244140625,
+          0.26115264892578127,
+          0.25991363525390626,
+          0.26396331787109373,
+          0.26169891357421876,
+          0.26012725830078126,
+          0.26335601806640624,
+          0.260540771484375,
+          0.25909271240234377,
+          0.26220245361328126,
+          0.2593963623046875,
+          0.26003265380859375,
+          0.26562652587890623,
+          0.2614105224609375,
+          0.26148834228515627,
+          0.26100006103515627,
+          0.25854644775390623,
+          0.25937957763671876
+        ],
+        "iterations_per_sample": 65536,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 0.26107177734375,
+        "p90_us": 0.26466064453125,
+        "wall_ms": 567.3815
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 6,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 112.0,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CCW",
+      "orientation_reversed": false,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 11.1,
+      "convexity_time_us": 0.3,
+      "preparation_time_us": 0.5,
+      "partition_time_us": 0.2,
+      "verification_time_us": 35.6,
+      "native_export_time_us": 5.0,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              48.0,
+              51.0
+            ],
+            [
+              55.0,
+              51.0
+            ],
+            [
+              62.0,
+              51.0
+            ],
+            [
+              62.0,
+              59.0
+            ],
+            [
+              55.0,
+              59.0
+            ],
+            [
+              48.0,
+              59.0
+            ]
+          ],
+          "area": 112.0,
+          "parent_region_id": 11,
+          "piece_id": 1,
+          "display_id": "11.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 62.899999988985655,
+      "binding_and_uninstrumented_us": 10.199999988985653,
+      "region_id": 11,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 0.0,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 1.1200000000000001e-08,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.08979999995517574,
+      "n_pieces": 1,
+      "minimum_piece_area": 112.0,
+      "median_piece_area": 112.0,
+      "maximum_piece_area": 112.0,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 10,
+      "partition_median_us": 0.231158447265625,
+      "partition_p90_us": 0.23888092041015624,
+      "iterations_per_sample": 65536,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          0.23102264404296874,
+          0.235272216796875,
+          0.229864501953125,
+          0.2333953857421875,
+          0.24238128662109376,
+          0.23285980224609376,
+          0.234356689453125,
+          0.23888092041015624,
+          0.2292449951171875,
+          0.23341217041015624,
+          0.24919586181640624,
+          0.231158447265625,
+          0.23346405029296874,
+          0.24391632080078124,
+          0.2303070068359375,
+          0.22901611328125,
+          0.22955322265625,
+          0.22967529296875,
+          0.2302734375,
+          0.2281402587890625,
+          0.2308349609375,
+          0.23372039794921876,
+          0.23082275390625,
+          0.2318695068359375,
+          0.23129425048828126,
+          0.23339996337890626,
+          0.23133544921875,
+          0.23013458251953126,
+          0.22884979248046874,
+          0.2285980224609375,
+          0.229248046875
+        ],
+        "iterations_per_sample": 65536,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 0.231158447265625,
+        "p90_us": 0.23888092041015624,
+        "wall_ms": 503.1979
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 6,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 72.0,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CW",
+      "orientation_reversed": true,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 11.4,
+      "convexity_time_us": 0.3,
+      "preparation_time_us": 0.5,
+      "partition_time_us": 0.2,
+      "verification_time_us": 25.5,
+      "native_export_time_us": 4.5,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              71.0,
+              51.0
+            ],
+            [
+              77.0,
+              51.0
+            ],
+            [
+              83.0,
+              51.0
+            ],
+            [
+              77.0,
+              57.0
+            ],
+            [
+              71.0,
+              63.0
+            ],
+            [
+              71.0,
+              57.0
+            ]
+          ],
+          "area": 72.0,
+          "parent_region_id": 12,
+          "piece_id": 1,
+          "display_id": "12.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 48.49999993439269,
+      "binding_and_uninstrumented_us": 6.099999934392692,
+      "region_id": 12,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 0.0,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 7.2e-09,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.1002999999855092,
+      "n_pieces": 1,
+      "minimum_piece_area": 72.0,
+      "median_piece_area": 72.0,
+      "maximum_piece_area": 72.0,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 11,
+      "partition_median_us": 0.231591796875,
+      "partition_p90_us": 0.23561553955078124,
+      "iterations_per_sample": 65536,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          0.2411895751953125,
+          0.2289520263671875,
+          0.22829742431640626,
+          0.23080902099609374,
+          0.22832489013671875,
+          0.23630218505859374,
+          0.2333251953125,
+          0.2340362548828125,
+          0.23038330078125,
+          0.23090362548828125,
+          0.231109619140625,
+          0.231591796875,
+          0.23111114501953126,
+          0.2305999755859375,
+          0.2283355712890625,
+          0.23561553955078124,
+          0.23382568359375,
+          0.23249053955078125,
+          0.2280029296875,
+          0.232965087890625,
+          0.2426788330078125,
+          0.2337860107421875,
+          0.2317291259765625,
+          0.2334197998046875,
+          0.232183837890625,
+          0.23463592529296876,
+          0.22902679443359375,
+          0.23057861328125,
+          0.2298675537109375,
+          0.23548583984375,
+          0.230615234375
+        ],
+        "iterations_per_sample": 65536,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 0.231591796875,
+        "p90_us": 0.23561553955078124,
+        "wall_ms": 502.1095
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 10,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 144.00739584021005,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CCW",
+      "orientation_reversed": false,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 24.8,
+      "convexity_time_us": 0.3,
+      "preparation_time_us": 0.7,
+      "partition_time_us": 0.3,
+      "verification_time_us": 75.4,
+      "native_export_time_us": 13.9,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              18.0,
+              77.0
+            ],
+            [
+              16.663119,
+              81.114497
+            ],
+            [
+              13.163119,
+              83.657396
+            ],
+            [
+              8.836881,
+              83.657396
+            ],
+            [
+              5.336881,
+              81.114497
+            ],
+            [
+              4.0,
+              77.0
+            ],
+            [
+              5.336881,
+              72.885503
+            ],
+            [
+              8.836881,
+              70.342604
+            ],
+            [
+              13.163119,
+              70.342604
+            ],
+            [
+              16.663119,
+              72.885503
+            ]
+          ],
+          "area": 144.00739584021005,
+          "parent_region_id": 13,
+          "piece_id": 1,
+          "display_id": "13.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 124.00000002799061,
+      "binding_and_uninstrumented_us": 8.600000027990603,
+      "region_id": 13,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 0.0,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 1.4400739584021005e-08,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.12029999993501406,
+      "n_pieces": 1,
+      "minimum_piece_area": 144.00739584021005,
+      "median_piece_area": 144.00739584021005,
+      "maximum_piece_area": 144.00739584021005,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 12,
+      "partition_median_us": 0.343463134765625,
+      "partition_p90_us": 0.350653076171875,
+      "iterations_per_sample": 32768,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          0.3479583740234375,
+          0.3472381591796875,
+          0.348675537109375,
+          0.3381591796875,
+          0.3407012939453125,
+          0.3416534423828125,
+          0.3394805908203125,
+          0.337860107421875,
+          0.342230224609375,
+          0.34129638671875,
+          0.3435699462890625,
+          0.34921875,
+          0.3386932373046875,
+          0.350653076171875,
+          0.3501739501953125,
+          0.3453521728515625,
+          0.3498291015625,
+          0.34022216796875,
+          0.3403533935546875,
+          0.339935302734375,
+          0.3415985107421875,
+          0.343463134765625,
+          0.3440032958984375,
+          0.36741943359375,
+          0.34246826171875,
+          0.343658447265625,
+          0.37037353515625,
+          0.3421234130859375,
+          0.3420196533203125,
+          0.3575653076171875,
+          0.3477691650390625
+        ],
+        "iterations_per_sample": 32768,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 0.343463134765625,
+        "p90_us": 0.350653076171875,
+        "wall_ms": 374.0116
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 10,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 144.00737558662507,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CW",
+      "orientation_reversed": true,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 24.8,
+      "convexity_time_us": 0.2,
+      "preparation_time_us": 0.8,
+      "partition_time_us": 0.2,
+      "verification_time_us": 86.8,
+      "native_export_time_us": 15.6,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              39.913818,
+              78.095041
+            ],
+            [
+              37.949747,
+              81.949747
+            ],
+            [
+              34.095041,
+              83.913818
+            ],
+            [
+              29.822067,
+              83.237046
+            ],
+            [
+              26.762954,
+              80.177933
+            ],
+            [
+              26.086182,
+              75.904959
+            ],
+            [
+              28.050253,
+              72.050253
+            ],
+            [
+              31.904959,
+              70.086182
+            ],
+            [
+              36.177933,
+              70.762954
+            ],
+            [
+              39.237046,
+              73.822067
+            ]
+          ],
+          "area": 144.00737558662507,
+          "parent_region_id": 14,
+          "piece_id": 1,
+          "display_id": "14.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 141.60000000629225,
+      "binding_and_uninstrumented_us": 13.200000006292242,
+      "region_id": 14,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 2.842170943040401e-14,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 1.4400737558662511e-08,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.19520000000738946,
+      "n_pieces": 1,
+      "minimum_piece_area": 144.00737558662507,
+      "median_piece_area": 144.00737558662507,
+      "maximum_piece_area": 144.00737558662507,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 13,
+      "partition_median_us": 0.3457550048828125,
+      "partition_p90_us": 0.3561981201171875,
+      "iterations_per_sample": 32768,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          0.349810791015625,
+          0.3467041015625,
+          0.3438720703125,
+          0.3561981201171875,
+          0.3479461669921875,
+          0.3457275390625,
+          0.3576995849609375,
+          0.343475341796875,
+          0.344927978515625,
+          0.346063232421875,
+          0.34542236328125,
+          0.338287353515625,
+          0.3484130859375,
+          0.3413909912109375,
+          0.3426116943359375,
+          0.3483917236328125,
+          0.3428253173828125,
+          0.3564453125,
+          0.3511962890625,
+          0.3457550048828125,
+          0.33822021484375,
+          0.33834228515625,
+          0.342626953125,
+          0.341741943359375,
+          0.341973876953125,
+          0.3658538818359375,
+          0.350885009765625,
+          0.343194580078125,
+          0.3515350341796875,
+          0.348748779296875,
+          0.3526092529296875
+        ],
+        "iterations_per_sample": 32768,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 0.3457550048828125,
+        "p90_us": 0.3561981201171875,
+        "wall_ms": 375.1316
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 20,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 151.41833673690797,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CCW",
+      "orientation_reversed": false,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 66.5,
+      "convexity_time_us": 0.5,
+      "preparation_time_us": 1.6,
+      "partition_time_us": 1.2,
+      "verification_time_us": 172.2,
+      "native_export_time_us": 29.0,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              62.0,
+              77.0
+            ],
+            [
+              61.657396,
+              79.163119
+            ],
+            [
+              60.663119,
+              81.114497
+            ],
+            [
+              59.114497,
+              82.663119
+            ],
+            [
+              57.163119,
+              83.657396
+            ],
+            [
+              55.0,
+              84.0
+            ],
+            [
+              52.836881,
+              83.657396
+            ],
+            [
+              50.885503,
+              82.663119
+            ],
+            [
+              49.336881,
+              81.114497
+            ],
+            [
+              48.342604,
+              79.163119
+            ],
+            [
+              48.0,
+              77.0
+            ],
+            [
+              48.342604,
+              74.836881
+            ],
+            [
+              49.336881,
+              72.885503
+            ],
+            [
+              50.885503,
+              71.336881
+            ],
+            [
+              52.836881,
+              70.342604
+            ],
+            [
+              55.0,
+              70.0
+            ],
+            [
+              57.163119,
+              70.342604
+            ],
+            [
+              59.114497,
+              71.336881
+            ],
+            [
+              60.663119,
+              72.885503
+            ],
+            [
+              61.657396,
+              74.836881
+            ]
+          ],
+          "area": 151.41833673690797,
+          "parent_region_id": 15,
+          "piece_id": 1,
+          "display_id": "15.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 285.40000005250477,
+      "binding_and_uninstrumented_us": 14.400000052504765,
+      "region_id": 15,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 0.0,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 1.5141833673690802e-08,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.15310000003410096,
+      "n_pieces": 1,
+      "minimum_piece_area": 151.41833673690797,
+      "median_piece_area": 151.41833673690797,
+      "maximum_piece_area": 151.41833673690797,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 14,
+      "partition_median_us": 0.79080810546875,
+      "partition_p90_us": 0.814056396484375,
+      "iterations_per_sample": 16384,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          0.814056396484375,
+          0.794879150390625,
+          0.801654052734375,
+          0.78153076171875,
+          0.788665771484375,
+          0.820379638671875,
+          0.791815185546875,
+          0.77991943359375,
+          0.78475341796875,
+          0.8229736328125,
+          0.805010986328125,
+          0.802142333984375,
+          0.78699951171875,
+          0.79761962890625,
+          0.78006591796875,
+          0.79605712890625,
+          0.7909912109375,
+          0.788787841796875,
+          0.79771728515625,
+          0.790655517578125,
+          0.806842041015625,
+          0.784173583984375,
+          0.781500244140625,
+          0.822039794921875,
+          0.792962646484375,
+          0.789080810546875,
+          0.783331298828125,
+          0.79080810546875,
+          0.786932373046875,
+          0.783831787109375,
+          0.7802001953125
+        ],
+        "iterations_per_sample": 16384,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 0.79080810546875,
+        "p90_us": 0.814056396484375,
+        "wall_ms": 429.5376
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 20,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 116.59210957308215,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CW",
+      "orientation_reversed": true,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 51.9,
+      "convexity_time_us": 0.3,
+      "preparation_time_us": 1.2,
+      "partition_time_us": 0.8,
+      "verification_time_us": 147.2,
+      "native_export_time_us": 30.9,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              84.7,
+              77.0
+            ],
+            [
+              84.323135,
+              78.514183
+            ],
+            [
+              83.229431,
+              79.880148
+            ],
+            [
+              81.525946,
+              80.964183
+            ],
+            [
+              79.379431,
+              81.660177
+            ],
+            [
+              77.0,
+              81.9
+            ],
+            [
+              74.620569,
+              81.660177
+            ],
+            [
+              72.474054,
+              80.964183
+            ],
+            [
+              70.770569,
+              79.880148
+            ],
+            [
+              69.676865,
+              78.514183
+            ],
+            [
+              69.3,
+              77.0
+            ],
+            [
+              69.676865,
+              75.485817
+            ],
+            [
+              70.770569,
+              74.119852
+            ],
+            [
+              72.474054,
+              73.035817
+            ],
+            [
+              74.620569,
+              72.339823
+            ],
+            [
+              77.0,
+              72.1
+            ],
+            [
+              79.379431,
+              72.339823
+            ],
+            [
+              81.525946,
+              73.035817
+            ],
+            [
+              83.229431,
+              74.119852
+            ],
+            [
+              84.323135,
+              75.485817
+            ]
+          ],
+          "area": 116.59210957308215,
+          "parent_region_id": 16,
+          "piece_id": 1,
+          "display_id": "16.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 243.79999990742363,
+      "binding_and_uninstrumented_us": 11.499999907423643,
+      "region_id": 16,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 1.4210854715202004e-14,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 1.1659210957308216e-08,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.14850000002297747,
+      "n_pieces": 1,
+      "minimum_piece_area": 116.59210957308215,
+      "median_piece_area": 116.59210957308215,
+      "maximum_piece_area": 116.59210957308215,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 15,
+      "partition_median_us": 0.788946533203125,
+      "partition_p90_us": 0.810687255859375,
+      "iterations_per_sample": 16384,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          0.788946533203125,
+          0.78402099609375,
+          0.789593505859375,
+          0.814874267578125,
+          0.7870361328125,
+          0.784747314453125,
+          0.812347412109375,
+          0.795458984375,
+          0.805572509765625,
+          0.810687255859375,
+          0.78466796875,
+          0.782330322265625,
+          0.78238525390625,
+          0.79803466796875,
+          0.78665771484375,
+          0.798565673828125,
+          0.8098876953125,
+          0.80684814453125,
+          0.804559326171875,
+          0.800140380859375,
+          0.7948486328125,
+          0.796356201171875,
+          0.78748779296875,
+          0.77760009765625,
+          0.782562255859375,
+          0.783148193359375,
+          0.78287353515625,
+          0.777471923828125,
+          0.782763671875,
+          0.82091064453125,
+          0.7801025390625
+        ],
+        "iterations_per_sample": 16384,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 0.788946533203125,
+        "p90_us": 0.810687255859375,
+        "wall_ms": 429.644
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 50,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 153.53321218223005,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CCW",
+      "orientation_reversed": false,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 125.9,
+      "convexity_time_us": 0.5,
+      "preparation_time_us": 2.8,
+      "partition_time_us": 1.0,
+      "verification_time_us": 376.2,
+      "native_export_time_us": 116.1,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              18.0,
+              99.0
+            ],
+            [
+              17.944803,
+              99.877333
+            ],
+            [
+              17.780082,
+              100.740829
+            ],
+            [
+              17.508435,
+              101.576872
+            ],
+            [
+              17.134147,
+              102.372276
+            ],
+            [
+              16.663119,
+              103.114497
+            ],
+            [
+              16.10278,
+              103.79183
+            ],
+            [
+              15.461968,
+              104.393593
+            ],
+            [
+              14.750788,
+              104.910295
+            ],
+            [
+              13.980455,
+              105.333789
+            ],
+            [
+              13.163119,
+              105.657396
+            ],
+            [
+              12.311669,
+              105.876011
+            ],
+            [
+              11.439534,
+              105.986187
+            ],
+            [
+              10.560466,
+              105.986187
+            ],
+            [
+              9.688331,
+              105.876011
+            ],
+            [
+              8.836881,
+              105.657396
+            ],
+            [
+              8.019545,
+              105.333789
+            ],
+            [
+              7.249212,
+              104.910295
+            ],
+            [
+              6.538032,
+              104.393593
+            ],
+            [
+              5.89722,
+              103.79183
+            ],
+            [
+              5.336881,
+              103.114497
+            ],
+            [
+              4.865853,
+              102.372276
+            ],
+            [
+              4.491565,
+              101.576872
+            ],
+            [
+              4.219918,
+              100.740829
+            ],
+            [
+              4.055197,
+              99.877333
+            ],
+            [
+              4.0,
+              99.0
+            ],
+            [
+              4.055197,
+              98.122667
+            ],
+            [
+              4.219918,
+              97.259171
+            ],
+            [
+              4.491565,
+              96.423128
+            ],
+            [
+              4.865853,
+              95.627724
+            ],
+            [
+              5.336881,
+              94.885503
+            ],
+            [
+              5.89722,
+              94.20817
+            ],
+            [
+              6.538032,
+              93.606407
+            ],
+            [
+              7.249212,
+              93.089705
+            ],
+            [
+              8.019545,
+              92.666211
+            ],
+            [
+              8.836881,
+              92.342604
+            ],
+            [
+              9.688331,
+              92.123989
+            ],
+            [
+              10.560466,
+              92.013813
+            ],
+            [
+              11.439534,
+              92.013813
+            ],
+            [
+              12.311669,
+              92.123989
+            ],
+            [
+              13.163119,
+              92.342604
+            ],
+            [
+              13.980455,
+              92.666211
+            ],
+            [
+              14.750788,
+              93.089705
+            ],
+            [
+              15.461968,
+              93.606407
+            ],
+            [
+              16.10278,
+              94.20817
+            ],
+            [
+              16.663119,
+              94.885503
+            ],
+            [
+              17.134147,
+              95.627724
+            ],
+            [
+              17.508435,
+              96.423128
+            ],
+            [
+              17.780082,
+              97.259171
+            ],
+            [
+              17.944803,
+              98.122667
+            ]
+          ],
+          "area": 153.53321218223005,
+          "parent_region_id": 17,
+          "piece_id": 1,
+          "display_id": "17.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 645.3999999394,
+      "binding_and_uninstrumented_us": 22.899999939400004,
+      "region_id": 17,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 0.0,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 1.535332121822301e-08,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.24629999995795515,
+      "n_pieces": 1,
+      "minimum_piece_area": 153.53321218223005,
+      "median_piece_area": 153.53321218223005,
+      "maximum_piece_area": 153.53321218223005,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 16,
+      "partition_median_us": 1.64517822265625,
+      "partition_p90_us": 1.70523681640625,
+      "iterations_per_sample": 8192,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          1.61890869140625,
+          1.6108154296875,
+          1.65889892578125,
+          1.7270263671875,
+          1.65567626953125,
+          1.66353759765625,
+          1.68612060546875,
+          1.64517822265625,
+          1.76905517578125,
+          1.70523681640625,
+          1.67213134765625,
+          1.7195556640625,
+          1.6790771484375,
+          1.64300537109375,
+          1.64105224609375,
+          1.62835693359375,
+          1.60914306640625,
+          1.604736328125,
+          1.6081298828125,
+          1.60362548828125,
+          1.60517578125,
+          1.654443359375,
+          1.6232421875,
+          1.60618896484375,
+          1.61019287109375,
+          1.61529541015625,
+          1.66279296875,
+          1.64603271484375,
+          1.649462890625,
+          1.6557373046875,
+          1.626025390625
+        ],
+        "iterations_per_sample": 8192,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 1.64517822265625,
+        "p90_us": 1.70523681640625,
+        "wall_ms": 447.3057
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 50,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 118.22057536649407,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CW",
+      "orientation_reversed": true,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 130.5,
+      "convexity_time_us": 0.5,
+      "preparation_time_us": 3.0,
+      "partition_time_us": 1.1,
+      "verification_time_us": 382.1,
+      "native_export_time_us": 80.2,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              40.7,
+              99.0
+            ],
+            [
+              40.639283,
+              99.614133
+            ],
+            [
+              40.45809,
+              100.21858
+            ],
+            [
+              40.159279,
+              100.80381
+            ],
+            [
+              39.747561,
+              101.360593
+            ],
+            [
+              39.229431,
+              101.880148
+            ],
+            [
+              38.613058,
+              102.354281
+            ],
+            [
+              37.908165,
+              102.775515
+            ],
+            [
+              37.125866,
+              103.137207
+            ],
+            [
+              36.278501,
+              103.433653
+            ],
+            [
+              35.379431,
+              103.660177
+            ],
+            [
+              34.442836,
+              103.813208
+            ],
+            [
+              33.483487,
+              103.890331
+            ],
+            [
+              32.516513,
+              103.890331
+            ],
+            [
+              31.557164,
+              103.813208
+            ],
+            [
+              30.620569,
+              103.660177
+            ],
+            [
+              29.721499,
+              103.433653
+            ],
+            [
+              28.874134,
+              103.137207
+            ],
+            [
+              28.091835,
+              102.775515
+            ],
+            [
+              27.386942,
+              102.354281
+            ],
+            [
+              26.770569,
+              101.880148
+            ],
+            [
+              26.252439,
+              101.360593
+            ],
+            [
+              25.840721,
+              100.80381
+            ],
+            [
+              25.54191,
+              100.21858
+            ],
+            [
+              25.360717,
+              99.614133
+            ],
+            [
+              25.3,
+              99.0
+            ],
+            [
+              25.360717,
+              98.385867
+            ],
+            [
+              25.54191,
+              97.78142
+            ],
+            [
+              25.840721,
+              97.19619
+            ],
+            [
+              26.252439,
+              96.639407
+            ],
+            [
+              26.770569,
+              96.119852
+            ],
+            [
+              27.386942,
+              95.645719
+            ],
+            [
+              28.091835,
+              95.224485
+            ],
+            [
+              28.874134,
+              94.862793
+            ],
+            [
+              29.721499,
+              94.566347
+            ],
+            [
+              30.620569,
+              94.339823
+            ],
+            [
+              31.557164,
+              94.186792
+            ],
+            [
+              32.516513,
+              94.109669
+            ],
+            [
+              33.483487,
+              94.109669
+            ],
+            [
+              34.442836,
+              94.186792
+            ],
+            [
+              35.379431,
+              94.339823
+            ],
+            [
+              36.278501,
+              94.566347
+            ],
+            [
+              37.125866,
+              94.862793
+            ],
+            [
+              37.908165,
+              95.224485
+            ],
+            [
+              38.613058,
+              95.645719
+            ],
+            [
+              39.229431,
+              96.119852
+            ],
+            [
+              39.747561,
+              96.639407
+            ],
+            [
+              40.159279,
+              97.19619
+            ],
+            [
+              40.45809,
+              97.78142
+            ],
+            [
+              40.639283,
+              98.385867
+            ]
+          ],
+          "area": 118.22057536649407,
+          "parent_region_id": 18,
+          "piece_id": 1,
+          "display_id": "18.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 614.5999999489504,
+      "binding_and_uninstrumented_us": 17.19999994895045,
+      "region_id": 18,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 2.842170943040401e-14,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 1.1822057536649408e-08,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.23799999996754195,
+      "n_pieces": 1,
+      "minimum_piece_area": 118.22057536649407,
+      "median_piece_area": 118.22057536649407,
+      "maximum_piece_area": 118.22057536649407,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 17,
+      "partition_median_us": 1.63260498046875,
+      "partition_p90_us": 1.7044921875,
+      "iterations_per_sample": 8192,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          1.67003173828125,
+          1.65078125,
+          1.6239990234375,
+          1.62584228515625,
+          1.622900390625,
+          1.702783203125,
+          1.632080078125,
+          1.62437744140625,
+          1.62359619140625,
+          1.7130615234375,
+          1.6298583984375,
+          1.621826171875,
+          1.69281005859375,
+          1.69229736328125,
+          1.6230224609375,
+          1.647802734375,
+          1.6500732421875,
+          1.63670654296875,
+          1.6677001953125,
+          1.6357421875,
+          1.62183837890625,
+          1.5926025390625,
+          1.62095947265625,
+          1.6498779296875,
+          1.63260498046875,
+          1.62794189453125,
+          1.7044921875,
+          1.90191650390625,
+          1.83577880859375,
+          1.6125244140625,
+          1.61724853515625
+        ],
+        "iterations_per_sample": 8192,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 1.63260498046875,
+        "p90_us": 1.7044921875,
+        "wall_ms": 448.4726
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 100,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 153.83677391488396,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CCW",
+      "orientation_reversed": false,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 297.5,
+      "convexity_time_us": 1.1,
+      "preparation_time_us": 5.8,
+      "partition_time_us": 2.4,
+      "verification_time_us": 755.0,
+      "native_export_time_us": 155.1,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              62.0,
+              99.0
+            ],
+            [
+              61.986187,
+              99.439534
+            ],
+            [
+              61.944803,
+              99.877333
+            ],
+            [
+              61.876011,
+              100.311669
+            ],
+            [
+              61.780082,
+              100.740829
+            ],
+            [
+              61.657396,
+              101.163119
+            ],
+            [
+              61.508435,
+              101.576872
+            ],
+            [
+              61.333789,
+              101.980455
+            ],
+            [
+              61.134147,
+              102.372276
+            ],
+            [
+              60.910295,
+              102.750788
+            ],
+            [
+              60.663119,
+              103.114497
+            ],
+            [
+              60.393593,
+              103.461968
+            ],
+            [
+              60.10278,
+              103.79183
+            ],
+            [
+              59.79183,
+              104.10278
+            ],
+            [
+              59.461968,
+              104.393593
+            ],
+            [
+              59.114497,
+              104.663119
+            ],
+            [
+              58.750788,
+              104.910295
+            ],
+            [
+              58.372276,
+              105.134147
+            ],
+            [
+              57.980455,
+              105.333789
+            ],
+            [
+              57.576872,
+              105.508435
+            ],
+            [
+              57.163119,
+              105.657396
+            ],
+            [
+              56.740829,
+              105.780082
+            ],
+            [
+              56.311669,
+              105.876011
+            ],
+            [
+              55.877333,
+              105.944803
+            ],
+            [
+              55.439534,
+              105.986187
+            ],
+            [
+              55.0,
+              106.0
+            ],
+            [
+              54.560466,
+              105.986187
+            ],
+            [
+              54.122667,
+              105.944803
+            ],
+            [
+              53.688331,
+              105.876011
+            ],
+            [
+              53.259171,
+              105.780082
+            ],
+            [
+              52.836881,
+              105.657396
+            ],
+            [
+              52.423128,
+              105.508435
+            ],
+            [
+              52.019545,
+              105.333789
+            ],
+            [
+              51.627724,
+              105.134147
+            ],
+            [
+              51.249212,
+              104.910295
+            ],
+            [
+              50.885503,
+              104.663119
+            ],
+            [
+              50.538032,
+              104.393593
+            ],
+            [
+              50.20817,
+              104.10278
+            ],
+            [
+              49.89722,
+              103.79183
+            ],
+            [
+              49.606407,
+              103.461968
+            ],
+            [
+              49.336881,
+              103.114497
+            ],
+            [
+              49.089705,
+              102.750788
+            ],
+            [
+              48.865853,
+              102.372276
+            ],
+            [
+              48.666211,
+              101.980455
+            ],
+            [
+              48.491565,
+              101.576872
+            ],
+            [
+              48.342604,
+              101.163119
+            ],
+            [
+              48.219918,
+              100.740829
+            ],
+            [
+              48.123989,
+              100.311669
+            ],
+            [
+              48.055197,
+              99.877333
+            ],
+            [
+              48.013813,
+              99.439534
+            ],
+            [
+              48.0,
+              99.0
+            ],
+            [
+              48.013813,
+              98.560466
+            ],
+            [
+              48.055197,
+              98.122667
+            ],
+            [
+              48.123989,
+              97.688331
+            ],
+            [
+              48.219918,
+              97.259171
+            ],
+            [
+              48.342604,
+              96.836881
+            ],
+            [
+              48.491565,
+              96.423128
+            ],
+            [
+              48.666211,
+              96.019545
+            ],
+            [
+              48.865853,
+              95.627724
+            ],
+            [
+              49.089705,
+              95.249212
+            ],
+            [
+              49.336881,
+              94.885503
+            ],
+            [
+              49.606407,
+              94.538032
+            ],
+            [
+              49.89722,
+              94.20817
+            ],
+            [
+              50.20817,
+              93.89722
+            ],
+            [
+              50.538032,
+              93.606407
+            ],
+            [
+              50.885503,
+              93.336881
+            ],
+            [
+              51.249212,
+              93.089705
+            ],
+            [
+              51.627724,
+              92.865853
+            ],
+            [
+              52.019545,
+              92.666211
+            ],
+            [
+              52.423128,
+              92.491565
+            ],
+            [
+              52.836881,
+              92.342604
+            ],
+            [
+              53.259171,
+              92.219918
+            ],
+            [
+              53.688331,
+              92.123989
+            ],
+            [
+              54.122667,
+              92.055197
+            ],
+            [
+              54.560466,
+              92.013813
+            ],
+            [
+              55.0,
+              92.0
+            ],
+            [
+              55.439534,
+              92.013813
+            ],
+            [
+              55.877333,
+              92.055197
+            ],
+            [
+              56.311669,
+              92.123989
+            ],
+            [
+              56.740829,
+              92.219918
+            ],
+            [
+              57.163119,
+              92.342604
+            ],
+            [
+              57.576872,
+              92.491565
+            ],
+            [
+              57.980455,
+              92.666211
+            ],
+            [
+              58.372276,
+              92.865853
+            ],
+            [
+              58.750788,
+              93.089705
+            ],
+            [
+              59.114497,
+              93.336881
+            ],
+            [
+              59.461968,
+              93.606407
+            ],
+            [
+              59.79183,
+              93.89722
+            ],
+            [
+              60.10278,
+              94.20817
+            ],
+            [
+              60.393593,
+              94.538032
+            ],
+            [
+              60.663119,
+              94.885503
+            ],
+            [
+              60.910295,
+              95.249212
+            ],
+            [
+              61.134147,
+              95.627724
+            ],
+            [
+              61.333789,
+              96.019545
+            ],
+            [
+              61.508435,
+              96.423128
+            ],
+            [
+              61.657396,
+              96.836881
+            ],
+            [
+              61.780082,
+              97.259171
+            ],
+            [
+              61.876011,
+              97.688331
+            ],
+            [
+              61.944803,
+              98.122667
+            ],
+            [
+              61.986187,
+              98.560466
+            ]
+          ],
+          "area": 153.83677391488396,
+          "parent_region_id": 19,
+          "piece_id": 1,
+          "display_id": "19.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 1249.5999999373453,
+      "binding_and_uninstrumented_us": 32.69999993734518,
+      "region_id": 19,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 0.0,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 1.5383677391488395e-08,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.47080000001642475,
+      "n_pieces": 1,
+      "minimum_piece_area": 153.83677391488396,
+      "median_piece_area": 153.83677391488396,
+      "maximum_piece_area": 153.83677391488396,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 18,
+      "partition_median_us": 3.3334716796875,
+      "partition_p90_us": 3.458935546875,
+      "iterations_per_sample": 4096,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          3.292724609375,
+          3.285693359375,
+          3.3001953125,
+          3.458642578125,
+          3.4979736328125,
+          3.458935546875,
+          3.4018798828125,
+          3.3334716796875,
+          3.32568359375,
+          3.28876953125,
+          3.275830078125,
+          3.3205078125,
+          3.38466796875,
+          3.34990234375,
+          3.348291015625,
+          3.301220703125,
+          3.3339599609375,
+          3.34873046875,
+          3.3186767578125,
+          3.528759765625,
+          3.3084716796875,
+          3.3875244140625,
+          3.3609619140625,
+          3.325,
+          3.5130859375,
+          3.302392578125,
+          3.299267578125,
+          3.293115234375,
+          3.346728515625,
+          3.35078125,
+          3.3108642578125
+        ],
+        "iterations_per_sample": 4096,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 3.3334716796875,
+        "p90_us": 3.458935546875,
+        "wall_ms": 452.9543
+      }
+    },
+    {
+      "algorithm": "hertel_mehlhorn",
+      "partition_status": "unchanged_convex",
+      "reason": "",
+      "n_vertices": 100,
+      "is_valid": true,
+      "is_convex": true,
+      "n_reflex_vertices": 0,
+      "area": 118.45431551023802,
+      "validation_status": "valid",
+      "closing_vertex_removed": true,
+      "original_winding": "CW",
+      "orientation_reversed": true,
+      "cgal_partition_valid": true,
+      "pieces_valid": true,
+      "raw_cgal_partition_valid": true,
+      "output_boundary_vertices_inserted": 0,
+      "exact_area_preserved": true,
+      "no_new_vertices": true,
+      "validation_time_us": 281.1,
+      "convexity_time_us": 0.9,
+      "preparation_time_us": 5.5,
+      "partition_time_us": 2.3,
+      "verification_time_us": 848.5,
+      "native_export_time_us": 173.6,
+      "pieces": [
+        {
+          "vertices": [
+            [
+              84.7,
+              99.0
+            ],
+            [
+              84.684806,
+              99.307674
+            ],
+            [
+              84.639283,
+              99.614133
+            ],
+            [
+              84.563612,
+              99.918168
+            ],
+            [
+              84.45809,
+              100.21858
+            ],
+            [
+              84.323135,
+              100.514183
+            ],
+            [
+              84.159279,
+              100.80381
+            ],
+            [
+              83.967168,
+              101.086319
+            ],
+            [
+              83.747561,
+              101.360593
+            ],
+            [
+              83.501325,
+              101.625551
+            ],
+            [
+              83.229431,
+              101.880148
+            ],
+            [
+              82.932952,
+              102.123378
+            ],
+            [
+              82.613058,
+              102.354281
+            ],
+            [
+              82.271013,
+              102.571946
+            ],
+            [
+              81.908165,
+              102.775515
+            ],
+            [
+              81.525946,
+              102.964183
+            ],
+            [
+              81.125866,
+              103.137207
+            ],
+            [
+              80.709503,
+              103.293903
+            ],
+            [
+              80.278501,
+              103.433653
+            ],
+            [
+              79.834559,
+              103.555905
+            ],
+            [
+              79.379431,
+              103.660177
+            ],
+            [
+              78.914912,
+              103.746057
+            ],
+            [
+              78.442836,
+              103.813208
+            ],
+            [
+              77.965066,
+              103.861362
+            ],
+            [
+              77.483487,
+              103.890331
+            ],
+            [
+              77.0,
+              103.9
+            ],
+            [
+              76.516513,
+              103.890331
+            ],
+            [
+              76.034934,
+              103.861362
+            ],
+            [
+              75.557164,
+              103.813208
+            ],
+            [
+              75.085088,
+              103.746057
+            ],
+            [
+              74.620569,
+              103.660177
+            ],
+            [
+              74.165441,
+              103.555905
+            ],
+            [
+              73.721499,
+              103.433653
+            ],
+            [
+              73.290497,
+              103.293903
+            ],
+            [
+              72.874134,
+              103.137207
+            ],
+            [
+              72.474054,
+              102.964183
+            ],
+            [
+              72.091835,
+              102.775515
+            ],
+            [
+              71.728987,
+              102.571946
+            ],
+            [
+              71.386942,
+              102.354281
+            ],
+            [
+              71.067048,
+              102.123378
+            ],
+            [
+              70.770569,
+              101.880148
+            ],
+            [
+              70.498675,
+              101.625551
+            ],
+            [
+              70.252439,
+              101.360593
+            ],
+            [
+              70.032832,
+              101.086319
+            ],
+            [
+              69.840721,
+              100.80381
+            ],
+            [
+              69.676865,
+              100.514183
+            ],
+            [
+              69.54191,
+              100.21858
+            ],
+            [
+              69.436388,
+              99.918168
+            ],
+            [
+              69.360717,
+              99.614133
+            ],
+            [
+              69.315194,
+              99.307674
+            ],
+            [
+              69.3,
+              99.0
+            ],
+            [
+              69.315194,
+              98.692326
+            ],
+            [
+              69.360717,
+              98.385867
+            ],
+            [
+              69.436388,
+              98.081832
+            ],
+            [
+              69.54191,
+              97.78142
+            ],
+            [
+              69.676865,
+              97.485817
+            ],
+            [
+              69.840721,
+              97.19619
+            ],
+            [
+              70.032832,
+              96.913681
+            ],
+            [
+              70.252439,
+              96.639407
+            ],
+            [
+              70.498675,
+              96.374449
+            ],
+            [
+              70.770569,
+              96.119852
+            ],
+            [
+              71.067048,
+              95.876622
+            ],
+            [
+              71.386942,
+              95.645719
+            ],
+            [
+              71.728987,
+              95.428054
+            ],
+            [
+              72.091835,
+              95.224485
+            ],
+            [
+              72.474054,
+              95.035817
+            ],
+            [
+              72.874134,
+              94.862793
+            ],
+            [
+              73.290497,
+              94.706097
+            ],
+            [
+              73.721499,
+              94.566347
+            ],
+            [
+              74.165441,
+              94.444095
+            ],
+            [
+              74.620569,
+              94.339823
+            ],
+            [
+              75.085088,
+              94.253943
+            ],
+            [
+              75.557164,
+              94.186792
+            ],
+            [
+              76.034934,
+              94.138638
+            ],
+            [
+              76.516513,
+              94.109669
+            ],
+            [
+              77.0,
+              94.1
+            ],
+            [
+              77.483487,
+              94.109669
+            ],
+            [
+              77.965066,
+              94.138638
+            ],
+            [
+              78.442836,
+              94.186792
+            ],
+            [
+              78.914912,
+              94.253943
+            ],
+            [
+              79.379431,
+              94.339823
+            ],
+            [
+              79.834559,
+              94.444095
+            ],
+            [
+              80.278501,
+              94.566347
+            ],
+            [
+              80.709503,
+              94.706097
+            ],
+            [
+              81.125866,
+              94.862793
+            ],
+            [
+              81.525946,
+              95.035817
+            ],
+            [
+              81.908165,
+              95.224485
+            ],
+            [
+              82.271013,
+              95.428054
+            ],
+            [
+              82.613058,
+              95.645719
+            ],
+            [
+              82.932952,
+              95.876622
+            ],
+            [
+              83.229431,
+              96.119852
+            ],
+            [
+              83.501325,
+              96.374449
+            ],
+            [
+              83.747561,
+              96.639407
+            ],
+            [
+              83.967168,
+              96.913681
+            ],
+            [
+              84.159279,
+              97.19619
+            ],
+            [
+              84.323135,
+              97.485817
+            ],
+            [
+              84.45809,
+              97.78142
+            ],
+            [
+              84.563612,
+              98.081832
+            ],
+            [
+              84.639283,
+              98.385867
+            ],
+            [
+              84.684806,
+              98.692326
+            ]
+          ],
+          "area": 118.45431551023802,
+          "parent_region_id": 20,
+          "piece_id": 1,
+          "display_id": "20.1",
+          "is_convex": true
+        }
+      ],
+      "diagnostic_pieces": [],
+      "native_call_wall_us": 1377.1999999789841,
+      "binding_and_uninstrumented_us": 65.29999997898403,
+      "region_id": 20,
+      "is_partition_valid": true,
+      "independent_valid": true,
+      "independent_reason": "",
+      "symmetric_difference_area": 0.0,
+      "overlap_area": 0.0,
+      "area_sum_error": 4.263256414560601e-14,
+      "boundary_discrepancy": 0.0,
+      "area_tolerance": 1.1845431551023797e-08,
+      "boundary_tolerance": 1e-08,
+      "independent_verification_ms": 0.5476000000044223,
+      "n_pieces": 1,
+      "minimum_piece_area": 118.45431551023802,
+      "median_piece_area": 118.45431551023802,
+      "maximum_piece_area": 118.45431551023802,
+      "minimum_piece_area_fraction": 1.0,
+      "tiny_piece_count": 0,
+      "feature_index": 19,
+      "partition_median_us": 3.3604736328125,
+      "partition_p90_us": 3.4265625,
+      "iterations_per_sample": 4096,
+      "observed_clock_tick_us": 0.1,
+      "partition_benchmark": {
+        "samples_us": [
+          3.3473388671875,
+          3.336376953125,
+          3.429833984375,
+          3.364599609375,
+          3.34814453125,
+          3.3280517578125,
+          3.3310302734375,
+          3.349169921875,
+          3.337451171875,
+          3.327880859375,
+          3.354052734375,
+          3.357763671875,
+          3.4019287109375,
+          3.3589599609375,
+          3.3955078125,
+          3.3504150390625,
+          3.380615234375,
+          3.3751953125,
+          3.4265625,
+          3.520751953125,
+          3.389013671875,
+          3.4021240234375,
+          3.3487548828125,
+          3.314599609375,
+          3.3283447265625,
+          3.3604736328125,
+          3.4613525390625,
+          3.4245849609375,
+          3.3885986328125,
+          3.4068603515625,
+          3.405126953125
+        ],
+        "iterations_per_sample": 4096,
+        "n_pieces": 1,
+        "observed_clock_tick_us": 0.1,
+        "median_us": 3.3604736328125,
+        "p90_us": 3.4265625,
+        "wall_ms": 456.5942
+      }
+    }
+  ]
+}

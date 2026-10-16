@@ -1,0 +1,40 @@
+{
+  "phase_id": 8,
+  "title": "Map position và evaluation",
+  "paper_steps": [
+    9,
+    10
+  ],
+  "roadmap": "B5 (position), B6",
+  "algorithm_1_status": "not_implemented",
+  "inputs": "Matched reference candidate và justified map position; ground truth dùng sau inference.",
+  "outputs": "Returned candidate map position, predictions, evaluation figures, per-stage timing/failure logs.",
+  "acceptance": "Truy vết query candidate → reference candidate → map position; image-center pose là extension riêng; same-image crop không chứng minh flight accuracy.",
+  "production_sources": [
+    {
+      "file": "python/gvd_uav/reference_map.py",
+      "symbols": "ReferenceMap.localize; ReferenceMap.overlay; LocalizationResult"
+    },
+    {
+      "file": "python/gvd_uav/uav_localization.py",
+      "symbols": "localize"
+    },
+    {
+      "file": "python/gvd_uav/pose.py",
+      "symbols": "match_pose"
+    }
+  ],
+  "planned_files": [
+    "code/localization.py",
+    "code/evaluation.py",
+    "code/run_algorithm_1.py"
+  ],
+  "baseline_tasks": {
+    "fixed_heading": "phase_08_localization/code/evaluate_fixed_heading.py",
+    "pipeline_steps": "phase_08_localization/code/run_pipeline_steps.py",
+    "real_image": "phase_08_localization/code/run_real_image.py",
+    "crop_rotate_scale": "phase_08_localization/code/run_crop_rotate_scale.py",
+    "synthetic_localization": "phase_08_localization/code/run_uav_localization.py",
+    "voronoi_consistency": "phase_08_localization/code/run_voronoi_consistency.py"
+  }
+}

@@ -1,0 +1,911 @@
+{
+  "method": "RDP",
+  "scope": "polygon shape only; no Voronoi evaluation",
+  "variants": {
+    "epsilon_0_pixels": {
+      "epsilon": 0.0,
+      "epsilon_mode": "pixels",
+      "n_input_regions": 106,
+      "n_valid_inputs": 106,
+      "n_valid_outputs": 106,
+      "n_failed_outputs": 0,
+      "n_restored_regions": 0,
+      "vertices_before": 8205,
+      "vertices_after_all": 8205,
+      "vertices_after_valid": 8205,
+      "vertices_guarded": 8205,
+      "edges_before": 8205,
+      "edges_after_valid": 8205,
+      "edges_guarded": 8205,
+      "statistics": {
+        "area_before_m2": {
+          "min": 1.5450000000000057,
+          "median": 20.154999999999994,
+          "p90": 99.35000000000001,
+          "max": 601.2450000000002,
+          "total": 4988.27
+        },
+        "area_after_m2": {
+          "min": 1.545000000000006,
+          "median": 20.154999999999994,
+          "p90": 99.35000000000002,
+          "max": 601.245,
+          "total": 4988.270000000001
+        },
+        "area_change_pct": {
+          "min": -1.1834982065544032e-13,
+          "median": 0.0,
+          "p90": 3.825402832402401e-14,
+          "max": 1.6099794008377177e-13,
+          "total": -7.54453522523332e-14
+        },
+        "added_area_m2": {
+          "min": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "max": 0.0,
+          "total": 0.0
+        },
+        "lost_area_m2": {
+          "min": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "max": 0.0,
+          "total": 0.0
+        },
+        "symmetric_difference_m2": {
+          "min": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "max": 0.0,
+          "total": 0.0
+        },
+        "iou": {
+          "min": 1.0,
+          "median": 1.0,
+          "p90": 1.0,
+          "max": 1.0,
+          "total": 106.0
+        },
+        "hausdorff_boundary_approx_m": {
+          "min": 8.881784197001252e-16,
+          "median": 7.105427357601002e-15,
+          "p90": 1.4210854715202004e-14,
+          "max": 1.4210854715202004e-14,
+          "total": 7.087941344963156e-13
+        },
+        "algorithm_median_us": {
+          "min": 0.385357666015625,
+          "median": 1.54605712890625,
+          "p90": 3.2431396484375004,
+          "max": 7.58671875,
+          "total": 188.06565856933594
+        },
+        "algorithm_p90_us": {
+          "min": 0.4326934814453125,
+          "median": 1.7646362304687502,
+          "p90": 4.00343017578125,
+          "max": 7.8037109375,
+          "total": 227.30811767578126
+        },
+        "preprocessing_us": {
+          "min": 240.89999988063937,
+          "median": 947.9999998802668,
+          "p90": 2901.5000000072177,
+          "max": 4890.799999884621,
+          "total": 147357.29999938485
+        },
+        "validation_us": {
+          "min": 140.9,
+          "median": 706.5,
+          "p90": 2346.35,
+          "max": 3941.7,
+          "total": 115132.79999999999
+        }
+      },
+      "raw_family": {
+        "n_valid_regions": 106,
+        "n_overlapping_pairs": 0,
+        "n_touching_pairs": 0,
+        "pairwise_disjoint": true,
+        "sum_pair_overlap_area_m2": 0,
+        "excess_multiplicity_area_m2": 0.0,
+        "pairs": []
+      },
+      "guarded_family": {
+        "status": "ok",
+        "iterations": 0,
+        "n_valid_regions": 106,
+        "n_overlapping_pairs": 0,
+        "n_touching_pairs": 0,
+        "pairwise_disjoint": true,
+        "sum_pair_overlap_area_m2": 0,
+        "excess_multiplicity_area_m2": 0.0,
+        "pairs": []
+      },
+      "guarding_ms": 65.67639999957464
+    },
+    "epsilon_0p5_pixels": {
+      "epsilon": 0.5,
+      "epsilon_mode": "pixels",
+      "n_input_regions": 106,
+      "n_valid_inputs": 106,
+      "n_valid_outputs": 106,
+      "n_failed_outputs": 0,
+      "n_restored_regions": 0,
+      "vertices_before": 8205,
+      "vertices_after_all": 4878,
+      "vertices_after_valid": 4878,
+      "vertices_guarded": 4878,
+      "edges_before": 8205,
+      "edges_after_valid": 4878,
+      "edges_guarded": 4878,
+      "statistics": {
+        "area_before_m2": {
+          "min": 1.5450000000000057,
+          "median": 20.154999999999994,
+          "p90": 99.35000000000001,
+          "max": 601.2450000000002,
+          "total": 4988.27
+        },
+        "area_after_m2": {
+          "min": 1.5400000000000043,
+          "median": 20.143749999999997,
+          "p90": 99.39874999999998,
+          "max": 601.2674999999999,
+          "total": 4984.155
+        },
+        "area_change_pct": {
+          "min": -4.364694471386761,
+          "median": -0.04589684196831112,
+          "p90": 0.20646163649751126,
+          "max": 0.45801526717555063,
+          "total": -17.54419612463903
+        },
+        "added_area_m2": {
+          "min": 0.0,
+          "median": 0.054752976190472855,
+          "p90": 0.16183003080618194,
+          "max": 0.3897435904612658,
+          "total": 8.42707665961389
+        },
+        "lost_area_m2": {
+          "min": 0.010000000000000994,
+          "median": 0.08623902717652679,
+          "p90": 0.2507243416305863,
+          "max": 0.7528124999999867,
+          "total": 12.542076659613716
+        },
+        "symmetric_difference_m2": {
+          "min": 0.017499999999999787,
+          "median": 0.15290773809523872,
+          "p90": 0.40509184856239777,
+          "max": 0.7978292257259642,
+          "total": 20.96915331922761
+        },
+        "iou": {
+          "min": 0.9544573643410874,
+          "median": 0.9915619006041769,
+          "p90": 0.9972614653836316,
+          "max": 0.9995483463819089,
+          "total": 104.98491168899089
+        },
+        "hausdorff_boundary_approx_m": {
+          "min": 0.04417261042994121,
+          "median": 0.04961389383568233,
+          "p90": 0.04998990878470383,
+          "max": 0.050000000000005686,
+          "total": 5.200333797888096
+        },
+        "algorithm_median_us": {
+          "min": 0.3115081787109375,
+          "median": 1.0342681884765623,
+          "p90": 2.5577880859375,
+          "max": 6.1482421875,
+          "total": 139.41166992187502
+        },
+        "algorithm_p90_us": {
+          "min": 0.316485595703125,
+          "median": 1.0632659912109377,
+          "p90": 2.62513427734375,
+          "max": 6.36044921875,
+          "total": 143.19795837402344
+        },
+        "preprocessing_us": {
+          "min": 269.60000013787067,
+          "median": 707.2500002323068,
+          "p90": 1882.900000509835,
+          "max": 4587.399999763875,
+          "total": 107822.4000029877
+        },
+        "validation_us": {
+          "min": 176.7,
+          "median": 528.25,
+          "p90": 1432.15,
+          "max": 4029.3,
+          "total": 82208.2
+        }
+      },
+      "raw_family": {
+        "n_valid_regions": 106,
+        "n_overlapping_pairs": 0,
+        "n_touching_pairs": 0,
+        "pairwise_disjoint": true,
+        "sum_pair_overlap_area_m2": 0,
+        "excess_multiplicity_area_m2": 0.0,
+        "pairs": []
+      },
+      "guarded_family": {
+        "status": "ok",
+        "iterations": 0,
+        "n_valid_regions": 106,
+        "n_overlapping_pairs": 0,
+        "n_touching_pairs": 0,
+        "pairwise_disjoint": true,
+        "sum_pair_overlap_area_m2": 0,
+        "excess_multiplicity_area_m2": 0.0,
+        "pairs": []
+      },
+      "guarding_ms": 52.85780000031082
+    },
+    "epsilon_1_pixels": {
+      "epsilon": 1.0,
+      "epsilon_mode": "pixels",
+      "n_input_regions": 106,
+      "n_valid_inputs": 106,
+      "n_valid_outputs": 106,
+      "n_failed_outputs": 0,
+      "n_restored_regions": 0,
+      "vertices_before": 8205,
+      "vertices_after_all": 2728,
+      "vertices_after_valid": 2728,
+      "vertices_guarded": 2728,
+      "edges_before": 8205,
+      "edges_after_valid": 2728,
+      "edges_guarded": 2728,
+      "statistics": {
+        "area_before_m2": {
+          "min": 1.5450000000000057,
+          "median": 20.154999999999994,
+          "p90": 99.35000000000001,
+          "max": 601.2450000000002,
+          "total": 4988.27
+        },
+        "area_after_m2": {
+          "min": 1.500000000000004,
+          "median": 20.057499999999997,
+          "p90": 99.35249999999999,
+          "max": 601.68,
+          "total": 4983.39
+        },
+        "area_change_pct": {
+          "min": -4.558680892337272,
+          "median": -0.19884609447902674,
+          "p90": 0.6810049451507685,
+          "max": 3.0708661417322634,
+          "total": -20.30080397802658
+        },
+        "added_area_m2": {
+          "min": 0.006071428571428073,
+          "median": 0.18262976606726883,
+          "p90": 0.4520005008267287,
+          "max": 1.6005006979846486,
+          "total": 24.776945981340653
+        },
+        "lost_area_m2": {
+          "min": 0.028670634920634642,
+          "median": 0.22398953823953016,
+          "p90": 0.536909264346763,
+          "max": 1.1991446328430133,
+          "total": 29.656945981340446
+        },
+        "symmetric_difference_m2": {
+          "min": 0.07119047619047578,
+          "median": 0.4261457188644676,
+          "p90": 0.9695392261612544,
+          "max": 2.7660013959692895,
+          "total": 54.433891962681095
+        },
+        "iou": {
+          "min": 0.9290248390064397,
+          "median": 0.9786177003318381,
+          "p90": 0.9918132686413853,
+          "max": 0.9959550545493118,
+          "total": 103.37242093754087
+        },
+        "hausdorff_boundary_approx_m": {
+          "min": 0.05883484054145395,
+          "median": 0.09486832980505497,
+          "p90": 0.10000000000000142,
+          "max": 0.10000000000000853,
+          "total": 9.791618175167772
+        },
+        "algorithm_median_us": {
+          "min": 0.2865234375,
+          "median": 0.8758331298828126,
+          "p90": 2.0486328125,
+          "max": 5.1955078125,
+          "total": 115.85586853027344
+        },
+        "algorithm_p90_us": {
+          "min": 0.29761810302734376,
+          "median": 0.894293212890625,
+          "p90": 2.1149169921875,
+          "max": 5.3435546875,
+          "total": 118.70205841064453
+        },
+        "preprocessing_us": {
+          "min": 200.80000012967503,
+          "median": 645.3999999394,
+          "p90": 1431.14999991667,
+          "max": 5080.299999463023,
+          "total": 91426.0000026843
+        },
+        "validation_us": {
+          "min": 113.9,
+          "median": 487.9,
+          "p90": 1146.6,
+          "max": 4452.599999999999,
+          "total": 69941.9
+        }
+      },
+      "raw_family": {
+        "n_valid_regions": 106,
+        "n_overlapping_pairs": 0,
+        "n_touching_pairs": 0,
+        "pairwise_disjoint": true,
+        "sum_pair_overlap_area_m2": 0,
+        "excess_multiplicity_area_m2": 0.0,
+        "pairs": []
+      },
+      "guarded_family": {
+        "status": "ok",
+        "iterations": 0,
+        "n_valid_regions": 106,
+        "n_overlapping_pairs": 0,
+        "n_touching_pairs": 0,
+        "pairwise_disjoint": true,
+        "sum_pair_overlap_area_m2": 0,
+        "excess_multiplicity_area_m2": 0.0,
+        "pairs": []
+      },
+      "guarding_ms": 51.94679999931395
+    },
+    "epsilon_2_pixels": {
+      "epsilon": 2.0,
+      "epsilon_mode": "pixels",
+      "n_input_regions": 106,
+      "n_valid_inputs": 106,
+      "n_valid_outputs": 106,
+      "n_failed_outputs": 0,
+      "n_restored_regions": 6,
+      "vertices_before": 8205,
+      "vertices_after_all": 1756,
+      "vertices_after_valid": 1756,
+      "vertices_guarded": 2272,
+      "edges_before": 8205,
+      "edges_after_valid": 1756,
+      "edges_guarded": 2272,
+      "statistics": {
+        "area_before_m2": {
+          "min": 1.5450000000000057,
+          "median": 20.154999999999994,
+          "p90": 99.35000000000001,
+          "max": 601.2450000000002,
+          "total": 4988.27
+        },
+        "area_after_m2": {
+          "min": 1.5049999999999935,
+          "median": 19.849999999999998,
+          "p90": 99.59625,
+          "max": 601.6749999999998,
+          "total": 4974.617500000001
+        },
+        "area_change_pct": {
+          "min": -16.066838046272323,
+          "median": -0.5823915552141035,
+          "p90": 1.7238893502848396,
+          "max": 7.949479940564571,
+          "total": -115.82593817714103
+        },
+        "added_area_m2": {
+          "min": 0.0012896825396828359,
+          "median": 0.31280163936511374,
+          "p90": 0.8860570554424103,
+          "max": 2.5321491662926543,
+          "total": 45.20470859612273
+        },
+        "lost_area_m2": {
+          "min": 0.049488436400201466,
+          "median": 0.42234134555058184,
+          "p90": 1.0551831481032097,
+          "max": 2.356857101330897,
+          "total": 58.85720859612252
+        },
+        "symmetric_difference_m2": {
+          "min": 0.15208041958042795,
+          "median": 0.7585096191683756,
+          "p90": 1.9405462297719334,
+          "max": 4.634298332585281,
+          "total": 104.06191719224528
+        },
+        "iou": {
+          "min": 0.7981457060803003,
+          "median": 0.9615658789047292,
+          "p90": 0.985228092056823,
+          "max": 0.9941420413348689,
+          "total": 100.72947129182906
+        },
+        "hausdorff_boundary_approx_m": {
+          "min": 0.07249465119962081,
+          "median": 0.18224784029115632,
+          "p90": 0.1990228575627647,
+          "max": 0.20771906056457248,
+          "total": 18.73038224937573
+        },
+        "algorithm_median_us": {
+          "min": 0.28538055419921876,
+          "median": 0.7545654296875,
+          "p90": 1.8149230957031248,
+          "max": 4.492626953125,
+          "total": 101.8378402709961
+        },
+        "algorithm_p90_us": {
+          "min": 0.29088287353515624,
+          "median": 0.7745147705078126,
+          "p90": 1.8910034179687498,
+          "max": 4.555517578125,
+          "total": 104.22566375732423
+        },
+        "preprocessing_us": {
+          "min": 178.40000055002747,
+          "median": 670.8999999318621,
+          "p90": 1425.800000106392,
+          "max": 3084.9000004309346,
+          "total": 83050.90000430937
+        },
+        "validation_us": {
+          "min": 96.6,
+          "median": 463.65,
+          "p90": 1124.35,
+          "max": 2650.3,
+          "total": 62128.0
+        }
+      },
+      "raw_family": {
+        "n_valid_regions": 106,
+        "n_overlapping_pairs": 3,
+        "n_touching_pairs": 0,
+        "pairwise_disjoint": false,
+        "sum_pair_overlap_area_m2": 0.015941868541573725,
+        "excess_multiplicity_area_m2": 0.015941868539812276,
+        "pairs": [
+          {
+            "region_a": 6,
+            "region_b": 28,
+            "relation": "overlap",
+            "area_m2": 0.012128712871289494
+          },
+          {
+            "region_a": 16,
+            "region_b": 18,
+            "relation": "overlap",
+            "area_m2": 0.0037444079928406386
+          },
+          {
+            "region_a": 68,
+            "region_b": 77,
+            "relation": "overlap",
+            "area_m2": 6.874767744359285e-05
+          }
+        ]
+      },
+      "guarded_family": {
+        "status": "ok",
+        "iterations": 1,
+        "n_valid_regions": 106,
+        "n_overlapping_pairs": 0,
+        "n_touching_pairs": 0,
+        "pairwise_disjoint": true,
+        "sum_pair_overlap_area_m2": 0,
+        "excess_multiplicity_area_m2": 0.0,
+        "pairs": []
+      },
+      "guarding_ms": 55.12980000003154
+    },
+    "epsilon_3_pixels": {
+      "epsilon": 3.0,
+      "epsilon_mode": "pixels",
+      "n_input_regions": 106,
+      "n_valid_inputs": 106,
+      "n_valid_outputs": 106,
+      "n_failed_outputs": 0,
+      "n_restored_regions": 11,
+      "vertices_before": 8205,
+      "vertices_after_all": 1332,
+      "vertices_after_valid": 1332,
+      "vertices_guarded": 2562,
+      "edges_before": 8205,
+      "edges_after_valid": 1332,
+      "edges_guarded": 2562,
+      "statistics": {
+        "area_before_m2": {
+          "min": 1.5450000000000057,
+          "median": 20.154999999999994,
+          "p90": 99.35000000000001,
+          "max": 601.2450000000002,
+          "total": 4988.27
+        },
+        "area_after_m2": {
+          "min": 1.2299999999999995,
+          "median": 19.878750000000018,
+          "p90": 98.1925,
+          "max": 601.1424999999998,
+          "total": 4935.7475
+        },
+        "area_change_pct": {
+          "min": -27.128712871287497,
+          "median": -1.8851747342033391,
+          "p90": 0.3886825703879676,
+          "max": 6.532663316582654,
+          "total": -375.2910822407088
+        },
+        "added_area_m2": {
+          "min": 0.0012896825396828359,
+          "median": 0.4316130891419982,
+          "p90": 1.1145210865771147,
+          "max": 3.134978971600791,
+          "total": 57.58788823433197
+        },
+        "lost_area_m2": {
+          "min": 0.14833650793650538,
+          "median": 0.8078912576101542,
+          "p90": 2.1015885191465005,
+          "max": 5.242777159174702,
+          "total": 110.11038823433175
+        },
+        "symmetric_difference_m2": {
+          "min": 0.24714285714284442,
+          "median": 1.2316827349911268,
+          "p90": 3.002597194161867,
+          "max": 6.3997821338979755,
+          "total": 167.69827646866375
+        },
+        "iou": {
+          "min": 0.6956349526960598,
+          "median": 0.9377037147391902,
+          "p90": 0.9743233865137757,
+          "max": 0.9941420413348689,
+          "total": 97.1514939253459
+        },
+        "hausdorff_boundary_approx_m": {
+          "min": 0.07249465119962081,
+          "median": 0.26558598697196484,
+          "p90": 0.2941742027072741,
+          "max": 0.3092305880439275,
+          "total": 27.22419880304153
+        },
+        "algorithm_median_us": {
+          "min": 0.28751678466796876,
+          "median": 0.7315521240234375,
+          "p90": 1.65072021484375,
+          "max": 4.1644775390625,
+          "total": 94.80025329589844
+        },
+        "algorithm_p90_us": {
+          "min": 0.30850372314453123,
+          "median": 0.7451751708984375,
+          "p90": 1.697796630859375,
+          "max": 4.303564453125,
+          "total": 97.13861083984374
+        },
+        "preprocessing_us": {
+          "min": 169.09999976633117,
+          "median": 446.99999989461503,
+          "p90": 1127.45000024006,
+          "max": 3882.799999701092,
+          "total": 65823.3999965887
+        },
+        "validation_us": {
+          "min": 85.2,
+          "median": 315.25,
+          "p90": 900.35,
+          "max": 3478.7999999999997,
+          "total": 49357.0
+        }
+      },
+      "raw_family": {
+        "n_valid_regions": 106,
+        "n_overlapping_pairs": 6,
+        "n_touching_pairs": 0,
+        "pairwise_disjoint": false,
+        "sum_pair_overlap_area_m2": 0.11404833625785107,
+        "excess_multiplicity_area_m2": 0.11404833625965693,
+        "pairs": [
+          {
+            "region_a": 2,
+            "region_b": 35,
+            "relation": "overlap",
+            "area_m2": 0.02369878547833389
+          },
+          {
+            "region_a": 2,
+            "region_b": 52,
+            "relation": "overlap",
+            "area_m2": 0.01820506748756849
+          },
+          {
+            "region_a": 8,
+            "region_b": 25,
+            "relation": "overlap",
+            "area_m2": 0.001637931034482727
+          },
+          {
+            "region_a": 8,
+            "region_b": 67,
+            "relation": "overlap",
+            "area_m2": 0.0033165644072462976
+          },
+          {
+            "region_a": 31,
+            "region_b": 47,
+            "relation": "overlap",
+            "area_m2": 0.06641612917380081
+          },
+          {
+            "region_a": 44,
+            "region_b": 51,
+            "relation": "overlap",
+            "area_m2": 0.0007738586764188558
+          }
+        ]
+      },
+      "guarded_family": {
+        "status": "ok",
+        "iterations": 2,
+        "n_valid_regions": 106,
+        "n_overlapping_pairs": 0,
+        "n_touching_pairs": 0,
+        "pairwise_disjoint": true,
+        "sum_pair_overlap_area_m2": 0,
+        "excess_multiplicity_area_m2": 9.094947017729282e-13,
+        "pairs": []
+      },
+      "guarding_ms": 69.28789999983564
+    },
+    "epsilon_5_pixels": {
+      "epsilon": 5.0,
+      "epsilon_mode": "pixels",
+      "n_input_regions": 106,
+      "n_valid_inputs": 106,
+      "n_valid_outputs": 106,
+      "n_failed_outputs": 0,
+      "n_restored_regions": 29,
+      "vertices_before": 8205,
+      "vertices_after_all": 936,
+      "vertices_after_valid": 936,
+      "vertices_guarded": 3768,
+      "edges_before": 8205,
+      "edges_after_valid": 936,
+      "edges_guarded": 3768,
+      "statistics": {
+        "area_before_m2": {
+          "min": 1.5450000000000057,
+          "median": 20.154999999999994,
+          "p90": 99.35000000000001,
+          "max": 601.2450000000002,
+          "total": 4988.27
+        },
+        "area_after_m2": {
+          "min": 0.6874999999999938,
+          "median": 19.609999999999992,
+          "p90": 97.39250000000006,
+          "max": 598.3025000000001,
+          "total": 4910.817500000001
+        },
+        "area_change_pct": {
+          "min": -55.501618122977916,
+          "median": -2.8329444499765923,
+          "p90": 1.2889087044513348,
+          "max": 18.230563002681425,
+          "total": -668.7047539636085
+        },
+        "added_area_m2": {
+          "min": 0.0,
+          "median": 0.5965722373959214,
+          "p90": 2.1453317806898275,
+          "max": 4.8560084006738995,
+          "total": 100.96849603686424
+        },
+        "lost_area_m2": {
+          "min": 0.19815575396825363,
+          "median": 1.2181844574577427,
+          "p90": 2.9492513365207973,
+          "max": 7.743469536190128,
+          "total": 178.42099603686415
+        },
+        "symmetric_difference_m2": {
+          "min": 0.3763115079365079,
+          "median": 2.0037267811325155,
+          "p90": 5.273085937867288,
+          "max": 11.502016801347814,
+          "total": 279.38949207372843
+        },
+        "iou": {
+          "min": 0.4422508872218746,
+          "median": 0.9019277143943704,
+          "p90": 0.9608525714332423,
+          "max": 0.9858163732644538,
+          "total": 91.98191659219239
+        },
+        "hausdorff_boundary_approx_m": {
+          "min": 0.23488808780588158,
+          "median": 0.43892852411968475,
+          "p90": 0.4888219597305078,
+          "max": 0.49864342202980527,
+          "total": 44.32745600756888
+        },
+        "algorithm_median_us": {
+          "min": 0.26815643310546877,
+          "median": 0.650714111328125,
+          "p90": 1.505224609375,
+          "max": 3.6673095703125,
+          "total": 85.9988525390625
+        },
+        "algorithm_p90_us": {
+          "min": 0.2742706298828125,
+          "median": 0.6675384521484375,
+          "p90": 1.557135009765625,
+          "max": 3.7750732421875,
+          "total": 88.0357925415039
+        },
+        "preprocessing_us": {
+          "min": 189.39999972644728,
+          "median": 637.4999998115527,
+          "p90": 1456.899999993766,
+          "max": 3184.0999999985797,
+          "total": 79560.49999847892
+        },
+        "validation_us": {
+          "min": 93.2,
+          "median": 442.9,
+          "p90": 1112.9499999999998,
+          "max": 2747.7999999999997,
+          "total": 59246.899999999994
+        }
+      },
+      "raw_family": {
+        "n_valid_regions": 106,
+        "n_overlapping_pairs": 16,
+        "n_touching_pairs": 0,
+        "pairwise_disjoint": false,
+        "sum_pair_overlap_area_m2": 2.435077789956786,
+        "excess_multiplicity_area_m2": 2.4350777899553577,
+        "pairs": [
+          {
+            "region_a": 1,
+            "region_b": 3,
+            "relation": "overlap",
+            "area_m2": 0.9811671428571431
+          },
+          {
+            "region_a": 2,
+            "region_b": 35,
+            "relation": "overlap",
+            "area_m2": 0.02369878547833389
+          },
+          {
+            "region_a": 2,
+            "region_b": 52,
+            "relation": "overlap",
+            "area_m2": 0.01820506748756849
+          },
+          {
+            "region_a": 6,
+            "region_b": 46,
+            "relation": "overlap",
+            "area_m2": 0.20132947976880813
+          },
+          {
+            "region_a": 8,
+            "region_b": 25,
+            "relation": "overlap",
+            "area_m2": 0.001637931034482727
+          },
+          {
+            "region_a": 8,
+            "region_b": 67,
+            "relation": "overlap",
+            "area_m2": 0.006660809207925536
+          },
+          {
+            "region_a": 19,
+            "region_b": 21,
+            "relation": "overlap",
+            "area_m2": 0.20634172992869174
+          },
+          {
+            "region_a": 19,
+            "region_b": 23,
+            "relation": "overlap",
+            "area_m2": 0.466435722979874
+          },
+          {
+            "region_a": 29,
+            "region_b": 32,
+            "relation": "overlap",
+            "area_m2": 0.004880952380952477
+          },
+          {
+            "region_a": 32,
+            "region_b": 47,
+            "relation": "overlap",
+            "area_m2": 0.11571256266102231
+          },
+          {
+            "region_a": 41,
+            "region_b": 59,
+            "relation": "overlap",
+            "area_m2": 0.10298304805793303
+          },
+          {
+            "region_a": 42,
+            "region_b": 60,
+            "relation": "overlap",
+            "area_m2": 0.133880983814966
+          },
+          {
+            "region_a": 44,
+            "region_b": 51,
+            "relation": "overlap",
+            "area_m2": 0.0007738586764188558
+          },
+          {
+            "region_a": 47,
+            "region_b": 48,
+            "relation": "overlap",
+            "area_m2": 0.08977708978328139
+          },
+          {
+            "region_a": 48,
+            "region_b": 50,
+            "relation": "overlap",
+            "area_m2": 0.01989152012744251
+          },
+          {
+            "region_a": 66,
+            "region_b": 79,
+            "relation": "overlap",
+            "area_m2": 0.06170110571194166
+          }
+        ]
+      },
+      "guarded_family": {
+        "status": "ok",
+        "iterations": 2,
+        "n_valid_regions": 106,
+        "n_overlapping_pairs": 0,
+        "n_touching_pairs": 0,
+        "pairwise_disjoint": true,
+        "sum_pair_overlap_area_m2": 0,
+        "excess_multiplicity_area_m2": 0.0,
+        "pairs": []
+      },
+      "guarding_ms": 72.8796000003058
+    }
+  },
+  "total_wall_ms": 436014.25819999987,
+  "figure_export_ms": 127644.55029998785,
+  "geometry_export_ms": 308.4021999984543,
+  "baseline_family": {
+    "n_valid_regions": 106,
+    "n_overlapping_pairs": 0,
+    "n_touching_pairs": 0,
+    "pairwise_disjoint": true,
+    "sum_pair_overlap_area_m2": 0,
+    "excess_multiplicity_area_m2": 0.0,
+    "pairs": []
+  },
+  "hausdorff": "GEOS discrete boundary Hausdorff; segment densify fraction 0.25",
+  "benchmark_scope": "native algorithm on prepared points; excludes validation, conversion, serialization and plotting"
+}
