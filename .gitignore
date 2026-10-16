@@ -40,6 +40,8 @@ CMakeCache.txt
 /experiments/algorithm_1/phase_08_localization/results/output_verification_*/
 /experiments/algorithm_1/testing/**/results/fixed_heading*/
 /experiments/algorithm_1/testing/**/results/output_verification_*/
+/experiments/algorithm_1/testing/**/results/trials/fixed_heading*/
+/experiments/algorithm_1/testing/**/results/trials/output_verification_*/
 
 # Local editor settings and credentials
 /.vscode/
