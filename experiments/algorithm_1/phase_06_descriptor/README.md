@@ -1,6 +1,43 @@
 # Phase 06 — Radial–angular descriptor
 
-> **Phase 06: Radial–angular descriptor.** Xem [contract](docs/CONTRACT.md), [code](code/), [config](configs/phase.json) và [phase index](../README.md). Algorithm 1 chưa được triển khai; script hiện có là baseline legacy.
+> **Phase 06: Radial–angular descriptor.** Xem [contract](docs/CONTRACT.md), [code](code/), [config](configs/phase.json) và [phase index](../README.md). Tích phân hai khối đã triển khai trong experiment; toàn bộ Algorithm 1 chưa được tích hợp.
+
+## Integral descriptor — 2026-10-16
+
+`code/descriptor.py` computes raw `W_geom = sum(Phi * pixel_area)` and
+`W_app = sum(g * Phi * pixel_area)`, then concatenates them into `S`.
+It reuses `bins.py`: lower-left origin, +y up, CCW from +x, ring-major
+half-open cells, pixel centers `(col+.5,H-row-.5)`. The API takes a center
+in this Cartesian pixel frame, not an array index. Only the clipped local
+ROI is converted/validated; callers must validate fields elsewhere if needed.
+
+The runner consumes **21 existing CC medoids at tau_s=80 px**, from
+`run_20261015_100607_826001_cc_medoid_convex_hull_no_edt`. It does not generate
+candidates or match descriptors. It uses original RGB with explicit fields
+`Phi=clip((2G-R-B-5)/87,0,1)` and `g=(.299R+.587G+.114B)/255`; these differ
+from the legacy Lab occupancy/chromatic ExG fields used by segmentation.
+Convex hulls determine the upstream candidates, not descriptor field masks.
+
+```powershell
+.venv312/Scripts/python.exe -B -m experiments.algorithm_1.phase_06_descriptor.code.run_integral_descriptor
+.venv312/Scripts/python.exe -B experiments/run_tests.py tests experiments/algorithm_1/phase_06_descriptor/tests
+.venv312/Scripts/python.exe -B experiments/algorithm_1/testing/code/index_results.py
+```
+
+The [experiment config](configs/integral_descriptor.json) sweeps R=40/80/120/160 px.
+Start with **R=80 px**, edges `[0,20,40,60,80]`, 16 sectors, 64+64=128D.
+R=40 produced a zero descriptor for candidate 8; R=80 has none, with 5/21
+clipped disks versus 10/21 and 12/21 at R=120 and 160. This is an initial
+support/border tradeoff, not a matching-accuracy optimum. The API defaults
+remain the manuscript-example R=160; the runner passes each radius explicitly.
+See [measured results and validation](docs/INTEGRAL_DESCRIPTOR.md).
+
+Outputs go to `testing/phase_06_descriptor/runs/run_<timestamp>_integral_tau80/`:
+NPZ raw blocks with original candidate IDs, per-cell counts/integrals in JSON,
+saved Phi/g arrays, four overview images, 21 primary-radius detail figures,
+input hashes, command/config, validation metrics and summary. Pixel area is
+1 px²; assumed GSD is used for candidate conversion only. No normalization
+or rotation alignment is applied. Different R values are separate configurations.
 
 ## Partition preview (2026-10-15)
 

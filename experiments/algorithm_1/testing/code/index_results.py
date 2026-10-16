@@ -1,7 +1,11 @@
 """Build a local Markdown index of all Algorithm 1 outputs; never edit a run."""
 from pathlib import Path
+import os
 
 HERE = Path(__file__).resolve().parents[1]
+if os.name == 'nt' and not str(HERE).startswith('\\\\?\\'):
+    # Long descriptive run filenames otherwise silently disappear from rglob.
+    HERE = Path('\\\\?\\' + str(HERE))
 
 
 def main():
@@ -27,7 +31,9 @@ def main():
                     files = sorted(p for p in run.rglob("*") if p.is_file())
                     reports = [p for p in files if p.name in ("summary.md", "README.md", "summary.json", "steps_report.json", "results.json", "results_real.json", "audit.json", "compact_sets_metrics.json")]
                     figures = [p for p in files if p.suffix.lower() == ".png"]
-                    figures.sort(key=lambda p: ("comparison" not in p.name, not p.name.startswith("figure"), p.as_posix()))
+                    figures.sort(key=lambda p: ("comparison" not in p.name,
+                                                "overview" not in p.name,
+                                                not p.name.startswith("figure"), p.as_posix()))
                     def links(paths):
                         return " · ".join(f"[{p.relative_to(run).as_posix()}]({p.relative_to(HERE).as_posix()})" for p in paths)
                     folder = run.relative_to(HERE).as_posix()
