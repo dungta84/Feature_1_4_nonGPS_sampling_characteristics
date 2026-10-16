@@ -71,7 +71,7 @@ def main():
     parser.add_argument("--config", type=Path, default=Path(__file__).parents[1]/"configs/lab_hull_edt.json")
     args = parser.parse_args()
     cfg = json.loads(args.config.read_text(encoding="utf-8"))
-    run = ROOT/"experiments/algorithm_1/testing/phase_05_candidates/runs"/(
+    run = ROOT/"experiments/algorithm_1/testing/phase_05_candidates/runs/trials"/(
         "run_"+datetime.now(timezone(timedelta(hours=7))).strftime("%Y%m%d_%H%M%S_%f")+"_lab_hull_edt")
     run.mkdir(parents=True, exist_ok=False)
     for name in ("figures", "geometry", "metrics", "logs"):

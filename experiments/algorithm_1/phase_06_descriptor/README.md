@@ -1,5 +1,12 @@
 # Phase 06 — Radial–angular descriptor
 
+**Flow đã duyệt 2026-10-16:** mặc định hiện tính **R=80 px** duy nhất từ bộ
+Phase 05 chính, tau_s=80 (21 điểm). Bộ chính đã có W_geom/W_app 21×64 và
+S 21×128, fields, counts và hình ảnh. [Mở output chính](../testing/phase_06_descriptor/runs/run_20261016_105021_979654_approved_flow/summary.md)
+hoặc [flow đầy đủ](../testing/docs/APPROVED_FLOW.md). Các sweep/preview cũ
+đã chuyển nguyên vẹn vào trials; mô tả ngày trước bên dưới là lịch sử.
+Script mặc định tạo lượt mới trong `testing/phase_06_descriptor/runs/trials/`.
+
 > **Phase 06: Radial–angular descriptor.** Xem [contract](docs/CONTRACT.md), [code](code/), [config](configs/phase.json) và [phase index](../README.md). Tích phân hai khối đã triển khai trong experiment; toàn bộ Algorithm 1 chưa được tích hợp.
 
 ## Integral descriptor — 2026-10-16

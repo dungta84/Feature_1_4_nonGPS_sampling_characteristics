@@ -23,8 +23,8 @@ This contains 40 retained candidates. Original IDs are preserved.
 The RGB hash is checked against upstream and Phase 05 provenance; candidate
 metres use the recorded assumed GSD 0.1 m/px and zero lower-left origin.
 
-Output: [run summary](../../testing/phase_06_descriptor/runs/run_20261015_083714_510855_partition_preview/summary.md)
-and [JSON metadata](../../testing/phase_06_descriptor/runs/run_20261015_083714_510855_partition_preview/summary.json),
+Output: [run summary](../../testing/phase_06_descriptor/runs/trials/run_20261015_083714_510855_partition_preview/summary.md)
+and [JSON metadata](../../testing/phase_06_descriptor/runs/trials/run_20261015_083714_510855_partition_preview/summary.json),
 relocated unchanged to `testing/phase_06_descriptor/runs/` on 2026-10-15
 following the owner's reaffirmed output-location instruction.
 Run files remain Git-ignored local artifacts.
@@ -77,8 +77,8 @@ The runner now defaults to R=40 px, with four equal-width rings at
 .venv312/Scripts/python.exe -B experiments/algorithm_1/testing/code/index_results.py
 ```
 
-[40 px run summary](../../testing/phase_06_descriptor/runs/run_20261015_084609_999040_partition_preview/summary.md)
-and [JSON metadata](../../testing/phase_06_descriptor/runs/run_20261015_084609_999040_partition_preview/summary.json).
+[40 px run summary](../../testing/phase_06_descriptor/runs/trials/run_20261015_084609_999040_partition_preview/summary.md)
+and [JSON metadata](../../testing/phase_06_descriptor/runs/trials/run_20261015_084609_999040_partition_preview/summary.json).
 The earlier 160 px run is preserved unchanged.
 
 | Candidate ID | Inside pixels | Nonempty cells | Clipped | Validation |
@@ -97,7 +97,7 @@ sampling and assumed source GSD limitations remain as above.
 
 Command: `.venv312/Scripts/python.exe -B experiments/algorithm_1/phase_06_descriptor/code/run_partition_preview.py --radius-px 40 --all-candidates`.
 
-[Run summary](../../testing/phase_06_descriptor/runs/run_20261015_091147_334135_partition_preview/summary.md) and [combined partition overview](../../testing/phase_06_descriptor/runs/run_20261015_091147_334135_partition_preview/figure_partition_overview.png).
+[Run summary](../../testing/phase_06_descriptor/runs/trials/run_20261015_091147_334135_partition_preview/summary.md) and [combined partition overview](../../testing/phase_06_descriptor/runs/trials/run_20261015_091147_334135_partition_preview/figure_partition_overview.png).
 
 All **40/40** retained source IDs are included, with **64 defined cells each** (2560 total cell definitions). Each candidate has its own RGB overlay, signed label map, PNG view and cell JSON.
 

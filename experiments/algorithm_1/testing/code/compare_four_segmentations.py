@@ -22,7 +22,7 @@ from shapely.geometry.polygon import orient
 
 TESTING = Path(__file__).resolve().parents[1]
 ROOT = TESTING.parents[2]
-RUNS = TESTING/"phase_03_compact_sets/runs"
+RUNS = TESTING/"phase_03_compact_sets/runs/trials"
 BUNDLE = RUNS/"segmentation_comparison"
 OLD = BUNDLE/"sources/baseline"
 HSV = BUNDLE/"sources/hsv_crowns"

@@ -16,9 +16,9 @@ testing/phase_03_compact_sets/runs/segmentation_comparison/
 
 Các folder cũ bên ngoài đã được bỏ bằng cách di chuyển vào bundle, không bỏ dữ liệu. Cả 41 file giữ nguyên SHA-256; xem [manifest](SEGMENTATION_BUNDLE_RELOCATION.json). Đường dẫn trong execution logs/provenance lịch sử giữ nguyên để phản ánh thời điểm thực thi. Các script và link hiện tại được cập nhật sang vị trí mới. Tên ngắn trong `sources/` tránh giới hạn đường dẫn Windows.
 
-- [Tổng quan: input + bốn phương pháp + số liệu](../phase_03_compact_sets/runs/segmentation_comparison/figures/segmentation_overview.png)
-- [Hình so sánh 4 ô](../phase_03_compact_sets/runs/segmentation_comparison/figures/four_segmentations_comparison.png)
-- [HSV crowns summary](../phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/summary.md)
+- [Tổng quan: input + bốn phương pháp + số liệu](../phase_03_compact_sets/runs/trials/segmentation_comparison/figures/segmentation_overview.png)
+- [Hình so sánh 4 ô](../phase_03_compact_sets/runs/trials/segmentation_comparison/figures/four_segmentations_comparison.png)
+- [HSV crowns summary](../phase_03_compact_sets/runs/trials/segmentation_comparison/sources/hsv_crowns/summary.md)
 
 ## Câu hỏi: Vì sao HSV + crowns bị FAIL ở Phase 02 dù tạo được 99 vùng?
 

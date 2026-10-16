@@ -9,9 +9,9 @@ Ngày 2026-10-14, tổng hợp trực tiếp từ hai lượt được yêu cầ
 
 ## Hình dùng cho báo cáo
 
-- [Tổng quan: input + 4 phương pháp + bảng số liệu](../phase_03_compact_sets/runs/segmentation_comparison/figures/segmentation_overview.png): 3600 × 3000 px, 200 dpi.
-- [Đối chiếu 4 ô](../phase_03_compact_sets/runs/segmentation_comparison/figures/four_segmentations_comparison.png): 2800 × 3600 px, 200 dpi.
-- [Summary và số liệu nguồn](../phase_03_compact_sets/runs/segmentation_comparison/summary.md).
+- [Tổng quan: input + 4 phương pháp + bảng số liệu](../phase_03_compact_sets/runs/trials/segmentation_comparison/figures/segmentation_overview.png): 3600 × 3000 px, 200 dpi.
+- [Đối chiếu 4 ô](../phase_03_compact_sets/runs/trials/segmentation_comparison/figures/four_segmentations_comparison.png): 2800 × 3600 px, 200 dpi.
+- [Summary và số liệu nguồn](../phase_03_compact_sets/runs/trials/segmentation_comparison/summary.md).
 
 Tất cả overlays vẽ lại từ **GeoJSON compact sets sau tách vùng chạm nhau**. Màu bán trong suốt đánh dấu vùng; trắng là biên ngoài, hồng là lỗ, số là original region ID. IDs chỉ có ý nghĩa trong từng phương pháp, không phải correspondence giữa phương pháp. Không lấy trực tiếp hình audit cũ có đường GVD để trộn với segmentation overlay mới.
 
