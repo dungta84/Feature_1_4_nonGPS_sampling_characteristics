@@ -1,0 +1,6 @@
+{
+  "source_run": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_100607_826001_cc_medoid_convex_hull_no_edt",
+  "tau_s_px": 80,
+  "radii_px": [40, 80, 120, 160],
+  "primary_radius_px": 80
+}
