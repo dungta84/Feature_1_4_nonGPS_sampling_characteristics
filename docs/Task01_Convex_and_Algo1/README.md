@@ -85,7 +85,7 @@ historical repair possibilities, missing exact segmentation reproduction
 and the aerial vertex-demo generator gap. CLI_DEMO records the fixed
 image/domain and synthetic metadata limitations.
 
-Read [AGENTS.md](../../AGENTS.md) and [PAPER_NOTES.md](../PAPER_NOTES.md)
+Read [PAPER_NOTES.md](../PAPER_NOTES.md)
 before subsequent implementation. Preserve original parent IDs on pieces;
 pieces are not new Voronoi sites. Geometry discrepancies require approval
 before behavior changes. The primary paper governs Algorithm 1.
