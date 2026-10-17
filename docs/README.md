@@ -37,7 +37,6 @@ Step B uses the same three guide roles: [CLI_DEMO](Task01_Convex_and_Algo1/conve
 
 - [Windows environment setup](WINDOWS_SETUP_NGHIA.md)
 - [Paper hierarchy and discrepancies](PAPER_NOTES.md)
-- [Repository instructions](../AGENTS.md)
 
 The owner intentionally deleted `BAN_GIAO_PROTOTYPE.md`; it is excluded from this structure and must not be automatically restored. Historical reports retain its filename as plain text; no link to the deleted file remains.
 

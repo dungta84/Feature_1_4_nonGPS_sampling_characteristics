@@ -106,7 +106,7 @@ def main():
     image = ROOT / config['image']
     rgb = load_rgb(str(image))
     gsd = float(config['gsd_m_per_px'])
-    run = args.out.resolve() if args.out else ROOT / 'experiments/algorithm_1/testing/phase_02_segmentation/runs' / ('run_' + datetime.now().strftime('%Y%m%d_%H%M%S_%f'))
+    run = args.out.resolve() if args.out else ROOT / 'experiments/algorithm_1/testing/phase_02_segmentation/runs/trials' / ('run_' + datetime.now().strftime('%Y%m%d_%H%M%S_%f'))
     run.mkdir(parents=True, exist_ok=False)
     (run / 'comparison').mkdir()
     (run / 'original').mkdir()
@@ -115,7 +115,7 @@ def main():
     summary = {'image':str(image), 'sha256':hashlib.sha256(image.read_bytes()).hexdigest(),
                'image_shape_hwc':list(rgb.shape), 'gsd_m_per_px':gsd, 'gsd_note':config['gsd_note'], 'methods':{}}
     method_outputs=[]
-    audit = ROOT / 'experiments/algorithm_1/testing/phase_03_compact_sets/runs/segmentation_comparison/sources/baseline'
+    audit = ROOT / 'experiments/algorithm_1/testing/phase_03_compact_sets/runs/trials/segmentation_comparison/sources/baseline'
     audit_names={'hsv_components':'hsv_components','lab_components':'lab_components','lab_watershed':'lab_crowns'}
     previous=json.loads((audit/'metrics'/'audit.json').read_text(encoding='utf8')) if (audit/'metrics'/'audit.json').exists() else None
     for method, values in config['methods'].items():

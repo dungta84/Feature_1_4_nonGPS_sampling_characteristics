@@ -57,7 +57,7 @@ def main():
     rng.shuffle(palette)
     palette[:,:3] = .65*palette[:,:3]+.35
     cmap = ListedColormap(palette)
-    run = ROOT/'experiments/algorithm_1/testing/phase_04_gvd/runs'/(
+    run = ROOT/'experiments/algorithm_1/testing/phase_04_gvd/runs/trials'/(
         'run_'+datetime.now(timezone(timedelta(hours=7))).strftime('%Y%m%d_%H%M%S_%f')+'_colored_gvd')
     run.mkdir(parents=True, exist_ok=False)
     for name in ('figures','metrics','geometry'):

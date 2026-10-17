@@ -134,17 +134,17 @@ Every link below resolves to the exact file within that run.
 
 | tau_s | RGB figure | Retained original-coordinate GeoJSON | Full assignments / metrics |
 |---|---|---|---|
-| 20 px | [nms_tau_20px.png](../../testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms/figures/nms_tau_20px.png) | [nms_tau_20px.geojson](../../testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms/geometry/nms_tau_20px.geojson) | [nms_tau_20px.json](../../testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms/metrics/nms_tau_20px.json) |
-| 40 px | [nms_tau_40px.png](../../testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms/figures/nms_tau_40px.png) | [nms_tau_40px.geojson](../../testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms/geometry/nms_tau_40px.geojson) | [nms_tau_40px.json](../../testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms/metrics/nms_tau_40px.json) |
-| 60 px | [nms_tau_60px.png](../../testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms/figures/nms_tau_60px.png) | [nms_tau_60px.geojson](../../testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms/geometry/nms_tau_60px.geojson) | [nms_tau_60px.json](../../testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms/metrics/nms_tau_60px.json) |
-| 120 px | [nms_tau_120px.png](../../testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms/figures/nms_tau_120px.png) | [nms_tau_120px.geojson](../../testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms/geometry/nms_tau_120px.geojson) | [nms_tau_120px.json](../../testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms/metrics/nms_tau_120px.json) |
+| 20 px | [nms_tau_20px.png](../../testing/phase_05_candidates/runs/trials/run_20261015_091928_189797_spatial_nms/figures/nms_tau_20px.png) | [nms_tau_20px.geojson](../../testing/phase_05_candidates/runs/trials/run_20261015_091928_189797_spatial_nms/geometry/nms_tau_20px.geojson) | [nms_tau_20px.json](../../testing/phase_05_candidates/runs/trials/run_20261015_091928_189797_spatial_nms/metrics/nms_tau_20px.json) |
+| 40 px | [nms_tau_40px.png](../../testing/phase_05_candidates/runs/trials/run_20261015_091928_189797_spatial_nms/figures/nms_tau_40px.png) | [nms_tau_40px.geojson](../../testing/phase_05_candidates/runs/trials/run_20261015_091928_189797_spatial_nms/geometry/nms_tau_40px.geojson) | [nms_tau_40px.json](../../testing/phase_05_candidates/runs/trials/run_20261015_091928_189797_spatial_nms/metrics/nms_tau_40px.json) |
+| 60 px | [nms_tau_60px.png](../../testing/phase_05_candidates/runs/trials/run_20261015_091928_189797_spatial_nms/figures/nms_tau_60px.png) | [nms_tau_60px.geojson](../../testing/phase_05_candidates/runs/trials/run_20261015_091928_189797_spatial_nms/geometry/nms_tau_60px.geojson) | [nms_tau_60px.json](../../testing/phase_05_candidates/runs/trials/run_20261015_091928_189797_spatial_nms/metrics/nms_tau_60px.json) |
+| 120 px | [nms_tau_120px.png](../../testing/phase_05_candidates/runs/trials/run_20261015_091928_189797_spatial_nms/figures/nms_tau_120px.png) | [nms_tau_120px.geojson](../../testing/phase_05_candidates/runs/trials/run_20261015_091928_189797_spatial_nms/geometry/nms_tau_120px.geojson) | [nms_tau_120px.json](../../testing/phase_05_candidates/runs/trials/run_20261015_091928_189797_spatial_nms/metrics/nms_tau_120px.json) |
 
-- [Four-threshold comparison](../../testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms/figures/nms_comparison.png).
-- [CC vs NMS at 60 px](../../testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms/figures/cc_medoid_vs_nms_60px.png).
-- [Run report](../../testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms/summary.md).
-- [Comparison CSV](../../testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms/metrics/comparison.csv),
-  [summary and source/history hashes](../../testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms/metrics/summary.json),
-  [reload/export audit](../../testing/phase_05_candidates/runs/run_20261015_091928_189797_spatial_nms/metrics/export_validation.json).
+- [Four-threshold comparison](../../testing/phase_05_candidates/runs/trials/run_20261015_091928_189797_spatial_nms/figures/nms_comparison.png).
+- [CC vs NMS at 60 px](../../testing/phase_05_candidates/runs/trials/run_20261015_091928_189797_spatial_nms/figures/cc_medoid_vs_nms_60px.png).
+- [Run report](../../testing/phase_05_candidates/runs/trials/run_20261015_091928_189797_spatial_nms/summary.md).
+- [Comparison CSV](../../testing/phase_05_candidates/runs/trials/run_20261015_091928_189797_spatial_nms/metrics/comparison.csv),
+  [summary and source/history hashes](../../testing/phase_05_candidates/runs/trials/run_20261015_091928_189797_spatial_nms/metrics/summary.json),
+  [reload/export audit](../../testing/phase_05_candidates/runs/trials/run_20261015_091928_189797_spatial_nms/metrics/export_validation.json).
 
 GeoJSON preserves metre coordinates, original `index`, original `active_region_ids`,
 validity and geometry metadata. Each threshold's CSV/JSON includes every raw valid

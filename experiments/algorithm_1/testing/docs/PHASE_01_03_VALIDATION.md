@@ -89,10 +89,10 @@ No independent semantic segmentation ground truth, GSD calibration, geographic t
 
 ## Local outputs
 
-- [Full run summary](../phase_03_compact_sets/runs/run_20261014_213914_123480/summary.md)
-- [Segmentation comparison](../phase_03_compact_sets/runs/run_20261014_213914_123480/segmentation_comparison.png)
-- [Compact-set comparison](../phase_03_compact_sets/runs/run_20261014_213914_123480/compact_sets_comparison.png)
-- [Crown GeoJSON](../phase_03_compact_sets/runs/run_20261014_213914_123480/C_k_crowns.geojson) and [component GeoJSON](../phase_03_compact_sets/runs/run_20261014_213914_123480/C_k_components.geojson)
+- [Full run summary](../phase_03_compact_sets/runs/trials/run_20261014_213914_123480/summary.md)
+- [Segmentation comparison](../phase_03_compact_sets/runs/trials/run_20261014_213914_123480/segmentation_comparison.png)
+- [Compact-set comparison](../phase_03_compact_sets/runs/trials/run_20261014_213914_123480/compact_sets_comparison.png)
+- [Crown GeoJSON](../phase_03_compact_sets/runs/trials/run_20261014_213914_123480/C_k_crowns.geojson) and [component GeoJSON](../phase_03_compact_sets/runs/trials/run_20261014_213914_123480/C_k_components.geojson)
 - Run root: `input_metadata.json`, `segmentation_metrics.json`, `compact_sets_metrics.json`, `run_log.txt`, `summary.md`, source/runtime metadata and regression/review evidence.
 - Mode folders: binary canopy PNG, Phi/g/label figures, RGB segmentation overlay and lossless `fields_and_labels.npz` (Phi, g, canopy, labels before/after separation).
 

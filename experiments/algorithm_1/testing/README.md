@@ -1,5 +1,18 @@
 # Testing Algorithm 1
 
+## Flow chính hiện tại — 2026-10-16
+
+**[Mở flow và output đã duyệt](docs/APPROVED_FLOW.md)** ·
+[Manifest](APPROVED_FLOW.json) · [Mục lục](RUN_INDEX.md).
+
+Lab/Otsu crowns → 106 convex hulls không EDT → 171 candidate → CC medoid
+tau_s=80 px → 21 điểm → tính W_geom, W_app và S=128D tại R=80 px.
+Chỉ ba bộ `run_20261016_105021_979654_approved_flow` của Phase 03/05/06 nằm
+trực tiếp dưới `runs/`. Mọi lần thử mới mặc định vào `runs/trials/`.
+Legacy Phase 08 nằm trong `results/trials/`. Không xóa hoặc sửa bytes run cũ.
+Các mục lịch sử bên dưới được giữ để truy xuất; quy tắc chính/trials ở đây
+supersede bố cục đầu ra cũ. Matching chưa nối vào flow này.
+
 Từ 2026-10-15, xác nhận lại: tất cả run Algorithm 1, kể cả preview/debug,
 phải nằm trong `testing/<phase>/runs/`. Không tạo `runs/` tại thư mục phase
 chứa code. Code/config/docs vẫn giữ ở thư mục phase tương ứng.
@@ -11,23 +24,23 @@ Mở **[RUN_INDEX.md](RUN_INDEX.md)** để kiểm tra tất cả lượt chạy
 Đã gom các lượt nguồn và hình tổng hợp vào một folder `phase_03_compact_sets/runs/segmentation_comparison/`.
 Xem [cấu trúc bundle và giải thích HSV Phase 02 FAIL](docs/SEGMENTATION_COMPARISON_BUNDLE.md).
 
-[Hình tổng quan có input và bảng số liệu](phase_03_compact_sets/runs/segmentation_comparison/figures/segmentation_overview.png) ·
-[Hình đối chiếu 4 ô](phase_03_compact_sets/runs/segmentation_comparison/figures/four_segmentations_comparison.png) ·
+[Hình tổng quan có input và bảng số liệu](phase_03_compact_sets/runs/trials/segmentation_comparison/figures/segmentation_overview.png) ·
+[Hình đối chiếu 4 ô](phase_03_compact_sets/runs/trials/segmentation_comparison/figures/four_segmentations_comparison.png) ·
 [Ghi chú báo cáo](docs/FOUR_SEGMENTATIONS_COMPARISON.md).
 
 ## HSV + crowns vừa chạy
 
 [Báo cáo](docs/HSV_CROWNS_VALIDATION.md) ·
-[Hình so sánh](phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/figures/hsv_crowns_comparison.png) ·
-[Input gốc](phase_03_compact_sets/runs/segmentation_comparison/sources/hsv_crowns/figures/input.jpg).
+[Hình so sánh](phase_03_compact_sets/runs/trials/segmentation_comparison/sources/hsv_crowns/figures/hsv_crowns_comparison.png) ·
+[Input gốc](phase_03_compact_sets/runs/trials/segmentation_comparison/sources/hsv_crowns/figures/input.jpg).
 Input và toàn bộ hình kết quả cùng nằm trong `figures/`. Có 99 compact sets hợp lệ; Phase 02 FAIL vì 202 canopy pixels chưa có label.
 
 ## Lượt Phase 01-03 vừa kiểm tra
 
 - [Báo cáo kỹ thuật](docs/PHASE_01_03_VALIDATION.md)
-- [Summary](phase_03_compact_sets/runs/run_20261014_213914_123480/summary.md)
-- [So sánh segmentation](phase_03_compact_sets/runs/run_20261014_213914_123480/segmentation_comparison.png)
-- [So sánh compact sets](phase_03_compact_sets/runs/run_20261014_213914_123480/compact_sets_comparison.png)
+- [Summary](phase_03_compact_sets/runs/trials/run_20261014_213914_123480/summary.md)
+- [So sánh segmentation](phase_03_compact_sets/runs/trials/run_20261014_213914_123480/segmentation_comparison.png)
+- [So sánh compact sets](phase_03_compact_sets/runs/trials/run_20261014_213914_123480/compact_sets_comparison.png)
 
 Components PASS; crowns FAIL Phase 02 vì 1158 canopy pixels chưa có label. Kết quả không thay đổi khi sắp xếp thư mục.
 

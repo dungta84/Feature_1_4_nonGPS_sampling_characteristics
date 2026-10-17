@@ -8,7 +8,7 @@ Two delineations of C_k are compared (SegmentationParams.region_mode):
     "crowns"     : one C_k per crown (marker-controlled watershed),
     "components" : one C_k per connected canopy patch (no splitting).
 
-Outputs (experiments/algorithm_1/testing/phase_08_localization/results/output_steps/): step reports (JSON), C_k and V_k as GeoJSON,
+Outputs (experiments/algorithm_1/testing/phase_08_localization/results/trials/output_steps/): step reports (JSON), C_k and V_k as GeoJSON,
 figure_steps.png.
 """
 from __future__ import annotations
@@ -32,7 +32,7 @@ ROOT = Path(__file__).resolve().parents[4]
 EXPERIMENT = ROOT / "experiments/algorithm_1/testing/phase_08_localization"
 RUN_ID = datetime.now().strftime("run_%Y%m%d_%H%M%S_%f")
 HERE = ROOT / "examples"
-OUT = EXPERIMENT / "runs/pipeline_steps" / RUN_ID
+OUT = EXPERIMENT / "runs/trials/pipeline_steps" / RUN_ID
 IMAGE = HERE / "rung-ngap-man-can-gio-viviu-14.jpg"
 GSD = 0.10
 

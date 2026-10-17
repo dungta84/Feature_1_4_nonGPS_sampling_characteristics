@@ -24,7 +24,7 @@ from gvd_uav.image_io import load_rgb
 from gvd_uav.voronoi_wrapper import region_voronoi_vertices
 
 ROOT = Path(__file__).resolve().parents[4]
-DEFAULT_SOURCE = ROOT / 'experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261014_222936_729740_lab_hull_edt'
+DEFAULT_SOURCE = ROOT / 'experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261014_222936_729740_lab_hull_edt'
 
 
 def attempt_candidates(hulls, extent, tolerance):
@@ -67,7 +67,7 @@ def main(argv=None):
     extent = (0, w*gsd, 0, h*gsd)
     report = family_report(hulls)
     result = attempt_candidates(hulls, extent, summary['config']['tie_tolerance_px']*gsd)
-    run = ROOT / 'experiments/algorithm_1/testing/phase_05_candidates/runs' / datetime.now(
+    run = ROOT / 'experiments/algorithm_1/testing/phase_05_candidates/runs/trials' / datetime.now(
         timezone(timedelta(hours=7))).strftime('run_%Y%m%d_%H%M%S_%f_lab_hull_no_edt')
     run.mkdir(parents=True, exist_ok=False)
     for name in ('figures', 'geometry', 'metrics', 'logs'):

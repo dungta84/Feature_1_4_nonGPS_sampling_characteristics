@@ -163,11 +163,11 @@
       "acceptance": "Ví dụ paper: 4 rings ×16 sectors → N=64, S=128D; finite/nonnegative; disk∩Ω; không tự normalize.",
       "planned_files": [
         "code/bins.py",
-        "code/integral_blocks.py",
-        "code/descriptor.py"
+        "code/descriptor.py",
+        "code/run_integral_descriptor.py"
       ],
       "tasks": {},
-      "algorithm_1_status": "not_implemented",
+      "algorithm_1_status": "experiment_descriptor_implemented_pipeline_not_integrated",
       "production_sources": [
         {
           "file": "python/gvd_uav/uav_localization.py",

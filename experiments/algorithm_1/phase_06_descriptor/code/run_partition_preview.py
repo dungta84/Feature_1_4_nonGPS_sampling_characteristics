@@ -20,8 +20,8 @@ else:
     from bins import N_THETA, partition_labels, validate_partition
 
 ROOT = Path(__file__).resolve().parents[4]
-DEFAULT_SOURCE = ROOT / 'experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261014_224719_348455_candidate_clustering'
-DEFAULT_OUTPUT = ROOT / 'experiments/algorithm_1/testing/phase_06_descriptor/runs'
+DEFAULT_SOURCE = ROOT / 'experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261014_224719_348455_candidate_clustering'
+DEFAULT_OUTPUT = ROOT / 'experiments/algorithm_1/testing/phase_06_descriptor/runs/trials'
 
 
 def write_json(path, value):

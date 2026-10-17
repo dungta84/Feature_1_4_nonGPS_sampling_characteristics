@@ -8,9 +8,26 @@ Output: W_geom, W_app, S=W_geom⊕W_app, bin metadata và descriptor figures.
 
 Acceptance: Ví dụ paper: 4 rings ×16 sectors → N=64, S=128D; finite/nonnegative; disk∩Ω; không tự normalize.
 
-Algorithm 1 theo manuscript: **chưa triển khai**. Các task đã có là baseline/audit legacy, không phải chứng nhận compliance.
+Phase 06 tích phân hai khối: **đã triển khai trong experiment ngày 2026-10-16**.
+Toàn bộ Algorithm 1 chưa được tích hợp; không suy ra compliance cho pipeline.
 
-Các module sẽ triển khai trong experiment sau khi chốt contract: `code/bins.py`, `code/integral_blocks.py`, `code/descriptor.py`.
+Modules: `code/bins.py`, `code/descriptor.py` (cả hai khối dùng chung ROI),
+`code/run_integral_descriptor.py`. Không cần module integral_blocks riêng.
+
+## Integral computation authorization — 2026-10-16
+
+Compute descriptors only for existing candidates; no candidate generation or
+matching. Use CC-medoid convex-hull no-EDT tau_s=80 px source (21 retained IDs).
+Keep the existing Cartesian pixel frame and bin ordering; no heading alignment,
+normalization, binarization, Voronoi-cell accumulation or image resizing.
+API defaults remain paper-example R=160; runner compares 40/80/120/160 and
+uses R=80 for primary figures. Input appearance may be any finite signed field;
+the grayscale experiment is finite/nonnegative. ROI occupancy must be in [0,1].
+The API validates only the clipped ROI. Pixel centers sample disk intersect image;
+outside pixels contribute zero. Accumulate float64 with explicit pixel_area=1 px².
+Save raw blocks and concatenation, original IDs, fields, cell counts, convention,
+source/config hashes and figures under testing/phase_06_descriptor/runs/.
+See [implementation evidence](INTEGRAL_DESCRIPTOR.md). Historical preview records follow.
 
 ## Production sources hiện tại
 

@@ -4,7 +4,7 @@ Audited 2026-10-09 (Asia/Saigon). This handoff describes **Task02, Deliverable 1
 
 The existing classifier independently finds **106 valid, 0 convex and 106 nonconvex historical crowns**, with no invalid or unsupported records. The independent synthetic positive controls produce **20 valid convex polygons**. The documentation audit reran the existing CLI and full test suite into fresh evidence directories; it did not alter source code, fixtures, original imagery, environments or prior results.
 
-Scope and prior records: [repository instructions](../../../../AGENTS.md), [repository README](../../../../README.md), [documentation index](../../../README.md), [Deliverable 1 specification](../../IMPLEMENTATION_PLAN.md#step-b-contract-and-acceptance), [original Step A record](#initial-step-a-record-2026-10-08), and [tested CLI demonstration](CLI_DEMO.md).
+Scope and prior records: repository instructions (`AGENTS.md`, historical local file), [repository README](../../../../README.md), [documentation index](../../../README.md), [Deliverable 1 specification](../../IMPLEMENTATION_PLAN.md#step-b-contract-and-acceptance), [original Step A record](#initial-step-a-record-2026-10-08), and [tested CLI demonstration](CLI_DEMO.md).
 
 ## 1. Implementation and build inventory
 

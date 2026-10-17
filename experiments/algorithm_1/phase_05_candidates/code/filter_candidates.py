@@ -112,7 +112,7 @@ def main():
     original = json.loads(inputs[0].read_text(encoding='utf-8'))
     checked = revalidate(original,geoms,extent,cfg['tie_tolerance_px']*gsd)
     valid = [r for r in checked if r['valid']]
-    run = ROOT/'experiments/algorithm_1/testing/phase_05_candidates/runs'/(
+    run = ROOT/'experiments/algorithm_1/testing/phase_05_candidates/runs/trials'/(
         'run_'+datetime.now(timezone(timedelta(hours=7))).strftime('%Y%m%d_%H%M%S_%f')+'_candidate_clustering')
     run.mkdir(parents=True,exist_ok=False)
     for name in ('figures','metrics','geometry','logs'):
