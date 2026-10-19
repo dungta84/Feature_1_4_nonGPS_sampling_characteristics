@@ -1,0 +1,193 @@
+{
+  "baseline": {
+    "local": {
+      "triple": [],
+      "higher_order": []
+    },
+    "exterior": {
+      "triple": [
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 2.45,
+          "y_m": 2.45,
+          "row": 23,
+          "col": 24,
+          "support_pixels": 77,
+          "continuous_verified": true,
+          "nearest_distance_m": 1.6726528113116403,
+          "three_distance_spread_m": 0.06016171222794653,
+          "fourth_margin_m": null
+        }
+      ],
+      "higher_order_pixels": 0,
+      "tie_px": 2.0,
+      "continuous_verified_count": 1,
+      "interpretation": "approximate exterior nearest-set tie witnesses; not certified Voronoi vertices"
+    }
+  },
+  "resolved": {
+    "local": {
+      "triple": [
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 2.85,
+          "y_m": 2.95,
+          "row": 18,
+          "col": 28,
+          "support_pixels": 1
+        }
+      ],
+      "higher_order": []
+    },
+    "exterior": {
+      "triple": [
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 2.0500000000000003,
+          "y_m": 3.0500000000000003,
+          "row": 17,
+          "col": 20,
+          "support_pixels": 7,
+          "continuous_verified": true,
+          "nearest_distance_m": 0.050000000000000266,
+          "three_distance_spread_m": 0.09999999999999964,
+          "fourth_margin_m": null
+        },
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 2.85,
+          "y_m": 2.95,
+          "row": 18,
+          "col": 28,
+          "support_pixels": 6,
+          "continuous_verified": true,
+          "nearest_distance_m": 0.04999999999999982,
+          "three_distance_spread_m": 0.020710678118655,
+          "fourth_margin_m": null
+        },
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 2.45,
+          "y_m": 2.45,
+          "row": 23,
+          "col": 24,
+          "support_pixels": 8,
+          "continuous_verified": true,
+          "nearest_distance_m": 0.1499999999999999,
+          "three_distance_spread_m": 0.10000000000000009,
+          "fourth_margin_m": null
+        },
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 3.1500000000000004,
+          "y_m": 2.15,
+          "row": 26,
+          "col": 31,
+          "support_pixels": 7,
+          "continuous_verified": true,
+          "nearest_distance_m": 0.05000000000000027,
+          "three_distance_spread_m": 0.10000000000000009,
+          "fourth_margin_m": null
+        },
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 1.9500000000000002,
+          "y_m": 1.9500000000000002,
+          "row": 28,
+          "col": 19,
+          "support_pixels": 9,
+          "continuous_verified": true,
+          "nearest_distance_m": 0.3500000000000001,
+          "three_distance_spread_m": 0.10000000000000003,
+          "fourth_margin_m": null
+        }
+      ],
+      "higher_order_pixels": 0,
+      "tie_px": 2.0,
+      "continuous_verified_count": 5,
+      "interpretation": "approximate exterior nearest-set tie witnesses; not certified Voronoi vertices"
+    }
+  },
+  "matching": {
+    "local": {
+      "baseline_count": 0,
+      "resolved_count": 1,
+      "matched_count": 0,
+      "lost_count": 0,
+      "new_count": 1,
+      "retention": null,
+      "matches": [],
+      "radius_m": 0.2
+    },
+    "exterior": {
+      "baseline_count": 1,
+      "resolved_count": 5,
+      "matched_count": 1,
+      "lost_count": 0,
+      "new_count": 4,
+      "retention": 1.0,
+      "matches": [
+        {
+          "before": 0,
+          "after": 2,
+          "displacement_m": 0.0,
+          "region_ids": [
+            10,
+            17,
+            24
+          ]
+        }
+      ],
+      "radius_m": 0.2
+    },
+    "verified_exterior": {
+      "baseline_count": 1,
+      "resolved_count": 5,
+      "matched_count": 1,
+      "lost_count": 0,
+      "new_count": 4,
+      "retention": 1.0,
+      "matches": [
+        {
+          "before": 0,
+          "after": 2,
+          "displacement_m": 0.0,
+          "region_ids": [
+            10,
+            17,
+            24
+          ]
+        }
+      ],
+      "radius_m": 0.2
+    }
+  }
+}

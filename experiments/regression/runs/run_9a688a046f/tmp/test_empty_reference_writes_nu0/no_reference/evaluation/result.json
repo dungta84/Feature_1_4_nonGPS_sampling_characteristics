@@ -1,0 +1,20 @@
+{
+  "status": "no_prediction",
+  "units": "pixels",
+  "ground_truth_center_px_upper_left": [
+    65.0,
+    80.0
+  ],
+  "ground_truth_center_px_lower_left": [
+    65.0,
+    80.0
+  ],
+  "crop_reference_upper_left_xywh": [
+    35,
+    40,
+    60,
+    80
+  ],
+  "same_source_crop": true,
+  "flight_accuracy_established": false
+}

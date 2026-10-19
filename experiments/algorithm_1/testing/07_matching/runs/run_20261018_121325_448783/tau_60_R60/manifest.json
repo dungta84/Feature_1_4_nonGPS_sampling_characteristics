@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "files": {
+    "database/metadata.json": "4870be0245d5b5a78164d25dac8be44feaadd5356c45f3a5964c0984d846c690",
+    "database/reference_candidates.csv": "294d071e544a7fa1104cfa8f5a1b8c637925ba50fe8bd1b9ed1f5d068359bd7d",
+    "database/reference_descriptors.npz": "5440ab0864b819a397caa65a92eb6f468f98e5e920258b5cc0df677069b2caf7",
+    "query_crop_001/candidates.csv": "e6a9fac39eb14912068df458c69fc1d35f386036571ef1947af00eae81e12ff8",
+    "query_crop_001/crop.json": "b0d94845b7fbb2c1afa5fdc00fea5958be7b93dcc7ea23eabefed518324e269f",
+    "query_crop_001/crop.png": "e5eefb1b8198d39b68a8c7f68f8f257b8cfe0dfbf11d6abe015af53df9e9588d",
+    "query_crop_001/crop_metadata.json": "d768dd1ad7f4af17148fdd21ec3b6b1a960d1490d2a0af016752ad34a9e4a539",
+    "query_crop_001/descriptor_config.json": "df4419b7fe490f4263083cd58de176849d4dfd90dab1c6c5688e62f407367693",
+    "query_crop_001/descriptor_values.csv": "f58684fe4fbfab9ea61f098e2028ffb4f1410add6a8f68c228b38acd03c8f6d3",
+    "query_crop_001/query_descriptors.npz": "2ea1af6e182a0c11e08d5282ef8c4e16b6cd58972beee6956a6944ca55aa38c3",
+    "query_crop_001/visualizations/crop_with_vertices.png": "d4b9ba84163445110f376cdab2630216b1305d4e4fc747d35e5c160f8cc2530a",
+    "query_crop_001/visualizations/descriptor_partitions.png": "7998254c567924924f4be3c292809599c9c2bd220d03b4e12d971efbba48e0a4",
+    "query_crop_001/visualizations/reference_crop_comparison.png": "cc07455405e5ab3f8fbc4054d901415a7a0889c9718511e220b2c33e14a86e9b",
+    "README.md": "0b596c4d1b505c452d81045e1a7cbedf215682929af923a11ee1ae99ddb0796e",
+    "reports/descriptor_validation.csv": "bce22444e0b733f4146ecfe884f98318006426dcb794c7daeb6cea01670b8e00",
+    "reports/experiment_summary.json": "a1b5a26e98d2178a401de87bd56a571ad12a28360293394a0b20a2538c27ffcf"
+  }
+}

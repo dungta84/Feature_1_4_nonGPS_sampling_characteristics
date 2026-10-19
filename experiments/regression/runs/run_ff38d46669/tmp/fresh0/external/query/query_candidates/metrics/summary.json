@@ -1,0 +1,88 @@
+{
+  "schema": "candidate_bundle_v1",
+  "reference_image": "experiments/regression/runs/run_ff38d46669/tmp/fresh0/external/query/input/query.png",
+  "image_sha256": "e5eefb1b8198d39b68a8c7f68f8f257b8cfe0dfbf11d6abe015af53df9e9588d",
+  "config": {
+    "image": "experiments/regression/runs/run_ff38d46669/tmp/fresh0/external/query/input/query.png",
+    "gsd_m_per_px": 0.1,
+    "segmentation": {
+      "veg_feature": "lab",
+      "hsv_hue_deg": [
+        55.0,
+        170.0
+      ],
+      "hsv_s_min": 0.3,
+      "hsv_soft_hue_deg": 4.0,
+      "hsv_soft_s": 0.03,
+      "phi_softness": 2.0,
+      "veg_threshold": null,
+      "feature_sigma_m": 0.1,
+      "open_radius_m": 0.2,
+      "min_crown_m2": 1.5,
+      "dist_sigma_m": 0.2,
+      "marker_min_distance_m": 3.0,
+      "marker_h_m": 0.1,
+      "g_max_exg": 1.5,
+      "water_max_exg": 0.05,
+      "water_open_m": 0.3,
+      "water_hole_m2": 20.0,
+      "water_min_frac": 0.02,
+      "region_mode": "crowns"
+    }
+  },
+  "image_size_wh": [
+    233,
+    299
+  ],
+  "gsd_m_per_px": 0.1,
+  "hull_count": 7,
+  "raw_candidate_count": 4,
+  "results": [
+    {
+      "tau_s_px": 60.0,
+      "retained_count": 3
+    }
+  ],
+  "passes": [
+    {
+      "step_px": 2.0,
+      "candidate_count": 4,
+      "new_in_union": 4,
+      "union_count": 4,
+      "seed_count": 5,
+      "rejection_counts": {},
+      "seconds": 0.05942770000001474
+    },
+    {
+      "step_px": 1.0,
+      "candidate_count": 4,
+      "new_in_union": 0,
+      "union_count": 4,
+      "seed_count": 4,
+      "rejection_counts": {},
+      "seconds": 0.20980360000021392
+    },
+    {
+      "step_px": 0.5,
+      "candidate_count": 4,
+      "new_in_union": 0,
+      "union_count": 4,
+      "seed_count": 4,
+      "rejection_counts": {},
+      "seconds": 0.8117348999999194
+    }
+  ],
+  "status": "completed",
+  "raw_cache_reused": false,
+  "source_run": "",
+  "used_edt": false,
+  "spatial_filter_applied": false,
+  "parent_ids_preserved": true,
+  "hull_file_byte_identical": null,
+  "input_sha256": {
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_ff38d46669\\tmp\\fresh0\\external\\query\\input\\query.png": "e5eefb1b8198d39b68a8c7f68f8f257b8cfe0dfbf11d6abe015af53df9e9588d"
+  },
+  "inputs_unchanged": true,
+  "seconds": 1.4961404000000584,
+  "certified_complete": false
+}

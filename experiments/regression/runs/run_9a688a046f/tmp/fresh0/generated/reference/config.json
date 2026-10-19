@@ -1,0 +1,36 @@
+{
+  "image": "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_9a688a046f\\tmp\\fresh0\\generated\\input\\reference.png",
+  "tau_values_px": [
+    60.0
+  ],
+  "radii_px": [
+    60.0
+  ],
+  "gsd_m_per_px": 0.1,
+  "figures": true,
+  "audit": true,
+  "segmentation": {
+    "veg_feature": "lab",
+    "hsv_hue_deg": [
+      55.0,
+      170.0
+    ],
+    "hsv_s_min": 0.3,
+    "hsv_soft_hue_deg": 4.0,
+    "hsv_soft_s": 0.03,
+    "phi_softness": 2.0,
+    "veg_threshold": null,
+    "feature_sigma_m": 0.1,
+    "open_radius_m": 0.2,
+    "min_crown_m2": 1.5,
+    "dist_sigma_m": 0.2,
+    "marker_min_distance_m": 3.0,
+    "marker_h_m": 0.1,
+    "g_max_exg": 1.5,
+    "water_max_exg": 0.05,
+    "water_open_m": 0.3,
+    "water_hole_m2": 20.0,
+    "water_min_frac": 0.02,
+    "region_mode": "crowns"
+  }
+}

@@ -1,0 +1,1205 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 4,
+        "x_m": 3.6412348886433166,
+        "y_m": 8.320526606677513,
+        "active_region_ids": [
+          9,
+          10,
+          15
+        ],
+        "rho_m": 0.3637651042253794,
+        "tie_residual_m": 2.2850768555127132e-08,
+        "fourth_site_margin_m": 9.337596398174856,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 1,
+        "representative_index": 4,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.6412348886433166,
+          8.320526606677513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 5,
+        "x_m": 3.660987976493003,
+        "y_m": 104.24529191275681,
+        "active_region_ids": [
+          2,
+          38,
+          62
+        ],
+        "rho_m": 0.8047778121826016,
+        "tie_residual_m": 1.3453607117241972e-08,
+        "fourth_site_margin_m": 0.45999362581624914,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 0,
+        "representative_index": 5,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.660987976493003,
+          104.24529191275681
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 7,
+        "x_m": 4.9921866479468,
+        "y_m": 82.97854734728296,
+        "active_region_ids": [
+          1,
+          2,
+          7
+        ],
+        "rho_m": 0.22645264155835618,
+        "tie_residual_m": 1.8638634191603387e-08,
+        "fourth_site_margin_m": 4.33164642708095,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 2,
+        "representative_index": 7,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9921866479468,
+          82.97854734728296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 8,
+        "x_m": 5.278833338476699,
+        "y_m": 29.441179226655095,
+        "active_region_ids": [
+          10,
+          12,
+          93
+        ],
+        "rho_m": 4.82616668139491,
+        "tie_residual_m": 3.1269218325746806e-08,
+        "fourth_site_margin_m": 7.720844906468037,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 3,
+        "representative_index": 8,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.278833338476699,
+          29.441179226655095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 10,
+        "x_m": 7.155414910661123,
+        "y_m": 41.270076552878585,
+        "active_region_ids": [
+          4,
+          12,
+          93
+        ],
+        "rho_m": 5.012028113169609,
+        "tie_residual_m": 1.946106742423126e-08,
+        "fourth_site_margin_m": 11.705989417213102,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 4,
+        "representative_index": 10,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.155414910661123,
+          41.270076552878585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 15,
+        "x_m": 11.124079213270123,
+        "y_m": 63.019750184443254,
+        "active_region_ids": [
+          3,
+          4,
+          5
+        ],
+        "rho_m": 0.3335589181317209,
+        "tie_residual_m": 2.3591434084035967e-08,
+        "fourth_site_margin_m": 1.1955202801495373,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 5,
+        "representative_index": 15,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.124079213270123,
+          63.019750184443254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 16,
+        "x_m": 12.585623905446989,
+        "y_m": 17.916556237202066,
+        "active_region_ids": [
+          12,
+          15,
+          53
+        ],
+        "rho_m": 2.4788295951324537,
+        "tie_residual_m": 2.13265747284197e-08,
+        "fourth_site_margin_m": 1.567445539898384,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 6,
+        "representative_index": 16,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.585623905446989,
+          17.916556237202066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 23,
+        "x_m": 19.410502335007017,
+        "y_m": 12.910102584593298,
+        "active_region_ids": [
+          8,
+          34,
+          53
+        ],
+        "rho_m": 0.5609585132489445,
+        "tie_residual_m": 1.9382882188168082e-08,
+        "fourth_site_margin_m": 4.74355467224884,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 7,
+        "representative_index": 23,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.410502335007017,
+          12.910102584593298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 30,
+        "x_m": 24.774053950566046,
+        "y_m": 46.90348829559625,
+        "active_region_ids": [
+          5,
+          12,
+          92
+        ],
+        "rho_m": 8.009864238503644,
+        "tie_residual_m": 1.771926960714154e-08,
+        "fourth_site_margin_m": 0.48468593608514254,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 8,
+        "representative_index": 30,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.774053950566046,
+          46.90348829559625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 32,
+        "x_m": 26.968842576248754,
+        "y_m": 35.70637051258737,
+        "active_region_ids": [
+          12,
+          82,
+          92
+        ],
+        "rho_m": 3.170202539478557,
+        "tie_residual_m": 8.524435823886733e-09,
+        "fourth_site_margin_m": 1.9688309670952728,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 9,
+        "representative_index": 32,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.968842576248754,
+          35.70637051258737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 42,
+        "x_m": 33.47600668304673,
+        "y_m": 37.408381344600215,
+        "active_region_ids": [
+          82,
+          92,
+          100
+        ],
+        "rho_m": 3.189299338732018,
+        "tie_residual_m": 3.361485267916464e-08,
+        "fourth_site_margin_m": 1.3676747357544254,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 11,
+        "representative_index": 42,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.47600668304673,
+          37.408381344600215
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 53,
+        "x_m": 35.685836736545745,
+        "y_m": 54.08380085164566,
+        "active_region_ids": [
+          5,
+          63,
+          83
+        ],
+        "rho_m": 7.749275272608775,
+        "tie_residual_m": 7.1478893914900254e-09,
+        "fourth_site_margin_m": 2.2260665793505856,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 13,
+        "representative_index": 53,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.685836736545745,
+          54.08380085164566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 56,
+        "x_m": 35.91470690524349,
+        "y_m": 66.66819405847778,
+        "active_region_ids": [
+          83,
+          103,
+          104
+        ],
+        "rho_m": 1.6953235056017284,
+        "tie_residual_m": 2.7170616423433103e-08,
+        "fourth_site_margin_m": 2.379108976684264,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 12,
+        "representative_index": 56,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.91470690524349,
+          66.66819405847778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 65,
+        "x_m": 42.51169385381129,
+        "y_m": 41.93795289014316,
+        "active_region_ids": [
+          22,
+          25,
+          63
+        ],
+        "rho_m": 3.2518494355196217,
+        "tie_residual_m": 2.9445147209372635e-08,
+        "fourth_site_margin_m": 6.813035111557957,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 15,
+        "representative_index": 65,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.51169385381129,
+          41.93795289014316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 67,
+        "x_m": 43.16010460340943,
+        "y_m": 83.97940620257812,
+        "active_region_ids": [
+          42,
+          68,
+          99
+        ],
+        "rho_m": 3.6492415174850037,
+        "tie_residual_m": 3.665316627987636e-08,
+        "fourth_site_margin_m": 0.8179481708748972,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 10,
+        "representative_index": 67,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.16010460340943,
+          83.97940620257812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 68,
+        "x_m": 43.26680277370765,
+        "y_m": 13.634368899944107,
+        "active_region_ids": [
+          55,
+          64,
+          72
+        ],
+        "rho_m": 2.173782629458302,
+        "tie_residual_m": 1.4063022302224226e-08,
+        "fourth_site_margin_m": 1.37945545720453,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 14,
+        "representative_index": 68,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.26680277370765,
+          13.634368899944107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 70,
+        "x_m": 44.00461615755736,
+        "y_m": 54.317382667006584,
+        "active_region_ids": [
+          22,
+          44,
+          83
+        ],
+        "rho_m": 8.945195287654458,
+        "tie_residual_m": 3.091711064939773e-08,
+        "fourth_site_margin_m": 0.3605485105434614,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 16,
+        "representative_index": 70,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.00461615755736,
+          54.317382667006584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 73,
+        "x_m": 44.25652335219161,
+        "y_m": 3.998546896890895,
+        "active_region_ids": [
+          41,
+          64,
+          65
+        ],
+        "rho_m": 1.8492514136602602,
+        "tie_residual_m": 1.4864663500091524e-08,
+        "fourth_site_margin_m": 0.05089435062230363,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 18,
+        "representative_index": 73,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.25652335219161,
+          3.998546896890895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 81,
+        "x_m": 46.11250688999653,
+        "y_m": 23.21242724055542,
+        "active_region_ids": [
+          25,
+          45,
+          55
+        ],
+        "rho_m": 2.9925727408452096,
+        "tie_residual_m": 3.2198030464059e-08,
+        "fourth_site_margin_m": 1.7089323241759136,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 17,
+        "representative_index": 81,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.11250688999653,
+          23.21242724055542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 92,
+        "x_m": 50.03836737698423,
+        "y_m": 106.12777534008116,
+        "active_region_ids": [
+          28,
+          70,
+          87
+        ],
+        "rho_m": 1.6306127691466983,
+        "tie_residual_m": 3.684528615544025e-08,
+        "fourth_site_margin_m": 2.2405032132423672,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 19,
+        "representative_index": 92,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.03836737698423,
+          106.12777534008116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 100,
+        "x_m": 53.705484814455616,
+        "y_m": 1.127245918759692,
+        "active_region_ids": [
+          41,
+          56,
+          59
+        ],
+        "rho_m": 3.303717266859256,
+        "tie_residual_m": 2.138930410566786e-08,
+        "fourth_site_margin_m": 1.6722796919390035,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 21,
+        "representative_index": 100,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.705484814455616,
+          1.127245918759692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 105,
+        "x_m": 55.90276624963498,
+        "y_m": 19.132283458646917,
+        "active_region_ids": [
+          39,
+          54,
+          72
+        ],
+        "rho_m": 6.002266348859076,
+        "tie_residual_m": 3.0779122361934697e-08,
+        "fourth_site_margin_m": 0.1509854064647964,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 23,
+        "representative_index": 105,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.90276624963498,
+          19.132283458646917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 107,
+        "x_m": 56.51291390316961,
+        "y_m": 42.30843978045309,
+        "active_region_ids": [
+          22,
+          74,
+          101
+        ],
+        "rho_m": 2.709025779107206,
+        "tie_residual_m": 8.15572631651662e-09,
+        "fourth_site_margin_m": 2.82741096300082,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 22,
+        "representative_index": 107,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.51291390316961,
+          42.30843978045309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 110,
+        "x_m": 57.28420479041196,
+        "y_m": 32.03296592165199,
+        "active_region_ids": [
+          22,
+          45,
+          74
+        ],
+        "rho_m": 4.964208627666873,
+        "tie_residual_m": 2.7158320037301564e-08,
+        "fourth_site_margin_m": 1.1691248320818444,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 20,
+        "representative_index": 110,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.28420479041196,
+          32.03296592165199
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 111,
+        "x_m": 57.61267138371721,
+        "y_m": 51.55130711530073,
+        "active_region_ids": [
+          44,
+          81,
+          101
+        ],
+        "rho_m": 3.274073081747229,
+        "tie_residual_m": 3.359057743068661e-08,
+        "fourth_site_margin_m": 4.883271194384498,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 25,
+        "representative_index": 111,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.61267138371721,
+          51.55130711530073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 112,
+        "x_m": 57.6222710503053,
+        "y_m": 6.794778711673885,
+        "active_region_ids": [
+          39,
+          56,
+          57
+        ],
+        "rho_m": 0.38185272131936543,
+        "tie_residual_m": 1.993840220704257e-08,
+        "fourth_site_margin_m": 5.243680110871269,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 26,
+        "representative_index": 112,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.6222710503053,
+          6.794778711673885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 114,
+        "x_m": 58.591266094291846,
+        "y_m": 75.81999932947662,
+        "active_region_ids": [
+          21,
+          102,
+          106
+        ],
+        "rho_m": 6.895187836894685,
+        "tie_residual_m": 4.38998375429378e-08,
+        "fourth_site_margin_m": 0.926971444803872,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 24,
+        "representative_index": 114,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.591266094291846,
+          75.81999932947662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 123,
+        "x_m": 60.97017858296929,
+        "y_m": 59.32652277763474,
+        "active_region_ids": [
+          37,
+          44,
+          51
+        ],
+        "rho_m": 1.414727558433438,
+        "tie_residual_m": 3.65797787615918e-08,
+        "fourth_site_margin_m": 10.211935726836028,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 28,
+        "representative_index": 123,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.97017858296929,
+          59.32652277763474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 132,
+        "x_m": 66.66293957931192,
+        "y_m": 97.73094160140451,
+        "active_region_ids": [
+          58,
+          69,
+          76
+        ],
+        "rho_m": 0.5679395708848074,
+        "tie_residual_m": 3.6433006167513327e-08,
+        "fourth_site_margin_m": 2.9297141649432477,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 27,
+        "representative_index": 132,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.66293957931192,
+          97.73094160140451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 141,
+        "x_m": 70.50329303753998,
+        "y_m": 50.42372957425478,
+        "active_region_ids": [
+          13,
+          37,
+          101
+        ],
+        "rho_m": 13.098065559664795,
+        "tie_residual_m": 5.598124452887987e-08,
+        "fourth_site_margin_m": 0.07063024091949899,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 31,
+        "representative_index": 141,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.50329303753998,
+          50.42372957425478
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 145,
+        "x_m": 71.56421894830996,
+        "y_m": 104.46585521760979,
+        "active_region_ids": [
+          24,
+          29,
+          36
+        ],
+        "rho_m": 1.194518441250658,
+        "tie_residual_m": 6.012797371113265e-08,
+        "fourth_site_margin_m": 1.5756254862708272,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 32,
+        "representative_index": 145,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.56421894830996,
+          104.46585521760979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 146,
+        "x_m": 72.07537183985474,
+        "y_m": 11.334412829418005,
+        "active_region_ids": [
+          16,
+          40,
+          54
+        ],
+        "rho_m": 5.941206933370815,
+        "tie_residual_m": 3.3534488963482545e-08,
+        "fourth_site_margin_m": 1.7126835063043622,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 30,
+        "representative_index": 146,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.07537183985474,
+          11.334412829418005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 155,
+        "x_m": 77.83282712226821,
+        "y_m": 93.53282711034707,
+        "active_region_ids": [
+          48,
+          50,
+          61
+        ],
+        "rho_m": 0.47217288590636924,
+        "tie_residual_m": 1.2602596577426795e-08,
+        "fourth_site_margin_m": 2.097263358631631,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 29,
+        "representative_index": 155,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.83282712226821,
+          93.53282711034707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 158,
+        "x_m": 78.68920588814453,
+        "y_m": 61.58010160306787,
+        "active_region_ids": [
+          19,
+          21,
+          26
+        ],
+        "rho_m": 11.673386191197304,
+        "tie_residual_m": 4.482894055968245e-09,
+        "fourth_site_margin_m": 0.251190162821592,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 33,
+        "representative_index": 158,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.68920588814453,
+          61.58010160306787
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 165,
+        "x_m": 82.06028281140759,
+        "y_m": 20.29462391013411,
+        "active_region_ids": [
+          13,
+          43,
+          95
+        ],
+        "rho_m": 2.1606805975881245,
+        "tie_residual_m": 1.8927398315327082e-08,
+        "fourth_site_margin_m": 3.5684147469008005,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 34,
+        "representative_index": 165,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.06028281140759,
+          20.29462391013411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 167,
+        "x_m": 83.53900929229196,
+        "y_m": 6.419818929105541,
+        "active_region_ids": [
+          18,
+          40,
+          49
+        ],
+        "rho_m": 0.7038328843417906,
+        "tie_residual_m": 1.57212487472691e-08,
+        "fourth_site_margin_m": 3.0534806681804687,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 35,
+        "representative_index": 167,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.53900929229196,
+          6.419818929105541
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 171,
+        "x_m": 85.44999047608201,
+        "y_m": 13.606250501048056,
+        "active_region_ids": [
+          40,
+          43,
+          49
+        ],
+        "rho_m": 1.5650614369027294,
+        "tie_residual_m": 1.9002625917252658e-08,
+        "fourth_site_margin_m": 6.417420668789491,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 37,
+        "representative_index": 171,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.44999047608201,
+          13.606250501048056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 172,
+        "x_m": 85.92218252866742,
+        "y_m": 88.25000000000101,
+        "active_region_ids": [
+          66,
+          73,
+          79
+        ],
+        "rho_m": 0.5550000056700948,
+        "tie_residual_m": 8.504353221638894e-09,
+        "fourth_site_margin_m": 0.9594210805366084,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 36,
+        "representative_index": 172,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.92218252866742,
+          88.25000000000101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 176,
+        "x_m": 87.09061402322659,
+        "y_m": 95.75878687103335,
+        "active_region_ids": [
+          47,
+          50,
+          73
+        ],
+        "rho_m": 1.8795205659499825,
+        "tie_residual_m": 2.4989440072786806e-08,
+        "fourth_site_margin_m": 1.6270279353499522,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 38,
+        "representative_index": 176,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.09061402322659,
+          95.75878687103335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 177,
+        "x_m": 87.24166200793248,
+        "y_m": 63.20096094565509,
+        "active_region_ids": [
+          19,
+          23,
+          26
+        ],
+        "rho_m": 11.034545234096198,
+        "tie_residual_m": 2.1503444358472734e-08,
+        "fourth_site_margin_m": 5.761723476435444,
+        "outside_union": true,
+        "valid": true,
+        "rejection_reason": null,
+        "cluster_id": 39,
+        "representative_index": 177,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.24166200793248,
+          63.20096094565509
+        ]
+      }
+    }
+  ]
+}

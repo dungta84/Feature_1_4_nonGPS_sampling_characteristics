@@ -1,0 +1,15 @@
+{
+  "source_runs": [
+    "experiments/algorithm_1/testing/phase_03_compact_sets/runs/run_20261011_114057_5157",
+    "experiments/algorithm_1/testing/phase_03_compact_sets/runs/run_20261014_220330_693067_hsv_crowns"
+  ],
+  "sha256": {
+    "experiments/algorithm_1/testing/phase_03_compact_sets/runs/run_20261011_114057_5157/geometry/hsv_components_C.geojson": "65c50a962aaa2b78d77bbdcd9222fa7a38dea1ebb8b52a5e52844b5e9532ec74",
+    "experiments/algorithm_1/testing/phase_03_compact_sets/runs/run_20261014_220330_693067_hsv_crowns/geometry/C_k_hsv_crowns.geojson": "889c1842e1233054382ddc9b2219e1afe13ca75ae76e17d5226cb41fe48c490c",
+    "experiments/algorithm_1/testing/phase_03_compact_sets/runs/run_20261011_114057_5157/geometry/lab_components_C.geojson": "1f0fbc5f438319a98125b940254da255ce7772242d079d5a7251e3e06a1506d3",
+    "experiments/algorithm_1/testing/phase_03_compact_sets/runs/run_20261011_114057_5157/geometry/lab_crowns_C.geojson": "d7b99ef9b5b91bc9a338841c847312118c9e0df29b582a6a6c8cf7776d4a242c"
+  },
+  "operation": "Render saved compact-set GeoJSON only; no segmentation/GVD rerun",
+  "checks": "Shared input hash/dimensions, K, IDs, polygon validity, domain containment, every pair disjoint, area agreement <1e-8 m2",
+  "command": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\.venv312\\Scripts\\python.exe -B experiments/algorithm_1/testing/code/compare_four_segmentations.py"
+}

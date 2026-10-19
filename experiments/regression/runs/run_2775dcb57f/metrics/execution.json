@@ -1,0 +1,29 @@
+{
+  "started_at_utc": "2026-10-18T04:42:20.130199+00:00",
+  "run": "experiments/regression/runs/run_2775dcb57f",
+  "command": [
+    "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\.venv312\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "pytest",
+    "-v",
+    "experiments/algorithm_1/phase_05_candidates/tests/test_candidate_clustering.py",
+    "experiments/algorithm_1/phase_05_candidates/tests/test_hull_no_edt.py",
+    "experiments/algorithm_1/phase_05_candidates/tests/test_independent_crop.py",
+    "experiments/algorithm_1/phase_06_descriptor/tests",
+    "experiments/algorithm_1/phase_07_matching/tests",
+    "--basetemp=C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_2775dcb57f\\tmp",
+    "--junitxml=C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_2775dcb57f\\metrics\\pytest.xml",
+    "-o",
+    "cache_dir=C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_2775dcb57f\\cache"
+  ],
+  "cwd": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics",
+  "exit_code": 1,
+  "finished_at_utc": "2026-10-18T04:42:25.712277+00:00",
+  "regression": {
+    "tests": 97,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0
+  }
+}

@@ -1,0 +1,8 @@
+candidate_id,reference_image_id,x_ref,y_ref,candidate_type,tau_s,descriptor_radius,georeferenced
+3,examples/rung-ngap-man-can-gio-viviu-14.jpg,36.60002736219691,1042.4841457125026,numerically_refined_interior_order_three,120.0,60.0,False
+8,examples/rung-ngap-man-can-gio-viviu-14.jpg,71.55574112096228,412.70201425586987,numerically_refined_interior_order_three,120.0,60.0,False
+9,examples/rung-ngap-man-can-gio-viviu-14.jpg,82.58279793856414,799.6994448064752,numerically_refined_interior_order_three,120.0,60.0,False
+12,examples/rung-ngap-man-can-gio-viviu-14.jpg,111.2418419433736,630.1992232449619,numerically_refined_interior_order_three,120.0,60.0,False
+78,examples/rung-ngap-man-can-gio-viviu-14.jpg,469.12035318713816,645.6828029699687,numerically_refined_interior_order_three,120.0,60.0,False
+133,examples/rung-ngap-man-can-gio-viviu-14.jpg,705.0456237580162,504.24367562871055,numerically_refined_interior_order_three,120.0,60.0,False
+150,examples/rung-ngap-man-can-gio-viviu-14.jpg,786.8914651209273,615.8015190885468,numerically_refined_interior_order_three,120.0,60.0,False

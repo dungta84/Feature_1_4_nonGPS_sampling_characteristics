@@ -1,0 +1,208 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 0,
+        "x_m": 1.6070707531838935,
+        "y_m": 18.265842031360798,
+        "active_region_ids": [
+          2,
+          4,
+          7
+        ],
+        "rho_m": 7.76634542611442,
+        "tie_residual_m": 8.881784197001252e-16,
+        "fourth_site_margin_m": 2.82054471319804,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.26132219292857994,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this crop run only; not reference IDs"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.6070707531838935,
+          18.265842031360798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 1,
+        "x_m": 10.04174282079657,
+        "y_m": 10.188999085629145,
+        "active_region_ids": [
+          2,
+          7,
+          8
+        ],
+        "rho_m": 1.3249485676086605,
+        "tie_residual_m": 1.5543122344752192e-15,
+        "fourth_site_margin_m": 5.47374943181546,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.970380654596585,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this crop run only; not reference IDs"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.04174282079657,
+          10.188999085629145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 2,
+        "x_m": 12.032997191009938,
+        "y_m": 0.6302297752946551,
+        "active_region_ids": [
+          1,
+          2,
+          6
+        ],
+        "rho_m": 1.7588098989481384,
+        "tie_residual_m": 6.661338147750939e-16,
+        "fourth_site_margin_m": 6.451710128089108,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.2781970817150225,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this crop run only; not reference IDs"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.032997191009938,
+          0.6302297752946551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 3,
+        "x_m": 12.686848284018073,
+        "y_m": 6.499051191115169,
+        "active_region_ids": [
+          2,
+          6,
+          8
+        ],
+        "rho_m": 2.3067257972148254,
+        "tie_residual_m": 1.3322676295501878e-15,
+        "fourth_site_margin_m": 3.2115504475837424,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 1.2858246746373792,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this crop run only; not reference IDs"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.686848284018073,
+          6.499051191115169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 4,
+        "x_m": 13.520723659442101,
+        "y_m": 16.13168853869824,
+        "active_region_ids": [
+          4,
+          7,
+          8
+        ],
+        "rho_m": 3.0680150193949216,
+        "tie_residual_m": 3.1086244689504383e-15,
+        "fourth_site_margin_m": 4.811928194758942,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.34156651280148864,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this crop run only; not reference IDs"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.520723659442101,
+          16.13168853869824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 5,
+        "x_m": 17.064420443946403,
+        "y_m": 24.055148404924864,
+        "active_region_ids": [
+          3,
+          4,
+          5
+        ],
+        "rho_m": 1.0644328948150406,
+        "tie_residual_m": 1.1102230246251565e-15,
+        "fourth_site_margin_m": 10.603079611057948,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.155934300417883,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this crop run only; not reference IDs"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.064420443946403,
+          24.055148404924864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 6,
+        "x_m": 26.43066345634136,
+        "y_m": 15.05093340091913,
+        "active_region_ids": [
+          3,
+          4,
+          8
+        ],
+        "rho_m": 12.751436467629388,
+        "tie_residual_m": 0.0,
+        "fourth_site_margin_m": 1.222517151643741,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.26124347747941495,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this crop run only; not reference IDs"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.43066345634136,
+          15.05093340091913
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "index": 0,
+    "x_m": 2.5,
+    "y_m": 1.5,
+    "active_region_ids": [
+      10,
+      20,
+      40
+    ],
+    "rho_m": 0.5,
+    "tie_residual_m": 0.0,
+    "fourth_site_margin_m": 2.0,
+    "outside_union": true,
+    "valid": true,
+    "numerical_backend": "sampled_hull_distance_refinement",
+    "min_jacobian_singular_value": 0.8740320558871035,
+    "candidate_type": "numerically_refined_interior_order_three",
+    "candidate_id_scope": "this no-EDT run only; not historical CGAL candidate IDs"
+  },
+  {
+    "index": 1,
+    "x_m": 2.5000000000000018,
+    "y_m": 2.9375000000000027,
+    "active_region_ids": [
+      10,
+      20,
+      30
+    ],
+    "rho_m": 1.0625000000000007,
+    "tie_residual_m": 5.773159728050814e-15,
+    "fourth_site_margin_m": 0.8749999999999996,
+    "outside_union": true,
+    "valid": true,
+    "numerical_backend": "sampled_hull_distance_refinement",
+    "min_jacobian_singular_value": 0.9051045966226104,
+    "candidate_type": "numerically_refined_interior_order_three",
+    "candidate_id_scope": "this no-EDT run only; not historical CGAL candidate IDs"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "files": {
+    "command.json": "3b2c91cee5896260d956957afe40a38d3c08a5a48027f500544f2a3db8d5c79c",
+    "fields.npz": "bfdbd2cd02bb247d4120e1c7570876bfec15d5a177f9e9bd2750c97272a0e249",
+    "metrics/summary.json": "20f33e2d1c231c1090d0bca53305b188abdcebaba3f852ffa32b1b82ae85c31d",
+    "tau_60/R_60/candidates.csv": "ab94a4f19ec314c4f803b06b88b74370ca77ad8e52613a829ac496c5e3e21511",
+    "tau_60/R_60/descriptors.npz": "5440ab0864b819a397caa65a92eb6f468f98e5e920258b5cc0df677069b2caf7",
+    "tau_60/R_60/metadata.json": "e4bb69899572a37303f6b346a22ac6394ce4a64ddfd11d4295298c7239d3b6a0",
+    "tau_80/R_60/candidates.csv": "705d5e0245f18045903efa0e9dfc52f92256e0dbd3c3767123a8435c42d13ce0",
+    "tau_80/R_60/descriptors.npz": "074cfe4c593fa4c3b3dae9f5c0bf1db145684c82f334086d56c934d3cfd05615",
+    "tau_80/R_60/metadata.json": "695b41b59d5415fe8c741c06e2de58763ab73c6ed6430af4ffc52fdcaa030e42"
+  }
+}

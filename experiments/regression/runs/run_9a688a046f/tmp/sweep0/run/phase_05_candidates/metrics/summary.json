@@ -1,0 +1,63 @@
+{
+  "schema": "candidate_bundle_v1",
+  "reference_image": "examples/rung-ngap-man-can-gio-viviu-14.jpg",
+  "image_sha256": "a887e13365ee9d3366bf62581de5f28232bd6be6414cb72556c2a3646b349589",
+  "config": {
+    "image": "examples/rung-ngap-man-can-gio-viviu-14.jpg",
+    "gsd_m_per_px": 0.1,
+    "segmentation": {
+      "veg_feature": "lab",
+      "region_mode": "crowns"
+    }
+  },
+  "image_size_wh": [
+    876,
+    1095
+  ],
+  "gsd_m_per_px": 0.1,
+  "hull_count": 106,
+  "raw_candidate_count": 171,
+  "results": [
+    {
+      "tau_s_px": 20.0,
+      "retained_count": 121
+    },
+    {
+      "tau_s_px": 40.0,
+      "retained_count": 86
+    },
+    {
+      "tau_s_px": 60.0,
+      "retained_count": 41
+    },
+    {
+      "tau_s_px": 80.0,
+      "retained_count": 21
+    },
+    {
+      "tau_s_px": 100.0,
+      "retained_count": 14
+    },
+    {
+      "tau_s_px": 120.0,
+      "retained_count": 7
+    }
+  ],
+  "passes": [],
+  "status": "completed",
+  "raw_cache_reused": true,
+  "source_run": "experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261015_094735_784843_hull_distance_no_edt",
+  "used_edt": false,
+  "spatial_filter_applied": false,
+  "parent_ids_preserved": true,
+  "hull_file_byte_identical": true,
+  "input_sha256": {
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\testing\\phase_05_candidates\\runs\\trials\\run_20261015_094735_784843_hull_distance_no_edt\\metrics\\candidates.json": "c4b2cdd4f16ca70bcfda520303640db58cfdabf0d06e744f51ecac0cb35631c8",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\testing\\phase_05_candidates\\runs\\trials\\run_20261015_094735_784843_hull_distance_no_edt\\geometry\\hulls_no_edt.geojson": "c41682b640ff67a29a8821248f077c6ded4d0b5d0806c2854c4a108087b59296",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\testing\\phase_05_candidates\\runs\\trials\\run_20261015_094735_784843_hull_distance_no_edt\\metrics\\summary.json": "3d3c2823a78c94008ff2484250eee30c47e8c1f62710349131ebb5d24c4a9b0a",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\examples\\rung-ngap-man-can-gio-viviu-14.jpg": "a887e13365ee9d3366bf62581de5f28232bd6be6414cb72556c2a3646b349589"
+  },
+  "inputs_unchanged": true,
+  "seconds": 2.3104182000001856,
+  "certified_complete": false
+}

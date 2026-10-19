@@ -1,0 +1,116 @@
+{
+  "baseline": {
+    "local": {
+      "triple": [],
+      "higher_order": []
+    },
+    "exterior": {
+      "triple": [
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 2.45,
+          "y_m": 2.45,
+          "row": 23,
+          "col": 24,
+          "support_pixels": 77,
+          "continuous_verified": true,
+          "nearest_distance_m": 1.6726528113116403,
+          "three_distance_spread_m": 0.06016171222794653,
+          "fourth_margin_m": null
+        }
+      ],
+      "higher_order_pixels": 0,
+      "tie_px": 2.0,
+      "continuous_verified_count": 1,
+      "interpretation": "approximate exterior nearest-set tie witnesses; not certified Voronoi vertices"
+    }
+  },
+  "resolved": {
+    "local": {
+      "triple": [],
+      "higher_order": []
+    },
+    "exterior": {
+      "triple": [
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 2.45,
+          "y_m": 2.35,
+          "row": 24,
+          "col": 24,
+          "support_pixels": 29,
+          "continuous_verified": true,
+          "nearest_distance_m": 0.291547594742265,
+          "three_distance_spread_m": 0.0,
+          "fourth_margin_m": null
+        }
+      ],
+      "higher_order_pixels": 0,
+      "tie_px": 2.0,
+      "continuous_verified_count": 1,
+      "interpretation": "approximate exterior nearest-set tie witnesses; not certified Voronoi vertices"
+    }
+  },
+  "matching": {
+    "local": {
+      "baseline_count": 0,
+      "resolved_count": 0,
+      "matched_count": 0,
+      "lost_count": 0,
+      "new_count": 0,
+      "retention": null,
+      "matches": [],
+      "radius_m": 0.2
+    },
+    "exterior": {
+      "baseline_count": 1,
+      "resolved_count": 1,
+      "matched_count": 1,
+      "lost_count": 0,
+      "new_count": 0,
+      "retention": 1.0,
+      "matches": [
+        {
+          "before": 0,
+          "after": 0,
+          "displacement_m": 0.10000000000000009,
+          "region_ids": [
+            10,
+            17,
+            24
+          ]
+        }
+      ],
+      "radius_m": 0.2
+    },
+    "verified_exterior": {
+      "baseline_count": 1,
+      "resolved_count": 1,
+      "matched_count": 1,
+      "lost_count": 0,
+      "new_count": 0,
+      "retention": 1.0,
+      "matches": [
+        {
+          "before": 0,
+          "after": 0,
+          "displacement_m": 0.10000000000000009,
+          "region_ids": [
+            10,
+            17,
+            24
+          ]
+        }
+      ],
+      "radius_m": 0.2
+    }
+  }
+}

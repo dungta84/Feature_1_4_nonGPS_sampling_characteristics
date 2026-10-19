@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "files": {
+    "figures/candidates_no_edt.png": "53f52abe3d90fb31f8f412dbea2d11a630ec958a5d928a1daf1ac69b1749f82e",
+    "figures/tau_60.png": "58ba4940796b042a13f8fa500bac5ad2e01e4b3d2feb7605316a91ba34223183",
+    "geometry/candidates.geojson": "dac8c7eb3bc34ed7b198eeaa898724b73571bbab955962ad3a2ad67c25242575",
+    "geometry/hulls_no_edt.geojson": "4446c2bb997cc885ad30508db070e3c67f6c777d0fe84ae1fae0eb681bfd8de0",
+    "geometry/labels.npz": "9441a21bd4dee2be80dac0012e030d80fb0cd9be21bfe1d27a7550aca98ee5b5",
+    "geometry/nearest_hull_owners_0.5px.npz": "2afda6187e6f170af12fae07c4291aafc8440906496e09a4f356a51f3d315284",
+    "geometry/nearest_hull_owners_1px.npz": "5c79f446a1aeec2ccb397ab50e9547a4533fc9e0fce0b8c397bbe3411483971f",
+    "geometry/nearest_hull_owners_2px.npz": "a29ed4635cb6363ca8d79e2cd27fd77568044177744a7aa2b244b5a98c650055",
+    "geometry/original.geojson": "b75b1f71158f8f6fe783bc8376b649984401e6d019d62ebde19f9e56d5c822a3",
+    "input.png": "a9ebb03f69a4675aba26d14685b35176513aba6d0892b72a4bb230555514eb35",
+    "logs/command.json": "dd006a27ace9ed6f060dada19e91f7edb02a4bd4ecdc3a5055bf6bc63a19f446",
+    "metrics/candidates.json": "00a3a5b373f16689462da35e2427f62724ccf356ca328c95abbb26d8d48bcc6b",
+    "metrics/candidates_tau_60.csv": "6c2ba98eb59607714e0fdc676e3ec4c79e68c405c96d0549f0f525b87bb76983",
+    "metrics/refinement_0.5px.json": "b36e67382b15cc45120d2e5d6348545d838d24a46e99c7a50e17b22fb2e54532",
+    "metrics/refinement_1px.json": "4546d98b191c0be5f49d1b503ce22b2582cf54cd4c81f6faaede5ba77da2b349",
+    "metrics/refinement_2px.json": "60d772626993821ecc6e0e7fea7116e94b723a430249f9ae82b8a1894e5f71af",
+    "metrics/summary.json": "bb2a3d400d7839b17282d3137a1b8622dbcf83c9d1fdd13584510ea035013628",
+    "metrics/tau_60.json": "2b87906cfd2faa90d2b061155bcac27e995cbe173dcb70ce61364f8ef6118f61",
+    "summary.md": "bff2e466a60cc451774a25e414db78ab012f2c16805eafa6ca1b87b8383981b8"
+  }
+}

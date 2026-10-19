@@ -1,0 +1,176 @@
+{
+  "label": "Same-source synthetic query crop",
+  "configuration": {
+    "tau_s_px": 60,
+    "radius_px": 60,
+    "ring_edges_px": [
+      0,
+      15,
+      30,
+      45,
+      60
+    ],
+    "sectors": 16,
+    "pixel_area_px2": 1,
+    "normalized": false,
+    "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+    "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+    "boundary": "disk intersect image; half-open r<R; no snapping",
+    "Phi": "clip((2G-R-B-5)/87,0,1)",
+    "g": "(.299R+.587G+.114B)/255"
+  },
+  "database_entries": 41,
+  "query_count": 3,
+  "crop": {
+    "label": "Same-source synthetic query crop",
+    "crop_left": 458,
+    "crop_top": 421,
+    "crop_width": 233,
+    "crop_height": 299,
+    "candidate_ids": [
+      96,
+      105,
+      115
+    ],
+    "reference_centers_px": [
+      [
+        538.7757587149234,
+        456.3860928081437
+      ],
+      [
+        576.0899653979238,
+        515.5242214532872
+      ],
+      [
+        609.6625658161987,
+        593.3263477721665
+      ]
+    ],
+    "crop_centers_px": [
+      [
+        80.77575871492343,
+        81.3860928081437
+      ],
+      [
+        118.08996539792383,
+        140.52422145328717
+      ],
+      [
+        151.6625658161987,
+        218.3263477721665
+      ]
+    ],
+    "reference_image_id": "examples/rung-ngap-man-can-gio-viviu-14.jpg",
+    "georeferenced": false,
+    "transform_lower_left": {
+      "x_offset": 458,
+      "y_offset": 375
+    },
+    "transform_upper_left": {
+      "col_offset": 458,
+      "row_offset": 421
+    },
+    "selection": {
+      "rect": [
+        458,
+        421,
+        233,
+        299
+      ],
+      "indices": [
+        22,
+        25,
+        28
+      ],
+      "candidate_ids": [
+        96,
+        105,
+        115
+      ],
+      "padding_px": 20,
+      "valid_rectangles_at_padding": 4,
+      "examined_triples": 2925,
+      "rule": "max context padding in [20,10,0], min area, lexicographic IDs, rectangle"
+    },
+    "config": {
+      "tau_s_px": 60,
+      "radius_px": 60,
+      "ring_edges_px": [
+        0,
+        15,
+        30,
+        45,
+        60
+      ],
+      "sectors": 16,
+      "pixel_area_px2": 1,
+      "normalized": false,
+      "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+      "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+      "boundary": "disk intersect image; half-open r<R; no snapping",
+      "Phi": "clip((2G-R-B-5)/87,0,1)",
+      "g": "(.299R+.587G+.114B)/255"
+    },
+    "note": "Reuse reference candidate locations; no independent query GVD or matching. Crop offsets are evaluation-only.",
+    "crop_sha256": "e5eefb1b8198d39b68a8c7f68f8f257b8cfe0dfbf11d6abe015af53df9e9588d"
+  },
+  "descriptors": [
+    {
+      "candidate_id": 96,
+      "sum_W_geom": 5070.712643678162,
+      "sum_W_app": 2422.9091508226275,
+      "norm_W_geom": 964.8997608151801,
+      "norm_W_app": 459.3118187530525,
+      "dimension": 128,
+      "max_abs_full_crop_difference": 0.0,
+      "max_abs_cached_difference": 0.0
+    },
+    {
+      "candidate_id": 105,
+      "sum_W_geom": 2745.137931034483,
+      "sum_W_app": 1272.869922785666,
+      "norm_W_geom": 783.1564242259955,
+      "norm_W_app": 369.16113496494825,
+      "dimension": 128,
+      "max_abs_full_crop_difference": 0.0,
+      "max_abs_cached_difference": 0.0
+    },
+    {
+      "candidate_id": 115,
+      "sum_W_geom": 5405.919540229885,
+      "sum_W_app": 1969.194176831192,
+      "norm_W_geom": 1125.64516184591,
+      "norm_W_app": 416.1339068261314,
+      "dimension": 128,
+      "max_abs_full_crop_difference": 0.0,
+      "max_abs_cached_difference": 0.0
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "finite": true,
+    "full_disks": true,
+    "exactly_three_centers": true,
+    "repeat_bitwise_equal": true,
+    "database_reload": true,
+    "rtol": 1e-12,
+    "atol": 1e-09,
+    "reference_cache_reused": true,
+    "upstream_regenerated": false,
+    "source_hashes_unchanged": true
+  },
+  "limitations": [
+    "Pixel-center quadrature approximates continuous integrals.",
+    "Numerical no-EDT candidates are not a certified complete CGAL GVD.",
+    "Same-source reused centers do not measure query candidate repeatability or flight accuracy.",
+    "No georeference, matching, ranking, weights or localization inferred."
+  ],
+  "command": {
+    "interpreter": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\.venv312\\Scripts\\python.exe",
+    "argv": [
+      "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\phase_07_matching\\code\\run_single_crop.py"
+    ],
+    "cwd": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics"
+  },
+  "seconds": 1.0495012999999744
+}

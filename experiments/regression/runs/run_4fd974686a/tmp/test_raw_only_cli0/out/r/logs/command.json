@@ -1,0 +1,11 @@
+{
+  "interpreter": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\.venv312\\Scripts\\python.exe",
+  "argv": [
+    "run_hull_distance_candidates",
+    "--source-run",
+    "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_4fd974686a\\tmp\\test_raw_only_cli0\\source",
+    "--steps-px",
+    "1"
+  ],
+  "cwd": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics"
+}

@@ -1,0 +1,11 @@
+{
+  "samples_ms": [
+    0.4071
+  ],
+  "median_ms": 0.4071,
+  "p90_ms": 0.4071,
+  "max_ms": 0.4071,
+  "warmups": 0,
+  "samples": 1,
+  "scope": "prepared grid to two-pixel-policy labels, including distance maps and candidate buffers; excludes validation/export/diagnostics/plots"
+}

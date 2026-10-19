@@ -1,0 +1,33 @@
+{
+  "schema": "descriptor_sweep_v1",
+  "taus_px": [
+    60.0
+  ],
+  "radii_px": [
+    60.0
+  ],
+  "results": [
+    {
+      "tau_s_px": 60.0,
+      "radius_px": 60.0,
+      "retained_count": 0,
+      "clipped_count": 0,
+      "path": "tau_60/R_60"
+    }
+  ],
+  "descriptor_evaluations": 0,
+  "unique_candidate_count": 0,
+  "naive_evaluations": 0,
+  "source_run": "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_ff38d46669\\tmp\\test_empty_reference_writes_nu0\\no_reference\\reference\\phase_05_candidates",
+  "input_sha256": {
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_ff38d46669\\tmp\\test_empty_reference_writes_nu0\\no_reference\\reference\\phase_05_candidates\\metrics\\summary.json": "009edb03918ba1d3b878f769da6544be6bacf46b2af36490b2abb8c53c3d5cd1",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_ff38d46669\\tmp\\test_empty_reference_writes_nu0\\no_reference\\reference\\phase_05_candidates\\metrics\\tau_60.json": "e750f848f4df9be35966ed1a799212eb688b539748351505d0cf4d9156ebffb2",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_ff38d46669\\tmp\\test_empty_reference_writes_nu0\\no_reference\\input\\reference.png": "9afe3d6b90572f8f646ae55a8e2475ebcd1454f8074aca4831a8fcda7e6a7f90"
+  },
+  "seconds": 0.011067799999636918,
+  "full_image_audit": true,
+  "coordinate_convention": "(col+.5,H-row-.5); lower-left origin; +y up",
+  "limitations": [
+    "Pixel-center quadrature; no normalization; numerical GVD completeness is not certified."
+  ]
+}

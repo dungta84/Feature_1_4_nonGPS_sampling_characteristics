@@ -1,0 +1,9 @@
+{
+  "reference": "reference.png",
+  "crop_size": [
+    20,
+    30
+  ],
+  "tau_s": 80,
+  "radius": 80
+}

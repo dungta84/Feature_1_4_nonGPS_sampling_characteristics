@@ -1,0 +1,61 @@
+{
+  "phase": 5,
+  "copies": [
+    {
+      "source_before": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_100607_826001_cc_medoid_convex_hull_no_edt/geometry/cc_medoid_convex_hull_tau_s_80px.geojson",
+      "source": "experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261015_100607_826001_cc_medoid_convex_hull_no_edt/geometry/cc_medoid_convex_hull_tau_s_80px.geojson",
+      "target": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261016_105021_979654_approved_flow/geometry/cc_medoid_convex_hull_tau_s_80px.geojson",
+      "sha256": "82570135ec4c7a3d0eb402932329a9053c174f7a8254ee318f343b0da26c91f8",
+      "operation": "byte_identical_copy"
+    },
+    {
+      "source_before": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_100607_826001_cc_medoid_convex_hull_no_edt/metrics/cc_medoid_convex_hull_tau_s_80px.json",
+      "source": "experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261015_100607_826001_cc_medoid_convex_hull_no_edt/metrics/cc_medoid_convex_hull_tau_s_80px.json",
+      "target": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261016_105021_979654_approved_flow/metrics/cc_medoid_convex_hull_tau_s_80px.json",
+      "sha256": "e3c1753a7c38925054dcb89fc4fe07e3df8795cde6ee421835ed5e2fcf770ceb",
+      "operation": "byte_identical_copy"
+    },
+    {
+      "source_before": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_100607_826001_cc_medoid_convex_hull_no_edt/metrics/cc_medoid_convex_hull_tau_s_80px_candidates.csv",
+      "source": "experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261015_100607_826001_cc_medoid_convex_hull_no_edt/metrics/cc_medoid_convex_hull_tau_s_80px_candidates.csv",
+      "target": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261016_105021_979654_approved_flow/metrics/cc_medoid_convex_hull_tau_s_80px_candidates.csv",
+      "sha256": "9e3a7a062a28ce6cafbbff1989e2403b657c10cfd1eb3fa5019cc6ab78d39c7c",
+      "operation": "byte_identical_copy"
+    },
+    {
+      "source_before": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_100607_826001_cc_medoid_convex_hull_no_edt/metrics/cc_medoid_convex_hull_tau_s_80px_clusters.csv",
+      "source": "experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261015_100607_826001_cc_medoid_convex_hull_no_edt/metrics/cc_medoid_convex_hull_tau_s_80px_clusters.csv",
+      "target": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261016_105021_979654_approved_flow/metrics/cc_medoid_convex_hull_tau_s_80px_clusters.csv",
+      "sha256": "01463dff23c37296190acb13f52ac1262b951e7114719a06a59d2ca63f16976b",
+      "operation": "byte_identical_copy"
+    },
+    {
+      "source_before": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_100607_826001_cc_medoid_convex_hull_no_edt/figures/cc_medoid_convex_hull_tau_s_80px.png",
+      "source": "experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261015_100607_826001_cc_medoid_convex_hull_no_edt/figures/cc_medoid_convex_hull_tau_s_80px.png",
+      "target": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261016_105021_979654_approved_flow/figures/cc_medoid_convex_hull_tau_s_80px.png",
+      "sha256": "97070c1c1fa190ff5090c7e76f8d73433d831cc7e6536d077181c0e48bfa8b49",
+      "operation": "byte_identical_copy"
+    },
+    {
+      "source_before": "experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261015_094735_784843_hull_distance_no_edt/metrics/candidates.json",
+      "source": "experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261015_094735_784843_hull_distance_no_edt/metrics/candidates.json",
+      "target": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261016_105021_979654_approved_flow/metrics/raw_candidates.json",
+      "sha256": "c4b2cdd4f16ca70bcfda520303640db58cfdabf0d06e744f51ecac0cb35631c8",
+      "operation": "byte_identical_copy"
+    },
+    {
+      "source_before": "experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261015_094735_784843_hull_distance_no_edt/geometry/candidates.geojson",
+      "source": "experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261015_094735_784843_hull_distance_no_edt/geometry/candidates.geojson",
+      "target": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261016_105021_979654_approved_flow/geometry/raw_candidates.geojson",
+      "sha256": "a40ea451a3d68780c7830b4084a17854835cb4515f1fa8f1b02aea5735a74648",
+      "operation": "byte_identical_copy"
+    },
+    {
+      "source_before": "experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261015_094735_784843_hull_distance_no_edt/figures/candidates_no_edt.png",
+      "source": "experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261015_094735_784843_hull_distance_no_edt/figures/candidates_no_edt.png",
+      "target": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261016_105021_979654_approved_flow/figures/raw_candidates_no_edt.png",
+      "sha256": "76cd6533dba733d60b598a60a597cfeb7e98d9f45dbea1414299f80c6bf7ce86",
+      "operation": "byte_identical_copy"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "files": {
+    "database/metadata.json": "4153150c30d47efb833fdae1adce4ed61a157607832a92eac9c77404d7241bf0",
+    "database/reference_candidates.csv": "c8929e4221a20aa027a939b5b66d9b35642424b271c9ac72c8f328fc970a1625",
+    "database/reference_descriptors.npz": "3eb5d2d7a7e044cb33da18950d0faf82f962092abcbf3303a99a463f7f0da7a9",
+    "query_crop_001/candidates.csv": "691619c47e124947e0b17451ba9aec66876c1666b661be6267dc400e7d4080af",
+    "query_crop_001/crop.json": "9eaedf561f8bf280cf0cdcd80a93e8ae022e49767dbf88802023111439b49bd6",
+    "query_crop_001/crop.png": "84a4bfbbd7a7c5af43d15827398cefc99eb35a128284eec242a3c0f98b381396",
+    "query_crop_001/crop_metadata.json": "1c3c9e34e2aa907b5d2f62a21b1a5a1ce78b3f8ff1ca30a7ac23e12be5ed963d",
+    "query_crop_001/descriptor_config.json": "b646b9de90a034d6cdae38316c5d33ab451cdbb3742f5e2da26162e06bb213e2",
+    "query_crop_001/descriptor_values.csv": "b13317300116c39e6cad72c9ad775613b6a0e9c2a74cd3a76d5000f34d3f4969",
+    "query_crop_001/query_descriptors.npz": "ec3441453f18e6aaee051d7fa565d686d9015b85b70b41fe00f3d7b40425621f",
+    "query_crop_001/visualizations/crop_with_vertices.png": "95899ffacfdd9c54ec571815f707f6bdf5dae7289920be113e3ddc851feda19d",
+    "query_crop_001/visualizations/descriptor_partitions.png": "a09465f0cd39a1eb19748b47668fb707639de573502ea44c8d92248bee7866d3",
+    "query_crop_001/visualizations/reference_crop_comparison.png": "40b32a96b97f22b99264bf7ebb6241bbc77ef7076db8d609cea39ede3297ac33",
+    "README.md": "0dc4ee34b4608d8cd76b637666d519f9a0aae542c4d6436d08f25e45b4297555",
+    "reports/descriptor_validation.csv": "5fcfe0ef698187e8b479f38b8ef5caf8b8712232252b32929d5e30f64ddecc81",
+    "reports/experiment_summary.json": "7621c5bf42f54f795b2fdd2007532d28215fc932e11f0c5e64d6c14152419c84"
+  }
+}

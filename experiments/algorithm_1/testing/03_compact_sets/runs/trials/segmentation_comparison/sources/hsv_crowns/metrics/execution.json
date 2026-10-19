@@ -1,0 +1,20 @@
+{
+  "command": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\.venv312\\Scripts\\python.exe -B experiments/algorithm_1/phase_03_compact_sets/code/run_hsv_crowns.py",
+  "started_at": "2026-10-14T22:03:30.693067+07:00",
+  "elapsed_seconds": 7.703175300000112,
+  "python": "3.12.13 (main, Apr 14 2026, 14:31:26) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": "9b0b22aa7c0155a24041ebfbf2558af79c6ced615aa6d8ed9cf04c8eefc831c3",
+  "git_head": "689e245632e88b959ef67f8f3cf565fd25abd171",
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-image": "0.26.0",
+    "shapely": "2.1.2",
+    "Pillow": "12.3.0",
+    "matplotlib": "3.11.2"
+  },
+  "warnings": [
+    "Setting the shape on a NumPy array has been deprecated in NumPy 2.5.\nAs an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+  ],
+  "ready_for_phase_04": false
+}

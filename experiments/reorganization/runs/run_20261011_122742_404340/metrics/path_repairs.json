@@ -1,0 +1,242 @@
+[
+  {
+    "path": "experiments/algorithm_1/phase_08_localization/code/evaluate_fixed_heading.py",
+    "reason": "Repair deeper phase location and fresh output root",
+    "before_sha256": "1c50b9af38c736a7dfe5f9471249cd32c727116d38df2c8eb63e4920975b4554",
+    "after_sha256": "5e9de41d7205e5c53e47748dd2dd6c9c2711e7cf1a6b8314db35b68ed357d352"
+  },
+  {
+    "path": "experiments/algorithm_1/phase_08_localization/code/run_crop_rotate_scale.py",
+    "reason": "Repair deeper phase location and fresh output root",
+    "before_sha256": "fe4e1bb824e5a7b7dbc24c2280d8e2141041397965bf61c59369c11dc7723e11",
+    "after_sha256": "da7968cfdadb4dc32ef8803e89cfbbe486854eb9865d6628d265637aebcb2375"
+  },
+  {
+    "path": "experiments/algorithm_1/phase_08_localization/code/run_pipeline_steps.py",
+    "reason": "Repair deeper phase location and fresh output root",
+    "before_sha256": "255ba369c5f6e29e8df55487be019e319ca7477edfb4aef51de90da7d29f92f6",
+    "after_sha256": "a551a868ceec315eddaae1104a118360b8eb4cf508d4cfaef577960ea20f1259"
+  },
+  {
+    "path": "experiments/algorithm_1/phase_08_localization/code/run_real_image.py",
+    "reason": "Repair deeper phase location and fresh output root",
+    "before_sha256": "492310ea813211f3e4a37cabcb9b946ecdcf0054657a8e68b2d56cab4e337f36",
+    "after_sha256": "1deca7eb975b3d67d4e17fe16c39d8a1f3ece175bba11770e176ca4da20d4377"
+  },
+  {
+    "path": "experiments/algorithm_1/phase_08_localization/code/run_uav_localization.py",
+    "reason": "Repair deeper phase location and fresh output root",
+    "before_sha256": "6f1af4cdaab089ae8bd96d79835ea212172c3b9f472d15e7c3e2e3e6ac718307",
+    "after_sha256": "fed3f4cc9b465e8031c1818ddcfb8b3faae1a8a17b0ed00cc2b6d352b9fa844b"
+  },
+  {
+    "path": "experiments/algorithm_1/phase_08_localization/code/run_voronoi_consistency.py",
+    "reason": "Repair deeper phase location and fresh output root",
+    "before_sha256": "2fcdbf88588e38ce660e5731c4188d9b18aa2b901dc5b4cd936e2d46aa4c097b",
+    "after_sha256": "68a180550048707cc874b806d79b82ff6845cf65be24147d7483fa3c196b3fdb"
+  },
+  {
+    "path": "experiments/algorithm_1/phase_02_segmentation/code/compare_segmentations.py",
+    "reason": "Repair repository root and audit lookup after phase relocation",
+    "before_sha256": "e755cb022e231a227cb55d01256e9d1b5aece9a2bfde68821559474747f45fe3",
+    "after_sha256": "036b1f3656edf99ef6662739479432f8eeb45f1eefbc47c6b4095e05324aa45e"
+  },
+  {
+    "path": "README.md",
+    "reason": "Repair references to relocated experiment scripts/data",
+    "before_sha256": "926f931a3fcbc29814d6a8a7dd43f85f0498093bc659714280e3eee32b1a04ef",
+    "after_sha256": "2e95784b146abc0c186eb2f3bfa4fe80a70399ab6ce8bd113ece868d002b91d7"
+  },
+  {
+    "path": "tests/test_fixed_heading.py",
+    "reason": "Repair references to relocated experiment scripts/data",
+    "before_sha256": "9469fc0b27b9d148e7b06feb9c6e5007e53102e4801559e8fcb5eb5510c76153",
+    "after_sha256": "f32fb6d796c8c5fc50bf53ffcdba14218453f9a1f66500aa7b41e971f9e32420"
+  },
+  {
+    "path": "tests/test_query_generation.py",
+    "reason": "Repair references to relocated experiment scripts/data",
+    "before_sha256": "1984154c3d40bbc01326ca785186c4e279bc42eeda8fba7377e6df684a049dc5",
+    "after_sha256": "a058f3340cd2e172fc7e8b03fd08502899142d667ebbf2671fb0c298a1261159"
+  },
+  {
+    "path": "tests/test_polygon_convexity.py",
+    "reason": "Repair references to relocated experiment scripts/data",
+    "before_sha256": "e0f567f257e1b859e424a7d55933ee3cdfc966f239dd74b26030162b031714ee",
+    "after_sha256": "9da457a7a31fc90b76687058871494621dfe2cbf928dcf9c72e6d0658c4b5199"
+  },
+  {
+    "path": "python/gvd_uav/polygon_convexity.py",
+    "reason": "Repair references to relocated experiment scripts/data",
+    "before_sha256": "fc015354578af63fec4504e4f082f5eadd79c10d43ceda1e933e8d4bae6b00a9",
+    "after_sha256": "bb33a7f586ef0d900b6ebce58e34823a0b7035aa535c2416a053ab04f24b0b5b"
+  },
+  {
+    "path": "experiments/convex_partition/rerun_tests.py",
+    "reason": "Repair references to relocated experiment scripts/data",
+    "before_sha256": "14c0a18359a0523aaef35199f56963c20091b6c4941d91b2de00650010b2fabd",
+    "after_sha256": "af60ef9f559162a6d3a4d1063731d6c074da688d8916a41a729fc4a1a8892111"
+  },
+  {
+    "path": "experiments/convex_partition/write_index.py",
+    "reason": "Repair references to relocated experiment scripts/data",
+    "before_sha256": "4eea0a1bae1d45db25f8b6f7864d7c4928e753c4449e79372ce04d330dcd8650",
+    "after_sha256": "1b59bd9482bae8ef76049ca48a9e1cdcb1d04822f4c9678900dbecc6d6722807"
+  },
+  {
+    "path": "docs/Task01_Convex_and_Algo1/README.md",
+    "reason": "Repair references to relocated experiment scripts/data",
+    "before_sha256": "4772910b98fbba4201e469749f12aaeadf5f1ca33b49fd1819a0411ad7459bf6",
+    "after_sha256": "fdce2a4ed744940089c827f2f5675961ac4322372cf770cb3cdef31035b93c8a"
+  },
+  {
+    "path": "experiments/polygon_boundary_preprocessing/code/ConvexHull/configs/default.json",
+    "reason": "Repair references to relocated experiment scripts/data",
+    "before_sha256": "66c9ed22078ac3de45a4400733a3c7696a1f31a87679e8a6cdf263570fcebe6c",
+    "after_sha256": "e416717345844f2af4b0f4aae66ef83be0bfadd4a403fb8b732a6d60d206fe88"
+  },
+  {
+    "path": "experiments/polygon_boundary_preprocessing/code/RDP/configs/default.json",
+    "reason": "Repair references to relocated experiment scripts/data",
+    "before_sha256": "74cf4df34d0fc5fb64a2bb4919c4ad8ab4209f028012d00315e1d66b3561fb10",
+    "after_sha256": "6fb4a60dee10376c41802bcda9d2f3bc027e19a86129ba41e3384ebc898639e6"
+  },
+  {
+    "path": "docs/Task01_Convex_and_Algo1/convex/check_convex/DATA_PIPELINE.md",
+    "reason": "Repair current link targets; preserve historical prose",
+    "before_sha256": "8452eef3da930c3a6c54146d3858729753843340a31c780abc7a8b1fab0b8332",
+    "after_sha256": "95c5c05c07c2acf5230e1f66af1ba3266cb2a0673250c9f70f15de8a29b26e5c"
+  },
+  {
+    "path": "docs/Task01_Convex_and_Algo1/convex/partition/DATA_PIPELINE.md",
+    "reason": "Repair current link targets; preserve historical prose",
+    "before_sha256": "8d7316cfcc093817410380d8288e8a169d5d0ea72a268f07af226aa5ad7513c3",
+    "after_sha256": "c39c7abb4868d05e42191da34f7d624ed8719a03f6b1fc8ec9e5a0b0ff8d0bfb"
+  },
+  {
+    "path": "experiments/convex_partition/BENCHMARK_COMPARISON_2026_10_09.md",
+    "reason": "Repair current link targets; preserve historical prose",
+    "before_sha256": "b28767028a53e6662a415ae01f318b48f0dbed8f906f11725c7efd415276170b",
+    "after_sha256": "e1a7be0353ccdd40adc24ca96760d7f25f575baa02fe3e2f3f49883951be66b5"
+  },
+  {
+    "path": "experiments/convex_partition/check_convex/check_convex_non_convex/README.md",
+    "reason": "Repair current link targets; preserve historical prose",
+    "before_sha256": "f979ba469208527d5daa2b0db43ff1c9f5a40dd9246789d2faee2434418659b1",
+    "after_sha256": "342283519b32105fc7cd50aad731fa09d62e310bd8edb56dc1d761fab98b714c"
+  },
+  {
+    "path": "experiments/convex_partition/partition/partition_non_convex/README.md",
+    "reason": "Repair current link targets; preserve historical prose",
+    "before_sha256": "ce599cbb406711496617cad94438cea799eba1e90e83ff984cd9a496205490c1",
+    "after_sha256": "3d89734ef38a2a50cbb9db6b631ee12762517664f007d59fba3f920ee1769a86"
+  },
+  {
+    "path": "experiments/convex_partition/README.md",
+    "reason": "Repair current link targets; preserve historical prose",
+    "before_sha256": "cddfd592dfcf32157d77157d7478c55ab15abbc33d9da1e33ac9041f50718973",
+    "after_sha256": "694c5a7245aea406dddaf3e4afea0be2981a1b09fc8643b6db53636ec9068f37"
+  },
+  {
+    "path": "experiments/algorithm_1/phase_02_segmentation/README.md",
+    "reason": "Add current phase navigation to experiment README",
+    "before_sha256": "3c2293af6fe93351e170b84bae3ded3254c58adc2bb6750a0b9ae9de15f551bc",
+    "after_sha256": "b82440ce75a8e0085611bf5e54c439fa5ee6aebdae225162f2adde29f8bae785"
+  },
+  {
+    "path": "experiments/algorithm_1/phase_08_localization/README.md",
+    "reason": "Add current phase navigation to experiment README",
+    "before_sha256": "3ad24468404587e90ea6531650a87b5a76c28a37714df957af5f6c169523e254",
+    "after_sha256": "ae4c276ce143d28143396c225cec2d20ed30908a99de8ea6e8f289a116f24e58"
+  },
+  {
+    "path": "AGENTS.md",
+    "reason": "Record phase-specific experiment locations",
+    "before_sha256": "9dc8af22bb53f39a97f93c93b39dfc1adc47eb1cd04cdd106ccc1b3d12d0b06c",
+    "after_sha256": "f5b4fd84a74fd2f3be2702b7b76ad4a752fa3a71fd687a5422cb617f8471b8de"
+  },
+  {
+    "path": "experiments/algorithm_1/phases.json",
+    "reason": "Verify mappings against actual existing modules/symbols",
+    "before_sha256": "993bb5d1ecef538ac70089b6c11c34b6735aefb4817704d5cddbb2b9a2217b11",
+    "after_sha256": "74e95e1ae04ee77367954d43b592c86ec51045c8f5b2d9815c0bd41ad328db1f"
+  },
+  {
+    "path": "experiments/algorithm_1/phase_01_input/configs/phase.json",
+    "reason": "Verify mappings against actual existing modules/symbols",
+    "before_sha256": "28c9398f355106cce2bf3f1dae44f2acba0618e33c4f51a3db7f423d82d4426f",
+    "after_sha256": "10d95ecf8bcb57a47e25e160011ec3bb3651a8db9725264ae7dd1e9e495abe2e"
+  },
+  {
+    "path": "experiments/algorithm_1/phase_01_input/docs/CONTRACT.md",
+    "reason": "Verify mappings against actual existing modules/symbols",
+    "before_sha256": "18c5a69431c108096c4ded427e4762904bc7cafe8f3f92be190894b4bfd306ac",
+    "after_sha256": "8ee18becf57ea296d6761f5c2622ddf88ca57a43d73ef65b3285244416d5ac4c"
+  },
+  {
+    "path": "experiments/algorithm_1/phase_08_localization/configs/phase.json",
+    "reason": "Verify mappings against actual existing modules/symbols",
+    "before_sha256": "003a24a514a0844a2d1b8378f1dac8f60dde71be9b0d255223bce6ad7b9da801",
+    "after_sha256": "451fd3ec499826b778b84deb7b66b70e692d9434bc886e6b02fdcd9f9c3b3246"
+  },
+  {
+    "path": "experiments/algorithm_1/phase_08_localization/docs/CONTRACT.md",
+    "reason": "Verify mappings against actual existing modules/symbols",
+    "before_sha256": "6007a10a4b91d4761f414b80b7a62f61fdf4cff8aa1310bd26575e9ae9f2fd8d",
+    "after_sha256": "ab316502ad471c7541f3cd7d3e9acb4d262101274f3d37c15157fc772ad4ce80"
+  },
+  {
+    "path": "experiments/reorganization/code/organize_algorithm_phases.py",
+    "reason": "Keep one-time organization source consistent with verified module map",
+    "before_sha256": "bacae930bd7c93180fbac45711554402984233c39027dc7f673fb048ae0a5eac",
+    "after_sha256": "8f10e906ee4778e67f6aead5f2ff912b7e0217b8792fd3ec9b259f9bc4510c78"
+  },
+  {
+    "path": "experiments/README.md",
+    "reason": "Update experiment navigation and retained overlay links",
+    "before_sha256": "f7d552093cd811cf59b8e4edd9a0bf6b81c1508f01565c357834db3247d3f9a3",
+    "after_sha256": "7a7836b899a0b5db403ff31de59055071681616549ec5aca5b6be68a763f9b3f"
+  },
+  {
+    "path": "experiments/algorithm_1/phase_08_localization/README.md",
+    "reason": "Explain current locations of input images and query generator",
+    "before_sha256": "ae4c276ce143d28143396c225cec2d20ed30908a99de8ea6e8f289a116f24e58",
+    "after_sha256": "1af0cb03454c7433456e275eb0a5e7f08504d552146263244db9b1db4e269920"
+  },
+  {
+    "path": "experiments/algorithm_1/phase_08_localization/code/evaluate_fixed_heading.py",
+    "reason": "Use timestamped default rather than obsolete root-output examples",
+    "before_sha256": "5e9de41d7205e5c53e47748dd2dd6c9c2711e7cf1a6b8314db35b68ed357d352",
+    "after_sha256": "f55ddfdb1bbbda33a188ea2de8a433a71a1911cc83f5c604f1a4f634d8b60928"
+  },
+  {
+    "path": "experiments/algorithm_1/phase_03_compact_sets/README.md",
+    "reason": "Link independent compact-set experiments and original audit source",
+    "before_sha256": "59a3bfb1add44d3cdeb61b743cef591d1230666e073b3180a1a32a3ecf3b684f",
+    "after_sha256": "ad43584b8bec3459d41a5049340761cb20f88c2bb6ef31c9272edf29f45aafdc"
+  },
+  {
+    "path": "experiments/algorithm_1/phase_04_gvd/README.md",
+    "reason": "Link reusable distance research and cross-phase legacy validation",
+    "before_sha256": "f52cf6dce2318ea133917df36bcd2002e22ed87280689eec74a74062215fe9ab",
+    "after_sha256": "83a60befd1287495446cbe5cbad16665d60d6183c5a3a90e885c56d3171656c0"
+  },
+  {
+    "path": ".gitignore",
+    "reason": "Keep previously ignored generated archives ignored after relocation",
+    "before_sha256": "555bbd0090f35151bd02849835d7c9cff8ce178d57371318f21571beaa1fdbe7",
+    "after_sha256": "242eeb70799b3657d5ff86bd714905a754a9ad3f5fedf2861911ede35f0b4026"
+  },
+  {
+    "path": "docs/README.md",
+    "reason": "Add current phase navigation to documentation index",
+    "before_sha256": "9c77f6838ce1128f758ddf1e5e2645dc5f98d3a19622b584ee4a885d9464e830",
+    "after_sha256": "6bef5ca837ad0d8dd5cf5c394e9d9338b90aef739270e699047179464c201266"
+  },
+  {
+    "path": "experiments/reorganization/README.md",
+    "reason": "Append dated phase relocation mapping without rewriting earlier record",
+    "before_sha256": "e87492549cd10699b9d1c95b4725b66f4557fee1c0eb2f94c5539d6081cb2dd7",
+    "after_sha256": "f13d834fed1933a078c1a89ee314eacb31a03f9c8515219a2031e5989e25df1d"
+  }
+]

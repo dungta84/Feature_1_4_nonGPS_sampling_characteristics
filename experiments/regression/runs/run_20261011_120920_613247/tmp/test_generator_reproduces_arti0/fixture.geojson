@@ -1,0 +1,2268 @@
+{
+  "type": "FeatureCollection",
+  "name": "synthetic convex positive controls",
+  "metadata": {
+    "synthetic": true,
+    "units": "m",
+    "origin": "lower-left",
+    "x_axis": "right",
+    "y_axis": "up",
+    "domain": [
+      0.0,
+      87.6,
+      0.0,
+      109.5
+    ],
+    "grid": {
+      "columns": 4,
+      "rows": 5,
+      "spacing": 22
+    },
+    "provenance": "deterministic construction; no original canopy geometry or aerial imagery used",
+    "coordinate_precision": "six decimal places for analytic circle/ellipse constructions",
+    "expected_label_method": "exact rational support half-planes plus nonadjacent edge intersection checks; no CGAL classifier",
+    "generator": "tests/fixtures/convexity/generate_convex_fixtures.py"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 1,
+        "shape_type": "right_triangle",
+        "expected_is_convex": true,
+        "expected_n_vertices": 3,
+        "expected_orientation": "CCW",
+        "expected_n_collinear_vertices": 0,
+        "construction": "integer right triangle",
+        "centre": [
+          11,
+          11
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5,
+              7
+            ],
+            [
+              17,
+              7
+            ],
+            [
+              5,
+              16
+            ],
+            [
+              5,
+              7
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 2,
+        "shape_type": "scalene_triangle",
+        "expected_is_convex": true,
+        "expected_n_vertices": 3,
+        "expected_orientation": "CW",
+        "expected_n_collinear_vertices": 0,
+        "construction": "integer scalene triangle",
+        "centre": [
+          33,
+          11
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              32,
+              17
+            ],
+            [
+              39,
+              8
+            ],
+            [
+              27,
+              7
+            ],
+            [
+              32,
+              17
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 3,
+        "shape_type": "rectangle",
+        "expected_is_convex": true,
+        "expected_n_vertices": 4,
+        "expected_orientation": "CCW",
+        "expected_n_collinear_vertices": 0,
+        "construction": "axis-aligned integer rectangle",
+        "centre": [
+          55,
+          11
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              48,
+              7
+            ],
+            [
+              62,
+              7
+            ],
+            [
+              62,
+              15
+            ],
+            [
+              48,
+              15
+            ],
+            [
+              48,
+              7
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 4,
+        "shape_type": "slender_rectangle",
+        "expected_is_convex": true,
+        "expected_n_vertices": 4,
+        "expected_orientation": "CW",
+        "expected_n_collinear_vertices": 0,
+        "construction": "axis-aligned slender integer rectangle",
+        "centre": [
+          77,
+          11
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              70,
+              13
+            ],
+            [
+              84,
+              13
+            ],
+            [
+              84,
+              9
+            ],
+            [
+              70,
+              9
+            ],
+            [
+              70,
+              13
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 5,
+        "shape_type": "regular_pentagon",
+        "expected_is_convex": true,
+        "expected_n_vertices": 5,
+        "expected_orientation": "CCW",
+        "expected_n_collinear_vertices": 0,
+        "construction": "equal-angle circle samples rounded to 6 decimal places",
+        "centre": [
+          11,
+          33
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              18.0,
+              33.0
+            ],
+            [
+              13.163119,
+              39.657396
+            ],
+            [
+              5.336881,
+              37.114497
+            ],
+            [
+              5.336881,
+              28.885503
+            ],
+            [
+              13.163119,
+              26.342604
+            ],
+            [
+              18.0,
+              33.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 6,
+        "shape_type": "regular_pentagon",
+        "expected_is_convex": true,
+        "expected_n_vertices": 5,
+        "expected_orientation": "CW",
+        "expected_n_collinear_vertices": 0,
+        "construction": "rotated equal-angle circle samples rounded to 6 decimal places",
+        "centre": [
+          33,
+          33
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.114497,
+              27.336881
+            ],
+            [
+              28.885503,
+              27.336881
+            ],
+            [
+              26.342604,
+              35.163119
+            ],
+            [
+              33.0,
+              40.0
+            ],
+            [
+              39.657396,
+              35.163119
+            ],
+            [
+              37.114497,
+              27.336881
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 7,
+        "shape_type": "regular_hexagon",
+        "expected_is_convex": true,
+        "expected_n_vertices": 6,
+        "expected_orientation": "CCW",
+        "expected_n_collinear_vertices": 0,
+        "construction": "equal-angle circle samples rounded to 6 decimal places",
+        "centre": [
+          55,
+          33
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              62.0,
+              33.0
+            ],
+            [
+              58.5,
+              39.062178
+            ],
+            [
+              51.5,
+              39.062178
+            ],
+            [
+              48.0,
+              33.0
+            ],
+            [
+              51.5,
+              26.937822
+            ],
+            [
+              58.5,
+              26.937822
+            ],
+            [
+              62.0,
+              33.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 8,
+        "shape_type": "regular_hexagon",
+        "expected_is_convex": true,
+        "expected_n_vertices": 6,
+        "expected_orientation": "CW",
+        "expected_n_collinear_vertices": 0,
+        "construction": "rotated equal-angle circle samples rounded to 6 decimal places",
+        "centre": [
+          77,
+          33
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.062178,
+              29.5
+            ],
+            [
+              77.0,
+              26.0
+            ],
+            [
+              70.937822,
+              29.5
+            ],
+            [
+              70.937822,
+              36.5
+            ],
+            [
+              77.0,
+              40.0
+            ],
+            [
+              83.062178,
+              36.5
+            ],
+            [
+              83.062178,
+              29.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 9,
+        "shape_type": "irregular_pentagon",
+        "expected_is_convex": true,
+        "expected_n_vertices": 5,
+        "expected_orientation": "CCW",
+        "expected_n_collinear_vertices": 0,
+        "construction": "explicit integer convex pentagon",
+        "centre": [
+          11,
+          55
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5,
+              51
+            ],
+            [
+              15,
+              50
+            ],
+            [
+              18,
+              56
+            ],
+            [
+              13,
+              61
+            ],
+            [
+              6,
+              59
+            ],
+            [
+              5,
+              51
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 10,
+        "shape_type": "irregular_heptagon",
+        "expected_is_convex": true,
+        "expected_n_vertices": 7,
+        "expected_orientation": "CW",
+        "expected_n_collinear_vertices": 0,
+        "construction": "explicit integer convex heptagon",
+        "centre": [
+          33,
+          55
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27,
+              59
+            ],
+            [
+              33,
+              61
+            ],
+            [
+              38,
+              59
+            ],
+            [
+              39,
+              53
+            ],
+            [
+              35,
+              49
+            ],
+            [
+              29,
+              50
+            ],
+            [
+              26,
+              53
+            ],
+            [
+              27,
+              59
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 11,
+        "shape_type": "rectangle_collinear",
+        "expected_is_convex": true,
+        "expected_n_vertices": 6,
+        "expected_orientation": "CCW",
+        "expected_n_collinear_vertices": 2,
+        "construction": "integer rectangle with two edge midpoints retained",
+        "centre": [
+          55,
+          55
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              48,
+              51
+            ],
+            [
+              55,
+              51
+            ],
+            [
+              62,
+              51
+            ],
+            [
+              62,
+              59
+            ],
+            [
+              55,
+              59
+            ],
+            [
+              48,
+              59
+            ],
+            [
+              48,
+              51
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 12,
+        "shape_type": "triangle_collinear",
+        "expected_is_convex": true,
+        "expected_n_vertices": 6,
+        "expected_orientation": "CW",
+        "expected_n_collinear_vertices": 3,
+        "construction": "integer right triangle with three edge midpoints retained",
+        "centre": [
+          77,
+          55
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71,
+              57
+            ],
+            [
+              71,
+              63
+            ],
+            [
+              77,
+              57
+            ],
+            [
+              83,
+              51
+            ],
+            [
+              77,
+              51
+            ],
+            [
+              71,
+              51
+            ],
+            [
+              71,
+              57
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 13,
+        "shape_type": "regular_10_gon",
+        "expected_is_convex": true,
+        "expected_n_vertices": 10,
+        "expected_orientation": "CCW",
+        "expected_n_collinear_vertices": 0,
+        "construction": "equal-angle circle samples rounded to 6 decimal places",
+        "centre": [
+          11,
+          77
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              18.0,
+              77.0
+            ],
+            [
+              16.663119,
+              81.114497
+            ],
+            [
+              13.163119,
+              83.657396
+            ],
+            [
+              8.836881,
+              83.657396
+            ],
+            [
+              5.336881,
+              81.114497
+            ],
+            [
+              4.0,
+              77.0
+            ],
+            [
+              5.336881,
+              72.885503
+            ],
+            [
+              8.836881,
+              70.342604
+            ],
+            [
+              13.163119,
+              70.342604
+            ],
+            [
+              16.663119,
+              72.885503
+            ],
+            [
+              18.0,
+              77.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 14,
+        "shape_type": "regular_10_gon",
+        "expected_is_convex": true,
+        "expected_n_vertices": 10,
+        "expected_orientation": "CW",
+        "expected_n_collinear_vertices": 0,
+        "construction": "rotated equal-angle circle samples rounded to 6 decimal places",
+        "centre": [
+          33,
+          77
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.237046,
+              73.822067
+            ],
+            [
+              36.177933,
+              70.762954
+            ],
+            [
+              31.904959,
+              70.086182
+            ],
+            [
+              28.050253,
+              72.050253
+            ],
+            [
+              26.086182,
+              75.904959
+            ],
+            [
+              26.762954,
+              80.177933
+            ],
+            [
+              29.822067,
+              83.237046
+            ],
+            [
+              34.095041,
+              83.913818
+            ],
+            [
+              37.949747,
+              81.949747
+            ],
+            [
+              39.913818,
+              78.095041
+            ],
+            [
+              39.237046,
+              73.822067
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 15,
+        "shape_type": "regular_20_gon",
+        "expected_is_convex": true,
+        "expected_n_vertices": 20,
+        "expected_orientation": "CCW",
+        "expected_n_collinear_vertices": 0,
+        "construction": "equal-angle circle samples rounded to 6 decimal places",
+        "centre": [
+          55,
+          77
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              62.0,
+              77.0
+            ],
+            [
+              61.657396,
+              79.163119
+            ],
+            [
+              60.663119,
+              81.114497
+            ],
+            [
+              59.114497,
+              82.663119
+            ],
+            [
+              57.163119,
+              83.657396
+            ],
+            [
+              55.0,
+              84.0
+            ],
+            [
+              52.836881,
+              83.657396
+            ],
+            [
+              50.885503,
+              82.663119
+            ],
+            [
+              49.336881,
+              81.114497
+            ],
+            [
+              48.342604,
+              79.163119
+            ],
+            [
+              48.0,
+              77.0
+            ],
+            [
+              48.342604,
+              74.836881
+            ],
+            [
+              49.336881,
+              72.885503
+            ],
+            [
+              50.885503,
+              71.336881
+            ],
+            [
+              52.836881,
+              70.342604
+            ],
+            [
+              55.0,
+              70.0
+            ],
+            [
+              57.163119,
+              70.342604
+            ],
+            [
+              59.114497,
+              71.336881
+            ],
+            [
+              60.663119,
+              72.885503
+            ],
+            [
+              61.657396,
+              74.836881
+            ],
+            [
+              62.0,
+              77.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 16,
+        "shape_type": "irregular_20_gon",
+        "expected_is_convex": true,
+        "expected_n_vertices": 20,
+        "expected_orientation": "CW",
+        "expected_n_collinear_vertices": 0,
+        "construction": "affine ellipse samples rounded to 6 decimal places",
+        "centre": [
+          77,
+          77
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              84.323135,
+              75.485817
+            ],
+            [
+              83.229431,
+              74.119852
+            ],
+            [
+              81.525946,
+              73.035817
+            ],
+            [
+              79.379431,
+              72.339823
+            ],
+            [
+              77.0,
+              72.1
+            ],
+            [
+              74.620569,
+              72.339823
+            ],
+            [
+              72.474054,
+              73.035817
+            ],
+            [
+              70.770569,
+              74.119852
+            ],
+            [
+              69.676865,
+              75.485817
+            ],
+            [
+              69.3,
+              77.0
+            ],
+            [
+              69.676865,
+              78.514183
+            ],
+            [
+              70.770569,
+              79.880148
+            ],
+            [
+              72.474054,
+              80.964183
+            ],
+            [
+              74.620569,
+              81.660177
+            ],
+            [
+              77.0,
+              81.9
+            ],
+            [
+              79.379431,
+              81.660177
+            ],
+            [
+              81.525946,
+              80.964183
+            ],
+            [
+              83.229431,
+              79.880148
+            ],
+            [
+              84.323135,
+              78.514183
+            ],
+            [
+              84.7,
+              77.0
+            ],
+            [
+              84.323135,
+              75.485817
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 17,
+        "shape_type": "regular_50_gon",
+        "expected_is_convex": true,
+        "expected_n_vertices": 50,
+        "expected_orientation": "CCW",
+        "expected_n_collinear_vertices": 0,
+        "construction": "equal-angle circle samples rounded to 6 decimal places",
+        "centre": [
+          11,
+          99
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              18.0,
+              99.0
+            ],
+            [
+              17.944803,
+              99.877333
+            ],
+            [
+              17.780082,
+              100.740829
+            ],
+            [
+              17.508435,
+              101.576872
+            ],
+            [
+              17.134147,
+              102.372276
+            ],
+            [
+              16.663119,
+              103.114497
+            ],
+            [
+              16.10278,
+              103.79183
+            ],
+            [
+              15.461968,
+              104.393593
+            ],
+            [
+              14.750788,
+              104.910295
+            ],
+            [
+              13.980455,
+              105.333789
+            ],
+            [
+              13.163119,
+              105.657396
+            ],
+            [
+              12.311669,
+              105.876011
+            ],
+            [
+              11.439534,
+              105.986187
+            ],
+            [
+              10.560466,
+              105.986187
+            ],
+            [
+              9.688331,
+              105.876011
+            ],
+            [
+              8.836881,
+              105.657396
+            ],
+            [
+              8.019545,
+              105.333789
+            ],
+            [
+              7.249212,
+              104.910295
+            ],
+            [
+              6.538032,
+              104.393593
+            ],
+            [
+              5.89722,
+              103.79183
+            ],
+            [
+              5.336881,
+              103.114497
+            ],
+            [
+              4.865853,
+              102.372276
+            ],
+            [
+              4.491565,
+              101.576872
+            ],
+            [
+              4.219918,
+              100.740829
+            ],
+            [
+              4.055197,
+              99.877333
+            ],
+            [
+              4.0,
+              99.0
+            ],
+            [
+              4.055197,
+              98.122667
+            ],
+            [
+              4.219918,
+              97.259171
+            ],
+            [
+              4.491565,
+              96.423128
+            ],
+            [
+              4.865853,
+              95.627724
+            ],
+            [
+              5.336881,
+              94.885503
+            ],
+            [
+              5.89722,
+              94.20817
+            ],
+            [
+              6.538032,
+              93.606407
+            ],
+            [
+              7.249212,
+              93.089705
+            ],
+            [
+              8.019545,
+              92.666211
+            ],
+            [
+              8.836881,
+              92.342604
+            ],
+            [
+              9.688331,
+              92.123989
+            ],
+            [
+              10.560466,
+              92.013813
+            ],
+            [
+              11.439534,
+              92.013813
+            ],
+            [
+              12.311669,
+              92.123989
+            ],
+            [
+              13.163119,
+              92.342604
+            ],
+            [
+              13.980455,
+              92.666211
+            ],
+            [
+              14.750788,
+              93.089705
+            ],
+            [
+              15.461968,
+              93.606407
+            ],
+            [
+              16.10278,
+              94.20817
+            ],
+            [
+              16.663119,
+              94.885503
+            ],
+            [
+              17.134147,
+              95.627724
+            ],
+            [
+              17.508435,
+              96.423128
+            ],
+            [
+              17.780082,
+              97.259171
+            ],
+            [
+              17.944803,
+              98.122667
+            ],
+            [
+              18.0,
+              99.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 18,
+        "shape_type": "irregular_50_gon",
+        "expected_is_convex": true,
+        "expected_n_vertices": 50,
+        "expected_orientation": "CW",
+        "expected_n_collinear_vertices": 0,
+        "construction": "affine ellipse samples rounded to 6 decimal places",
+        "centre": [
+          33,
+          99
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              40.639283,
+              98.385867
+            ],
+            [
+              40.45809,
+              97.78142
+            ],
+            [
+              40.159279,
+              97.19619
+            ],
+            [
+              39.747561,
+              96.639407
+            ],
+            [
+              39.229431,
+              96.119852
+            ],
+            [
+              38.613058,
+              95.645719
+            ],
+            [
+              37.908165,
+              95.224485
+            ],
+            [
+              37.125866,
+              94.862793
+            ],
+            [
+              36.278501,
+              94.566347
+            ],
+            [
+              35.379431,
+              94.339823
+            ],
+            [
+              34.442836,
+              94.186792
+            ],
+            [
+              33.483487,
+              94.109669
+            ],
+            [
+              32.516513,
+              94.109669
+            ],
+            [
+              31.557164,
+              94.186792
+            ],
+            [
+              30.620569,
+              94.339823
+            ],
+            [
+              29.721499,
+              94.566347
+            ],
+            [
+              28.874134,
+              94.862793
+            ],
+            [
+              28.091835,
+              95.224485
+            ],
+            [
+              27.386942,
+              95.645719
+            ],
+            [
+              26.770569,
+              96.119852
+            ],
+            [
+              26.252439,
+              96.639407
+            ],
+            [
+              25.840721,
+              97.19619
+            ],
+            [
+              25.54191,
+              97.78142
+            ],
+            [
+              25.360717,
+              98.385867
+            ],
+            [
+              25.3,
+              99.0
+            ],
+            [
+              25.360717,
+              99.614133
+            ],
+            [
+              25.54191,
+              100.21858
+            ],
+            [
+              25.840721,
+              100.80381
+            ],
+            [
+              26.252439,
+              101.360593
+            ],
+            [
+              26.770569,
+              101.880148
+            ],
+            [
+              27.386942,
+              102.354281
+            ],
+            [
+              28.091835,
+              102.775515
+            ],
+            [
+              28.874134,
+              103.137207
+            ],
+            [
+              29.721499,
+              103.433653
+            ],
+            [
+              30.620569,
+              103.660177
+            ],
+            [
+              31.557164,
+              103.813208
+            ],
+            [
+              32.516513,
+              103.890331
+            ],
+            [
+              33.483487,
+              103.890331
+            ],
+            [
+              34.442836,
+              103.813208
+            ],
+            [
+              35.379431,
+              103.660177
+            ],
+            [
+              36.278501,
+              103.433653
+            ],
+            [
+              37.125866,
+              103.137207
+            ],
+            [
+              37.908165,
+              102.775515
+            ],
+            [
+              38.613058,
+              102.354281
+            ],
+            [
+              39.229431,
+              101.880148
+            ],
+            [
+              39.747561,
+              101.360593
+            ],
+            [
+              40.159279,
+              100.80381
+            ],
+            [
+              40.45809,
+              100.21858
+            ],
+            [
+              40.639283,
+              99.614133
+            ],
+            [
+              40.7,
+              99.0
+            ],
+            [
+              40.639283,
+              98.385867
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 19,
+        "shape_type": "regular_100_gon",
+        "expected_is_convex": true,
+        "expected_n_vertices": 100,
+        "expected_orientation": "CCW",
+        "expected_n_collinear_vertices": 0,
+        "construction": "equal-angle circle samples rounded to 6 decimal places",
+        "centre": [
+          55,
+          99
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              62.0,
+              99.0
+            ],
+            [
+              61.986187,
+              99.439534
+            ],
+            [
+              61.944803,
+              99.877333
+            ],
+            [
+              61.876011,
+              100.311669
+            ],
+            [
+              61.780082,
+              100.740829
+            ],
+            [
+              61.657396,
+              101.163119
+            ],
+            [
+              61.508435,
+              101.576872
+            ],
+            [
+              61.333789,
+              101.980455
+            ],
+            [
+              61.134147,
+              102.372276
+            ],
+            [
+              60.910295,
+              102.750788
+            ],
+            [
+              60.663119,
+              103.114497
+            ],
+            [
+              60.393593,
+              103.461968
+            ],
+            [
+              60.10278,
+              103.79183
+            ],
+            [
+              59.79183,
+              104.10278
+            ],
+            [
+              59.461968,
+              104.393593
+            ],
+            [
+              59.114497,
+              104.663119
+            ],
+            [
+              58.750788,
+              104.910295
+            ],
+            [
+              58.372276,
+              105.134147
+            ],
+            [
+              57.980455,
+              105.333789
+            ],
+            [
+              57.576872,
+              105.508435
+            ],
+            [
+              57.163119,
+              105.657396
+            ],
+            [
+              56.740829,
+              105.780082
+            ],
+            [
+              56.311669,
+              105.876011
+            ],
+            [
+              55.877333,
+              105.944803
+            ],
+            [
+              55.439534,
+              105.986187
+            ],
+            [
+              55.0,
+              106.0
+            ],
+            [
+              54.560466,
+              105.986187
+            ],
+            [
+              54.122667,
+              105.944803
+            ],
+            [
+              53.688331,
+              105.876011
+            ],
+            [
+              53.259171,
+              105.780082
+            ],
+            [
+              52.836881,
+              105.657396
+            ],
+            [
+              52.423128,
+              105.508435
+            ],
+            [
+              52.019545,
+              105.333789
+            ],
+            [
+              51.627724,
+              105.134147
+            ],
+            [
+              51.249212,
+              104.910295
+            ],
+            [
+              50.885503,
+              104.663119
+            ],
+            [
+              50.538032,
+              104.393593
+            ],
+            [
+              50.20817,
+              104.10278
+            ],
+            [
+              49.89722,
+              103.79183
+            ],
+            [
+              49.606407,
+              103.461968
+            ],
+            [
+              49.336881,
+              103.114497
+            ],
+            [
+              49.089705,
+              102.750788
+            ],
+            [
+              48.865853,
+              102.372276
+            ],
+            [
+              48.666211,
+              101.980455
+            ],
+            [
+              48.491565,
+              101.576872
+            ],
+            [
+              48.342604,
+              101.163119
+            ],
+            [
+              48.219918,
+              100.740829
+            ],
+            [
+              48.123989,
+              100.311669
+            ],
+            [
+              48.055197,
+              99.877333
+            ],
+            [
+              48.013813,
+              99.439534
+            ],
+            [
+              48.0,
+              99.0
+            ],
+            [
+              48.013813,
+              98.560466
+            ],
+            [
+              48.055197,
+              98.122667
+            ],
+            [
+              48.123989,
+              97.688331
+            ],
+            [
+              48.219918,
+              97.259171
+            ],
+            [
+              48.342604,
+              96.836881
+            ],
+            [
+              48.491565,
+              96.423128
+            ],
+            [
+              48.666211,
+              96.019545
+            ],
+            [
+              48.865853,
+              95.627724
+            ],
+            [
+              49.089705,
+              95.249212
+            ],
+            [
+              49.336881,
+              94.885503
+            ],
+            [
+              49.606407,
+              94.538032
+            ],
+            [
+              49.89722,
+              94.20817
+            ],
+            [
+              50.20817,
+              93.89722
+            ],
+            [
+              50.538032,
+              93.606407
+            ],
+            [
+              50.885503,
+              93.336881
+            ],
+            [
+              51.249212,
+              93.089705
+            ],
+            [
+              51.627724,
+              92.865853
+            ],
+            [
+              52.019545,
+              92.666211
+            ],
+            [
+              52.423128,
+              92.491565
+            ],
+            [
+              52.836881,
+              92.342604
+            ],
+            [
+              53.259171,
+              92.219918
+            ],
+            [
+              53.688331,
+              92.123989
+            ],
+            [
+              54.122667,
+              92.055197
+            ],
+            [
+              54.560466,
+              92.013813
+            ],
+            [
+              55.0,
+              92.0
+            ],
+            [
+              55.439534,
+              92.013813
+            ],
+            [
+              55.877333,
+              92.055197
+            ],
+            [
+              56.311669,
+              92.123989
+            ],
+            [
+              56.740829,
+              92.219918
+            ],
+            [
+              57.163119,
+              92.342604
+            ],
+            [
+              57.576872,
+              92.491565
+            ],
+            [
+              57.980455,
+              92.666211
+            ],
+            [
+              58.372276,
+              92.865853
+            ],
+            [
+              58.750788,
+              93.089705
+            ],
+            [
+              59.114497,
+              93.336881
+            ],
+            [
+              59.461968,
+              93.606407
+            ],
+            [
+              59.79183,
+              93.89722
+            ],
+            [
+              60.10278,
+              94.20817
+            ],
+            [
+              60.393593,
+              94.538032
+            ],
+            [
+              60.663119,
+              94.885503
+            ],
+            [
+              60.910295,
+              95.249212
+            ],
+            [
+              61.134147,
+              95.627724
+            ],
+            [
+              61.333789,
+              96.019545
+            ],
+            [
+              61.508435,
+              96.423128
+            ],
+            [
+              61.657396,
+              96.836881
+            ],
+            [
+              61.780082,
+              97.259171
+            ],
+            [
+              61.876011,
+              97.688331
+            ],
+            [
+              61.944803,
+              98.122667
+            ],
+            [
+              61.986187,
+              98.560466
+            ],
+            [
+              62.0,
+              99.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 20,
+        "shape_type": "irregular_100_gon",
+        "expected_is_convex": true,
+        "expected_n_vertices": 100,
+        "expected_orientation": "CW",
+        "expected_n_collinear_vertices": 0,
+        "construction": "affine ellipse samples rounded to 6 decimal places",
+        "centre": [
+          77,
+          99
+        ],
+        "expected_label_source": "construction and independent exact-rational supporting-half-plane certificate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              84.684806,
+              98.692326
+            ],
+            [
+              84.639283,
+              98.385867
+            ],
+            [
+              84.563612,
+              98.081832
+            ],
+            [
+              84.45809,
+              97.78142
+            ],
+            [
+              84.323135,
+              97.485817
+            ],
+            [
+              84.159279,
+              97.19619
+            ],
+            [
+              83.967168,
+              96.913681
+            ],
+            [
+              83.747561,
+              96.639407
+            ],
+            [
+              83.501325,
+              96.374449
+            ],
+            [
+              83.229431,
+              96.119852
+            ],
+            [
+              82.932952,
+              95.876622
+            ],
+            [
+              82.613058,
+              95.645719
+            ],
+            [
+              82.271013,
+              95.428054
+            ],
+            [
+              81.908165,
+              95.224485
+            ],
+            [
+              81.525946,
+              95.035817
+            ],
+            [
+              81.125866,
+              94.862793
+            ],
+            [
+              80.709503,
+              94.706097
+            ],
+            [
+              80.278501,
+              94.566347
+            ],
+            [
+              79.834559,
+              94.444095
+            ],
+            [
+              79.379431,
+              94.339823
+            ],
+            [
+              78.914912,
+              94.253943
+            ],
+            [
+              78.442836,
+              94.186792
+            ],
+            [
+              77.965066,
+              94.138638
+            ],
+            [
+              77.483487,
+              94.109669
+            ],
+            [
+              77.0,
+              94.1
+            ],
+            [
+              76.516513,
+              94.109669
+            ],
+            [
+              76.034934,
+              94.138638
+            ],
+            [
+              75.557164,
+              94.186792
+            ],
+            [
+              75.085088,
+              94.253943
+            ],
+            [
+              74.620569,
+              94.339823
+            ],
+            [
+              74.165441,
+              94.444095
+            ],
+            [
+              73.721499,
+              94.566347
+            ],
+            [
+              73.290497,
+              94.706097
+            ],
+            [
+              72.874134,
+              94.862793
+            ],
+            [
+              72.474054,
+              95.035817
+            ],
+            [
+              72.091835,
+              95.224485
+            ],
+            [
+              71.728987,
+              95.428054
+            ],
+            [
+              71.386942,
+              95.645719
+            ],
+            [
+              71.067048,
+              95.876622
+            ],
+            [
+              70.770569,
+              96.119852
+            ],
+            [
+              70.498675,
+              96.374449
+            ],
+            [
+              70.252439,
+              96.639407
+            ],
+            [
+              70.032832,
+              96.913681
+            ],
+            [
+              69.840721,
+              97.19619
+            ],
+            [
+              69.676865,
+              97.485817
+            ],
+            [
+              69.54191,
+              97.78142
+            ],
+            [
+              69.436388,
+              98.081832
+            ],
+            [
+              69.360717,
+              98.385867
+            ],
+            [
+              69.315194,
+              98.692326
+            ],
+            [
+              69.3,
+              99.0
+            ],
+            [
+              69.315194,
+              99.307674
+            ],
+            [
+              69.360717,
+              99.614133
+            ],
+            [
+              69.436388,
+              99.918168
+            ],
+            [
+              69.54191,
+              100.21858
+            ],
+            [
+              69.676865,
+              100.514183
+            ],
+            [
+              69.840721,
+              100.80381
+            ],
+            [
+              70.032832,
+              101.086319
+            ],
+            [
+              70.252439,
+              101.360593
+            ],
+            [
+              70.498675,
+              101.625551
+            ],
+            [
+              70.770569,
+              101.880148
+            ],
+            [
+              71.067048,
+              102.123378
+            ],
+            [
+              71.386942,
+              102.354281
+            ],
+            [
+              71.728987,
+              102.571946
+            ],
+            [
+              72.091835,
+              102.775515
+            ],
+            [
+              72.474054,
+              102.964183
+            ],
+            [
+              72.874134,
+              103.137207
+            ],
+            [
+              73.290497,
+              103.293903
+            ],
+            [
+              73.721499,
+              103.433653
+            ],
+            [
+              74.165441,
+              103.555905
+            ],
+            [
+              74.620569,
+              103.660177
+            ],
+            [
+              75.085088,
+              103.746057
+            ],
+            [
+              75.557164,
+              103.813208
+            ],
+            [
+              76.034934,
+              103.861362
+            ],
+            [
+              76.516513,
+              103.890331
+            ],
+            [
+              77.0,
+              103.9
+            ],
+            [
+              77.483487,
+              103.890331
+            ],
+            [
+              77.965066,
+              103.861362
+            ],
+            [
+              78.442836,
+              103.813208
+            ],
+            [
+              78.914912,
+              103.746057
+            ],
+            [
+              79.379431,
+              103.660177
+            ],
+            [
+              79.834559,
+              103.555905
+            ],
+            [
+              80.278501,
+              103.433653
+            ],
+            [
+              80.709503,
+              103.293903
+            ],
+            [
+              81.125866,
+              103.137207
+            ],
+            [
+              81.525946,
+              102.964183
+            ],
+            [
+              81.908165,
+              102.775515
+            ],
+            [
+              82.271013,
+              102.571946
+            ],
+            [
+              82.613058,
+              102.354281
+            ],
+            [
+              82.932952,
+              102.123378
+            ],
+            [
+              83.229431,
+              101.880148
+            ],
+            [
+              83.501325,
+              101.625551
+            ],
+            [
+              83.747561,
+              101.360593
+            ],
+            [
+              83.967168,
+              101.086319
+            ],
+            [
+              84.159279,
+              100.80381
+            ],
+            [
+              84.323135,
+              100.514183
+            ],
+            [
+              84.45809,
+              100.21858
+            ],
+            [
+              84.563612,
+              99.918168
+            ],
+            [
+              84.639283,
+              99.614133
+            ],
+            [
+              84.684806,
+              99.307674
+            ],
+            [
+              84.7,
+              99.0
+            ],
+            [
+              84.684806,
+              98.692326
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

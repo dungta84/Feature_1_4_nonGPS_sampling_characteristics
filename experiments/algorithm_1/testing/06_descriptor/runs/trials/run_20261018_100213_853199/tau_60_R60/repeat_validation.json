@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "first": "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\testing\\phase_06_descriptor\\runs\\trials\\run_20261018_100213_853199\\tau_60_R60",
+  "repeat": "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\testing\\phase_06_descriptor\\runs\\trials\\run_20261018_100222_334549\\tau_60_R60",
+  "compared_arrays": [
+    "candidate_ids",
+    "centers_px",
+    "W_geom",
+    "W_app",
+    "S"
+  ],
+  "comparison": "bitwise equal arrays and CSV bytes",
+  "tests": "42 passed",
+  "regression_run": "experiments/regression/runs/run_c3b4e3885d"
+}

@@ -1,0 +1,32 @@
+{
+  "complete": true,
+  "files": {
+    "command.json": "63574bbf056035f7375543d85ff136709c0a00047334f6e8750821e089a706ae",
+    "config.json": "47acf6a96ef28819dc86c48b4cfffc4503caee4acd0676265b7f1841acb748e3",
+    "phase_05_candidates/figures/candidates_no_edt.png": "315325e2a603166d1cc4bbcafdab0702cd80f1de8c7262f11cfaab3bdc5d074a",
+    "phase_05_candidates/figures/tau_20.png": "07ffb4727546cf4fe1b3309beefd0c4173317a3a822d7b04052565dc528d8287",
+    "phase_05_candidates/geometry/candidates.geojson": "7626ea83caeb18d3dad503b15bfd7eb88c4c13ba8440fab45c456f9288f03cce",
+    "phase_05_candidates/geometry/hulls_no_edt.geojson": "7626ea83caeb18d3dad503b15bfd7eb88c4c13ba8440fab45c456f9288f03cce",
+    "phase_05_candidates/geometry/labels.npz": "7c3acbcf6424d35d32a0ed16fbd70ff0654f9329046565618edec86967c1dfae",
+    "phase_05_candidates/geometry/original.geojson": "7626ea83caeb18d3dad503b15bfd7eb88c4c13ba8440fab45c456f9288f03cce",
+    "phase_05_candidates/input.png": "9afe3d6b90572f8f646ae55a8e2475ebcd1454f8074aca4831a8fcda7e6a7f90",
+    "phase_05_candidates/logs/command.json": "63574bbf056035f7375543d85ff136709c0a00047334f6e8750821e089a706ae",
+    "phase_05_candidates/manifest.json": "8006c845dfcf0f820db918f8352cffa7b650c3f92d5282c8adc07cddcad27c2b",
+    "phase_05_candidates/metrics/candidates.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+    "phase_05_candidates/metrics/candidates_tau_20.csv": "6365c6dccccd998f17458f35ed050121fb01227231712883b779c9c8d23695c4",
+    "phase_05_candidates/metrics/summary.json": "c736fd6595b9059f924764e7be3005693ec2930d648b8def3b648d742dff4a50",
+    "phase_05_candidates/metrics/tau_20.json": "75759a36aa488d3cbbab55af8da723b60746603d38e4f93330b5b9e862b309c1",
+    "phase_05_candidates/summary.md": "4e3f573a0d865da316c03f729205bfca2ae95a2d139a32ac93942ed112ff0db4",
+    "phase_06_descriptor/command.json": "63574bbf056035f7375543d85ff136709c0a00047334f6e8750821e089a706ae",
+    "phase_06_descriptor/fields.npz": "a720de36af22a63f332da75bbebbfb541db1c5a2b064cf20586d373a076612c5",
+    "phase_06_descriptor/manifest.json": "68fccaa701ada13c6abdcb8410dddf1e15b7caefa8560cbd0269503e6132757c",
+    "phase_06_descriptor/metrics/summary.json": "65ea2b373fe70db884f5603aaefc2bf9ef55dcda29dfc78c9ca1b0f395935c37",
+    "phase_06_descriptor/tau_20/R_120/candidates.csv": "2cc1b4006fb4889c57d96da218152878a217dd88887809a3f351354421b5b8f2",
+    "phase_06_descriptor/tau_20/R_120/descriptors.npz": "0f0a9486f14283ddf427a1a56b374f7ca5a34248e6b685a52c873a2bf2dc9e2d",
+    "phase_06_descriptor/tau_20/R_120/metadata.json": "0e2330df8cac9c63195ba2f54c2235e03f57a049a80c6e2593614ab32b0b6dbe",
+    "phase_06_descriptor/tau_20/R_20/candidates.csv": "2cc1b4006fb4889c57d96da218152878a217dd88887809a3f351354421b5b8f2",
+    "phase_06_descriptor/tau_20/R_20/descriptors.npz": "0f0a9486f14283ddf427a1a56b374f7ca5a34248e6b685a52c873a2bf2dc9e2d",
+    "phase_06_descriptor/tau_20/R_20/metadata.json": "ab362e1e334a7f8de617c59628328cac905412e1d6d0f242fb7de052d3fa949b",
+    "summary.json": "241194d5397944343d176f64e09e2b953d4947281b4055ec17e0364194b90633"
+  }
+}

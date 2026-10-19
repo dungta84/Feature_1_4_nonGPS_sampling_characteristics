@@ -1,0 +1,42 @@
+{
+  "schema": "descriptor_sweep_v1",
+  "taus_px": [
+    60.0,
+    80.0
+  ],
+  "radii_px": [
+    60.0
+  ],
+  "results": [
+    {
+      "tau_s_px": 60.0,
+      "radius_px": 60.0,
+      "retained_count": 41,
+      "clipped_count": 14,
+      "path": "tau_60/R_60"
+    },
+    {
+      "tau_s_px": 80.0,
+      "radius_px": 60.0,
+      "retained_count": 21,
+      "clipped_count": 4,
+      "path": "tau_80/R_60"
+    }
+  ],
+  "descriptor_evaluations": 46,
+  "unique_candidate_count": 46,
+  "naive_evaluations": 62,
+  "source_run": "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_f09c349998\\tmp\\sweep0\\run\\phase_05_candidates",
+  "input_sha256": {
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_f09c349998\\tmp\\sweep0\\run\\phase_05_candidates\\metrics\\summary.json": "cd7ab1db9a312e9754a14ce27f04f3277b07b41618b1c0f63168e4079ac01839",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_f09c349998\\tmp\\sweep0\\run\\phase_05_candidates\\metrics\\tau_60.json": "9db8dd1048b9901ba2b23ea15b5cfd2cdbc31e941749699f58a73d83eea3dd44",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\examples\\rung-ngap-man-can-gio-viviu-14.jpg": "a887e13365ee9d3366bf62581de5f28232bd6be6414cb72556c2a3646b349589",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_f09c349998\\tmp\\sweep0\\run\\phase_05_candidates\\metrics\\tau_80.json": "771271e3aba654020d6ab726ab2cc8de1092ba5ded4470198164fab8353a833c"
+  },
+  "seconds": 0.5174451999998837,
+  "full_image_audit": false,
+  "coordinate_convention": "(col+.5,H-row-.5); lower-left origin; +y up",
+  "limitations": [
+    "Pixel-center quadrature; no normalization; numerical GVD completeness is not certified."
+  ]
+}

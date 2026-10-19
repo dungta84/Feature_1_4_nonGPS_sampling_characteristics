@@ -1,0 +1,654 @@
+{
+  "algorithm": "exact_edt",
+  "case": "size_192_k16_dense",
+  "provenance": {
+    "synthetic": {
+      "size": 192,
+      "regions": 16,
+      "overlap": "dense"
+    },
+    "source_sha256": "c96ef9cec2b98d99b62a0fb39ce5747d4d6de3f599bc00c8a5bb9d575196d033"
+  },
+  "gsd_m": 0.1,
+  "grid_shape": [
+    192,
+    192
+  ],
+  "grid_origin_m": [
+    0.0,
+    0.0
+  ],
+  "python": "3.12.13",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "shapely": "2.1.2",
+  "created_at": "2026-10-10T11:17:55.636609+07:00",
+  "original_rasterization": "strict polygon interior at pixel centers",
+  "hull_rasterization": "closed hull covers pixel center",
+  "distance_units": "pixels",
+  "area_units": "m2",
+  "counters": {
+    "metric": "exact Euclidean distance to raster seed centers (pixels)",
+    "regions": 16,
+    "roi_pixels": 272112,
+    "seeds": 304,
+    "eligible_pixels": 132856,
+    "queue_pushes": 0,
+    "neighbor_checks": 0,
+    "edt_calls": 16
+  },
+  "source_union_area_m2": 3.0000000000000004,
+  "before_family": {
+    "valid_regions": 16,
+    "overlapping_pairs": 120,
+    "touching_pairs": 0,
+    "pair_overlap_area_m2": 7477.5045551919375,
+    "excess_multiplicity_area_m2": 1148.8917913268153,
+    "union_area_m2": 179.63303766357942,
+    "overlaps": [
+      {
+        "region_a": 10,
+        "region_b": 38,
+        "area_m2": 60.74964367637498
+      },
+      {
+        "region_a": 10,
+        "region_b": 45,
+        "area_m2": 58.33493427825002
+      },
+      {
+        "region_a": 10,
+        "region_b": 52,
+        "area_m2": 56.674461795629675
+      },
+      {
+        "region_a": 10,
+        "region_b": 59,
+        "area_m2": 55.67849676059702
+      },
+      {
+        "region_a": 10,
+        "region_b": 66,
+        "area_m2": 55.322802121921576
+      },
+      {
+        "region_a": 10,
+        "region_b": 73,
+        "area_m2": 55.69177063195948
+      },
+      {
+        "region_a": 10,
+        "region_b": 80,
+        "area_m2": 56.67458682943233
+      },
+      {
+        "region_a": 10,
+        "region_b": 87,
+        "area_m2": 58.3212549430156
+      },
+      {
+        "region_a": 10,
+        "region_b": 31,
+        "area_m2": 64.20701302876917
+      },
+      {
+        "region_a": 10,
+        "region_b": 24,
+        "area_m2": 68.82689309107121
+      },
+      {
+        "region_a": 10,
+        "region_b": 17,
+        "area_m2": 74.9153976187591
+      },
+      {
+        "region_a": 10,
+        "region_b": 115,
+        "area_m2": 74.89829303022324
+      },
+      {
+        "region_a": 10,
+        "region_b": 108,
+        "area_m2": 68.8272346897727
+      },
+      {
+        "region_a": 10,
+        "region_b": 101,
+        "area_m2": 64.22232157731882
+      },
+      {
+        "region_a": 10,
+        "region_b": 94,
+        "area_m2": 60.74964367637497
+      },
+      {
+        "region_a": 17,
+        "region_b": 38,
+        "area_m2": 64.22232157731882
+      },
+      {
+        "region_a": 17,
+        "region_b": 45,
+        "area_m2": 60.86177192660478
+      },
+      {
+        "region_a": 17,
+        "region_b": 52,
+        "area_m2": 58.40201170292452
+      },
+      {
+        "region_a": 17,
+        "region_b": 59,
+        "area_m2": 56.70023188173805
+      },
+      {
+        "region_a": 17,
+        "region_b": 66,
+        "area_m2": 55.691770631959486
+      },
+      {
+        "region_a": 17,
+        "region_b": 73,
+        "area_m2": 55.42541269996466
+      },
+      {
+        "region_a": 17,
+        "region_b": 80,
+        "area_m2": 55.75630513059641
+      },
+      {
+        "region_a": 17,
+        "region_b": 87,
+        "area_m2": 56.700623655029254
+      },
+      {
+        "region_a": 17,
+        "region_b": 31,
+        "area_m2": 68.85805900638158
+      },
+      {
+        "region_a": 17,
+        "region_b": 24,
+        "area_m2": 75.00095804763923
+      },
+      {
+        "region_a": 17,
+        "region_b": 115,
+        "area_m2": 68.85912935091827
+      },
+      {
+        "region_a": 17,
+        "region_b": 108,
+        "area_m2": 64.2966970798755
+      },
+      {
+        "region_a": 17,
+        "region_b": 101,
+        "area_m2": 60.861771926604796
+      },
+      {
+        "region_a": 17,
+        "region_b": 94,
+        "area_m2": 58.33493427825002
+      },
+      {
+        "region_a": 24,
+        "region_b": 38,
+        "area_m2": 68.82723468977271
+      },
+      {
+        "region_a": 24,
+        "region_b": 45,
+        "area_m2": 64.2966970798755
+      },
+      {
+        "region_a": 24,
+        "region_b": 52,
+        "area_m2": 60.889745554072384
+      },
+      {
+        "region_a": 24,
+        "region_b": 59,
+        "area_m2": 58.388243270409546
+      },
+      {
+        "region_a": 24,
+        "region_b": 66,
+        "area_m2": 56.67458682943234
+      },
+      {
+        "region_a": 24,
+        "region_b": 73,
+        "area_m2": 55.7563051305964
+      },
+      {
+        "region_a": 24,
+        "region_b": 80,
+        "area_m2": 55.451013566003255
+      },
+      {
+        "region_a": 24,
+        "region_b": 87,
+        "area_m2": 55.74305811325781
+      },
+      {
+        "region_a": 24,
+        "region_b": 31,
+        "area_m2": 74.98339640535326
+      },
+      {
+        "region_a": 24,
+        "region_b": 115,
+        "area_m2": 64.28143004404993
+      },
+      {
+        "region_a": 24,
+        "region_b": 108,
+        "area_m2": 60.88974555407239
+      },
+      {
+        "region_a": 24,
+        "region_b": 101,
+        "area_m2": 58.40201170292451
+      },
+      {
+        "region_a": 24,
+        "region_b": 94,
+        "area_m2": 56.67446179562968
+      },
+      {
+        "region_a": 31,
+        "region_b": 38,
+        "area_m2": 74.89829303022324
+      },
+      {
+        "region_a": 31,
+        "region_b": 45,
+        "area_m2": 68.85912935091827
+      },
+      {
+        "region_a": 31,
+        "region_b": 52,
+        "area_m2": 64.28143004404993
+      },
+      {
+        "region_a": 31,
+        "region_b": 59,
+        "area_m2": 60.83301406938859
+      },
+      {
+        "region_a": 31,
+        "region_b": 66,
+        "area_m2": 58.32125494301562
+      },
+      {
+        "region_a": 31,
+        "region_b": 73,
+        "area_m2": 56.700623655029275
+      },
+      {
+        "region_a": 31,
+        "region_b": 80,
+        "area_m2": 55.74305811325783
+      },
+      {
+        "region_a": 31,
+        "region_b": 87,
+        "area_m2": 55.39909482925413
+      },
+      {
+        "region_a": 31,
+        "region_b": 115,
+        "area_m2": 60.833014069388575
+      },
+      {
+        "region_a": 31,
+        "region_b": 108,
+        "area_m2": 58.388243270409546
+      },
+      {
+        "region_a": 31,
+        "region_b": 101,
+        "area_m2": 56.700231881738034
+      },
+      {
+        "region_a": 31,
+        "region_b": 94,
+        "area_m2": 55.67849676059703
+      },
+      {
+        "region_a": 38,
+        "region_b": 45,
+        "area_m2": 74.9153976187591
+      },
+      {
+        "region_a": 38,
+        "region_b": 52,
+        "area_m2": 68.82689309107123
+      },
+      {
+        "region_a": 38,
+        "region_b": 59,
+        "area_m2": 64.20701302876917
+      },
+      {
+        "region_a": 38,
+        "region_b": 66,
+        "area_m2": 60.749643676375
+      },
+      {
+        "region_a": 38,
+        "region_b": 73,
+        "area_m2": 58.33493427825
+      },
+      {
+        "region_a": 38,
+        "region_b": 80,
+        "area_m2": 56.67446179562969
+      },
+      {
+        "region_a": 38,
+        "region_b": 87,
+        "area_m2": 55.67849676059702
+      },
+      {
+        "region_a": 38,
+        "region_b": 115,
+        "area_m2": 58.32125494301562
+      },
+      {
+        "region_a": 38,
+        "region_b": 108,
+        "area_m2": 56.674586829432336
+      },
+      {
+        "region_a": 38,
+        "region_b": 101,
+        "area_m2": 55.6917706319595
+      },
+      {
+        "region_a": 38,
+        "region_b": 94,
+        "area_m2": 55.32280212192157
+      },
+      {
+        "region_a": 45,
+        "region_b": 52,
+        "area_m2": 75.00095804763924
+      },
+      {
+        "region_a": 45,
+        "region_b": 59,
+        "area_m2": 68.85805900638158
+      },
+      {
+        "region_a": 45,
+        "region_b": 66,
+        "area_m2": 64.22232157731884
+      },
+      {
+        "region_a": 45,
+        "region_b": 73,
+        "area_m2": 60.861771926604796
+      },
+      {
+        "region_a": 45,
+        "region_b": 80,
+        "area_m2": 58.40201170292452
+      },
+      {
+        "region_a": 45,
+        "region_b": 87,
+        "area_m2": 56.70023188173804
+      },
+      {
+        "region_a": 45,
+        "region_b": 115,
+        "area_m2": 56.700623655029254
+      },
+      {
+        "region_a": 45,
+        "region_b": 108,
+        "area_m2": 55.7563051305964
+      },
+      {
+        "region_a": 45,
+        "region_b": 101,
+        "area_m2": 55.425412699964646
+      },
+      {
+        "region_a": 45,
+        "region_b": 94,
+        "area_m2": 55.69177063195947
+      },
+      {
+        "region_a": 52,
+        "region_b": 59,
+        "area_m2": 74.98339640535325
+      },
+      {
+        "region_a": 52,
+        "region_b": 66,
+        "area_m2": 68.82723468977272
+      },
+      {
+        "region_a": 52,
+        "region_b": 73,
+        "area_m2": 64.29669707987549
+      },
+      {
+        "region_a": 52,
+        "region_b": 80,
+        "area_m2": 60.889745554072356
+      },
+      {
+        "region_a": 52,
+        "region_b": 87,
+        "area_m2": 58.38824327040953
+      },
+      {
+        "region_a": 52,
+        "region_b": 115,
+        "area_m2": 55.7430581132578
+      },
+      {
+        "region_a": 52,
+        "region_b": 108,
+        "area_m2": 55.451013566003255
+      },
+      {
+        "region_a": 52,
+        "region_b": 101,
+        "area_m2": 55.7563051305964
+      },
+      {
+        "region_a": 52,
+        "region_b": 94,
+        "area_m2": 56.67458682943233
+      },
+      {
+        "region_a": 59,
+        "region_b": 66,
+        "area_m2": 74.89829303022324
+      },
+      {
+        "region_a": 59,
+        "region_b": 73,
+        "area_m2": 68.85912935091827
+      },
+      {
+        "region_a": 59,
+        "region_b": 80,
+        "area_m2": 64.28143004404993
+      },
+      {
+        "region_a": 59,
+        "region_b": 87,
+        "area_m2": 60.83301406938858
+      },
+      {
+        "region_a": 59,
+        "region_b": 115,
+        "area_m2": 55.39909482925414
+      },
+      {
+        "region_a": 59,
+        "region_b": 108,
+        "area_m2": 55.743058113257824
+      },
+      {
+        "region_a": 59,
+        "region_b": 101,
+        "area_m2": 56.70062365502927
+      },
+      {
+        "region_a": 59,
+        "region_b": 94,
+        "area_m2": 58.32125494301561
+      },
+      {
+        "region_a": 66,
+        "region_b": 73,
+        "area_m2": 74.91539761875909
+      },
+      {
+        "region_a": 66,
+        "region_b": 80,
+        "area_m2": 68.82689309107124
+      },
+      {
+        "region_a": 66,
+        "region_b": 87,
+        "area_m2": 64.20701302876917
+      },
+      {
+        "region_a": 66,
+        "region_b": 115,
+        "area_m2": 55.678496760597014
+      },
+      {
+        "region_a": 66,
+        "region_b": 108,
+        "area_m2": 56.67446179562969
+      },
+      {
+        "region_a": 66,
+        "region_b": 101,
+        "area_m2": 58.33493427825002
+      },
+      {
+        "region_a": 66,
+        "region_b": 94,
+        "area_m2": 60.74964367637497
+      },
+      {
+        "region_a": 73,
+        "region_b": 80,
+        "area_m2": 75.00095804763924
+      },
+      {
+        "region_a": 73,
+        "region_b": 87,
+        "area_m2": 68.85805900638158
+      },
+      {
+        "region_a": 73,
+        "region_b": 115,
+        "area_m2": 56.70023188173803
+      },
+      {
+        "region_a": 73,
+        "region_b": 108,
+        "area_m2": 58.402011702924504
+      },
+      {
+        "region_a": 73,
+        "region_b": 101,
+        "area_m2": 60.861771926604796
+      },
+      {
+        "region_a": 73,
+        "region_b": 94,
+        "area_m2": 64.22232157731881
+      },
+      {
+        "region_a": 80,
+        "region_b": 87,
+        "area_m2": 74.98339640535325
+      },
+      {
+        "region_a": 80,
+        "region_b": 115,
+        "area_m2": 58.38824327040953
+      },
+      {
+        "region_a": 80,
+        "region_b": 108,
+        "area_m2": 60.88974555407238
+      },
+      {
+        "region_a": 80,
+        "region_b": 101,
+        "area_m2": 64.2966970798755
+      },
+      {
+        "region_a": 80,
+        "region_b": 94,
+        "area_m2": 68.82723468977271
+      },
+      {
+        "region_a": 87,
+        "region_b": 115,
+        "area_m2": 60.83301406938858
+      },
+      {
+        "region_a": 87,
+        "region_b": 108,
+        "area_m2": 64.28143004404993
+      },
+      {
+        "region_a": 87,
+        "region_b": 101,
+        "area_m2": 68.85912935091827
+      },
+      {
+        "region_a": 87,
+        "region_b": 94,
+        "area_m2": 74.89829303022323
+      },
+      {
+        "region_a": 94,
+        "region_b": 115,
+        "area_m2": 64.20701302876917
+      },
+      {
+        "region_a": 94,
+        "region_b": 108,
+        "area_m2": 68.82689309107123
+      },
+      {
+        "region_a": 94,
+        "region_b": 101,
+        "area_m2": 74.9153976187591
+      },
+      {
+        "region_a": 101,
+        "region_b": 115,
+        "area_m2": 68.85805900638157
+      },
+      {
+        "region_a": 101,
+        "region_b": 108,
+        "area_m2": 75.00095804763922
+      },
+      {
+        "region_a": 108,
+        "region_b": 115,
+        "area_m2": 74.98339640535323
+      }
+    ],
+    "touches": []
+  }
+}

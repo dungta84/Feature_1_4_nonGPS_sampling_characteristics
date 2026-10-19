@@ -1,0 +1,68 @@
+{
+  "algorithm": "multi_source_bfs",
+  "case": "smoke",
+  "provenance": {
+    "synthetic": {
+      "size": 48,
+      "regions": 3,
+      "overlap": "dense"
+    },
+    "source_sha256": "ee886bf589f3d65838811492d338f5ec1534e5ab479e9ec26064bc14d5bce3f5"
+  },
+  "gsd_m": 0.1,
+  "grid_shape": [
+    48,
+    48
+  ],
+  "grid_origin_m": [
+    0.0,
+    0.0
+  ],
+  "python": "3.12.13",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "shapely": "2.1.2",
+  "created_at": "2026-10-12T12:17:20.794533+07:00",
+  "original_rasterization": "strict polygon interior at pixel centers",
+  "hull_rasterization": "closed hull covers pixel center",
+  "distance_units": "pixels",
+  "area_units": "m2",
+  "counters": {
+    "metric": "four-neighbor Manhattan distance (pixels)",
+    "regions": 3,
+    "roi_pixels": 3705,
+    "seeds": 62,
+    "eligible_pixels": 1928,
+    "queue_pushes": 3705,
+    "neighbor_checks": 14398
+  },
+  "source_union_area_m2": 0.5625,
+  "before_family": {
+    "valid_regions": 3,
+    "overlapping_pairs": 3,
+    "touching_pairs": 0,
+    "pair_overlap_area_m2": 13.560571852772345,
+    "excess_multiplicity_area_m2": 9.462071441051126,
+    "union_area_m2": 9.858930330928356,
+    "overlaps": [
+      {
+        "region_a": 10,
+        "region_b": 17,
+        "area_m2": 4.527167286917212
+      },
+      {
+        "region_a": 10,
+        "region_b": 24,
+        "area_m2": 4.513544259544228
+      },
+      {
+        "region_a": 17,
+        "region_b": 24,
+        "area_m2": 4.519860306310904
+      }
+    ],
+    "touches": []
+  }
+}

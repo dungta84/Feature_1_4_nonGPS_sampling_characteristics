@@ -1,0 +1,25 @@
+{
+  "started_at_utc": "2026-10-15T02:45:38.081354+00:00",
+  "run": "experiments/regression/runs/run_cf804d72be",
+  "command": [
+    "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\.venv312\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "pytest",
+    "-v",
+    "experiments/algorithm_1/phase_05_candidates/tests/test_hull_no_edt.py",
+    "--basetemp=C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_cf804d72be\\tmp",
+    "--junitxml=C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_cf804d72be\\metrics\\pytest.xml",
+    "-o",
+    "cache_dir=C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_cf804d72be\\cache"
+  ],
+  "cwd": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics",
+  "exit_code": 0,
+  "finished_at_utc": "2026-10-15T02:45:39.336058+00:00",
+  "regression": {
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  }
+}

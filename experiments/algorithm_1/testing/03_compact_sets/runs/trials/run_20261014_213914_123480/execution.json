@@ -1,0 +1,22 @@
+{
+  "started_at": "2026-10-14T21:39:14.123480+07:00",
+  "command": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\.venv312\\Scripts\\python.exe -B experiments/algorithm_1/phase_03_compact_sets/code/validate_phase_01_03.py",
+  "python": "3.12.13 (main, Apr 14 2026, 14:31:26) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\.venv312\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "git_head": "03a371751b7fdfb06c418cadf717baecdae9a316",
+  "runner_sha256": "782ad9bc80519bfd7d8fa2db9f97e4acaa2ae00c196575c5e7d3d20ed9d7c09e",
+  "manuscript_sha256": "f489d4f2f07c23b5273f35cf4fbd2b753e2cc99ef6c728b8ed0a6fe542f43c39",
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-image": "0.26.0",
+    "shapely": "2.1.2",
+    "Pillow": "12.3.0",
+    "matplotlib": "3.11.2",
+    "pytest": "9.1.1"
+  },
+  "elapsed_seconds": 17.494753899999978,
+  "ready_for_phase_04": false,
+  "finished_at": "2026-10-14T21:39:31.618677+07:00"
+}

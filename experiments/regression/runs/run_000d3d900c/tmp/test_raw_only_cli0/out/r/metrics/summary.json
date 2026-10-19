@@ -1,0 +1,48 @@
+{
+  "schema": "candidate_bundle_v1",
+  "reference_image": "input.png",
+  "image_sha256": "47c0b232b83e0aaf92d46f39b9066c67528fc4c31fc88bc50d7d8e2291137145",
+  "config": {
+    "image": "input.png",
+    "gsd_m_per_px": 1,
+    "segmentation": {
+      "veg_feature": "lab",
+      "region_mode": "crowns"
+    }
+  },
+  "image_size_wh": [
+    8,
+    8
+  ],
+  "gsd_m_per_px": 1,
+  "hull_count": 4,
+  "raw_candidate_count": 2,
+  "results": [],
+  "passes": [
+    {
+      "step_px": 1.0,
+      "candidate_count": 2,
+      "new_in_union": 2,
+      "union_count": 2,
+      "seed_count": 2,
+      "rejection_counts": {},
+      "seconds": 0.0036323999997875944
+    }
+  ],
+  "status": "completed",
+  "raw_cache_reused": false,
+  "source_run": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_000d3d900c\\tmp\\test_raw_only_cli0\\source",
+  "used_edt": false,
+  "spatial_filter_applied": false,
+  "parent_ids_preserved": true,
+  "hull_file_byte_identical": true,
+  "input_sha256": {
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_000d3d900c\\tmp\\test_raw_only_cli0\\source\\geometry\\original.geojson": "7fd3498596eb3a9d62d8ea5b0f3c93e5004679c2301b7e6bd870535aacbce8c4",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_000d3d900c\\tmp\\test_raw_only_cli0\\source\\geometry\\hulls.geojson": "7fd3498596eb3a9d62d8ea5b0f3c93e5004679c2301b7e6bd870535aacbce8c4",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_000d3d900c\\tmp\\test_raw_only_cli0\\source\\metrics\\summary.json": "63a55787ec422c3be18c48362d9b2101af7dc0069b2a0bbd3c274d368ac7ce48",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_000d3d900c\\tmp\\test_raw_only_cli0\\input.png": "47c0b232b83e0aaf92d46f39b9066c67528fc4c31fc88bc50d7d8e2291137145"
+  },
+  "inputs_unchanged": true,
+  "seconds": 0.2237491000000773,
+  "certified_complete": false
+}

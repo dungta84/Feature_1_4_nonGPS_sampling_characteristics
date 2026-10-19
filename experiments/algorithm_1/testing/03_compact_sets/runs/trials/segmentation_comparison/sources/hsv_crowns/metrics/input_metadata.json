@@ -1,0 +1,32 @@
+{
+  "image": "examples/rung-ngap-man-can-gio-viviu-14.jpg",
+  "sha256": "a887e13365ee9d3366bf62581de5f28232bd6be6414cb72556c2a3646b349589",
+  "width": 876,
+  "height": 1095,
+  "channels": 3,
+  "source_mode": "RGB",
+  "source_dtype": "uint8",
+  "source_range": [
+    0,
+    255
+  ],
+  "loaded_dtype": "float64",
+  "loaded_range": [
+    0.0,
+    1.0
+  ],
+  "gsd_m_per_pixel": 0.1,
+  "gsd_status": "assumption, not measured ground truth",
+  "omega_xyxy_m": [
+    0.0,
+    0.0,
+    87.60000000000001,
+    109.5
+  ],
+  "omega_area_m2": 9592.200000000003,
+  "pixel_area_m2": 0.010000000000000002,
+  "coordinate_convention": "local metres; lower-left origin (0,0); x right, y up; pixel centre (row r,col c) -> ((c+0.5)*0.10,(H-r-0.5)*0.10); no geographic CRS or proven east/north alignment",
+  "resizing": false,
+  "load_scale": 1.0,
+  "status": "PASS"
+}

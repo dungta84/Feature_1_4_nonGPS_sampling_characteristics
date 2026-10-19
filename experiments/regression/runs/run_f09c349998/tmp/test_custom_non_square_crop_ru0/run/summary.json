@@ -1,0 +1,28 @@
+{
+  "complete": true,
+  "config": {
+    "image": "examples/rung-ngap-man-can-gio-viviu-14.jpg",
+    "crop": {
+      "left": 458,
+      "top": 421,
+      "width": 233,
+      "height": 299
+    },
+    "tau_values_px": [
+      60,
+      120
+    ],
+    "radii_px": [
+      20,
+      60,
+      120
+    ],
+    "figures": false
+  },
+  "candidate_bundle": "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_f09c349998\\tmp\\test_custom_non_square_crop_ru0\\run\\phase_05_candidates",
+  "descriptor_bundle": "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_f09c349998\\tmp\\test_custom_non_square_crop_ru0\\run\\phase_06_descriptor",
+  "combinations": 6,
+  "matching_executed": false,
+  "georeferenced": false,
+  "limitation": "Numerical no-EDT backend; no completeness or flight-accuracy claim."
+}

@@ -1,0 +1,30 @@
+{
+  "gsd": 0.1,
+  "tau_s": 60.0,
+  "radius": 60.0,
+  "lambda_g": 1.0,
+  "lambda_a": 0.5,
+  "top_k": 5,
+  "reference": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_9a688a046f\\tmp\\test_empty_reference_writes_nu0\\empty_reference.png",
+  "crop_size": [
+    60,
+    80
+  ],
+  "crop_rectangle_upper_left": [
+    35,
+    40,
+    60,
+    80
+  ],
+  "reference_source_mode": "RGB",
+  "reference_size_wh": [
+    130,
+    160
+  ],
+  "query_size_wh": [
+    60,
+    80
+  ],
+  "conversion": "RGB uint8 PNG; no resizing or rotation",
+  "gsd_assumed": true
+}

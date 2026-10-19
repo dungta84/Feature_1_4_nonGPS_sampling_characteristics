@@ -1,0 +1,93 @@
+{
+  "label": "Same-source synthetic query crop",
+  "crop_left": 392,
+  "crop_top": 538,
+  "crop_width": 282,
+  "crop_height": 452,
+  "candidate_ids": [
+    85,
+    96,
+    104
+  ],
+  "reference_centers_px": [
+    [
+      492.8318759003111,
+      206.414101649099
+    ],
+    [
+      538.7757587149234,
+      456.3860928081437
+    ],
+    [
+      572.842835011619,
+      320.3280402788536
+    ]
+  ],
+  "crop_centers_px": [
+    [
+      100.8318759003111,
+      101.414101649099
+    ],
+    [
+      146.77575871492343,
+      351.3860928081437
+    ],
+    [
+      180.84283501161894,
+      215.32804027885362
+    ]
+  ],
+  "reference_image_id": "examples/rung-ngap-man-can-gio-viviu-14.jpg",
+  "georeferenced": false,
+  "transform_lower_left": {
+    "x_offset": 392,
+    "y_offset": 105
+  },
+  "transform_upper_left": {
+    "col_offset": 392,
+    "row_offset": 538
+  },
+  "selection": {
+    "rect": [
+      392,
+      538,
+      282,
+      452
+    ],
+    "indices": [
+      11,
+      12,
+      13
+    ],
+    "candidate_ids": [
+      85,
+      96,
+      104
+    ],
+    "padding_px": 20,
+    "valid_rectangles_at_padding": 9,
+    "examined_triples": 560,
+    "rule": "max context padding in [20,10,0], min area, lexicographic IDs, rectangle"
+  },
+  "config": {
+    "tau_s_px": 80.0,
+    "radius_px": 80.0,
+    "ring_edges_px": [
+      0.0,
+      20.0,
+      40.0,
+      60.0,
+      80.0
+    ],
+    "sectors": 16,
+    "pixel_area_px2": 1,
+    "normalized": false,
+    "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+    "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+    "boundary": "disk intersect image; half-open r<R; no snapping",
+    "Phi": "clip((2G-R-B-5)/87,0,1)",
+    "g": "(.299R+.587G+.114B)/255"
+  },
+  "note": "Reuse reference candidate locations; no independent query GVD or matching. Crop offsets are evaluation-only.",
+  "crop_sha256": "84a4bfbbd7a7c5af43d15827398cefc99eb35a128284eec242a3c0f98b381396"
+}

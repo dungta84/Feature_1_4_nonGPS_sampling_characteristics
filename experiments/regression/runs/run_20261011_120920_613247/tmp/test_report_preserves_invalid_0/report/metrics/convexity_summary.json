@@ -1,0 +1,157 @@
+{
+  "generated_at_utc": "2026-10-11T05:09:23.578762+00:00",
+  "scope": "Task02 Deliverable 1 Step A: convexity only",
+  "dataset": {
+    "path": "C:\\Personal\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_20261011_120920_613247\\tmp\\test_report_preserves_invalid_0\\input.geojson",
+    "sha256": "8c6d77cd97e0a0fb95402a302b568ff77ded14b1c896d96967eb78b0c54532d2",
+    "region_definition": "input GeoJSON polygon regions C_k (no segmentation)",
+    "region_ids": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "image": {
+    "path": "C:\\Personal\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\examples\\rung-ngap-man-can-gio-viviu-14.jpg",
+    "sha256": "a887e13365ee9d3366bf62581de5f28232bd6be6414cb72556c2a3646b349589",
+    "width_px": 876,
+    "height_px": 1095
+  },
+  "coordinates": {
+    "units": "m",
+    "origin": "lower-left",
+    "x_axis": "right",
+    "y_axis": "up",
+    "domain": [
+      0.0,
+      87.6,
+      0.0,
+      109.5
+    ],
+    "assumed_gsd_m_per_px": 0.1,
+    "georeferenced": false
+  },
+  "backend": {
+    "cgal_version": "6.2.1-I-900",
+    "kernel": "CGAL::Exact_predicates_exact_constructions_kernel",
+    "compiler": "MSVC",
+    "compiler_version": "195136260",
+    "cpp_standard": 201703,
+    "build_type": "Release (NDEBUG)",
+    "clock": "std::chrono::steady_clock"
+  },
+  "runtime": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "logical_cpus": 28
+  },
+  "counts": {
+    "total": 4,
+    "valid": 2,
+    "invalid": 1,
+    "unsupported": 1,
+    "invalid_or_unsupported": 2,
+    "convex": 1,
+    "nonconvex": 1
+  },
+  "vertex_counts": {
+    "min": 4,
+    "median": 5.0,
+    "max": 6,
+    "total": 10
+  },
+  "reflex_vertex_counts": {
+    "min": 0,
+    "median": 0.5,
+    "max": 1,
+    "total": 1
+  },
+  "normalization": {
+    "closing_coordinates_removed": 2,
+    "clockwise_rings_reversed": 0,
+    "snapping": false,
+    "simplification": false,
+    "geometry_repair": false
+  },
+  "timings": {
+    "file_read_and_json_parse_ms": 0.09860000045591732,
+    "first_pass_python_and_native_ms": 0.10649999967426993,
+    "validation_time_us": {
+      "min": 11.8,
+      "median": 18.0,
+      "max": 24.2,
+      "total": 36.0
+    },
+    "reflex_time_us": {
+      "min": 0.1,
+      "median": 0.1,
+      "max": 0.1,
+      "total": 0.2
+    },
+    "convexity_time_us": {
+      "min": 0.05,
+      "median": 0.07500000000000001,
+      "max": 0.1,
+      "total": 0.15000000000000002
+    },
+    "benchmark_wall_ms": 0.05849999979545828,
+    "repetitions_per_polygon": 2,
+    "warmups_per_polygon": 0,
+    "csv_time": "median native is_convex() interval across repetitions",
+    "zero_median_count": 0,
+    "perf_counter_resolution_s": 1e-07,
+    "note": "Single-dataset timings; not an asymptotic benchmark. Early exit can shorten nonconvex scans. Zero microsecond samples are below timer resolution, not zero-cost scans. Convexity total sums per-region medians; it is not a separately timed whole-dataset scan. Validation/reflex times are from the first pass."
+  },
+  "complexity": {
+    "convexity": "O(n) worst-case orientation scan, excluding validation/parsing/binding",
+    "validation": "O(n log n): distinct-vertex set and CGAL simplicity plane sweep",
+    "area_winding_reflex": "O(n)",
+    "parsing": "O(B) in file bytes plus O(N) coordinate conversion",
+    "arithmetic": "Predicate-operation bounds; exact arithmetic cost depends on coordinate bit complexity",
+    "sources": [
+      "https://doc.cgal.org/latest/Polygon/group__PkgPolygon2Functions.html",
+      "https://raw.githubusercontent.com/CGAL/cgal/master/Polygon/include/CGAL/Polygon_2/Polygon_2_algorithms_impl.h"
+    ]
+  },
+  "failures": [
+    {
+      "region_id": 3,
+      "feature_index": 2,
+      "validation_status": "invalid_coordinates",
+      "reason": "Polygon needs an exterior ring"
+    },
+    {
+      "region_id": 4,
+      "feature_index": 3,
+      "validation_status": "unsupported_multi_components",
+      "reason": "MultiPolygon is unsupported in Step A"
+    }
+  ],
+  "per_region_convexity_timings": [
+    {
+      "region_id": 1,
+      "convexity_time_us": {
+        "min": 0.0,
+        "median": 0.05,
+        "max": 0.1,
+        "total": 0.1
+      }
+    },
+    {
+      "region_id": 2,
+      "convexity_time_us": {
+        "min": 0.1,
+        "median": 0.1,
+        "max": 0.1,
+        "total": 0.2
+      }
+    }
+  ],
+  "outputs": {
+    "csv": "C:\\Personal\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_20261011_120920_613247\\tmp\\test_report_preserves_invalid_0\\report\\metrics\\convexity_classification.csv",
+    "summary": "C:\\Personal\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_20261011_120920_613247\\tmp\\test_report_preserves_invalid_0\\report\\metrics\\convexity_summary.json",
+    "figure": "C:\\Personal\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_20261011_120920_613247\\tmp\\test_report_preserves_invalid_0\\report\\figures\\02_regions_classified.png"
+  }
+}

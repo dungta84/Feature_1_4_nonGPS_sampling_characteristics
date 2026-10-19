@@ -1,0 +1,19 @@
+{
+  "tau_s_px": 80.0,
+  "radius_px": 80.0,
+  "ring_edges_px": [
+    0.0,
+    20.0,
+    40.0,
+    60.0,
+    80.0
+  ],
+  "sectors": 16,
+  "pixel_area_px2": 1,
+  "normalized": false,
+  "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+  "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+  "boundary": "disk intersect image; half-open r<R; no snapping",
+  "Phi": "clip((2G-R-B-5)/87,0,1)",
+  "g": "(.299R+.587G+.114B)/255"
+}

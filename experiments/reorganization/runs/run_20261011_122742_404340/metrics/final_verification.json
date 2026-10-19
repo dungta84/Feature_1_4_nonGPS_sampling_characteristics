@@ -1,0 +1,25 @@
+{
+  "phases": 8,
+  "moved_files": 209,
+  "byte_identical_immediately_after_move": 209,
+  "unchanged_moved_files": 200,
+  "path_repaired_moved_files": 9,
+  "protected_path_repairs": [
+    "python/gvd_uav/polygon_convexity.py"
+  ],
+  "native_unchanged": true,
+  "production_algorithms_unchanged": true,
+  "phase_layout_and_links_verified": true,
+  "baseline_dispatch_smoke_checks": [
+    "--list",
+    "phase 01 generate_query --help",
+    "phase 08 fixed_heading --help"
+  ],
+  "regression": {
+    "tests": 306,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "regression_evidence": "experiments/regression/runs/run_563495e4b8/metrics/execution.json"
+}

@@ -1,0 +1,147 @@
+{
+  "schema": "descriptor_bundle_v1",
+  "config": {
+    "tau_s_px": 60.0,
+    "radius_px": 20.0,
+    "ring_edges_px": [
+      0.0,
+      5.0,
+      10.0,
+      15.0,
+      20.0
+    ],
+    "sectors": 16,
+    "pixel_area_px2": 1,
+    "normalized": false,
+    "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+    "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+    "boundary": "disk intersect image; half-open r<R; no snapping",
+    "Phi": "clip((2G-R-B-5)/87,0,1)",
+    "g": "(.299R+.587G+.114B)/255"
+  },
+  "tau_s_px": 60.0,
+  "radius_px": 20.0,
+  "radial_bins": 4,
+  "angular_sectors": 16,
+  "ring_edges_px": [
+    0.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0
+  ],
+  "pixel_area_px2": 1,
+  "normalized": false,
+  "reference_image": "experiments/regression/runs/run_77e1298b69/tmp/test_custom_non_square_crop_ru0/run/phase_01_input/crop.png",
+  "image_size_wh": [
+    233,
+    299
+  ],
+  "image_sha256": "e5eefb1b8198d39b68a8c7f68f8f257b8cfe0dfbf11d6abe015af53df9e9588d",
+  "candidate_source": "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_77e1298b69\\tmp\\test_custom_non_square_crop_ru0\\run\\phase_05_candidates",
+  "retained_candidate_count": 3,
+  "raw_candidate_count": 4,
+  "candidate_records": [
+    {
+      "candidate_id": 1,
+      "center_px": [
+        106.86230444724076,
+        44.959280332274325
+      ],
+      "source_properties": {
+        "index": 1,
+        "x_m": 10.686230444724076,
+        "y_m": 4.4959280332274325,
+        "active_region_ids": [
+          1,
+          5,
+          7
+        ],
+        "rho_m": 2.3049542694481597,
+        "tie_residual_m": 0.0,
+        "fourth_site_margin_m": 3.394520751177765,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 1.2988014967875807,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this crop run only; not reference IDs",
+        "rejection_reason": null,
+        "cluster_id": 0,
+        "representative_index": 1,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      }
+    },
+    {
+      "candidate_id": 2,
+      "center_px": [
+        113.83565829780811,
+        141.7055799147395
+      ],
+      "source_properties": {
+        "index": 2,
+        "x_m": 11.383565829780812,
+        "y_m": 14.17055799147395,
+        "active_region_ids": [
+          3,
+          6,
+          7
+        ],
+        "rho_m": 3.018096631226282,
+        "tie_residual_m": 4.440892098500626e-16,
+        "fourth_site_margin_m": 4.804418701109544,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.29688372383507766,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this crop run only; not reference IDs",
+        "rejection_reason": null,
+        "cluster_id": 1,
+        "representative_index": 2,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      }
+    },
+    {
+      "candidate_id": 3,
+      "center_px": [
+        149.2006492589976,
+        220.9318774170686
+      ],
+      "source_properties": {
+        "index": 3,
+        "x_m": 14.92006492589976,
+        "y_m": 22.09318774170686,
+        "active_region_ids": [
+          2,
+          3,
+          4
+        ],
+        "rho_m": 0.9210779819888595,
+        "tie_residual_m": 3.3306690738754696e-16,
+        "fourth_site_margin_m": 10.707635088558197,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.16696922735314004,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this crop run only; not reference IDs",
+        "rejection_reason": null,
+        "cluster_id": 2,
+        "representative_index": 3,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      }
+    }
+  ],
+  "boundary_limited_descriptors": 0,
+  "input_sha256": {
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_77e1298b69\\tmp\\test_custom_non_square_crop_ru0\\run\\phase_05_candidates\\metrics\\summary.json": "42e2eee7dd01554424484387333af351ef86bbf1886ca92c9675b73ab4034b21",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_77e1298b69\\tmp\\test_custom_non_square_crop_ru0\\run\\phase_05_candidates\\metrics\\tau_60.json": "adc8a20ea0c692a0a99717821178797b20f74a6f2d44324ddecf5b6987eed067",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_77e1298b69\\tmp\\test_custom_non_square_crop_ru0\\run\\phase_01_input\\crop.png": "e5eefb1b8198d39b68a8c7f68f8f257b8cfe0dfbf11d6abe015af53df9e9588d",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_77e1298b69\\tmp\\test_custom_non_square_crop_ru0\\run\\phase_05_candidates\\metrics\\tau_120.json": "de7221becfd58a91c69b8d77bb9c6ea938ddd6d6f791bffc7b04b62f02d49cbd"
+  },
+  "descriptor_dimension": 128
+}

@@ -1,0 +1,109 @@
+{
+  "schema": "pixel_localization_trial_v1",
+  "complete": true,
+  "status": "no_query_candidates",
+  "reference_count": 41,
+  "query_count": 0,
+  "query_hull_count": 0,
+  "query_raw_candidate_count": 0,
+  "query_boundary_limited_descriptors": 0,
+  "configuration": {
+    "database": "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\testing\\phase_07_matching\\runs\\trials\\run_20261018_121325_448783\\tau_60_R60\\database",
+    "query": "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_0b8403a78a\\tmp\\test_empty_rgb_writes_failure_0\\blank.png",
+    "query_size_wh": [
+      130,
+      160
+    ],
+    "reference_size_wh": [
+      876,
+      1095
+    ],
+    "query_descriptor_config": {
+      "tau_s_px": 60.0,
+      "radius_px": 60.0,
+      "ring_edges_px": [
+        0.0,
+        15.0,
+        30.0,
+        45.0,
+        60.0
+      ],
+      "sectors": 16,
+      "pixel_area_px2": 1,
+      "normalized": false,
+      "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+      "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+      "boundary": "disk intersect image; half-open r<R; no snapping",
+      "Phi": "clip((2G-R-B-5)/87,0,1)",
+      "g": "(.299R+.587G+.114B)/255"
+    },
+    "reference_descriptor_config": {
+      "tau_s_px": 60.0,
+      "radius_px": 60.0,
+      "ring_edges_px": [
+        0.0,
+        15.0,
+        30.0,
+        45.0,
+        60.0
+      ],
+      "sectors": 16,
+      "pixel_area_px2": 1,
+      "normalized": false,
+      "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+      "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+      "boundary": "disk intersect image; half-open r<R; no snapping",
+      "Phi": "clip((2G-R-B-5)/87,0,1)",
+      "g": "(.299R+.587G+.114B)/255"
+    },
+    "weights": {
+      "lambda_g": 1.0,
+      "lambda_a": 0.5
+    },
+    "top_k": 5,
+    "gsd_m_per_px": 0.1,
+    "gsd_assumed": true,
+    "ground_truth_path": null,
+    "relative_rotation_degrees": 0,
+    "same_scale_assumed": true
+  },
+  "prediction": null,
+  "evaluation": {
+    "status": "not_provided"
+  },
+  "winner": null,
+  "runner_up": null,
+  "minimum_tie_count": 0,
+  "distance_gap": null,
+  "no_acceptance_threshold": true,
+  "georeferenced": false,
+  "coordinate_units": "pixels",
+  "reference_centers_used_for_query_detection": false,
+  "ground_truth_used_for_inference": false,
+  "inputs_unchanged": true,
+  "input_sha256": {
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\testing\\phase_07_matching\\runs\\trials\\run_20261018_121325_448783\\tau_60_R60\\database\\metadata.json": "4870be0245d5b5a78164d25dac8be44feaadd5356c45f3a5964c0984d846c690",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\testing\\phase_07_matching\\runs\\trials\\run_20261018_121325_448783\\tau_60_R60\\database\\reference_candidates.csv": "294d071e544a7fa1104cfa8f5a1b8c637925ba50fe8bd1b9ed1f5d068359bd7d",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\testing\\phase_07_matching\\runs\\trials\\run_20261018_121325_448783\\tau_60_R60\\database\\reference_descriptors.npz": "5440ab0864b819a397caa65a92eb6f468f98e5e920258b5cc0df677069b2caf7",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_0b8403a78a\\tmp\\test_empty_rgb_writes_failure_0\\blank.png": "9afe3d6b90572f8f646ae55a8e2475ebcd1454f8074aca4831a8fcda7e6a7f90",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\examples\\rung-ngap-man-can-gio-viviu-14.jpg": "a887e13365ee9d3366bf62581de5f28232bd6be6414cb72556c2a3646b349589"
+  },
+  "timings_seconds": {
+    "load_inputs": 0.02406040000005305,
+    "query_detection": 0.46067100000004757,
+    "query_descriptor": 0.038284299999986615,
+    "matching": 0.00021220000007815543,
+    "localization": 0.0005180999999083724,
+    "evaluation": 0.00044769999999516585,
+    "visualization": 0.579620900000009,
+    "total": 1.1105592000001252
+  },
+  "limitations": [
+    "Reference coordinates are pixels; there is no georeference or GPS position.",
+    "The numerical no-EDT nearest-hull candidate backend is not certified complete.",
+    "A minimum distance is retrieval evidence, not a calibrated match-correctness threshold.",
+    "The image-centre extension assumes equal scale and zero relative rotation.",
+    "Same-source crop evaluation does not establish independent flight accuracy.",
+    "Clipped support disks follow the existing disk-intersect-image descriptor policy."
+  ]
+}

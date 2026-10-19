@@ -1,0 +1,30 @@
+{
+  "components": {
+    "clean_canopy_pixels": 738,
+    "canopy_components": 2,
+    "labelled_pixels": 738,
+    "K": 2,
+    "unlabelled_canopy_pixels": 0,
+    "water_canopy_overlap_pixels": 738
+  },
+  "crowns": {
+    "clean_canopy_pixels": 738,
+    "canopy_components": 2,
+    "labelled_pixels": 437,
+    "K": 1,
+    "unlabelled_canopy_pixels": 301,
+    "water_canopy_overlap_pixels": 738
+  },
+  "real_water_overlap": {
+    "hsv_components": {
+      "water_pixels": 221809,
+      "water_canopy_overlap_pixels": 2206,
+      "canopy_unlabelled_pixels": 0
+    },
+    "lab_crowns": {
+      "water_pixels": 221809,
+      "water_canopy_overlap_pixels": 1515,
+      "canopy_unlabelled_pixels": 1158
+    }
+  }
+}

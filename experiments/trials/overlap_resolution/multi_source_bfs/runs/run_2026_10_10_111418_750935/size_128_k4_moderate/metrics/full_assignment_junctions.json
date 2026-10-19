@@ -1,0 +1,335 @@
+{
+  "baseline": {
+    "local": {
+      "triple": [],
+      "higher_order": []
+    },
+    "exterior": {
+      "triple": [
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 6.8500000000000005,
+          "y_m": 8.75,
+          "row": 40,
+          "col": 68,
+          "support_pixels": 33,
+          "continuous_verified": true,
+          "nearest_distance_m": 2.5793888720818967,
+          "three_distance_spread_m": 0.15297758951594753,
+          "fourth_margin_m": 0.3147347489697525
+        },
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 4.8500000000000005,
+          "y_m": 7.75,
+          "row": 50,
+          "col": 48,
+          "support_pixels": 33,
+          "continuous_verified": true,
+          "nearest_distance_m": 2.888835228707507,
+          "three_distance_spread_m": 0.1502056140452961,
+          "fourth_margin_m": 0.28776804057427574
+        },
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 8.25,
+          "y_m": 6.8500000000000005,
+          "row": 59,
+          "col": 82,
+          "support_pixels": 71,
+          "continuous_verified": true,
+          "nearest_distance_m": 3.0639088287459417,
+          "three_distance_spread_m": 0.134596779501285,
+          "fourth_margin_m": 0.33008791086308387
+        },
+        {
+          "region_ids": [
+            10,
+            17,
+            31
+          ],
+          "x_m": 7.25,
+          "y_m": 8.15,
+          "row": 46,
+          "col": 72,
+          "support_pixels": 6,
+          "continuous_verified": true,
+          "nearest_distance_m": 3.0066499066402304,
+          "three_distance_spread_m": 0.12060467128597185,
+          "fourth_margin_m": 0.2498691987291468
+        },
+        {
+          "region_ids": [
+            10,
+            17,
+            31
+          ],
+          "x_m": 5.3500000000000005,
+          "y_m": 8.15,
+          "row": 46,
+          "col": 53,
+          "support_pixels": 5,
+          "continuous_verified": true,
+          "nearest_distance_m": 2.907387314253324,
+          "three_distance_spread_m": 0.1378819650919172,
+          "fourth_margin_m": 0.26882812544502244
+        },
+        {
+          "region_ids": [
+            10,
+            24,
+            31
+          ],
+          "x_m": 5.75,
+          "y_m": 8.55,
+          "row": 42,
+          "col": 57,
+          "support_pixels": 34,
+          "continuous_verified": true,
+          "nearest_distance_m": 2.7177152815438603,
+          "three_distance_spread_m": 0.13772400865529688,
+          "fourth_margin_m": 0.318905592161566
+        },
+        {
+          "region_ids": [
+            10,
+            24,
+            31
+          ],
+          "x_m": 7.75,
+          "y_m": 7.95,
+          "row": 48,
+          "col": 77,
+          "support_pixels": 33,
+          "continuous_verified": true,
+          "nearest_distance_m": 2.8888352287075083,
+          "three_distance_spread_m": 0.15020561404529342,
+          "fourth_margin_m": 0.2877680405742762
+        },
+        {
+          "region_ids": [
+            10,
+            24,
+            31
+          ],
+          "x_m": 6.25,
+          "y_m": 5.550000000000001,
+          "row": 72,
+          "col": 62,
+          "support_pixels": 1,
+          "continuous_verified": false,
+          "nearest_distance_m": 5.066200903819141,
+          "three_distance_spread_m": 0.20057870896440022,
+          "fourth_margin_m": 0.13908313822499707
+        },
+        {
+          "region_ids": [
+            17,
+            24,
+            31
+          ],
+          "x_m": 6.25,
+          "y_m": 8.75,
+          "row": 40,
+          "col": 62,
+          "support_pixels": 11,
+          "continuous_verified": true,
+          "nearest_distance_m": 2.6399300535346555,
+          "three_distance_spread_m": 0.12553860057332367,
+          "fourth_margin_m": 0.32281905894553775
+        },
+        {
+          "region_ids": [
+            17,
+            24,
+            31
+          ],
+          "x_m": 8.15,
+          "y_m": 7.45,
+          "row": 53,
+          "col": 81,
+          "support_pixels": 5,
+          "continuous_verified": true,
+          "nearest_distance_m": 2.9073873142533233,
+          "three_distance_spread_m": 0.13788196509191986,
+          "fourth_margin_m": 0.26882812544502066
+        },
+        {
+          "region_ids": [
+            17,
+            24,
+            31
+          ],
+          "x_m": 4.95,
+          "y_m": 7.050000000000001,
+          "row": 57,
+          "col": 49,
+          "support_pixels": 22,
+          "continuous_verified": true,
+          "nearest_distance_m": 3.3652865092759128,
+          "three_distance_spread_m": 0.10443412797218077,
+          "fourth_margin_m": 0.2624079951033651
+        }
+      ],
+      "higher_order_pixels": 534,
+      "tie_px": 2.0,
+      "continuous_verified_count": 10,
+      "interpretation": "approximate exterior nearest-set tie witnesses; not certified Voronoi vertices"
+    }
+  },
+  "resolved": {
+    "local": {
+      "triple": [
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 9.55,
+          "y_m": 8.950000000000001,
+          "row": 38,
+          "col": 95,
+          "support_pixels": 5
+        },
+        {
+          "region_ids": [
+            10,
+            17,
+            31
+          ],
+          "x_m": 4.25,
+          "y_m": 10.15,
+          "row": 26,
+          "col": 42,
+          "support_pixels": 10
+        },
+        {
+          "region_ids": [
+            10,
+            24,
+            31
+          ],
+          "x_m": 9.55,
+          "y_m": 9.850000000000001,
+          "row": 29,
+          "col": 95,
+          "support_pixels": 6
+        },
+        {
+          "region_ids": [
+            17,
+            24,
+            31
+          ],
+          "x_m": 4.15,
+          "y_m": 9.35,
+          "row": 34,
+          "col": 41,
+          "support_pixels": 8
+        }
+      ],
+      "higher_order": []
+    },
+    "exterior": {
+      "triple": [
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 6.8500000000000005,
+          "y_m": 7.95,
+          "row": 48,
+          "col": 68,
+          "support_pixels": 32,
+          "continuous_verified": true,
+          "nearest_distance_m": 0.8004255953682289,
+          "three_distance_spread_m": 0.10074724975131355,
+          "fourth_margin_m": 0.3487679929588774
+        },
+        {
+          "region_ids": [
+            10,
+            24,
+            31
+          ],
+          "x_m": 9.75,
+          "y_m": 9.850000000000001,
+          "row": 29,
+          "col": 97,
+          "support_pixels": 3,
+          "continuous_verified": true,
+          "nearest_distance_m": 0.04999999999999893,
+          "three_distance_spread_m": 0.09999999999999964,
+          "fourth_margin_m": 0.7000000000000027
+        },
+        {
+          "region_ids": [
+            17,
+            24,
+            31
+          ],
+          "x_m": 6.3500000000000005,
+          "y_m": 8.05,
+          "row": 47,
+          "col": 63,
+          "support_pixels": 9,
+          "continuous_verified": true,
+          "nearest_distance_m": 0.7789716866357982,
+          "three_distance_spread_m": 0.0956710975909969,
+          "fourth_margin_m": 0.2370341170061162
+        }
+      ],
+      "higher_order_pixels": 231,
+      "tie_px": 2.0,
+      "continuous_verified_count": 3,
+      "interpretation": "approximate exterior nearest-set tie witnesses; not certified Voronoi vertices"
+    }
+  },
+  "matching": {
+    "local": {
+      "baseline_count": 0,
+      "resolved_count": 4,
+      "matched_count": 0,
+      "lost_count": 0,
+      "new_count": 4,
+      "retention": null,
+      "matches": [],
+      "radius_m": 0.2
+    },
+    "exterior": {
+      "baseline_count": 11,
+      "resolved_count": 3,
+      "matched_count": 0,
+      "lost_count": 11,
+      "new_count": 3,
+      "retention": 0.0,
+      "matches": [],
+      "radius_m": 0.2
+    },
+    "verified_exterior": {
+      "baseline_count": 10,
+      "resolved_count": 3,
+      "matched_count": 0,
+      "lost_count": 10,
+      "new_count": 3,
+      "retention": 0.0,
+      "matches": [],
+      "radius_m": 0.2
+    }
+  }
+}

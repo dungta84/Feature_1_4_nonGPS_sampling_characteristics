@@ -1,0 +1,378 @@
+{
+  "algorithm": "exact_edt",
+  "case": "real_106",
+  "provenance": {
+    "source": "C:\\Personal\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\polygon_boundary_preprocessing\\results\\ConvexHull\\run_2026_10_09_01\\geometry\\source.geojson",
+    "hulls": "C:\\Personal\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\polygon_boundary_preprocessing\\results\\ConvexHull\\run_2026_10_09_01\\geometry\\convex_hull_raw.geojson",
+    "source_sha256": "f30c79114ee490789b669fa70e4abbfd1dc450e7b2280d56b57ad30d9c5c4f52",
+    "hulls_sha256": "bfb6d0a642e842df7dbcf4b970ab16c8933cee2bff86f320a59a1c5843cfd1c9"
+  },
+  "gsd_m": 0.1,
+  "grid_shape": [
+    1095,
+    876
+  ],
+  "grid_origin_m": [
+    0.0,
+    0.0
+  ],
+  "python": "3.12.13",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "shapely": "2.1.2",
+  "created_at": "2026-10-10T11:15:54.395527+07:00",
+  "original_rasterization": "strict polygon interior at pixel centers",
+  "hull_rasterization": "closed hull covers pixel center",
+  "distance_units": "pixels",
+  "area_units": "m2",
+  "counters": {
+    "metric": "exact Euclidean distance to raster seed centers (pixels)",
+    "regions": 106,
+    "roi_pixels": 755237,
+    "seeds": 498880,
+    "eligible_pixels": 566362,
+    "queue_pushes": 0,
+    "neighbor_checks": 0,
+    "edt_calls": 106
+  },
+  "source_union_area_m2": 4988.270000000003,
+  "before_family": {
+    "valid_regions": 106,
+    "overlapping_pairs": 64,
+    "touching_pairs": 1,
+    "pair_overlap_area_m2": 198.19892123203962,
+    "excess_multiplicity_area_m2": 197.19629095522214,
+    "union_area_m2": 5465.378709044779,
+    "overlaps": [
+      {
+        "region_a": 1,
+        "region_b": 3,
+        "area_m2": 7.403856739092031
+      },
+      {
+        "region_a": 1,
+        "region_b": 2,
+        "area_m2": 0.43681656504064803
+      },
+      {
+        "region_a": 2,
+        "region_b": 3,
+        "area_m2": 8.495649350649362
+      },
+      {
+        "region_a": 2,
+        "region_b": 7,
+        "area_m2": 7.2094931629764485
+      },
+      {
+        "region_a": 2,
+        "region_b": 46,
+        "area_m2": 16.036045733864107
+      },
+      {
+        "region_a": 2,
+        "region_b": 52,
+        "area_m2": 0.08473226238286641
+      },
+      {
+        "region_a": 2,
+        "region_b": 62,
+        "area_m2": 3.6223619348751557
+      },
+      {
+        "region_a": 2,
+        "region_b": 35,
+        "area_m2": 5.984577312786161
+      },
+      {
+        "region_a": 2,
+        "region_b": 30,
+        "area_m2": 6.41085814941033
+      },
+      {
+        "region_a": 2,
+        "region_b": 42,
+        "area_m2": 0.018543956043956797
+      },
+      {
+        "region_a": 2,
+        "region_b": 6,
+        "area_m2": 41.851254234220875
+      },
+      {
+        "region_a": 3,
+        "region_b": 5,
+        "area_m2": 29.062322033898333
+      },
+      {
+        "region_a": 4,
+        "region_b": 5,
+        "area_m2": 5.2208947368421
+      },
+      {
+        "region_a": 6,
+        "region_b": 46,
+        "area_m2": 1.31121243621247
+      },
+      {
+        "region_a": 6,
+        "region_b": 60,
+        "area_m2": 1.3613931367906802
+      },
+      {
+        "region_a": 6,
+        "region_b": 28,
+        "area_m2": 0.21502702702704277
+      },
+      {
+        "region_a": 8,
+        "region_b": 67,
+        "area_m2": 3.348927663560654
+      },
+      {
+        "region_a": 8,
+        "region_b": 34,
+        "area_m2": 0.47071428571428203
+      },
+      {
+        "region_a": 8,
+        "region_b": 89,
+        "area_m2": 0.5755149182190438
+      },
+      {
+        "region_a": 8,
+        "region_b": 12,
+        "area_m2": 1.2585897435897409
+      },
+      {
+        "region_a": 8,
+        "region_b": 55,
+        "area_m2": 2.1805450389774115
+      },
+      {
+        "region_a": 8,
+        "region_b": 25,
+        "area_m2": 3.112475728155347
+      },
+      {
+        "region_a": 9,
+        "region_b": 33,
+        "area_m2": 0.6838345864661636
+      },
+      {
+        "region_a": 9,
+        "region_b": 15,
+        "area_m2": 2.1428807657233637
+      },
+      {
+        "region_a": 10,
+        "region_b": 15,
+        "area_m2": 9.968911569594786
+      },
+      {
+        "region_a": 11,
+        "region_b": 13,
+        "area_m2": 11.5621078792342
+      },
+      {
+        "region_a": 12,
+        "region_b": 89,
+        "area_m2": 0.16167329093799734
+      },
+      {
+        "region_a": 13,
+        "region_b": 84,
+        "area_m2": 1.9715102329932468
+      },
+      {
+        "region_a": 13,
+        "region_b": 95,
+        "area_m2": 0.1877731326644413
+      },
+      {
+        "region_a": 13,
+        "region_b": 54,
+        "area_m2": 0.2000000000000007
+      },
+      {
+        "region_a": 14,
+        "region_b": 64,
+        "area_m2": 0.06798780487804529
+      },
+      {
+        "region_a": 15,
+        "region_b": 34,
+        "area_m2": 0.345144927536233
+      },
+      {
+        "region_a": 16,
+        "region_b": 18,
+        "area_m2": 0.8248676470588256
+      },
+      {
+        "region_a": 17,
+        "region_b": 28,
+        "area_m2": 0.17887420300324036
+      },
+      {
+        "region_a": 19,
+        "region_b": 23,
+        "area_m2": 0.7415999999999658
+      },
+      {
+        "region_a": 19,
+        "region_b": 21,
+        "area_m2": 0.41539473684209943
+      },
+      {
+        "region_a": 20,
+        "region_b": 62,
+        "area_m2": 1.0572951307381384
+      },
+      {
+        "region_a": 22,
+        "region_b": 25,
+        "area_m2": 0.513853944562906
+      },
+      {
+        "region_a": 25,
+        "region_b": 45,
+        "area_m2": 3.196045485525693
+      },
+      {
+        "region_a": 29,
+        "region_b": 32,
+        "area_m2": 2.98788229438846
+      },
+      {
+        "region_a": 31,
+        "region_b": 47,
+        "area_m2": 0.27832682926830227
+      },
+      {
+        "region_a": 32,
+        "region_b": 47,
+        "area_m2": 0.8027345537757433
+      },
+      {
+        "region_a": 32,
+        "region_b": 36,
+        "area_m2": 2.3322413793103616
+      },
+      {
+        "region_a": 34,
+        "region_b": 53,
+        "area_m2": 0.6716666666666605
+      },
+      {
+        "region_a": 35,
+        "region_b": 62,
+        "area_m2": 1.5569936040933794
+      },
+      {
+        "region_a": 36,
+        "region_b": 48,
+        "area_m2": 0.8649189291101382
+      },
+      {
+        "region_a": 37,
+        "region_b": 51,
+        "area_m2": 0.6692105263157878
+      },
+      {
+        "region_a": 38,
+        "region_b": 52,
+        "area_m2": 1.316852559205512
+      },
+      {
+        "region_a": 39,
+        "region_b": 57,
+        "area_m2": 1.014408602150536
+      },
+      {
+        "region_a": 39,
+        "region_b": 71,
+        "area_m2": 0.19999999999999862
+      },
+      {
+        "region_a": 40,
+        "region_b": 49,
+        "area_m2": 0.20577123552123122
+      },
+      {
+        "region_a": 41,
+        "region_b": 59,
+        "area_m2": 0.2505263157894726
+      },
+      {
+        "region_a": 42,
+        "region_b": 60,
+        "area_m2": 0.8064991043439163
+      },
+      {
+        "region_a": 44,
+        "region_b": 51,
+        "area_m2": 0.22113467656415625
+      },
+      {
+        "region_a": 46,
+        "region_b": 60,
+        "area_m2": 0.036575481256337035
+      },
+      {
+        "region_a": 47,
+        "region_b": 48,
+        "area_m2": 0.1972402597402528
+      },
+      {
+        "region_a": 48,
+        "region_b": 50,
+        "area_m2": 0.04840831410748895
+      },
+      {
+        "region_a": 54,
+        "region_b": 71,
+        "area_m2": 0.5788406954887235
+      },
+      {
+        "region_a": 58,
+        "region_b": 76,
+        "area_m2": 0.19070730304772843
+      },
+      {
+        "region_a": 61,
+        "region_b": 90,
+        "area_m2": 1.945539650537626
+      },
+      {
+        "region_a": 66,
+        "region_b": 79,
+        "area_m2": 0.1554790940766597
+      },
+      {
+        "region_a": 68,
+        "region_b": 77,
+        "area_m2": 0.02769230769231737
+      },
+      {
+        "region_a": 70,
+        "region_b": 80,
+        "area_m2": 0.6137412643801632
+      },
+      {
+        "region_a": 85,
+        "region_b": 88,
+        "area_m2": 0.3339680971202733
+      }
+    ],
+    "touches": [
+      {
+        "region_a": 50,
+        "region_b": 73,
+        "area_m2": 0.0
+      }
+    ]
+  }
+}

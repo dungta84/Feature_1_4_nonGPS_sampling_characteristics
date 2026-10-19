@@ -1,0 +1,18 @@
+{
+  "summary.md": "c989754649e3d18b6b1ab0050aa0821d5fdc44043866545e81233506b21a04b2",
+  "figures/canopy_mask.png": "bbee8f028badf1bbecf4faa049e9f617512143b27aa92f84dfd70f424acb98de",
+  "figures/compact_sets_hsv_crowns.png": "b9726e6356e8f72613721fe38803fdbef7628d396bb686838e32dce1345443c2",
+  "figures/fields_and_labels.png": "d2d4f1aa4ef624adce4ddcbe0804195762e16eaf57b0ac55ea4bf085f6f50dab",
+  "figures/hsv_crowns.png": "2251299e07e697036a863a9415d9caf9c93b14734b74789aecd0764dec04d6b4",
+  "figures/hsv_crowns_comparison.png": "71ecf2f63e1a388b4e4afba84d1466dafa89d25a19160a2ac1f9dca2a5cdd859",
+  "figures/input.jpg": "a887e13365ee9d3366bf62581de5f28232bd6be6414cb72556c2a3646b349589",
+  "figures/input_rgb.png": "45331ef3677a9e5319959349621dad1c7e8ba97ba441415af79ceafdf81a0a5f",
+  "geometry/C_k_hsv_crowns.geojson": "889c1842e1233054382ddc9b2219e1afe13ca75ae76e17d5226cb41fe48c490c",
+  "geometry/fields_and_labels.npz": "a35dfdbf6700db35ff0b62a89b79192052926626e7041826fe3888d11bca70b9",
+  "logs/run_log.txt": "3fd47f191be1aaab25964734293b67d8db84135d402a23d49f102b51c971b3be",
+  "metrics/compact_sets_metrics.json": "73389d9c25929051f045d3af6c60e8b3068a4446d13caaaca67834056258a63b",
+  "metrics/execution.json": "4576408ec0c352cadbe216c47d1a73636d3d04c8397ee9610817c4c02a1c460e",
+  "metrics/input_metadata.json": "c9322a5b8dcbe1367ba59d455aae5a402a8e5764d6278201f61c53c67b889bfd",
+  "metrics/regression_results.json": "bdde522bbd0565e67da65100750ced6aefc8cc075625d82083d804acc6283b68",
+  "metrics/segmentation_metrics.json": "b21a758b6970893d2a05613cdc305e3f66f6cae3da2e83c4b7b95161b20abe58"
+}

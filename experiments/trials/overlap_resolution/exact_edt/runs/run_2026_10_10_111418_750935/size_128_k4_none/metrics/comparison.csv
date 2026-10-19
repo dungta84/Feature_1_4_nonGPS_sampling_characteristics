@@ -1,0 +1,5 @@
+algorithm,case,policy,regions,grid_pixels,roi_pixels,median_ms,p90_ms,max_ms,original_canopy_loss_m2,hull_union_retention,unassigned_area_m2,ambiguous_expansion_loss_m2,rasterization_loss_m2,assignment_boundary_loss_m2,overlap_pairs,passed,local_junctions,matched_local_junctions,verified_exterior_ties,matched_verified_exterior_ties
+exact_edt,size_128_k4_none,ambiguity_2px,4,16384,64,0.1065,0.1643,0.2272,0.0,1.0,0.0,0.0,0.0,0.0,0,True,0,0,0,0
+exact_edt,size_128_k4_none,exact_ties,4,16384,64,0.1065,0.1643,0.2272,0.0,1.0,0.0,0.0,0.0,0.0,0,True,0,0,0,0
+exact_edt,size_128_k4_none,ambiguity_1px,4,16384,64,0.1065,0.1643,0.2272,0.0,1.0,0.0,0.0,0.0,0.0,0,True,0,0,0,0
+exact_edt,size_128_k4_none,full_assignment,4,16384,64,0.1065,0.1643,0.2272,0.0,1.0,0.0,0.0,0.0,0.0,0,True,0,0,0,0

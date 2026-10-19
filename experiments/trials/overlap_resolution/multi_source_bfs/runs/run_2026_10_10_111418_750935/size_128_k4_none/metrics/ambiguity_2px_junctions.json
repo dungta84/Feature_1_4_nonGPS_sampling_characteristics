@@ -1,0 +1,60 @@
+{
+  "baseline": {
+    "local": {
+      "triple": [],
+      "higher_order": []
+    },
+    "exterior": {
+      "triple": [],
+      "higher_order_pixels": 4,
+      "tie_px": 2.0,
+      "continuous_verified_count": 0,
+      "interpretation": "approximate exterior nearest-set tie witnesses; not certified Voronoi vertices"
+    }
+  },
+  "resolved": {
+    "local": {
+      "triple": [],
+      "higher_order": []
+    },
+    "exterior": {
+      "triple": [],
+      "higher_order_pixels": 4,
+      "tie_px": 2.0,
+      "continuous_verified_count": 0,
+      "interpretation": "approximate exterior nearest-set tie witnesses; not certified Voronoi vertices"
+    }
+  },
+  "matching": {
+    "local": {
+      "baseline_count": 0,
+      "resolved_count": 0,
+      "matched_count": 0,
+      "lost_count": 0,
+      "new_count": 0,
+      "retention": null,
+      "matches": [],
+      "radius_m": 0.2
+    },
+    "exterior": {
+      "baseline_count": 0,
+      "resolved_count": 0,
+      "matched_count": 0,
+      "lost_count": 0,
+      "new_count": 0,
+      "retention": null,
+      "matches": [],
+      "radius_m": 0.2
+    },
+    "verified_exterior": {
+      "baseline_count": 0,
+      "resolved_count": 0,
+      "matched_count": 0,
+      "lost_count": 0,
+      "new_count": 0,
+      "retention": null,
+      "matches": [],
+      "radius_m": 0.2
+    }
+  }
+}

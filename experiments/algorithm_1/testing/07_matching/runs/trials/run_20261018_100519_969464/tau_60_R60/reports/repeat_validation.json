@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "previous_run": "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\testing\\phase_07_matching\\runs\\trials\\run_20261018_100418_809220\\tau_60_R60",
+  "current_run": "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\testing\\phase_07_matching\\runs\\trials\\run_20261018_100519_969464\\tau_60_R60",
+  "array_comparison": "bitwise equality for all database/query arrays",
+  "byte_comparison": "crop PNG, candidate CSVs and descriptor-values CSV identical",
+  "test_result": "78 passed, 0 failed",
+  "test_output": "experiments/regression/runs/run_664aef5cca",
+  "manifest_hashes_verified": true
+}

@@ -1,0 +1,84 @@
+{
+  "schema": "end_to_end_pixel_localization_v1",
+  "complete": true,
+  "status": "no_reference_candidates",
+  "configuration": {
+    "gsd": 0.1,
+    "tau_s": 60.0,
+    "radius": 60.0,
+    "lambda_g": 1.0,
+    "lambda_a": 0.5,
+    "top_k": 5,
+    "reference": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_ff38d46669\\tmp\\test_empty_reference_writes_nu0\\empty_reference.png",
+    "crop_size": [
+      60,
+      80
+    ]
+  },
+  "reference_size_wh": [
+    130,
+    160
+  ],
+  "query_size_wh": [
+    60,
+    80
+  ],
+  "crop_rectangle_upper_left": [
+    35,
+    40,
+    60,
+    80
+  ],
+  "reference_count": 0,
+  "query_count": null,
+  "query_stage_skipped": true,
+  "prediction": null,
+  "evaluation": {
+    "status": "no_prediction",
+    "units": "pixels",
+    "ground_truth_center_px_upper_left": [
+      65.0,
+      80.0
+    ],
+    "ground_truth_center_px_lower_left": [
+      65.0,
+      80.0
+    ],
+    "crop_reference_upper_left_xywh": [
+      35,
+      40,
+      60,
+      80
+    ],
+    "same_source_crop": true,
+    "flight_accuracy_established": false
+  },
+  "georeferenced": false,
+  "coordinate_units": "pixels",
+  "historical_cache_used": false,
+  "reference_built_from_rgb": true,
+  "ground_truth_used_for_inference": false,
+  "reference_centers_used_for_query_detection": false,
+  "reference_descriptor_bundle": "reference/phase_06_descriptor/tau_60/R_60",
+  "query_result": null,
+  "input_sha256": {
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_ff38d46669\\tmp\\test_empty_reference_writes_nu0\\empty_reference.png": "9afe3d6b90572f8f646ae55a8e2475ebcd1454f8074aca4831a8fcda7e6a7f90",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_ff38d46669\\tmp\\test_empty_reference_writes_nu0\\no_reference\\evaluation\\ground_truth.json": "11a8453146c1dad369102da34ecb608fd48167b79d5229b06ea8aaa42d095b82"
+  },
+  "inputs_unchanged": true,
+  "timings_seconds": {
+    "input_preparation": 0.010978400000112742,
+    "reference_pipeline": 0.35535129999971105,
+    "query_localization": 0.3793633000000227,
+    "total_before_final_reports": 0.7471875000001091
+  },
+  "query_stage_timings_seconds": {},
+  "limitations": [
+    "Reference coordinates are pixels; there is no georeference or GPS position.",
+    "The numerical no-EDT nearest-hull candidate backend is not certified complete.",
+    "A minimum distance is retrieval evidence, not a calibrated match-correctness threshold.",
+    "The image-centre extension assumes equal scale and zero relative rotation.",
+    "Same-source crop evaluation does not establish independent flight accuracy.",
+    "Clipped support disks follow the existing disk-intersect-image descriptor policy."
+  ]
+}

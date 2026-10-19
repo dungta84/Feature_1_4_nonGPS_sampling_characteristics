@@ -1,0 +1,106 @@
+{
+  "crowns": {
+    "status": "FAIL",
+    "checks": {
+      "dimensions_match": true,
+      "phi_finite": true,
+      "phi_in_unit_interval": true,
+      "g_finite": true,
+      "g_nonnegative": true,
+      "labels_integer_nonnegative": true,
+      "canopy_equals_positive_labels": false,
+      "nonempty": true
+    },
+    "parameters": {
+      "veg_feature": "lab",
+      "hsv_hue_deg": [
+        55.0,
+        170.0
+      ],
+      "hsv_s_min": 0.3,
+      "hsv_soft_hue_deg": 4.0,
+      "hsv_soft_s": 0.03,
+      "phi_softness": 2.0,
+      "veg_threshold": null,
+      "feature_sigma_m": 0.1,
+      "open_radius_m": 0.2,
+      "min_crown_m2": 1.5,
+      "dist_sigma_m": 0.2,
+      "marker_min_distance_m": 3.0,
+      "marker_h_m": 0.1,
+      "g_max_exg": 1.5,
+      "water_max_exg": 0.05,
+      "water_open_m": 0.3,
+      "water_hole_m2": 20.0,
+      "water_min_frac": 0.02,
+      "region_mode": "crowns"
+    },
+    "otsu_threshold": 16.184591563569892,
+    "canopy_pixels": 506779,
+    "labelled_pixels": 505621,
+    "unlabelled_canopy_pixels": 1158,
+    "labelled_background_pixels": 0,
+    "canopy_fraction": 0.5283240549613227,
+    "label_count": 106,
+    "phi_range": [
+      1.1107024229496259e-07,
+      0.9999999736293508
+    ],
+    "g_range": [
+      0.0,
+      1.0
+    ]
+  },
+  "components": {
+    "status": "PASS",
+    "checks": {
+      "dimensions_match": true,
+      "phi_finite": true,
+      "phi_in_unit_interval": true,
+      "g_finite": true,
+      "g_nonnegative": true,
+      "labels_integer_nonnegative": true,
+      "canopy_equals_positive_labels": true,
+      "nonempty": true
+    },
+    "parameters": {
+      "veg_feature": "lab",
+      "hsv_hue_deg": [
+        55.0,
+        170.0
+      ],
+      "hsv_s_min": 0.3,
+      "hsv_soft_hue_deg": 4.0,
+      "hsv_soft_s": 0.03,
+      "phi_softness": 2.0,
+      "veg_threshold": null,
+      "feature_sigma_m": 0.1,
+      "open_radius_m": 0.2,
+      "min_crown_m2": 1.5,
+      "dist_sigma_m": 0.2,
+      "marker_min_distance_m": 3.0,
+      "marker_h_m": 0.1,
+      "g_max_exg": 1.5,
+      "water_max_exg": 0.05,
+      "water_open_m": 0.3,
+      "water_hole_m2": 20.0,
+      "water_min_frac": 0.02,
+      "region_mode": "components"
+    },
+    "otsu_threshold": 16.184591563569892,
+    "canopy_pixels": 506779,
+    "labelled_pixels": 506779,
+    "unlabelled_canopy_pixels": 0,
+    "labelled_background_pixels": 0,
+    "canopy_fraction": 0.5283240549613227,
+    "label_count": 39,
+    "phi_range": [
+      1.1107024229496259e-07,
+      0.9999999736293508
+    ],
+    "g_range": [
+      0.0,
+      1.0
+    ]
+  }
+}

@@ -1,0 +1,486 @@
+{
+  "algorithm": "multi_source_bfs",
+  "case": "size_128_k4_moderate",
+  "timing": {
+    "samples_ms": [
+      9.1876,
+      8.9372,
+      8.5642,
+      8.628,
+      9.1222,
+      8.9712,
+      9.5641,
+      8.8446,
+      8.7771,
+      8.907,
+      9.2196,
+      9.0047,
+      9.0534,
+      9.1018,
+      8.9427,
+      8.766,
+      8.7348,
+      8.877,
+      9.0655,
+      8.5409,
+      8.605,
+      9.1037,
+      9.1156,
+      8.9104,
+      9.0574,
+      8.9999,
+      8.8041,
+      9.0108,
+      8.8937,
+      8.8638,
+      9.1504
+    ],
+    "median_ms": 8.9427,
+    "p90_ms": 9.1504,
+    "max_ms": 9.5641,
+    "warmups": 5,
+    "samples": 31,
+    "scope": "prepared grid to two-pixel-policy labels, including distance maps and candidate buffers; excludes validation/export/diagnostics/plots"
+  },
+  "counters": {
+    "metric": "four-neighbor Manhattan distance (pixels)",
+    "regions": 4,
+    "roi_pixels": 13778,
+    "seeds": 74,
+    "eligible_pixels": 5772,
+    "queue_pushes": 13778,
+    "neighbor_checks": 54092
+  },
+  "preparation_ms": 2.775400000246009,
+  "measured_runs_wall_ms": 322.2318999996787,
+  "baseline_diagnostics_ms": 5.516199999874516,
+  "policies": {
+    "ambiguity_2px": {
+      "original_pixels_changed": 0,
+      "invalid_owner_pixels": 0,
+      "remaining_raster_overlaps": 0,
+      "remaining_vector_overlap_pairs": 0,
+      "valid_outputs": 4,
+      "retained_ids": [
+        10,
+        17,
+        24,
+        31
+      ],
+      "original_canopy_loss_m2": 0.0,
+      "unauthorized_expansion_m2": 0.0,
+      "original_area_m2": 0.7500000000000002,
+      "hull_union_area_m2": 24.91618160761375,
+      "output_union_area_m2": 21.141762284409857,
+      "unassigned_vector_area_m2": 3.7744193232039067,
+      "hull_union_retention": 0.8485153390417359,
+      "rasterization_loss_m2": 0.28756193384924,
+      "ambiguous_expansion_loss_m2": 3.304025426465701,
+      "assignment_boundary_loss_m2": 0.18283196288896564,
+      "ambiguity_pixels": 331,
+      "unassigned_hull_pixels": 331,
+      "assigned_expansion_pixels": 2094,
+      "area_tolerance_m2": 3.4916181607613756e-09,
+      "family": {
+        "valid_regions": 4,
+        "overlapping_pairs": 0,
+        "touching_pairs": 5,
+        "pair_overlap_area_m2": 0,
+        "excess_multiplicity_area_m2": 0.0,
+        "union_area_m2": 21.141762284409857,
+        "overlaps": [],
+        "touches": [
+          {
+            "region_a": 10,
+            "region_b": 31,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 10,
+            "region_b": 17,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 10,
+            "region_b": 24,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 17,
+            "region_b": 24,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 24,
+            "region_b": 31,
+            "area_m2": 0.0
+          }
+        ]
+      },
+      "passed": true,
+      "stages_ms": {
+        "policy_selection": 0.06989999928919133,
+        "geometry_export": 14.421500000025844,
+        "validation": 25.62390000002779,
+        "junction_diagnostics": 6.58579999981157,
+        "plotting": 608.879600000364
+      },
+      "junction_matching": {
+        "local": {
+          "baseline_count": 0,
+          "resolved_count": 0,
+          "matched_count": 0,
+          "lost_count": 0,
+          "new_count": 0,
+          "retention": null,
+          "matches": [],
+          "radius_m": 0.2
+        },
+        "exterior": {
+          "baseline_count": 11,
+          "resolved_count": 6,
+          "matched_count": 0,
+          "lost_count": 11,
+          "new_count": 6,
+          "retention": 0.0,
+          "matches": [],
+          "radius_m": 0.2
+        },
+        "verified_exterior": {
+          "baseline_count": 10,
+          "resolved_count": 6,
+          "matched_count": 0,
+          "lost_count": 10,
+          "new_count": 6,
+          "retention": 0.0,
+          "matches": [],
+          "radius_m": 0.2
+        }
+      }
+    },
+    "exact_ties": {
+      "original_pixels_changed": 0,
+      "invalid_owner_pixels": 0,
+      "remaining_raster_overlaps": 0,
+      "remaining_vector_overlap_pairs": 0,
+      "valid_outputs": 4,
+      "retained_ids": [
+        10,
+        17,
+        24,
+        31
+      ],
+      "original_canopy_loss_m2": 0.0,
+      "unauthorized_expansion_m2": 0.0,
+      "original_area_m2": 0.7500000000000002,
+      "hull_union_area_m2": 24.91618160761375,
+      "output_union_area_m2": 23.75144200111618,
+      "unassigned_vector_area_m2": 1.1647396064975613,
+      "hull_union_retention": 0.9532536877102538,
+      "rasterization_loss_m2": 0.28756193384924,
+      "ambiguous_expansion_loss_m2": 0.6699999999999989,
+      "assignment_boundary_loss_m2": 0.20717767264832232,
+      "ambiguity_pixels": 67,
+      "unassigned_hull_pixels": 67,
+      "assigned_expansion_pixels": 2358,
+      "area_tolerance_m2": 3.4916181607613756e-09,
+      "family": {
+        "valid_regions": 4,
+        "overlapping_pairs": 0,
+        "touching_pairs": 6,
+        "pair_overlap_area_m2": 0,
+        "excess_multiplicity_area_m2": 7.105427357601002e-15,
+        "union_area_m2": 23.75144200111618,
+        "overlaps": [],
+        "touches": [
+          {
+            "region_a": 10,
+            "region_b": 31,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 10,
+            "region_b": 17,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 10,
+            "region_b": 24,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 17,
+            "region_b": 31,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 17,
+            "region_b": 24,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 24,
+            "region_b": 31,
+            "area_m2": 0.0
+          }
+        ]
+      },
+      "passed": true,
+      "stages_ms": {
+        "policy_selection": 0.18340000042371685,
+        "geometry_export": 14.779099999941536,
+        "validation": 24.17799999966519,
+        "junction_diagnostics": 8.462799999506387,
+        "plotting": 572.7105000005395
+      },
+      "junction_matching": {
+        "local": {
+          "baseline_count": 0,
+          "resolved_count": 4,
+          "matched_count": 0,
+          "lost_count": 0,
+          "new_count": 4,
+          "retention": null,
+          "matches": [],
+          "radius_m": 0.2
+        },
+        "exterior": {
+          "baseline_count": 11,
+          "resolved_count": 7,
+          "matched_count": 0,
+          "lost_count": 11,
+          "new_count": 7,
+          "retention": 0.0,
+          "matches": [],
+          "radius_m": 0.2
+        },
+        "verified_exterior": {
+          "baseline_count": 10,
+          "resolved_count": 7,
+          "matched_count": 0,
+          "lost_count": 10,
+          "new_count": 7,
+          "retention": 0.0,
+          "matches": [],
+          "radius_m": 0.2
+        }
+      }
+    },
+    "ambiguity_1px": {
+      "original_pixels_changed": 0,
+      "invalid_owner_pixels": 0,
+      "remaining_raster_overlaps": 0,
+      "remaining_vector_overlap_pairs": 0,
+      "valid_outputs": 4,
+      "retained_ids": [
+        10,
+        17,
+        24,
+        31
+      ],
+      "original_canopy_loss_m2": 0.0,
+      "unauthorized_expansion_m2": 0.0,
+      "original_area_m2": 0.7500000000000002,
+      "hull_union_area_m2": 24.91618160761375,
+      "output_union_area_m2": 22.583125800683618,
+      "unassigned_vector_area_m2": 2.3330558069301532,
+      "hull_union_retention": 0.906363830394573,
+      "rasterization_loss_m2": 0.28756193384924,
+      "ambiguous_expansion_loss_m2": 1.8548103619077019,
+      "assignment_boundary_loss_m2": 0.19068351117321147,
+      "ambiguity_pixels": 186,
+      "unassigned_hull_pixels": 186,
+      "assigned_expansion_pixels": 2239,
+      "area_tolerance_m2": 3.4916181607613756e-09,
+      "family": {
+        "valid_regions": 4,
+        "overlapping_pairs": 0,
+        "touching_pairs": 6,
+        "pair_overlap_area_m2": 0,
+        "excess_multiplicity_area_m2": 0.0,
+        "union_area_m2": 22.583125800683618,
+        "overlaps": [],
+        "touches": [
+          {
+            "region_a": 10,
+            "region_b": 31,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 10,
+            "region_b": 17,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 10,
+            "region_b": 24,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 17,
+            "region_b": 31,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 17,
+            "region_b": 24,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 24,
+            "region_b": 31,
+            "area_m2": 0.0
+          }
+        ]
+      },
+      "passed": true,
+      "stages_ms": {
+        "policy_selection": 0.1498000001447508,
+        "geometry_export": 15.337900000304217,
+        "validation": 24.79849999963335,
+        "junction_diagnostics": 7.885600000008708,
+        "plotting": 622.4406000001181
+      },
+      "junction_matching": {
+        "local": {
+          "baseline_count": 0,
+          "resolved_count": 4,
+          "matched_count": 0,
+          "lost_count": 0,
+          "new_count": 4,
+          "retention": null,
+          "matches": [],
+          "radius_m": 0.2
+        },
+        "exterior": {
+          "baseline_count": 11,
+          "resolved_count": 7,
+          "matched_count": 0,
+          "lost_count": 11,
+          "new_count": 7,
+          "retention": 0.0,
+          "matches": [],
+          "radius_m": 0.2
+        },
+        "verified_exterior": {
+          "baseline_count": 10,
+          "resolved_count": 7,
+          "matched_count": 0,
+          "lost_count": 10,
+          "new_count": 7,
+          "retention": 0.0,
+          "matches": [],
+          "radius_m": 0.2
+        }
+      }
+    },
+    "full_assignment": {
+      "original_pixels_changed": 0,
+      "invalid_owner_pixels": 0,
+      "remaining_raster_overlaps": 0,
+      "remaining_vector_overlap_pairs": 0,
+      "valid_outputs": 4,
+      "retained_ids": [
+        10,
+        17,
+        24,
+        31
+      ],
+      "original_canopy_loss_m2": 0.0,
+      "unauthorized_expansion_m2": 0.0,
+      "original_area_m2": 0.7500000000000002,
+      "hull_union_area_m2": 24.91618160761375,
+      "output_union_area_m2": 24.42118703368799,
+      "unassigned_vector_area_m2": 0.4949945739257829,
+      "hull_union_retention": 0.9801336102890469,
+      "rasterization_loss_m2": 0.28756193384924,
+      "ambiguous_expansion_loss_m2": 0.0,
+      "assignment_boundary_loss_m2": 0.20743264007654288,
+      "ambiguity_pixels": 0,
+      "unassigned_hull_pixels": 0,
+      "assigned_expansion_pixels": 2425,
+      "area_tolerance_m2": 3.4916181607613756e-09,
+      "family": {
+        "valid_regions": 4,
+        "overlapping_pairs": 0,
+        "touching_pairs": 6,
+        "pair_overlap_area_m2": 0,
+        "excess_multiplicity_area_m2": 0.0,
+        "union_area_m2": 24.42118703368799,
+        "overlaps": [],
+        "touches": [
+          {
+            "region_a": 10,
+            "region_b": 31,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 10,
+            "region_b": 17,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 10,
+            "region_b": 24,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 17,
+            "region_b": 31,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 17,
+            "region_b": 24,
+            "area_m2": 0.0
+          },
+          {
+            "region_a": 24,
+            "region_b": 31,
+            "area_m2": 0.0
+          }
+        ]
+      },
+      "passed": true,
+      "stages_ms": {
+        "policy_selection": 0.059500000133994035,
+        "geometry_export": 14.38490000055026,
+        "validation": 18.395899999632093,
+        "junction_diagnostics": 7.296899999346351,
+        "plotting": 664.9888000001738
+      },
+      "junction_matching": {
+        "local": {
+          "baseline_count": 0,
+          "resolved_count": 4,
+          "matched_count": 0,
+          "lost_count": 0,
+          "new_count": 4,
+          "retention": null,
+          "matches": [],
+          "radius_m": 0.2
+        },
+        "exterior": {
+          "baseline_count": 11,
+          "resolved_count": 3,
+          "matched_count": 0,
+          "lost_count": 11,
+          "new_count": 3,
+          "retention": 0.0,
+          "matches": [],
+          "radius_m": 0.2
+        },
+        "verified_exterior": {
+          "baseline_count": 10,
+          "resolved_count": 3,
+          "matched_count": 0,
+          "lost_count": 10,
+          "new_count": 3,
+          "retention": 0.0,
+          "matches": [],
+          "radius_m": 0.2
+        }
+      }
+    }
+  }
+}

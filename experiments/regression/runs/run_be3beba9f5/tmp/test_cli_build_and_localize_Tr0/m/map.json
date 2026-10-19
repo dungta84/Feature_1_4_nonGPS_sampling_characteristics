@@ -1,0 +1,67 @@
+{
+  "format_version": 1,
+  "gsd": 0.1,
+  "shape": [
+    500,
+    500
+  ],
+  "segmentation": {
+    "veg_feature": "hsv",
+    "hsv_hue_deg": [
+      55.0,
+      170.0
+    ],
+    "hsv_s_min": 0.3,
+    "hsv_soft_hue_deg": 4.0,
+    "hsv_soft_s": 0.03,
+    "phi_softness": 2.0,
+    "veg_threshold": null,
+    "feature_sigma_m": 0.1,
+    "open_radius_m": 0.2,
+    "min_crown_m2": 1.5,
+    "dist_sigma_m": 0.2,
+    "marker_min_distance_m": 3.0,
+    "marker_h_m": 0.1,
+    "g_max_exg": 1.5,
+    "water_max_exg": 0.05,
+    "water_open_m": 0.3,
+    "water_hole_m2": 20.0,
+    "water_min_frac": 0.02,
+    "region_mode": "components"
+  },
+  "sabd": {
+    "R": 6.0,
+    "n_r": 4,
+    "n_theta": 16
+  },
+  "report": {
+    "step1": {
+      "K": 35,
+      "enough_regions_(K>=3)": true,
+      "all_valid": true,
+      "area_min_m2": 4.705000000000001,
+      "area_median_m2": 21.375,
+      "area_max_m2": 73.64499999999995,
+      "canopy_fraction": 0.32795,
+      "n_multi_component": 0,
+      "n_with_holes": 0,
+      "separation_pixels_removed": 0,
+      "pairwise_overlaps": 0,
+      "pairwise_disjoint": true,
+      "min_gap_between_neighbouring_regions_m": 0.10000000000000142
+    },
+    "step2": {
+      "n_edges": 1686,
+      "n_region_pairs_adjacent": 86,
+      "n_order3_vertices": 57,
+      "n_unbounded_parabolas_skipped": 0,
+      "n_unreliable_vertices_dropped": 0,
+      "n_exact_recomputed_vertices": 0,
+      "n_exact_recomputed_edge_endpoints": 0,
+      "n_unreliable_edges_skipped": 0
+    },
+    "n_canopy_points": 33,
+    "n_river_points": 97
+  },
+  "image_path": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_be3beba9f5\\tmp\\test_cli_build_and_localize_Tr0\\map.png"
+}

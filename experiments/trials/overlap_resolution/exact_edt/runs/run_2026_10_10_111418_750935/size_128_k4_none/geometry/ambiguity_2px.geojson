@@ -1,0 +1,149 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 10,
+        "algorithm": "exact_edt",
+        "policy": "ambiguity_2px",
+        "area_m2": 0.0625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.075,
+              3.075
+            ],
+            [
+              3.075,
+              3.325
+            ],
+            [
+              3.325,
+              3.325
+            ],
+            [
+              3.325,
+              3.075
+            ],
+            [
+              3.075,
+              3.075
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 17,
+        "algorithm": "exact_edt",
+        "policy": "ambiguity_2px",
+        "area_m2": 0.06250000000000044
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.475,
+              3.075
+            ],
+            [
+              9.475,
+              3.325
+            ],
+            [
+              9.725000000000001,
+              3.325
+            ],
+            [
+              9.725000000000001,
+              3.075
+            ],
+            [
+              9.475,
+              3.075
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 24,
+        "algorithm": "exact_edt",
+        "policy": "ambiguity_2px",
+        "area_m2": 0.06250000000000044
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.075,
+              9.475
+            ],
+            [
+              3.075,
+              9.725000000000001
+            ],
+            [
+              3.325,
+              9.725000000000001
+            ],
+            [
+              3.325,
+              9.475
+            ],
+            [
+              3.075,
+              9.475
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "region_id": 31,
+        "algorithm": "exact_edt",
+        "policy": "ambiguity_2px",
+        "area_m2": 0.06250000000000089
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.475,
+              9.475
+            ],
+            [
+              9.475,
+              9.725000000000001
+            ],
+            [
+              9.725000000000001,
+              9.725000000000001
+            ],
+            [
+              9.725000000000001,
+              9.475
+            ],
+            [
+              9.475,
+              9.475
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

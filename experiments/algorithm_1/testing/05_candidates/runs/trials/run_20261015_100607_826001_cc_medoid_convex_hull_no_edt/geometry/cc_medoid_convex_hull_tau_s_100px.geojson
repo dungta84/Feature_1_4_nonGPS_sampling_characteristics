@@ -1,0 +1,481 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 3,
+        "x_m": 3.6600027362196914,
+        "y_m": 104.24841457125027,
+        "active_region_ids": [
+          2,
+          38,
+          62
+        ],
+        "rho_m": 0.799093061687126,
+        "tie_residual_m": 1.0325074129013956e-14,
+        "fourth_site_margin_m": 0.45731717682355444,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 1.3185375788664446,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this no-EDT run only; not historical CGAL candidate IDs",
+        "rejection_reason": null,
+        "cluster_id": 0,
+        "representative_index": 3,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.6600027362196914,
+          104.24841457125027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 6,
+        "x_m": 5.2789652432950405,
+        "y_m": 29.441020957252473,
+        "active_region_ids": [
+          10,
+          12,
+          93
+        ],
+        "rho_m": 4.821034756704962,
+        "tie_residual_m": 1.7763568394002505e-15,
+        "fourth_site_margin_m": 7.718787916107052,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.8575592722374398,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this no-EDT run only; not historical CGAL candidate IDs",
+        "rejection_reason": null,
+        "cluster_id": 3,
+        "representative_index": 6,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.2789652432950405,
+          29.441020957252473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 8,
+        "x_m": 7.155574112096229,
+        "y_m": 41.27020142558699,
+        "active_region_ids": [
+          4,
+          12,
+          93
+        ],
+        "rho_m": 5.006957381099627,
+        "tie_residual_m": 0.0,
+        "fourth_site_margin_m": 11.706223752385636,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.7627247447847586,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this no-EDT run only; not historical CGAL candidate IDs",
+        "rejection_reason": null,
+        "cluster_id": 4,
+        "representative_index": 8,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.155574112096229,
+          41.27020142558699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 9,
+        "x_m": 8.258279793856415,
+        "y_m": 79.96994448064753,
+        "active_region_ids": [
+          1,
+          2,
+          3
+        ],
+        "rho_m": 0.11431419630839128,
+        "tie_residual_m": 6.369904603786836e-15,
+        "fourth_site_margin_m": 4.438302402282655,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 1.2349203381440146,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this no-EDT run only; not historical CGAL candidate IDs",
+        "rejection_reason": null,
+        "cluster_id": 2,
+        "representative_index": 9,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.258279793856415,
+          79.96994448064753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 12,
+        "x_m": 11.12418419433736,
+        "y_m": 63.01992232449619,
+        "active_region_ids": [
+          3,
+          4,
+          5
+        ],
+        "rho_m": 0.32841070080088813,
+        "tie_residual_m": 4.6074255521944e-15,
+        "fourth_site_margin_m": 1.1957734935364686,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 1.0764621211164462,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this no-EDT run only; not historical CGAL candidate IDs",
+        "rejection_reason": null,
+        "cluster_id": 5,
+        "representative_index": 12,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.12418419433736,
+          63.01992232449619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 19,
+        "x_m": 19.41050232956756,
+        "y_m": 12.910102567383248,
+        "active_region_ids": [
+          8,
+          34,
+          53
+        ],
+        "rho_m": 0.5559585066704612,
+        "tie_residual_m": 2.6645352591003757e-15,
+        "fourth_site_margin_m": 4.738205668052049,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.8330142159892933,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this no-EDT run only; not historical CGAL candidate IDs",
+        "rejection_reason": null,
+        "cluster_id": 1,
+        "representative_index": 19,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.41050232956756,
+          12.910102567383248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 26,
+        "x_m": 24.773983911611776,
+        "y_m": 46.90366214384724,
+        "active_region_ids": [
+          5,
+          12,
+          92
+        ],
+        "rho_m": 8.0046726443124,
+        "tie_residual_m": 3.552713678800501e-15,
+        "fourth_site_margin_m": 0.48450412103736795,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.7268103027863108,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this no-EDT run only; not historical CGAL candidate IDs",
+        "rejection_reason": null,
+        "cluster_id": 6,
+        "representative_index": 26,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.773983911611776,
+          46.90366214384724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 37,
+        "x_m": 33.47596046306838,
+        "y_m": 37.40861620739343,
+        "active_region_ids": [
+          82,
+          92,
+          100
+        ],
+        "rho_m": 3.184181233875447,
+        "tie_residual_m": 4.440892098500626e-15,
+        "fourth_site_margin_m": 1.3671827787609394,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.9263468173793183,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this no-EDT run only; not historical CGAL candidate IDs",
+        "rejection_reason": null,
+        "cluster_id": 7,
+        "representative_index": 37,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.47596046306838,
+          37.40861620739343
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 97,
+        "x_m": 54.1669524554717,
+        "y_m": 89.73421698410912,
+        "active_region_ids": [
+          17,
+          86,
+          97
+        ],
+        "rho_m": 2.0628175307144963,
+        "tie_residual_m": 8.881784197001252e-16,
+        "fourth_site_margin_m": 2.0509565540232395,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.7604997128293636,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this no-EDT run only; not historical CGAL candidate IDs",
+        "rejection_reason": null,
+        "cluster_id": 8,
+        "representative_index": 97,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.1669524554717,
+          89.73421698410912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 104,
+        "x_m": 57.284283501161894,
+        "y_m": 32.03280402788536,
+        "active_region_ids": [
+          22,
+          45,
+          74
+        ],
+        "rho_m": 4.958965516289125,
+        "tie_residual_m": 4.440892098500626e-15,
+        "fourth_site_margin_m": 1.1674425492031038,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.9631529613664926,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this no-EDT run only; not historical CGAL candidate IDs",
+        "rejection_reason": null,
+        "cluster_id": 10,
+        "representative_index": 104,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.284283501161894,
+          32.03280402788536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 105,
+        "x_m": 57.608996539792386,
+        "y_m": 51.55242214532872,
+        "active_region_ids": [
+          44,
+          81,
+          101
+        ],
+        "rho_m": 3.2673598573977447,
+        "tie_residual_m": 1.021405182655144e-14,
+        "fourth_site_margin_m": 4.883250981473817,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.30447900852701276,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this no-EDT run only; not historical CGAL candidate IDs",
+        "rejection_reason": null,
+        "cluster_id": 11,
+        "representative_index": 105,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.608996539792386,
+          51.55242214532872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 123,
+        "x_m": 66.5571581024567,
+        "y_m": 9.98662737679593,
+        "active_region_ids": [
+          16,
+          39,
+          71
+        ],
+        "rho_m": 4.257158102456693,
+        "tie_residual_m": 3.552713678800501e-15,
+        "fourth_site_margin_m": 0.09620121143060612,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.48103575372105245,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this no-EDT run only; not historical CGAL candidate IDs",
+        "rejection_reason": null,
+        "cluster_id": 9,
+        "representative_index": 123,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.5571581024567,
+          9.98662737679593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 133,
+        "x_m": 70.50456237580163,
+        "y_m": 50.424367562871055,
+        "active_region_ids": [
+          13,
+          37,
+          101
+        ],
+        "rho_m": 13.09283087600484,
+        "tie_residual_m": 1.0658141036401503e-14,
+        "fourth_site_margin_m": 0.06943968920700527,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.9397575742339793,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this no-EDT run only; not historical CGAL candidate IDs",
+        "rejection_reason": null,
+        "cluster_id": 12,
+        "representative_index": 133,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.50456237580163,
+          50.424367562871055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "index": 150,
+        "x_m": 78.68914651209273,
+        "y_m": 61.58015190885468,
+        "active_region_ids": [
+          19,
+          21,
+          26
+        ],
+        "rho_m": 11.668173798161327,
+        "tie_residual_m": 7.105427357601002e-15,
+        "fourth_site_margin_m": 0.2509177236932043,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.7819460536309126,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this no-EDT run only; not historical CGAL candidate IDs",
+        "rejection_reason": null,
+        "cluster_id": 13,
+        "representative_index": 150,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.68914651209273,
+          61.58015190885468
+        ]
+      }
+    }
+  ]
+}

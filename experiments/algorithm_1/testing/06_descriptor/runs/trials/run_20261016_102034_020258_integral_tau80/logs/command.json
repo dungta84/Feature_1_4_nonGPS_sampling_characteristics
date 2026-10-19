@@ -1,0 +1,18 @@
+{
+  "interpreter": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\.venv312\\Scripts\\python.exe",
+  "argv": [
+    "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\phase_06_descriptor\\code\\run_integral_descriptor.py"
+  ],
+  "config": {
+    "source_run": "experiments/algorithm_1/testing/phase_05_candidates/runs/run_20261015_100607_826001_cc_medoid_convex_hull_no_edt",
+    "tau_s_px": 80,
+    "radii_px": [
+      40,
+      80,
+      120,
+      160
+    ],
+    "primary_radius_px": 80
+  },
+  "cwd": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics"
+}

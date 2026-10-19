@@ -1,0 +1,207 @@
+{
+  "config": {
+    "tau_s_px": 60.0,
+    "radius_px": 60.0,
+    "ring_edges_px": [
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0
+    ],
+    "sectors": 16,
+    "pixel_area_px2": 1,
+    "normalized": false,
+    "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+    "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+    "boundary": "disk intersect image; half-open r<R; no snapping",
+    "Phi": "clip((2G-R-B-5)/87,0,1)",
+    "g": "(.299R+.587G+.114B)/255"
+  },
+  "reference_image_id": "experiments/regression/runs/run_9a688a046f/tmp/fresh0/generated/input/reference.png",
+  "reference_image_sha256": "a9ebb03f69a4675aba26d14685b35176513aba6d0892b72a4bb230555514eb35",
+  "image_size_wh": [
+    273,
+    339
+  ],
+  "provenance": {
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_9a688a046f\\tmp\\fresh0\\generated\\reference\\phase_05_candidates\\metrics\\summary.json": "876e6a48f6ebc4b23a8422c3318a6676ccec6c32b7010cede7b99acab364cda3",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_9a688a046f\\tmp\\fresh0\\generated\\reference\\phase_05_candidates\\metrics\\tau_60.json": "2b87906cfd2faa90d2b061155bcac27e995cbe173dcb70ce61364f8ef6118f61",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_9a688a046f\\tmp\\fresh0\\generated\\input\\reference.png": "a9ebb03f69a4675aba26d14685b35176513aba6d0892b72a4bb230555514eb35"
+  },
+  "schema_version": 1,
+  "complete": true,
+  "count": 5,
+  "dimension": 128,
+  "candidate_order": [
+    0,
+    3,
+    4,
+    5,
+    6
+  ],
+  "georeferenced": false,
+  "coordinate_units": "pixels",
+  "crs": null,
+  "candidate_records": [
+    {
+      "candidate_id": 0,
+      "center_px": [
+        16.070707531838934,
+        182.65842031360796
+      ],
+      "source_properties": {
+        "index": 0,
+        "x_m": 1.6070707531838935,
+        "y_m": 18.265842031360798,
+        "active_region_ids": [
+          2,
+          4,
+          7
+        ],
+        "rho_m": 7.76634542611442,
+        "tie_residual_m": 8.881784197001252e-16,
+        "fourth_site_margin_m": 2.82054471319804,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.26132219292857994,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this crop run only; not reference IDs",
+        "rejection_reason": null,
+        "cluster_id": 0,
+        "representative_index": 0,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      }
+    },
+    {
+      "candidate_id": 3,
+      "center_px": [
+        126.86848284018072,
+        64.99051191115169
+      ],
+      "source_properties": {
+        "index": 3,
+        "x_m": 12.686848284018073,
+        "y_m": 6.499051191115169,
+        "active_region_ids": [
+          2,
+          6,
+          8
+        ],
+        "rho_m": 2.3067257972148254,
+        "tie_residual_m": 1.3322676295501878e-15,
+        "fourth_site_margin_m": 3.2115504475837424,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 1.2858246746373792,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this crop run only; not reference IDs",
+        "rejection_reason": null,
+        "cluster_id": 1,
+        "representative_index": 3,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      }
+    },
+    {
+      "candidate_id": 4,
+      "center_px": [
+        135.207236594421,
+        161.31688538698236
+      ],
+      "source_properties": {
+        "index": 4,
+        "x_m": 13.520723659442101,
+        "y_m": 16.13168853869824,
+        "active_region_ids": [
+          4,
+          7,
+          8
+        ],
+        "rho_m": 3.0680150193949216,
+        "tie_residual_m": 3.1086244689504383e-15,
+        "fourth_site_margin_m": 4.811928194758942,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.34156651280148864,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this crop run only; not reference IDs",
+        "rejection_reason": null,
+        "cluster_id": 2,
+        "representative_index": 4,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      }
+    },
+    {
+      "candidate_id": 5,
+      "center_px": [
+        170.64420443946403,
+        240.55148404924864
+      ],
+      "source_properties": {
+        "index": 5,
+        "x_m": 17.064420443946403,
+        "y_m": 24.055148404924864,
+        "active_region_ids": [
+          3,
+          4,
+          5
+        ],
+        "rho_m": 1.0644328948150406,
+        "tie_residual_m": 1.1102230246251565e-15,
+        "fourth_site_margin_m": 10.603079611057948,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.155934300417883,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this crop run only; not reference IDs",
+        "rejection_reason": null,
+        "cluster_id": 3,
+        "representative_index": 5,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      }
+    },
+    {
+      "candidate_id": 6,
+      "center_px": [
+        264.3066345634136,
+        150.5093340091913
+      ],
+      "source_properties": {
+        "index": 6,
+        "x_m": 26.43066345634136,
+        "y_m": 15.05093340091913,
+        "active_region_ids": [
+          3,
+          4,
+          8
+        ],
+        "rho_m": 12.751436467629388,
+        "tie_residual_m": 0.0,
+        "fourth_site_margin_m": 1.222517151643741,
+        "outside_union": true,
+        "valid": true,
+        "numerical_backend": "sampled_hull_distance_refinement",
+        "min_jacobian_singular_value": 0.26124347747941495,
+        "candidate_type": "numerically_refined_interior_order_three",
+        "candidate_id_scope": "this crop run only; not reference IDs",
+        "rejection_reason": null,
+        "cluster_id": 4,
+        "representative_index": 6,
+        "retained": true,
+        "distance_to_representative_px": 0.0
+      }
+    }
+  ],
+  "artifact_sha256": {
+    "reference_descriptors.npz": "a9896ea2f1c3d009498f7c058c3296e49abcbdd3686a155192ed4e43c2b8859c",
+    "reference_candidates.csv": "7529fc08d141c8828242861518e15b81a58ad82c655ae372fd23c2fad9a4e332"
+  }
+}

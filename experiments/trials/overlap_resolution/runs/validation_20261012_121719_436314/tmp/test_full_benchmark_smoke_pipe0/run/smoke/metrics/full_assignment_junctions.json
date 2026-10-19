@@ -1,0 +1,138 @@
+{
+  "baseline": {
+    "local": {
+      "triple": [],
+      "higher_order": []
+    },
+    "exterior": {
+      "triple": [
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 2.45,
+          "y_m": 2.45,
+          "row": 23,
+          "col": 24,
+          "support_pixels": 77,
+          "continuous_verified": true,
+          "nearest_distance_m": 1.6726528113116403,
+          "three_distance_spread_m": 0.06016171222794653,
+          "fourth_margin_m": null
+        }
+      ],
+      "higher_order_pixels": 0,
+      "tie_px": 2.0,
+      "continuous_verified_count": 1,
+      "interpretation": "approximate exterior nearest-set tie witnesses; not certified Voronoi vertices"
+    }
+  },
+  "resolved": {
+    "local": {
+      "triple": [
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 2.0500000000000003,
+          "y_m": 2.95,
+          "row": 18,
+          "col": 20,
+          "support_pixels": 4
+        },
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 2.75,
+          "y_m": 2.95,
+          "row": 18,
+          "col": 27,
+          "support_pixels": 4
+        },
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 2.35,
+          "y_m": 2.25,
+          "row": 25,
+          "col": 23,
+          "support_pixels": 8
+        },
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 1.55,
+          "y_m": 2.25,
+          "row": 25,
+          "col": 15,
+          "support_pixels": 4
+        },
+        {
+          "region_ids": [
+            10,
+            17,
+            24
+          ],
+          "x_m": 3.1500000000000004,
+          "y_m": 2.15,
+          "row": 26,
+          "col": 31,
+          "support_pixels": 4
+        }
+      ],
+      "higher_order": []
+    },
+    "exterior": {
+      "triple": [],
+      "higher_order_pixels": 0,
+      "tie_px": 2.0,
+      "continuous_verified_count": 0,
+      "interpretation": "approximate exterior nearest-set tie witnesses; not certified Voronoi vertices"
+    }
+  },
+  "matching": {
+    "local": {
+      "baseline_count": 0,
+      "resolved_count": 5,
+      "matched_count": 0,
+      "lost_count": 0,
+      "new_count": 5,
+      "retention": null,
+      "matches": [],
+      "radius_m": 0.2
+    },
+    "exterior": {
+      "baseline_count": 1,
+      "resolved_count": 0,
+      "matched_count": 0,
+      "lost_count": 1,
+      "new_count": 0,
+      "retention": 0.0,
+      "matches": [],
+      "radius_m": 0.2
+    },
+    "verified_exterior": {
+      "baseline_count": 1,
+      "resolved_count": 0,
+      "matched_count": 0,
+      "lost_count": 1,
+      "new_count": 0,
+      "retention": 0.0,
+      "matches": [],
+      "radius_m": 0.2
+    }
+  }
+}

@@ -1,0 +1,1634 @@
+{
+  "created_at": "2026-10-11T12:27:42.582630+07:00",
+  "status": "complete",
+  "run": "experiments/reorganization/runs/run_20261011_122742_404340",
+  "moves": [
+    {
+      "old": "experiments/uav_localization",
+      "new": "experiments/algorithm_1/phase_08_localization"
+    },
+    {
+      "old": "experiments/segmentation_comparison",
+      "new": "experiments/algorithm_1/phase_02_segmentation"
+    },
+    {
+      "old": "experiments/compact_set_audit",
+      "new": "experiments/algorithm_1/phase_03_compact_sets/runs"
+    },
+    {
+      "old": "experiments/uav_localization/code/generate_query.py",
+      "new": "experiments/algorithm_1/phase_01_input/code/generate_query.py"
+    }
+  ],
+  "execution_order": [
+    3,
+    0,
+    1,
+    2
+  ],
+  "files": [
+    {
+      "old": "experiments/uav_localization/README.md",
+      "new": "experiments/algorithm_1/phase_08_localization/README.md",
+      "bytes": 1678,
+      "sha256": "3ad24468404587e90ea6531650a87b5a76c28a37714df957af5f6c169523e254"
+    },
+    {
+      "old": "experiments/uav_localization/code/evaluate_fixed_heading.py",
+      "new": "experiments/algorithm_1/phase_08_localization/code/evaluate_fixed_heading.py",
+      "bytes": 9323,
+      "sha256": "1c50b9af38c736a7dfe5f9471249cd32c727116d38df2c8eb63e4920975b4554"
+    },
+    {
+      "old": "experiments/uav_localization/code/generate_query.py",
+      "new": "experiments/algorithm_1/phase_01_input/code/generate_query.py",
+      "bytes": 969,
+      "sha256": "bb1dddea3c0a92d5f6a33c080421097d1eeecb609dd6bf1bc00c9b14e9bb8f2f"
+    },
+    {
+      "old": "experiments/uav_localization/code/run_crop_rotate_scale.py",
+      "new": "experiments/algorithm_1/phase_08_localization/code/run_crop_rotate_scale.py",
+      "bytes": 15564,
+      "sha256": "fe4e1bb824e5a7b7dbc24c2280d8e2141041397965bf61c59369c11dc7723e11"
+    },
+    {
+      "old": "experiments/uav_localization/code/run_pipeline_steps.py",
+      "new": "experiments/algorithm_1/phase_08_localization/code/run_pipeline_steps.py",
+      "bytes": 7151,
+      "sha256": "255ba369c5f6e29e8df55487be019e319ca7477edfb4aef51de90da7d29f92f6"
+    },
+    {
+      "old": "experiments/uav_localization/code/run_real_image.py",
+      "new": "experiments/algorithm_1/phase_08_localization/code/run_real_image.py",
+      "bytes": 12692,
+      "sha256": "492310ea813211f3e4a37cabcb9b946ecdcf0054657a8e68b2d56cab4e337f36"
+    },
+    {
+      "old": "experiments/uav_localization/code/run_uav_localization.py",
+      "new": "experiments/algorithm_1/phase_08_localization/code/run_uav_localization.py",
+      "bytes": 8381,
+      "sha256": "6f1af4cdaab089ae8bd96d79835ea212172c3b9f472d15e7c3e2e3e6ac718307"
+    },
+    {
+      "old": "experiments/uav_localization/code/run_voronoi_consistency.py",
+      "new": "experiments/algorithm_1/phase_08_localization/code/run_voronoi_consistency.py",
+      "bytes": 13154,
+      "sha256": "2fcdbf88588e38ce660e5731c4188d9b18aa2b901dc5b4cd936e2d46aa4c097b"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/macros.tex",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/macros.tex",
+      "bytes": 5149,
+      "sha256": "cdc418bf44bd38c8bd43b8edcc431af1647bcb60a6cbd8114cf907ee9688fc8a"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/main.pdf",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/main.pdf",
+      "bytes": 11793320,
+      "sha256": "3ddab8a0a62598f87c125064b26dfce80e21efefbd3c7b66b82db9144c787ec7"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/main.tex",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/main.tex",
+      "bytes": 1077,
+      "sha256": "a450efa92c84bfafaf6a2b6d7d63a1e5c76efab23c41e0f6b759e7c5f3928cf6"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/make_tex_tables.py",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/make_tex_tables.py",
+      "bytes": 18156,
+      "sha256": "f38a35e8408c66fa77eddaf1bf151e0f3ffd3573634baf8567b32ce98b5b7153"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/README.md",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/README.md",
+      "bytes": 1134,
+      "sha256": "e8b527ba79637a8789dedfeff484f645a439ceabae9bf038f91018256356dd00"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/summary.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/summary.json",
+      "bytes": 12678,
+      "sha256": "0cd47b21ef69afb57adc629a6ec4be5749e33e01ce13e8eb73b56c0a8b74d33c"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_single_2026_10_04/summary.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_single_2026_10_04/summary.json",
+      "bytes": 4450,
+      "sha256": "f623fd9c4c950ef87b4a212662eeb0b74dd78955e15d3c2dd118cebf141cea77"
+    },
+    {
+      "old": "experiments/uav_localization/results/output/candidates_T11.csv",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output/candidates_T11.csv",
+      "bytes": 13910,
+      "sha256": "9352a754a0e78707afb8a7def1d7ad117aa6d247b5066bd5ba0de7fddbd74ba7"
+    },
+    {
+      "old": "experiments/uav_localization/results/output/figure_pipeline.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output/figure_pipeline.png",
+      "bytes": 219130,
+      "sha256": "aa164b40d0bf7fcf81ca6fb2f21a0f9d5904e3a9015ea315c3d04e47931ce67a"
+    },
+    {
+      "old": "experiments/uav_localization/results/output/localization.csv",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output/localization.csv",
+      "bytes": 1926,
+      "sha256": "7b5afa5724fe3936feb6cd7ce9aea3a5d073fb489916eaa54a3f56de9ced81cb"
+    },
+    {
+      "old": "experiments/uav_localization/results/output/pytest_log.txt",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output/pytest_log.txt",
+      "bytes": 5447,
+      "sha256": "929b52a7ce1c9a07cfad6385139f5b0f96edcc6ab4494a5b5a1fe18ab3f3f5f4"
+    },
+    {
+      "old": "experiments/uav_localization/results/output/results.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output/results.json",
+      "bytes": 60747,
+      "sha256": "4c89739522023c19bf1caa7086cf31d03e71e014e77d57d54a5e7c12af687b91"
+    },
+    {
+      "old": "experiments/uav_localization/results/output/run_log.txt",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output/run_log.txt",
+      "bytes": 2750,
+      "sha256": "966e49444a02b9af64d08c4af579d4d298277a7f118013aec6ba6136474ef09c"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_cli/result.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_cli/result.json",
+      "bytes": 527,
+      "sha256": "79ea41e2a5ff087ae6cc6e6c6c4f60fd0b5ba5deb73fd8b7eec054ac33596e04"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_cli/result.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_cli/result.png",
+      "bytes": 1765757,
+      "sha256": "dd8a5057d3f25b435ec80647a8a51a9faa9986257179eb477b33af6a6d3be196"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_consistency/part_a_exact.csv",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_consistency/part_a_exact.csv",
+      "bytes": 9963,
+      "sha256": "193c55897f6aa1a9c648572f1200d66367a0c88df252f4951f7443efadd8452b"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_consistency/part_b_images.csv",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_consistency/part_b_images.csv",
+      "bytes": 4234,
+      "sha256": "c23047f0891410aac2cd09770b6cc10f74ee4d1c16bda051347f380cdf9f3336"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_consistency/summary.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_consistency/summary.json",
+      "bytes": 2165,
+      "sha256": "c4b19a07ce5d4d32d691f0b89e8db5306c4373b2f85f9b36324be5d0f889db1a"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops/figure_crop_localization.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops/figure_crop_localization.png",
+      "bytes": 2048491,
+      "sha256": "ce64a36cc8b2d3cf5b400cbed022c4e541688d387aa525a021bc79cfc64545aa"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops/figure_query_variants.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops/figure_query_variants.png",
+      "bytes": 2163564,
+      "sha256": "56b886680c5e20b270ff85f1a25e874aefeafb53706aab51a6253b974243830e"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops/query_crop0_rot0_s0.6.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops/query_crop0_rot0_s0.6.png",
+      "bytes": 55965,
+      "sha256": "eb3702bd6df7d265cf118cd69b051dd9e3b2dfb6575119248a0cd58d8adf40f3"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops/query_crop0_rot0_s1.0.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops/query_crop0_rot0_s1.0.png",
+      "bytes": 140529,
+      "sha256": "83e57f364f43df16f4cd6a463f290993768ec668f04f27dd847801446c3336a8"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops/query_crop0_rot0_s1.5.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops/query_crop0_rot0_s1.5.png",
+      "bytes": 252587,
+      "sha256": "d76d6660c88fc43e047092b1d1cd7d55a27ed9f4e373044f83007fd70c1342a3"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops/query_crop0_rot143_s1.0.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops/query_crop0_rot143_s1.0.png",
+      "bytes": 133438,
+      "sha256": "66cde1912b6abada78d8d0bc05b4054a8c367603f2c268d6ef64b09db5d461d4"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops/query_crop0_rot251_s1.0.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops/query_crop0_rot251_s1.0.png",
+      "bytes": 136336,
+      "sha256": "b36fb1a1b99a532631c5401a90174de23f77f9e777b31af0a151cb6c03252ba5"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops/query_crop0_rot310_s1.3.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops/query_crop0_rot310_s1.3.png",
+      "bytes": 185415,
+      "sha256": "94bd8809de64c390cd3ca1fd3f17f19ca20a4ce675b663a7cdfac69ce361750b"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops/query_crop0_rot37_s1.0.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops/query_crop0_rot37_s1.0.png",
+      "bytes": 133130,
+      "sha256": "b07822e2bd67e6c4cbb1299f7aa66e6b51a7032a6800c1827c66dc56b67828b4"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops/query_crop0_rot65_s0.75.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops/query_crop0_rot65_s0.75.png",
+      "bytes": 78844,
+      "sha256": "5bfca2e736698da3d5edb64c5704a2ef95fe8daf48afc23164e900b19f94ff8f"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops/query_crop0_rot90_s1.0.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops/query_crop0_rot90_s1.0.png",
+      "bytes": 133094,
+      "sha256": "06e136e6be9afe4451a3cbe7d5156e79f6400ece0a5eec2782bc6a777ffa8169"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops/results_crops_entropy0.3+core1m.csv",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops/results_crops_entropy0.3+core1m.csv",
+      "bytes": 24427,
+      "sha256": "cec561e0c91471ca2938eb81fc19fa94f67c72193b7e43aa6a929633ff0759fd"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops/results_crops_entropy0.3.csv",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops/results_crops_entropy0.3.csv",
+      "bytes": 24418,
+      "sha256": "c3bfbefc8dce0c68a0fea547ffb20c9b1e7d2867f1e959a22cc1bbaa1be92f01"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops/results_crops_paper.csv",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops/results_crops_paper.csv",
+      "bytes": 24473,
+      "sha256": "413954fa9a004df56e0a05b82066fae8a3fd0ade91c867d106517a842b29161c"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops/run_log.txt",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops/run_log.txt",
+      "bytes": 44861,
+      "sha256": "c0cb199a90774a3d3421e267179e183d342c7a7410d8568966da9f2cdf193146"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops/summary_crops.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops/summary_crops.json",
+      "bytes": 10401,
+      "sha256": "99b9d2f190b1ca19fbd17956ca07a0dc3ffd8057a9235ad9080f7db18476d272"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops_hsv_components/figure_crop_localization.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops_hsv_components/figure_crop_localization.png",
+      "bytes": 2049547,
+      "sha256": "ef6a6d8f25e1c0b457cdf3a742da083b4438debb46d4aa48fd71d79df881ac4d"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops_hsv_components/figure_query_variants.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops_hsv_components/figure_query_variants.png",
+      "bytes": 2163129,
+      "sha256": "5e5785ffcacfd37d4ead48fbccc7eee5b61dd03c8ab2efee69eaf0cc1e0d10b7"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops_hsv_components/query_crop0_rot0_s0.6.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops_hsv_components/query_crop0_rot0_s0.6.png",
+      "bytes": 55965,
+      "sha256": "9e770549ccde238d998193443e2565b6d1ad60b9bf8ee5a2ea44315dba379ebe"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops_hsv_components/query_crop0_rot0_s1.0.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops_hsv_components/query_crop0_rot0_s1.0.png",
+      "bytes": 140529,
+      "sha256": "1b8dc129003abfbb8e5b9c9a0225deaad4c9d60a6abf47a8d08f2603174ae20b"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops_hsv_components/query_crop0_rot0_s1.5.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops_hsv_components/query_crop0_rot0_s1.5.png",
+      "bytes": 252587,
+      "sha256": "4d1ab70580748f835e6c45c969c87a7429b7475730b5a28d5ac65f3b15a71fe8"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops_hsv_components/query_crop0_rot143_s1.0.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops_hsv_components/query_crop0_rot143_s1.0.png",
+      "bytes": 133438,
+      "sha256": "1c6443aea2385441e97f6f4a4edbcdb105f6ff97b0e0a6e82a6bdb32b4217e97"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops_hsv_components/query_crop0_rot251_s1.0.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops_hsv_components/query_crop0_rot251_s1.0.png",
+      "bytes": 136336,
+      "sha256": "ffcb0fc7b84ac63aa11754a3d5d71437259a52c50a2036c4aaaad9174f6b7eae"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops_hsv_components/query_crop0_rot310_s1.3.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops_hsv_components/query_crop0_rot310_s1.3.png",
+      "bytes": 185415,
+      "sha256": "e3f410efb92b5e8dbeb8cddbe55aedb2261acc4907111d0bf8b2f130763a5a7e"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops_hsv_components/query_crop0_rot37_s1.0.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops_hsv_components/query_crop0_rot37_s1.0.png",
+      "bytes": 133130,
+      "sha256": "a2533040619709b7b42952adb1923bc16c480f9384f6345556c0b7ad30b9b352"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops_hsv_components/query_crop0_rot65_s0.75.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops_hsv_components/query_crop0_rot65_s0.75.png",
+      "bytes": 78844,
+      "sha256": "31072c6dd0177d822454a065185e45b289cf3f50225cfdbc8c98703c90c706d1"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops_hsv_components/query_crop0_rot90_s1.0.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops_hsv_components/query_crop0_rot90_s1.0.png",
+      "bytes": 133094,
+      "sha256": "5919b42a19fc8504335ebe52594d41e73d8dfd590179c586f6b8841955f25bb0"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops_hsv_components/results_crops_entropy0.3+core1m.csv",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops_hsv_components/results_crops_entropy0.3+core1m.csv",
+      "bytes": 23448,
+      "sha256": "a771d4faa7b5d1203245c18ad4f35a77ece86b7419d967b50e81d759f9684695"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops_hsv_components/results_crops_entropy0.3.csv",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops_hsv_components/results_crops_entropy0.3.csv",
+      "bytes": 23432,
+      "sha256": "9f99da7aca7972a9d20e8df87b1ee6eeec1c4f53601dfd8f1e9790e0fa736f09"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops_hsv_components/results_crops_paper.csv",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops_hsv_components/results_crops_paper.csv",
+      "bytes": 23435,
+      "sha256": "455d7663e00df41bc0cea6d5c6b1a38e61eadf26cff6c9dd662c00182e5f8f61"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops_hsv_components/run_log.txt",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops_hsv_components/run_log.txt",
+      "bytes": 44867,
+      "sha256": "513b3fde84c69dd114ab64c6dfd1f13f76253cd2d350021e9cacd6a93f1b958c"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_crops_hsv_components/summary_crops.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_crops_hsv_components/summary_crops.json",
+      "bytes": 10820,
+      "sha256": "d74f82a9bcaa86b393d93d175b7be60369593855b0f02b75c90a03e82eb1c1d3"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_real/E0b_tiles_plus_interface.csv",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_real/E0b_tiles_plus_interface.csv",
+      "bytes": 9306,
+      "sha256": "90f70f88e5393ef8d10abfedfd47ddfac28398e6004a51999ce9c97be83117fe"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_real/E0_paper_protocol_tiles.csv",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_real/E0_paper_protocol_tiles.csv",
+      "bytes": 9064,
+      "sha256": "247c0d0c6eefc02e3b005c9c543a0f5923d38170a458e6a2ccfbda8a119c34f5"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_real/E1_voronoi_only.csv",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_real/E1_voronoi_only.csv",
+      "bytes": 12713,
+      "sha256": "be96d321f8fef00d455900a2b6d1d0fee930e3eabf76f3720376f4cb6685b9ed"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_real/E2_voronoi_plus_interface.csv",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_real/E2_voronoi_plus_interface.csv",
+      "bytes": 12974,
+      "sha256": "70d104e64b053cab621d4c3ad9dac9de73181ed5cbdaecf62302264c1c5629c2"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_real/E3_rot90_heading_search.csv",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_real/E3_rot90_heading_search.csv",
+      "bytes": 12833,
+      "sha256": "83d9666e603f3e7667e8fe0a4fcdf4e906291df2ee4644a5d762141011296cdf"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_real/figure_real_image.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_real/figure_real_image.png",
+      "bytes": 2013476,
+      "sha256": "d1bbe7ac1fae87fd029241fa182f9e61fb555c38a01850c454f2c295510e1734"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_real/results_real.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_real/results_real.json",
+      "bytes": 2854,
+      "sha256": "0b0606817de298e8df3cb6e0f32d3bba963f25359ac9bb88082fc3f9b91978f9"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_real/run_log.txt",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_real/run_log.txt",
+      "bytes": 1582,
+      "sha256": "1599396a665c2d99e065f6616fe319b198256fdd30431c12cc30a766fc0a3397"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_steps/C_k_components.geojson",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_steps/C_k_components.geojson",
+      "bytes": 191279,
+      "sha256": "1f0fbc5f438319a98125b940254da255ce7772242d079d5a7251e3e06a1506d3"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_steps/C_k_crowns.geojson",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_steps/C_k_crowns.geojson",
+      "bytes": 216799,
+      "sha256": "f30c79114ee490789b669fa70e4abbfd1dc450e7b2280d56b57ad30d9c5c4f52"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_steps/figure_steps.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_steps/figure_steps.png",
+      "bytes": 2942927,
+      "sha256": "2414ce24a3582511fe90de472a30768a685e2dc2e1256f4e76b1e7c4dcd8e891"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_steps/run_log.txt",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_steps/run_log.txt",
+      "bytes": 1342,
+      "sha256": "14e636415920a8768a5c43f3b0db2826e95e659a420bfa015f1222ad8b8ef55c"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_steps/steps_report.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_steps/steps_report.json",
+      "bytes": 3397,
+      "sha256": "c59f1b60bbedd71e59c5180f945ec5fb10919ecdf9a8e78b53df14858deeb072"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_steps/V_k_components.geojson",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_steps/V_k_components.geojson",
+      "bytes": 247652,
+      "sha256": "456ed6a1d80de600c66f888cb394671b54212f502e942b1bceb6268d595cf20e"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_steps/V_k_crowns.geojson",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_steps/V_k_crowns.geojson",
+      "bytes": 574490,
+      "sha256": "fa7f58384142a13f416bdb034af3e436ecbea1b3293aae4fd18ab463202971b5"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_verification_20261002/example_log.txt",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_verification_20261002/example_log.txt",
+      "bytes": 4496,
+      "sha256": "773ec0d284db6e66528cd9e10eb71cd50c1bec69c20383d6aa8d808feef3e47e"
+    },
+    {
+      "old": "experiments/uav_localization/results/output_verification_20261002/pytest_log.txt",
+      "new": "experiments/algorithm_1/phase_08_localization/results/output_verification_20261002/pytest_log.txt",
+      "bytes": 16220,
+      "sha256": "85b481fb717e17a7f0e6c39ebe9d35290407cb96a449b4f096f3eb9b637bcc42"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04/map/canopy_regions.geojson",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04/map/canopy_regions.geojson",
+      "bytes": 216696,
+      "sha256": "d7b99ef9b5b91bc9a338841c847312118c9e0df29b582a6a6c8cf7776d4a242c"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04/map/canopy_voronoi_edges.geojson",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04/map/canopy_voronoi_edges.geojson",
+      "bytes": 1455924,
+      "sha256": "db7b47e89fa3897cd7bdc7800d093d3eeb8e9e6e8a51ceda6f1f887ab8a19a61"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04/map/entries.npz",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04/map/entries.npz",
+      "bytes": 99233,
+      "sha256": "8b2d210178a19317782619d629580811d2c9ca97646771a5815239293c88c867"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04/map/map.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04/map/map.json",
+      "bytes": 1779,
+      "sha256": "6daa367966734c125952a9dbed5b7066f90606b882fd42c819c5ac764dfee1e4"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04/map/river.geojson",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04/map/river.geojson",
+      "bytes": 91417,
+      "sha256": "1e48964f9eb28accea8f3d0a4ec6735da9d9aedc21e877eb2f315bc56c411bd8"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04/queries/matching_failure.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04/queries/matching_failure.json",
+      "bytes": 112,
+      "sha256": "f26bff3ae664ab114df28c1a20b22a5b85abb168e2c8c6c578d0459ae03f7726"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04/queries/matching_failure.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04/queries/matching_failure.png",
+      "bytes": 167356,
+      "sha256": "2c468cb6d7bcfe072e907b50c5d4383c19694c7fc635f6d13fb73dab9b48075e"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04/queries/non_square.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04/queries/non_square.json",
+      "bytes": 112,
+      "sha256": "86c0c0435240605012eceeee9341a7bd2116bfb71f5c492048cf9ac53c45b63f"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04/queries/non_square.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04/queries/non_square.png",
+      "bytes": 146337,
+      "sha256": "6838ce601916560b3f10f93ac7bbea490fe0d7f061b80b6ab77e9d83da8a9a63"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04/queries/river_crop.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04/queries/river_crop.json",
+      "bytes": 112,
+      "sha256": "e2ed6e2ddb75f026a1272cce531a3f7f7d3c116045e7e2b7a5e2b8071e212ba7"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04/queries/river_crop.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04/queries/river_crop.png",
+      "bytes": 140635,
+      "sha256": "99196104b66e398154c61c449837c5129fb46f1caff1a0c289255762dd1a7ec7"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04/reference/canopy_mask.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04/reference/canopy_mask.png",
+      "bytes": 19135,
+      "sha256": "a74a35ec5da177cb95aecc88a6d7ad100835c566b8a23e350a27aebba5b7495f"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04/reference/diagnostics.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04/reference/diagnostics.json",
+      "bytes": 482,
+      "sha256": "83e7d0b095208a96edddf988aa1e43e3c1b7b41d93e7688f43225ef58e1e2d0f"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04/reference/river_mask.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04/reference/river_mask.png",
+      "bytes": 8571,
+      "sha256": "3e8bab236b66b78a9002a2d9b10e7b0c3028da52b122e570d4490ebd01209ca1"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04/reference/segmentation.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04/reference/segmentation.png",
+      "bytes": 573043,
+      "sha256": "f31c6dc88591ff8a560b11b8482d95f6d27d730d2861d959c733f06d65ffc6ad"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/map/canopy_regions.geojson",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/map/canopy_regions.geojson",
+      "bytes": 216696,
+      "sha256": "d7b99ef9b5b91bc9a338841c847312118c9e0df29b582a6a6c8cf7776d4a242c"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/map/canopy_voronoi_edges.geojson",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/map/canopy_voronoi_edges.geojson",
+      "bytes": 1455925,
+      "sha256": "78d64932edc341f09a0cbc238ab4c39011a53d3873f10982bb14ea26f856eefc"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/map/entries.npz",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/map/entries.npz",
+      "bytes": 99233,
+      "sha256": "8b2d210178a19317782619d629580811d2c9ca97646771a5815239293c88c867"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/map/map.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/map/map.json",
+      "bytes": 1779,
+      "sha256": "6daa367966734c125952a9dbed5b7066f90606b882fd42c819c5ac764dfee1e4"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/map/river.geojson",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/map/river.geojson",
+      "bytes": 91417,
+      "sha256": "1e48964f9eb28accea8f3d0a4ec6735da9d9aedc21e877eb2f315bc56c411bd8"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/matching_failure/canopy_mask.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/matching_failure/canopy_mask.png",
+      "bytes": 3097,
+      "sha256": "0c553d76387441dc831e4db17d860cfd37ef005520731610aea099e77c08a1bb"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/matching_failure/diagnostics.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/matching_failure/diagnostics.json",
+      "bytes": 473,
+      "sha256": "cf394417b1c86c1c08bb62f394588079412cd81abdab22e77f1e398de50277a4"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/matching_failure/localization.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/matching_failure/localization.png",
+      "bytes": 2153405,
+      "sha256": "94353393d724f9f738475f1725afae31e30e63e5924a146b5e6ef5a539e6f012"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/matching_failure/result.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/matching_failure/result.json",
+      "bytes": 2942,
+      "sha256": "85ffb3f9d0818a48cf8175cdcd88d24a59ef2ce54f78b96546e0bd44f4d1c3d6"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/matching_failure/river_mask.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/matching_failure/river_mask.png",
+      "bytes": 1958,
+      "sha256": "18156b96f84dc7e6cb0fc602f1c99ec001b5999e1bd40fcfdd231d4d340da8ff"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/matching_failure/segmentation.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/matching_failure/segmentation.png",
+      "bytes": 603528,
+      "sha256": "a56fe613e0f16a52c676bff3117d70b6f973c8c039e0ac45366033ce3e5e9860"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/non_square/canopy_mask.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/non_square/canopy_mask.png",
+      "bytes": 1352,
+      "sha256": "6b92f56a7f72a043426e352443ddb24c5cf3b57805371f4a4170bfe237021881"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/non_square/diagnostics.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/non_square/diagnostics.json",
+      "bytes": 454,
+      "sha256": "9302c84b14f8f21fc4f0031df1425eaf0bb04e2cfef96711954e17cb83974cf9"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/non_square/localization.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/non_square/localization.png",
+      "bytes": 1902066,
+      "sha256": "5fa620c6be5d85c07913aae0aa2583f642f218479b751dcb8f659d983b291da1"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/non_square/result.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/non_square/result.json",
+      "bytes": 2738,
+      "sha256": "38789e6dc9dcae0898fc830d1d0202d36409dde6e0842d99c1834a09b2e51637"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/non_square/river_mask.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/non_square/river_mask.png",
+      "bytes": 1057,
+      "sha256": "ea88f78b8e9bcfa92729a9418454f6f92f4b8a7f0e2f8ebe834df1fdff35b32a"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/non_square/segmentation.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/non_square/segmentation.png",
+      "bytes": 507538,
+      "sha256": "07c2eb18de26c30683a6eab5e6aa902ff0824112ea99e5cad19d418547f285bf"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/no_candidates/canopy_mask.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/no_candidates/canopy_mask.png",
+      "bytes": 477,
+      "sha256": "315291ebe95de0fe0c871c6114f67101aaa4d901c70eb67e2a96c83606441ee1"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/no_candidates/diagnostics.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/no_candidates/diagnostics.json",
+      "bytes": 461,
+      "sha256": "710ee2efe9594d49425eb648cfd7ca2c2a513e34d6521bb35f78e07bdc01b638"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/no_candidates/localization.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/no_candidates/localization.png",
+      "bytes": 1499729,
+      "sha256": "d6af34694bfdfe6ec80a9f73a2554ea92187f4a444ae8eb636e302d8f4e7fd49"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/no_candidates/result.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/no_candidates/result.json",
+      "bytes": 1365,
+      "sha256": "eb485c040d1eef94a07ed6fe71e2cd75b0ce0bb7dff8a2e296629cc61b95e6d8"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/no_candidates/river_mask.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/no_candidates/river_mask.png",
+      "bytes": 592,
+      "sha256": "11bd5d6f7c5868f64e1311215af0ca12c09916c21b467931f8c4c0b79dd1094d"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/no_candidates/segmentation.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/no_candidates/segmentation.png",
+      "bytes": 334060,
+      "sha256": "5f47f7895c147ab98399eec26aa9146df734f820da1f37318ada801f31c1ca23"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/queries/matching_failure.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/queries/matching_failure.json",
+      "bytes": 112,
+      "sha256": "f26bff3ae664ab114df28c1a20b22a5b85abb168e2c8c6c578d0459ae03f7726"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/queries/matching_failure.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/queries/matching_failure.png",
+      "bytes": 167356,
+      "sha256": "2c468cb6d7bcfe072e907b50c5d4383c19694c7fc635f6d13fb73dab9b48075e"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/queries/non_square.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/queries/non_square.json",
+      "bytes": 112,
+      "sha256": "86c0c0435240605012eceeee9341a7bd2116bfb71f5c492048cf9ac53c45b63f"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/queries/non_square.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/queries/non_square.png",
+      "bytes": 146337,
+      "sha256": "6838ce601916560b3f10f93ac7bbea490fe0d7f061b80b6ab77e9d83da8a9a63"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/queries/no_candidates.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/queries/no_candidates.json",
+      "bytes": 112,
+      "sha256": "278c49503da590ed9ba861f20d20a89f56a305d8860d325f58397736883de704"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/queries/no_candidates.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/queries/no_candidates.png",
+      "bytes": 69762,
+      "sha256": "7352cf5fd6a80cd866058f9feb534dba5d2b6bc557cd753710114be98df0e008"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/queries/river_crop.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/queries/river_crop.json",
+      "bytes": 112,
+      "sha256": "e2ed6e2ddb75f026a1272cce531a3f7f7d3c116045e7e2b7a5e2b8071e212ba7"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/queries/river_crop.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/queries/river_crop.png",
+      "bytes": 140635,
+      "sha256": "99196104b66e398154c61c449837c5129fb46f1caff1a0c289255762dd1a7ec7"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/reference/canopy_mask.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/reference/canopy_mask.png",
+      "bytes": 19135,
+      "sha256": "a74a35ec5da177cb95aecc88a6d7ad100835c566b8a23e350a27aebba5b7495f"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/reference/diagnostics.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/reference/diagnostics.json",
+      "bytes": 482,
+      "sha256": "83e7d0b095208a96edddf988aa1e43e3c1b7b41d93e7688f43225ef58e1e2d0f"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/reference/river_mask.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/reference/river_mask.png",
+      "bytes": 8571,
+      "sha256": "3e8bab236b66b78a9002a2d9b10e7b0c3028da52b122e570d4490ebd01209ca1"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/reference/segmentation.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/reference/segmentation.png",
+      "bytes": 573043,
+      "sha256": "f31c6dc88591ff8a560b11b8482d95f6d27d730d2861d959c733f06d65ffc6ad"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/river_crop/canopy_mask.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/river_crop/canopy_mask.png",
+      "bytes": 1548,
+      "sha256": "197fb9cdce8734643adaa06ba58ceb3e4a7ebb5acc570872aeeb7dfc8e738533"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/river_crop/diagnostics.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/river_crop/diagnostics.json",
+      "bytes": 468,
+      "sha256": "5eeb57ef3f0515f82ba8c4918156ee3071e81d0f5fbc87faf6e7cb2eeea1c753"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/river_crop/localization.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/river_crop/localization.png",
+      "bytes": 2014251,
+      "sha256": "5aaf9d6b2c6e3df661645f0d7eb6dca613797e0194909564bce3de8d99f44cb7"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/river_crop/result.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/river_crop/result.json",
+      "bytes": 2720,
+      "sha256": "b04fd228d6a629f8f4c3d916ba77b6c39a1ff260a1810c0651624dcfaef9cc32"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/river_crop/river_mask.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/river_crop/river_mask.png",
+      "bytes": 1622,
+      "sha256": "b9c66a145b07a23460161076dbe41cd5d20b661b122a541882434008831b03a5"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_2026_10_04_verified/river_crop/segmentation.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_2026_10_04_verified/river_crop/segmentation.png",
+      "bytes": 508604,
+      "sha256": "40ec50afcf46536b2ce5798a2c051ffd4c2b0372a4b74c0f41aa9722ec79400e"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_single_2026_10_04/map/canopy_regions.geojson",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_single_2026_10_04/map/canopy_regions.geojson",
+      "bytes": 216696,
+      "sha256": "d7b99ef9b5b91bc9a338841c847312118c9e0df29b582a6a6c8cf7776d4a242c"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_single_2026_10_04/map/canopy_voronoi_edges.geojson",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_single_2026_10_04/map/canopy_voronoi_edges.geojson",
+      "bytes": 1455924,
+      "sha256": "3ce886e7e298b133da10443aec948f9dcfc0c031ce626fac5cdd93053c86347c"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_single_2026_10_04/map/entries.npz",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_single_2026_10_04/map/entries.npz",
+      "bytes": 99233,
+      "sha256": "8b2d210178a19317782619d629580811d2c9ca97646771a5815239293c88c867"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_single_2026_10_04/map/map.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_single_2026_10_04/map/map.json",
+      "bytes": 1779,
+      "sha256": "6daa367966734c125952a9dbed5b7066f90606b882fd42c819c5ac764dfee1e4"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_single_2026_10_04/map/river.geojson",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_single_2026_10_04/map/river.geojson",
+      "bytes": 91417,
+      "sha256": "1e48964f9eb28accea8f3d0a4ec6735da9d9aedc21e877eb2f315bc56c411bd8"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_single_2026_10_04/non_square/canopy_mask.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_single_2026_10_04/non_square/canopy_mask.png",
+      "bytes": 1352,
+      "sha256": "6b92f56a7f72a043426e352443ddb24c5cf3b57805371f4a4170bfe237021881"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_single_2026_10_04/non_square/diagnostics.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_single_2026_10_04/non_square/diagnostics.json",
+      "bytes": 454,
+      "sha256": "9302c84b14f8f21fc4f0031df1425eaf0bb04e2cfef96711954e17cb83974cf9"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_single_2026_10_04/non_square/localization.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_single_2026_10_04/non_square/localization.png",
+      "bytes": 1902066,
+      "sha256": "5fa620c6be5d85c07913aae0aa2583f642f218479b751dcb8f659d983b291da1"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_single_2026_10_04/non_square/result.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_single_2026_10_04/non_square/result.json",
+      "bytes": 2738,
+      "sha256": "38789e6dc9dcae0898fc830d1d0202d36409dde6e0842d99c1834a09b2e51637"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_single_2026_10_04/non_square/river_mask.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_single_2026_10_04/non_square/river_mask.png",
+      "bytes": 1057,
+      "sha256": "ea88f78b8e9bcfa92729a9418454f6f92f4b8a7f0e2f8ebe834df1fdff35b32a"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_single_2026_10_04/non_square/segmentation.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_single_2026_10_04/non_square/segmentation.png",
+      "bytes": 507538,
+      "sha256": "07c2eb18de26c30683a6eab5e6aa902ff0824112ea99e5cad19d418547f285bf"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_single_2026_10_04/reference/canopy_mask.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_single_2026_10_04/reference/canopy_mask.png",
+      "bytes": 19135,
+      "sha256": "a74a35ec5da177cb95aecc88a6d7ad100835c566b8a23e350a27aebba5b7495f"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_single_2026_10_04/reference/diagnostics.json",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_single_2026_10_04/reference/diagnostics.json",
+      "bytes": 482,
+      "sha256": "83e7d0b095208a96edddf988aa1e43e3c1b7b41d93e7688f43225ef58e1e2d0f"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_single_2026_10_04/reference/river_mask.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_single_2026_10_04/reference/river_mask.png",
+      "bytes": 8571,
+      "sha256": "3e8bab236b66b78a9002a2d9b10e7b0c3028da52b122e570d4490ebd01209ca1"
+    },
+    {
+      "old": "experiments/uav_localization/results/fixed_heading_single_2026_10_04/reference/segmentation.png",
+      "new": "experiments/algorithm_1/phase_08_localization/results/fixed_heading_single_2026_10_04/reference/segmentation.png",
+      "bytes": 573043,
+      "sha256": "f31c6dc88591ff8a560b11b8482d95f6d27d730d2861d959c733f06d65ffc6ad"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/figures/figure_crop_localization.png",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/figures/figure_crop_localization.png",
+      "bytes": 2048491,
+      "sha256": "d01868b865a0743369879c242a111c25f19d2a9a14ef2ee88084dababbb4cc0a"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/figures/figure_pipeline.png",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/figures/figure_pipeline.png",
+      "bytes": 219130,
+      "sha256": "3c3e36418dff1d6eaeae3ada98a4d027510d1849afcaf542438a037f6f4946f1"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/figures/figure_query_variants.png",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/figures/figure_query_variants.png",
+      "bytes": 2163564,
+      "sha256": "9e3d2f9f248692bcf73a858b0e658eda2c07b88b703ff429f0b568db32ec9725"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/figures/figure_real_image.png",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/figures/figure_real_image.png",
+      "bytes": 2013476,
+      "sha256": "62c52c5c1e263a4d04f110a3690b965e3a42e0518dfd8677ff2db48b2aace23a"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/figures/figure_steps.png",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/figures/figure_steps.png",
+      "bytes": 2942927,
+      "sha256": "ea663c41ceae753735f3f8bca236263d7050c5dc4828a7998af8098f452df7a4"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/sections/numerical_experiments.tex",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/sections/numerical_experiments.tex",
+      "bytes": 26632,
+      "sha256": "26d162a16499cef70fea9d89f57b739316b9fcdbf11e8aeda3ab2a4348f56c66"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/tables/tab_candidates_demo.tex",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/tables/tab_candidates_demo.tex",
+      "bytes": 885,
+      "sha256": "a97c3dd425acad1ac0e0a5a452ac014819db1987c7a51fd95b27057f97ac7b8b"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/tables/tab_crops_prototype.tex",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/tables/tab_crops_prototype.tex",
+      "bytes": 828,
+      "sha256": "5e401947140be5fb28b7fbb4ff67d20688b53ac3e1988feb024fb06a404fac2f"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/tables/tab_crops_summary.tex",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/tables/tab_crops_summary.tex",
+      "bytes": 677,
+      "sha256": "94cb8dcaa4d3fd0d4ef3f788e87e69435c8df5c2e09fb9eff85bb8f353fe4e22"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/tables/tab_crops_variants.tex",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/tables/tab_crops_variants.tex",
+      "bytes": 1015,
+      "sha256": "70bff55611e5f0c508434434c86f71c8e2049386ea887d4b9313ce963d931207"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/tables/tab_real_image.tex",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/tables/tab_real_image.tex",
+      "bytes": 768,
+      "sha256": "3776fa2f40b532387fb2f95ee5b1e0940d4f26bfc084f3243d07f2b987ad95e4"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/tables/tab_real_per_tile.tex",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/tables/tab_real_per_tile.tex",
+      "bytes": 280,
+      "sha256": "6c751afb87cf06506ce94ddc466c75eecce0288f4cd9da785f16a39eefc55e79"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/tables/tab_steps.tex",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/tables/tab_steps.tex",
+      "bytes": 755,
+      "sha256": "b6326e236abfcc4691bc19889296864ee9d89d101891a9a83e7cd21e70ff9fcc"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/tables/tab_synthetic_queries.tex",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/tables/tab_synthetic_queries.tex",
+      "bytes": 1147,
+      "sha256": "b1b616d1093458be703d5cdd916e3c91c8ecab3c6e1fe7b83f82f7688987a9aa"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/tables/tab_window_images.tex",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/tables/tab_window_images.tex",
+      "bytes": 868,
+      "sha256": "1122c9bf42625d76774f95d642b4ba0b518ab56adaecf385898a847e69385c2e"
+    },
+    {
+      "old": "experiments/uav_localization/tex-examples/tables/tab_worked_example.tex",
+      "new": "experiments/algorithm_1/phase_08_localization/tex-examples/tables/tab_worked_example.tex",
+      "bytes": 333,
+      "sha256": "38ea5c79f79907fa0362171be78d6ce21523ceb42b4543a782d32ad8e57265c3"
+    },
+    {
+      "old": "experiments/segmentation_comparison/README.md",
+      "new": "experiments/algorithm_1/phase_02_segmentation/README.md",
+      "bytes": 899,
+      "sha256": "3c2293af6fe93351e170b84bae3ded3254c58adc2bb6750a0b9ae9de15f551bc"
+    },
+    {
+      "old": "experiments/segmentation_comparison/code/compare_segmentations.py",
+      "new": "experiments/algorithm_1/phase_02_segmentation/code/compare_segmentations.py",
+      "bytes": 9761,
+      "sha256": "e755cb022e231a227cb55d01256e9d1b5aece9a2bfde68821559474747f45fe3"
+    },
+    {
+      "old": "experiments/segmentation_comparison/configs/default.json",
+      "new": "experiments/algorithm_1/phase_02_segmentation/configs/default.json",
+      "bytes": 481,
+      "sha256": "f81d2843b2aa718b71ab9a7ba8665a226138ad5b373702e4118f60d10af53be6"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/config.json",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/config.json",
+      "bytes": 571,
+      "sha256": "ad056f1099d59fd6d60d73b01741e13db0da4c482a0b97d0632a7e408fc23f37"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/README.md",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/README.md",
+      "bytes": 1080,
+      "sha256": "0de3c1119adc0185549b5e02bc341faa2dbff6e1b5d583c233f5d0d65ed8c717"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/summary.json",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/summary.json",
+      "bytes": 2935,
+      "sha256": "a035ae0d2db9e13c6d41563cf06dbc9f7bbe08bd5ec28c8f7ed94ba7d58e0673"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/comparison/compact_set_comparison.png",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/comparison/compact_set_comparison.png",
+      "bytes": 6602393,
+      "sha256": "cb23db58c3c952dc501dd5655772b8d475ce3060f1fef57d0bb9cb6b40104758"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/comparison/segmentation_comparison.png",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/comparison/segmentation_comparison.png",
+      "bytes": 6595013,
+      "sha256": "8df3510bf280d4ec489a7c16f3b606d56d979c876e55e352b17a663ac8455cca"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/original/original_rgb.png",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/original/original_rgb.png",
+      "bytes": 1805072,
+      "sha256": "45331ef3677a9e5319959349621dad1c7e8ba97ba441415af79ceafdf81a0a5f"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/hsv_components/figures/compact_sets_overlay.png",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/hsv_components/figures/compact_sets_overlay.png",
+      "bytes": 2519909,
+      "sha256": "8198a0808f6ae3a70dcd4deaa07184e12e5ce27e9141c8dbf3431a2e9e5eaf79"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/hsv_components/figures/previous_audit_overview.png",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/hsv_components/figures/previous_audit_overview.png",
+      "bytes": 2428318,
+      "sha256": "8187e755ce49055dbf47c4661039d392df58b08fe1d0ba907fc92e6b4c2fb154"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/hsv_components/figures/segmentation_overlay.png",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/hsv_components/figures/segmentation_overlay.png",
+      "bytes": 2520455,
+      "sha256": "db5461fabc162e93f456ad0b04456cd0a4b4ca9dcf3dd40ae9145c203d927d58"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/hsv_components/figures/vegetation_mask.png",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/hsv_components/figures/vegetation_mask.png",
+      "bytes": 19980,
+      "sha256": "bbee8f028badf1bbecf4faa049e9f617512143b27aa92f84dfd70f424acb98de"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/hsv_components/geometry/compact_sets.geojson",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/hsv_components/geometry/compact_sets.geojson",
+      "bytes": 198600,
+      "sha256": "65c50a962aaa2b78d77bbdcd9222fa7a38dea1ebb8b52a5e52844b5e9532ec74"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/hsv_components/geometry/labels_and_mask.npz",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/hsv_components/geometry/labels_and_mask.npz",
+      "bytes": 81706,
+      "sha256": "9ae34586ef12cffda60159bf138650c129561c8d0de25f1ed12bd400be1a16fe"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/hsv_components/metrics/parameters.json",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/hsv_components/metrics/parameters.json",
+      "bytes": 511,
+      "sha256": "f1a34f69e6262a88321fcb5257b7c8a8aeb364cb97f431d0802c5b04b385e4da"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/hsv_components/metrics/summary.json",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/hsv_components/metrics/summary.json",
+      "bytes": 707,
+      "sha256": "0a4c4de24da7df67dd29c8565884ab6a11ca01c8df3815d98ce393cb646ca71f"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/lab_components/figures/compact_sets_overlay.png",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/lab_components/figures/compact_sets_overlay.png",
+      "bytes": 2519433,
+      "sha256": "03227d91c3cd6bd8b0dd2fbdd41babeb90802db864f22dbe61c1e5ad94e24ae5"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/lab_components/figures/previous_audit_overview.png",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/lab_components/figures/previous_audit_overview.png",
+      "bytes": 2424699,
+      "sha256": "4caf20cc2aa29d67ace55f6c2381278fe94a8cf8f56ab3ae5ac25f238dc64ffa"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/lab_components/figures/segmentation_overlay.png",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/lab_components/figures/segmentation_overlay.png",
+      "bytes": 2520348,
+      "sha256": "0f3543bac31e6d91c6fb1c37cc5711e153b074f420eeb0fa523ace8ac6565f47"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/lab_components/figures/vegetation_mask.png",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/lab_components/figures/vegetation_mask.png",
+      "bytes": 19135,
+      "sha256": "a74a35ec5da177cb95aecc88a6d7ad100835c566b8a23e350a27aebba5b7495f"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/lab_components/geometry/compact_sets.geojson",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/lab_components/geometry/compact_sets.geojson",
+      "bytes": 191279,
+      "sha256": "1f0fbc5f438319a98125b940254da255ce7772242d079d5a7251e3e06a1506d3"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/lab_components/geometry/labels_and_mask.npz",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/lab_components/geometry/labels_and_mask.npz",
+      "bytes": 81410,
+      "sha256": "468d8d5575281353156c660a4cd3b56ad4691dff9f3088068204adcf8c73aade"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/lab_components/metrics/parameters.json",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/lab_components/metrics/parameters.json",
+      "bytes": 511,
+      "sha256": "bbc7fe52f6d0d04ed642629ed7cb4944e219031e4341ca997dcefc00789e2e19"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/lab_components/metrics/summary.json",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/lab_components/metrics/summary.json",
+      "bytes": 722,
+      "sha256": "d90d65d038b15bc16f5caab310e90ae7f846a84220f245e91e8d6e684adde6c5"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/lab_watershed/figures/compact_sets_overlay.png",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/lab_watershed/figures/compact_sets_overlay.png",
+      "bytes": 2583383,
+      "sha256": "5d183e734ac8441854845cb2ddb122505d1651a1453462eb88571b54978c548a"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/lab_watershed/figures/previous_audit_overview.png",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/lab_watershed/figures/previous_audit_overview.png",
+      "bytes": 2451675,
+      "sha256": "1935f405c08dbb4ac75f75ca02eda2f3f4cc2f7e0b33643544e37deb76439868"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/lab_watershed/figures/segmentation_overlay.png",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/lab_watershed/figures/segmentation_overlay.png",
+      "bytes": 2566680,
+      "sha256": "d66388a172befd9153a9c4b723ccd9e3385ae5daea8a9f8360a5c4b12d47b41f"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/lab_watershed/figures/vegetation_mask.png",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/lab_watershed/figures/vegetation_mask.png",
+      "bytes": 19135,
+      "sha256": "a74a35ec5da177cb95aecc88a6d7ad100835c566b8a23e350a27aebba5b7495f"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/lab_watershed/geometry/compact_sets.geojson",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/lab_watershed/geometry/compact_sets.geojson",
+      "bytes": 216696,
+      "sha256": "d7b99ef9b5b91bc9a338841c847312118c9e0df29b582a6a6c8cf7776d4a242c"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/lab_watershed/geometry/labels_and_mask.npz",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/lab_watershed/geometry/labels_and_mask.npz",
+      "bytes": 87538,
+      "sha256": "b12b7ecd3d0630e07badb2a7dfe7bea9319f9a510180a9a757ed779d85a80288"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/lab_watershed/metrics/parameters.json",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/lab_watershed/metrics/parameters.json",
+      "bytes": 507,
+      "sha256": "f3a02ce3115357a6a8ae5620246b109c86f10d80c302fd0b31379ae53cd94f05"
+    },
+    {
+      "old": "experiments/segmentation_comparison/runs/run_20261011_120015_004940/lab_watershed/metrics/summary.json",
+      "new": "experiments/algorithm_1/phase_02_segmentation/runs/run_20261011_120015_004940/lab_watershed/metrics/summary.json",
+      "bytes": 734,
+      "sha256": "2573e0fafd928f5e72d409793e2c387bddd577318b48008ec4a0bfa33a75e692"
+    },
+    {
+      "old": "experiments/compact_set_audit/run_20261011_114057_5157/figures/hsv_components.png",
+      "new": "experiments/algorithm_1/phase_03_compact_sets/runs/run_20261011_114057_5157/figures/hsv_components.png",
+      "bytes": 2428318,
+      "sha256": "8187e755ce49055dbf47c4661039d392df58b08fe1d0ba907fc92e6b4c2fb154"
+    },
+    {
+      "old": "experiments/compact_set_audit/run_20261011_114057_5157/figures/lab_components.png",
+      "new": "experiments/algorithm_1/phase_03_compact_sets/runs/run_20261011_114057_5157/figures/lab_components.png",
+      "bytes": 2424699,
+      "sha256": "4caf20cc2aa29d67ace55f6c2381278fe94a8cf8f56ab3ae5ac25f238dc64ffa"
+    },
+    {
+      "old": "experiments/compact_set_audit/run_20261011_114057_5157/figures/lab_crowns.png",
+      "new": "experiments/algorithm_1/phase_03_compact_sets/runs/run_20261011_114057_5157/figures/lab_crowns.png",
+      "bytes": 2451675,
+      "sha256": "1935f405c08dbb4ac75f75ca02eda2f3f4cc2f7e0b33643544e37deb76439868"
+    },
+    {
+      "old": "experiments/compact_set_audit/run_20261011_114057_5157/figures/thin_branch_separation.png",
+      "new": "experiments/algorithm_1/phase_03_compact_sets/runs/run_20261011_114057_5157/figures/thin_branch_separation.png",
+      "bytes": 37875,
+      "sha256": "89363d0027448413ff53b99b8e89a063bd702e6d0680282fc65d08bc10689814"
+    },
+    {
+      "old": "experiments/compact_set_audit/run_20261011_114057_5157/figures/watershed_missing_component.png",
+      "new": "experiments/algorithm_1/phase_03_compact_sets/runs/run_20261011_114057_5157/figures/watershed_missing_component.png",
+      "bytes": 37616,
+      "sha256": "9d3012f5f1a3e858b6a6a4876fc4e1cd892163b1e8ccfdd9a3c330824c899aa0"
+    },
+    {
+      "old": "experiments/compact_set_audit/run_20261011_114057_5157/geometry/hsv_components_C.geojson",
+      "new": "experiments/algorithm_1/phase_03_compact_sets/runs/run_20261011_114057_5157/geometry/hsv_components_C.geojson",
+      "bytes": 198600,
+      "sha256": "65c50a962aaa2b78d77bbdcd9222fa7a38dea1ebb8b52a5e52844b5e9532ec74"
+    },
+    {
+      "old": "experiments/compact_set_audit/run_20261011_114057_5157/geometry/input_16bit_gray.png",
+      "new": "experiments/algorithm_1/phase_03_compact_sets/runs/run_20261011_114057_5157/geometry/input_16bit_gray.png",
+      "bytes": 75,
+      "sha256": "7b906aa04224b76e0ae7850caf720b37ff52d5f9c3aadebe2eb16747663fb0bc"
+    },
+    {
+      "old": "experiments/compact_set_audit/run_20261011_114057_5157/geometry/lab_components_C.geojson",
+      "new": "experiments/algorithm_1/phase_03_compact_sets/runs/run_20261011_114057_5157/geometry/lab_components_C.geojson",
+      "bytes": 191279,
+      "sha256": "1f0fbc5f438319a98125b940254da255ce7772242d079d5a7251e3e06a1506d3"
+    },
+    {
+      "old": "experiments/compact_set_audit/run_20261011_114057_5157/geometry/lab_crowns_C.geojson",
+      "new": "experiments/algorithm_1/phase_03_compact_sets/runs/run_20261011_114057_5157/geometry/lab_crowns_C.geojson",
+      "bytes": 216696,
+      "sha256": "d7b99ef9b5b91bc9a338841c847312118c9e0df29b582a6a6c8cf7776d4a242c"
+    },
+    {
+      "old": "experiments/compact_set_audit/run_20261011_114057_5157/geometry/paper_256gon_probe.npz",
+      "new": "experiments/algorithm_1/phase_03_compact_sets/runs/run_20261011_114057_5157/geometry/paper_256gon_probe.npz",
+      "bytes": 603,
+      "sha256": "cb34b546c585ac68b20555e2d56c960e0740a2c7b8399eb30122aa31698d422f"
+    },
+    {
+      "old": "experiments/compact_set_audit/run_20261011_114057_5157/logs/audit_compact_sets.py",
+      "new": "experiments/algorithm_1/phase_03_compact_sets/runs/run_20261011_114057_5157/logs/audit_compact_sets.py",
+      "bytes": 17458,
+      "sha256": "2c27d61869a3bf814678033f0821b4253dc99a6d0e8d744036369134ee5c2f33"
+    },
+    {
+      "old": "experiments/compact_set_audit/run_20261011_114057_5157/logs/execution.log",
+      "new": "experiments/algorithm_1/phase_03_compact_sets/runs/run_20261011_114057_5157/logs/execution.log",
+      "bytes": 13974,
+      "sha256": "3d033196349c523356a4e5eb41456ff8a4f30b6c67beb7068bcaadf77d25b3e7"
+    },
+    {
+      "old": "experiments/compact_set_audit/run_20261011_114057_5157/metrics/additional_probes.json",
+      "new": "experiments/algorithm_1/phase_03_compact_sets/runs/run_20261011_114057_5157/metrics/additional_probes.json",
+      "bytes": 732,
+      "sha256": "5418950c72c9b4d15759eab7564ae8c7fd1d2f18f7eaeb544f6ba3b84724b075"
+    },
+    {
+      "old": "experiments/compact_set_audit/run_20261011_114057_5157/metrics/audit.json",
+      "new": "experiments/algorithm_1/phase_03_compact_sets/runs/run_20261011_114057_5157/metrics/audit.json",
+      "bytes": 36059,
+      "sha256": "3fa57f567828eb64b3739fe9255ffd3a8089c8fd7ca40e33ba52a2e5a3bb5cc1"
+    }
+  ],
+  "protected": [
+    {
+      "path": "cpp/bindings.cpp",
+      "sha256": "3210d21bba35f26a53702b72cd9e91592e00aa17f3401c37b8a35662b4e46a9c"
+    },
+    {
+      "path": "cpp/generalized_voronoi_engine.cpp",
+      "sha256": "518d04e5f7f91dfb221c15696708e45c18e3954dd3d595aa304ab34346f27ba4"
+    },
+    {
+      "path": "cpp/generalized_voronoi_engine.h",
+      "sha256": "dc14bdedb2164528bd28b7a993a1aaf2aba306fb2a7b2a07017263bc3ca68de1"
+    },
+    {
+      "path": "cpp/polygon_convexity.cpp",
+      "sha256": "3d9bcda222383117e9baa55e177eaf8e767219236a97b2af844390479bf550b4"
+    },
+    {
+      "path": "cpp/polygon_convexity.h",
+      "sha256": "2b5c6ee3a4e9aed5675de2d107a89f14268f2f169f759a089a1bbd706d134567"
+    },
+    {
+      "path": "cpp/polygon_partition.cpp",
+      "sha256": "b9acc6ea979857360487aff5f8e2c3132e379982fc5f091b30274f18c06b88ca"
+    },
+    {
+      "path": "cpp/polygon_partition.h",
+      "sha256": "08036a85d47258ffaa1d571ca0ac9e79608cf1f7b77040339eb89890811b1b6f"
+    },
+    {
+      "path": "python/gvd_uav/canopy_regions.py",
+      "sha256": "fa82f0ee495529e8d2a5b6c9418510a532591ccd08c4523d88392bb43889b6e8"
+    },
+    {
+      "path": "python/gvd_uav/cli.py",
+      "sha256": "1991f03c8898feb63f0193f7681a114757d6f9b5ba82b2e059c4e43fbf88c676"
+    },
+    {
+      "path": "python/gvd_uav/data_types.py",
+      "sha256": "082fb8e7a894ccf7c3561179e964bd14efac9d2f35aa8ce26d52dc7b896c8991"
+    },
+    {
+      "path": "python/gvd_uav/drone_meta.py",
+      "sha256": "33ff95f881d8edb01c74db59162939556843d4076d6b7dd3727c79cc477f0ab1"
+    },
+    {
+      "path": "python/gvd_uav/image_io.py",
+      "sha256": "5c5968dc505c778329186cbd913ca28ca32c4cb2fe32f021086bddc182994576"
+    },
+    {
+      "path": "python/gvd_uav/polygon_convexity.py",
+      "sha256": "fc015354578af63fec4504e4f082f5eadd79c10d43ceda1e933e8d4bae6b00a9"
+    },
+    {
+      "path": "python/gvd_uav/polygon_partition.py",
+      "sha256": "11af67430ec8e4d6d8989356fb697e57b011c0a1d8725c6e0325d68a39da7fab"
+    },
+    {
+      "path": "python/gvd_uav/pose.py",
+      "sha256": "f615f78c612122670de8adb5f03a43925aa569cbafd5fd7d0425c3888c0383e0"
+    },
+    {
+      "path": "python/gvd_uav/reference_map.py",
+      "sha256": "f9b4de5b60da5db099ca43358b248b0724e40efc6cb2a1fce5856d14c428c0a1"
+    },
+    {
+      "path": "python/gvd_uav/region_voronoi.py",
+      "sha256": "57d853d90754cf83f3f689fab3302b2a26d1f84fd3f4e2e0d3c5913141949d12"
+    },
+    {
+      "path": "python/gvd_uav/synthetic.py",
+      "sha256": "dec474996f21b1fd166a0823c1956a9ba8285c456bed7a21118c91ecafcc653a"
+    },
+    {
+      "path": "python/gvd_uav/uav_localization.py",
+      "sha256": "19d74981b89cf8bbfdc1bf6d2fcb53089f14bd44bdaf276745190510d73c58df"
+    },
+    {
+      "path": "python/gvd_uav/voronoi_wrapper.py",
+      "sha256": "e57669c25845803b1bedaaba013d78241785be3165696c894e80a3b268c11f3b"
+    },
+    {
+      "path": "python/gvd_uav/__init__.py",
+      "sha256": "52adf1dc77fd4a29accb28492f1292ba567760f4bbc3343dcba5d693fa62e8eb"
+    },
+    {
+      "path": "data/queries/query_001.json",
+      "sha256": "6dc6b820f9de7d0b51193637643c78c8c4099222ca29a03c28c0513c5e2fdfab"
+    },
+    {
+      "path": "data/queries/query_001.png",
+      "sha256": "d712c6f6e4276d41713874993f87328b2fca22c3a794a67ecab2b875067d8894"
+    },
+    {
+      "path": "tests/fixtures/convexity/coordinate_canvas.png",
+      "sha256": "6b7625a5cb8aafe3c60287f1b66c1e7c7276d8ac715946a56ef0b683f640c03a"
+    },
+    {
+      "path": "tests/fixtures/convexity/generate_convex_fixtures.py",
+      "sha256": "84385c8f08f55fe47b12cabc7ed93536488dccde89563509863c5f36fef75a6e"
+    },
+    {
+      "path": "tests/fixtures/convexity/README.md",
+      "sha256": "bbdc0f6148638950f4056c65acd72ca49c138cd335061e8d2871aa0fecf403c4"
+    },
+    {
+      "path": "tests/fixtures/convexity/synthetic_convex_polygons.geojson",
+      "sha256": "c4a3dd5518266a4e7c2de35532b61fafcc56bcc54521bdf74faaba61ce1c3128"
+    },
+    {
+      "path": "tests/fixtures/partition/partition_cases.geojson",
+      "sha256": "c405496a485ec02e8ee228007342e0b40d395a049376a144230033c59c16887c"
+    },
+    {
+      "path": "tests/fixtures/partition/README.md",
+      "sha256": "5a4aedeb0a7062a711d06aafe3cd2127ca8803ef225ad0d847636bc69c0c6c48"
+    },
+    {
+      "path": "examples/rung-ngap-man-can-gio-viviu-14.jpg",
+      "sha256": "a887e13365ee9d3366bf62581de5f28232bd6be6414cb72556c2a3646b349589"
+    },
+    {
+      "path": "examples/z3.avif",
+      "sha256": "795861cc5e38bbf41e70ed07d00c434d3824e269d36baa291ed99553b1904109"
+    },
+    {
+      "path": "examples/z5.avif",
+      "sha256": "cf3f6e6d1ddad2a2f71b0d1feb2d4a1e7011b4bd805477320f81ae9db53c184c"
+    }
+  ],
+  "head": "ab0d932a8476db9e3871aa92b126f1946a163bcc",
+  "preexisting_status": [
+    " M .gitignore",
+    " M AGENTS.md",
+    " M README.md",
+    " M docs/README.md",
+    " M docs/Task01_Convex_and_Algo1/README.md",
+    " M docs/Task01_Convex_and_Algo1/convex/COMBINED_COMPLEXITY_ANALYSIS.md",
+    " M docs/Task01_Convex_and_Algo1/convex/check_convex/DATA_PIPELINE.md",
+    " M docs/Task01_Convex_and_Algo1/convex/check_convex/TECHNICAL_REPORT.md",
+    " M docs/Task01_Convex_and_Algo1/convex/partition/DATA_PIPELINE.md",
+    " M docs/Task01_Convex_and_Algo1/convex/partition/TECHNICAL_REPORT.md",
+    " D examples/benchmark_convex_partition.py",
+    " D examples/evaluate_fixed_heading.py",
+    " D examples/generate_partition_fixtures.py",
+    " D examples/generate_query.py",
+    " D examples/output/candidates_T11.csv",
+    " D examples/output/figure_pipeline.png",
+    " D examples/output/localization.csv",
+    " D examples/output/pytest_log.txt",
+    " D examples/output/results.json",
+    " D examples/output/run_log.txt",
+    " D examples/output_cli/result.json",
+    " D examples/output_cli/result.png",
+    " D examples/output_consistency/part_a_exact.csv",
+    " D examples/output_consistency/part_b_images.csv",
+    " D examples/output_consistency/summary.json",
+    " D examples/output_crops/figure_crop_localization.png",
+    " D examples/output_crops/figure_query_variants.png",
+    " D examples/output_crops/query_crop0_rot0_s0.6.png",
+    " D examples/output_crops/query_crop0_rot0_s1.0.png",
+    " D examples/output_crops/query_crop0_rot0_s1.5.png",
+    " D examples/output_crops/query_crop0_rot143_s1.0.png",
+    " D examples/output_crops/query_crop0_rot251_s1.0.png",
+    " D examples/output_crops/query_crop0_rot310_s1.3.png",
+    " D examples/output_crops/query_crop0_rot37_s1.0.png",
+    " D examples/output_crops/query_crop0_rot65_s0.75.png",
+    " D examples/output_crops/query_crop0_rot90_s1.0.png",
+    " D examples/output_crops/results_crops_entropy0.3+core1m.csv",
+    " D examples/output_crops/results_crops_entropy0.3.csv",
+    " D examples/output_crops/results_crops_paper.csv",
+    " D examples/output_crops/run_log.txt",
+    " D examples/output_crops/summary_crops.json",
+    " D examples/output_crops_hsv_components/figure_crop_localization.png",
+    " D examples/output_crops_hsv_components/figure_query_variants.png",
+    " D examples/output_crops_hsv_components/query_crop0_rot0_s0.6.png",
+    " D examples/output_crops_hsv_components/query_crop0_rot0_s1.0.png",
+    " D examples/output_crops_hsv_components/query_crop0_rot0_s1.5.png",
+    " D examples/output_crops_hsv_components/query_crop0_rot143_s1.0.png",
+    " D examples/output_crops_hsv_components/query_crop0_rot251_s1.0.png",
+    " D examples/output_crops_hsv_components/query_crop0_rot310_s1.3.png",
+    " D examples/output_crops_hsv_components/query_crop0_rot37_s1.0.png",
+    " D examples/output_crops_hsv_components/query_crop0_rot65_s0.75.png",
+    " D examples/output_crops_hsv_components/query_crop0_rot90_s1.0.png",
+    " D examples/output_crops_hsv_components/results_crops_entropy0.3+core1m.csv",
+    " D examples/output_crops_hsv_components/results_crops_entropy0.3.csv",
+    " D examples/output_crops_hsv_components/results_crops_paper.csv",
+    " D examples/output_crops_hsv_components/run_log.txt",
+    " D examples/output_crops_hsv_components/summary_crops.json",
+    " D examples/output_real/E0_paper_protocol_tiles.csv",
+    " D examples/output_real/E0b_tiles_plus_interface.csv",
+    " D examples/output_real/E1_voronoi_only.csv",
+    " D examples/output_real/E2_voronoi_plus_interface.csv",
+    " D examples/output_real/E3_rot90_heading_search.csv",
+    " D examples/output_real/figure_real_image.png",
+    " D examples/output_real/results_real.json",
+    " D examples/output_real/run_log.txt",
+    " D examples/output_steps/C_k_components.geojson",
+    " D examples/output_steps/C_k_crowns.geojson",
+    " D examples/output_steps/V_k_components.geojson",
+    " D examples/output_steps/V_k_crowns.geojson",
+    " D examples/output_steps/figure_steps.png",
+    " D examples/output_steps/run_log.txt",
+    " D examples/output_steps/steps_report.json",
+    " D examples/plot_convexity_fixture.py",
+    " D examples/run_crop_rotate_scale.py",
+    " D examples/run_pipeline_steps.py",
+    " D examples/run_real_image.py",
+    " D examples/run_uav_localization.py",
+    " D examples/run_voronoi_consistency.py",
+    " M python/gvd_uav/polygon_convexity.py",
+    " D results/convex_partition/BENCHMARK_COMPARISON_2026_10_09.md",
+    " D results/convex_partition/README.md",
+    " D results/convex_partition/check_convex/check_convex_convex/README.md",
+    " D results/convex_partition/check_convex/check_convex_convex/run_2026_10_09_01/figures/01_synthetic_convex_dataset.png",
+    " D results/convex_partition/check_convex/check_convex_convex/run_2026_10_09_01/figures/02_regions_classified.png",
+    " D results/convex_partition/check_convex/check_convex_convex/run_2026_10_09_01/geometry/coordinate_canvas.png",
+    " D results/convex_partition/check_convex/check_convex_convex/run_2026_10_09_01/geometry/synthetic_convex_polygons.geojson",
+    " D results/convex_partition/check_convex/check_convex_convex/run_2026_10_09_01/logs/classification_cli.log",
+    " D results/convex_partition/check_convex/check_convex_convex/run_2026_10_09_01/logs/fixture_check.log",
+    " D results/convex_partition/check_convex/check_convex_convex/run_2026_10_09_01/logs/fixture_generation.log",
+    " D results/convex_partition/check_convex/check_convex_convex/run_2026_10_09_01/logs/overview.log",
+    " D results/convex_partition/check_convex/check_convex_convex/run_2026_10_09_01/metrics/convexity_classification.csv",
+    " D results/convex_partition/check_convex/check_convex_convex/run_2026_10_09_01/metrics/convexity_summary.json",
+    " D results/convex_partition/check_convex/check_convex_non_convex/README.md",
+    " D results/convex_partition/check_convex/check_convex_non_convex/run_2026_10_09_01/figures/02_regions_classified.png",
+    " D results/convex_partition/check_convex/check_convex_non_convex/run_2026_10_09_01/logs/classification_cli.log",
+    " D results/convex_partition/check_convex/check_convex_non_convex/run_2026_10_09_01/metrics/convexity_classification.csv",
+    " D results/convex_partition/check_convex/check_convex_non_convex/run_2026_10_09_01/metrics/convexity_summary.json",
+    " D results/convex_partition/check_convex/label_colors_2026_10_09/real/figures/02_regions_classified.png",
+    " D results/convex_partition/check_convex/label_colors_2026_10_09/real/metrics/convexity_classification.csv",
+    " D results/convex_partition/check_convex/label_colors_2026_10_09/real/metrics/convexity_summary.json",
+    " D results/convex_partition/check_convex/label_colors_2026_10_09/synthetic/figures/02_regions_classified.png",
+    " D results/convex_partition/check_convex/label_colors_2026_10_09/synthetic/metrics/convexity_classification.csv",
+    " D results/convex_partition/check_convex/label_colors_2026_10_09/synthetic/metrics/convexity_summary.json",
+    " D results/convex_partition/cleanup_old_logs_2026_10_09.json",
+    " D results/convex_partition/cleanup_pre_black_white_2026_10_09.json",
+    " D results/convex_partition/partition/complexity_audit/run_2026_10_09_01/logs/hausdorff_probe.log",
+    " D results/convex_partition/partition/complexity_audit/run_2026_10_09_01/metrics/hausdorff_scaling.csv",
+    " D results/convex_partition/partition/complexity_audit/run_2026_10_09_01/metrics/hausdorff_scaling.json",
+    " D results/convex_partition/partition/complexity_audit/run_2026_10_09_01/probe_verification.py",
+    " D results/convex_partition/partition/label_colors_2026_10_09/convex/figures/01_regions_original.png",
+    " D results/convex_partition/partition/label_colors_2026_10_09/convex/figures/02_regions_classified.png",
+    " D results/convex_partition/partition/label_colors_2026_10_09/convex/figures/03_regions_convex_partitioned.png",
+    " D results/convex_partition/partition/label_colors_2026_10_09/convex/figures/04_before_after_comparison.png",
+    " D results/convex_partition/partition/label_colors_2026_10_09/convex/figures/zoom_region_001.png",
+    " D results/convex_partition/partition/label_colors_2026_10_09/convex/geometry/convex_pieces.geojson",
+    " D results/convex_partition/partition/label_colors_2026_10_09/convex/metrics/partition_regions.csv",
+    " D results/convex_partition/partition/label_colors_2026_10_09/convex/metrics/partition_summary.json",
+    " D results/convex_partition/partition/label_colors_2026_10_09/nonconvex/figures/01_regions_original.png",
+    " D results/convex_partition/partition/label_colors_2026_10_09/nonconvex/figures/02_regions_classified.png",
+    " D results/convex_partition/partition/label_colors_2026_10_09/nonconvex/figures/03_regions_convex_partitioned.png",
+    " D results/convex_partition/partition/label_colors_2026_10_09/nonconvex/figures/04_before_after_comparison.png",
+    " D results/convex_partition/partition/label_colors_2026_10_09/nonconvex/figures/zoom_region_001.png",
+    " D results/convex_partition/partition/label_colors_2026_10_09/nonconvex/figures/zoom_region_002.png",
+    " D results/convex_partition/partition/label_colors_2026_10_09/nonconvex/geometry/convex_pieces.geojson",
+    " D results/convex_partition/partition/label_colors_2026_10_09/nonconvex/metrics/partition_regions.csv",
+    " D results/convex_partition/partition/label_colors_2026_10_09/nonconvex/metrics/partition_summary.json",
+    " D results/convex_partition/partition/partition_convex/README.md",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/greene/figures/01_regions_original.png",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/greene/figures/02_regions_classified.png",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/greene/figures/03_regions_convex_partitioned.png",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/greene/figures/04_before_after_comparison.png",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/greene/figures/zoom_region_002.png",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/greene/figures/zoom_region_008.png",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/greene/geometry/convex_pieces.geojson",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/greene/metrics/partition_regions.csv",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/greene/metrics/partition_summary.json",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/hertel_mehlhorn/figures/01_regions_original.png",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/hertel_mehlhorn/figures/02_regions_classified.png",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/hertel_mehlhorn/figures/03_regions_convex_partitioned.png",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/hertel_mehlhorn/figures/04_before_after_comparison.png",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/hertel_mehlhorn/figures/zoom_region_002.png",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/hertel_mehlhorn/figures/zoom_region_008.png",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/hertel_mehlhorn/geometry/convex_pieces.geojson",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/hertel_mehlhorn/metrics/partition_regions.csv",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/hertel_mehlhorn/metrics/partition_summary.json",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/logs/greene_cli.log",
+    " D results/convex_partition/partition/partition_convex/run_2026_10_09_01/logs/hertel_mehlhorn_cli.log",
+    " D results/convex_partition/partition/partition_non_convex/README.md",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/greene/figures/01_regions_original.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/greene/figures/02_regions_classified.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/greene/figures/03_regions_convex_partitioned.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/greene/figures/04_before_after_comparison.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/greene/figures/zoom_region_002.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/greene/figures/zoom_region_008.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/greene/figures/zoom_region_027.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/greene/figures/zoom_region_064.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/greene/figures/zoom_region_088.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/greene/figures/zoom_region_090.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/greene/figures/zoom_region_097.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/greene/geometry/convex_pieces.geojson",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/greene/metrics/partition_regions.csv",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/greene/metrics/partition_summary.json",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/hertel_mehlhorn/figures/01_regions_original.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/hertel_mehlhorn/figures/02_regions_classified.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/hertel_mehlhorn/figures/03_regions_convex_partitioned.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/hertel_mehlhorn/figures/04_before_after_comparison.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/hertel_mehlhorn/figures/zoom_region_002.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/hertel_mehlhorn/figures/zoom_region_008.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/hertel_mehlhorn/figures/zoom_region_027.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/hertel_mehlhorn/figures/zoom_region_064.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/hertel_mehlhorn/figures/zoom_region_088.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/hertel_mehlhorn/figures/zoom_region_090.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/hertel_mehlhorn/figures/zoom_region_097.png",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/hertel_mehlhorn/geometry/convex_pieces.geojson",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/hertel_mehlhorn/metrics/partition_regions.csv",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/hertel_mehlhorn/metrics/partition_summary.json",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/logs/full_pytest.log",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/logs/greene_cli.log",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/logs/hertel_mehlhorn_cli.log",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/logs/result_readback.log",
+    " D results/convex_partition/partition/partition_non_convex/run_2026_10_09_01/metrics/pytest.xml",
+    " D results/convex_partition/rerun_tests.py",
+    " D results/convex_partition/verification_run_2026_10_09_01.json",
+    " D results/convex_partition/verify_results.py",
+    " D results/convex_partition/write_index.py",
+    " M tests/fixtures/partition/README.md",
+    " M tests/test_fixed_heading.py",
+    " M tests/test_polygon_convexity.py",
+    " M tests/test_polygon_partition.py",
+    " M tests/test_query_generation.py",
+    " D tex-examples/README.md",
+    " D tex-examples/figures/figure_crop_localization.png",
+    " D tex-examples/figures/figure_pipeline.png",
+    " D tex-examples/figures/figure_query_variants.png",
+    " D tex-examples/figures/figure_real_image.png",
+    " D tex-examples/figures/figure_steps.png",
+    " D tex-examples/macros.tex",
+    " D tex-examples/main.pdf",
+    " D tex-examples/main.tex",
+    " D tex-examples/make_tex_tables.py",
+    " D tex-examples/sections/numerical_experiments.tex",
+    " D tex-examples/tables/tab_candidates_demo.tex",
+    " D tex-examples/tables/tab_crops_prototype.tex",
+    " D tex-examples/tables/tab_crops_summary.tex",
+    " D tex-examples/tables/tab_crops_variants.tex",
+    " D tex-examples/tables/tab_real_image.tex",
+    " D tex-examples/tables/tab_real_per_tile.tex",
+    " D tex-examples/tables/tab_steps.tex",
+    " D tex-examples/tables/tab_synthetic_queries.tex",
+    " D tex-examples/tables/tab_window_images.tex",
+    " D tex-examples/tables/tab_worked_example.tex",
+    "?? experiments/"
+  ],
+  "verified_files_after_move": 209,
+  "finished_at": "2026-10-11T12:33:10.253984+07:00",
+  "final_verification": "metrics/final_verification.json",
+  "path_repairs": "metrics/path_repairs.json"
+}

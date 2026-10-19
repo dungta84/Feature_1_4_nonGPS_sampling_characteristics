@@ -1,0 +1,29 @@
+{
+  "complete": true,
+  "config": {
+    "raw_cache": "experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261015_094735_784843_hull_distance_no_edt",
+    "tau_values_px": [
+      20,
+      40,
+      60,
+      80,
+      100,
+      120
+    ],
+    "radii_px": [
+      20,
+      40,
+      60,
+      80,
+      100,
+      120
+    ],
+    "figures": false
+  },
+  "candidate_bundle": "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_f09c349998\\tmp\\sweep0\\run\\phase_05_candidates",
+  "descriptor_bundle": "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\regression\\runs\\run_f09c349998\\tmp\\sweep0\\run\\phase_06_descriptor",
+  "combinations": 36,
+  "matching_executed": false,
+  "georeferenced": false,
+  "limitation": "Numerical no-EDT backend; no completeness or flight-accuracy claim."
+}

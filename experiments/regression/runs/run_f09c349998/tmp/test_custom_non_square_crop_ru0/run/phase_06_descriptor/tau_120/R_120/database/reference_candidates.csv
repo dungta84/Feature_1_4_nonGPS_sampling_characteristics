@@ -1,0 +1,2 @@
+candidate_id,reference_image_id,x_ref,y_ref,candidate_type,tau_s,descriptor_radius,georeferenced
+2,experiments/regression/runs/run_f09c349998/tmp/test_custom_non_square_crop_ru0/run/phase_01_input/crop.png,113.83565829780811,141.7055799147395,numerically_refined_interior_order_three,120.0,120.0,False

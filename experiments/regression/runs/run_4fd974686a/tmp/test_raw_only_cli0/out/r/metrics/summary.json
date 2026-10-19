@@ -1,0 +1,56 @@
+{
+  "source_run": "source",
+  "input_sha256": {
+    "input.png": "47c0b232b83e0aaf92d46f39b9066c67528fc4c31fc88bc50d7d8e2291137145",
+    "source/geometry/hulls.geojson": "7fd3498596eb3a9d62d8ea5b0f3c93e5004679c2301b7e6bd870535aacbce8c4",
+    "source/geometry/original.geojson": "7fd3498596eb3a9d62d8ea5b0f3c93e5004679c2301b7e6bd870535aacbce8c4",
+    "source/metrics/summary.json": "63a55787ec422c3be18c48362d9b2101af7dc0069b2a0bbd3c274d368ac7ce48"
+  },
+  "inputs_unchanged": true,
+  "backend": "experimental numerical nearest-hull distances + bounded least-squares refinement",
+  "used_edt": false,
+  "applied_inset": false,
+  "merged_regions": false,
+  "parent_ids_preserved": true,
+  "hull_file_byte_identical": true,
+  "family": {
+    "valid_regions": 4,
+    "overlapping_pairs": 1,
+    "touching_pairs": 0,
+    "pair_overlap_area_m2": 1.0,
+    "excess_multiplicity_area_m2": 1.0,
+    "union_area_m2": 10.5,
+    "overlaps": [
+      {
+        "region_a": 10,
+        "region_b": 40,
+        "area_m2": 1.0
+      }
+    ],
+    "touches": []
+  },
+  "gsd_m_per_px": 1.0,
+  "passes": [
+    {
+      "step_px": 1.0,
+      "grid_shape": [
+        10,
+        10
+      ],
+      "seed_count": 2,
+      "candidate_count": 2,
+      "new_in_union": 2,
+      "union_count": 2,
+      "elapsed_seconds": 0.0437394000000495,
+      "rejection_counts": {}
+    }
+  ],
+  "raw_candidate_count": 2,
+  "spatial_filter_applied": false,
+  "max_tie_residual_px": 5.773159728050814e-15,
+  "min_fourth_margin_px": 0.8749999999999996,
+  "tie_tolerance_px": 0.001,
+  "dedup_tolerance_px": 0.001,
+  "min_jacobian_singular_value": 1e-08,
+  "certified_complete": false
+}

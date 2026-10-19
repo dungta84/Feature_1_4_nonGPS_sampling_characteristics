@@ -1,0 +1,26 @@
+{
+  "status": "evaluated",
+  "units": "pixels",
+  "ground_truth_center_px_upper_left": [
+    139.5,
+    173.5
+  ],
+  "ground_truth_center_px_lower_left": [
+    139.5,
+    165.5
+  ],
+  "crop_reference_upper_left_xywh": [
+    23,
+    24,
+    233,
+    299
+  ],
+  "same_source_crop": true,
+  "flight_accuracy_established": false,
+  "ground_truth_candidate_px_lower_left": [
+    136.8356582978081,
+    157.7055799147395
+  ],
+  "candidate_error_px": 3.9614750356291974,
+  "image_center_error_px": 3.961475035629183
+}

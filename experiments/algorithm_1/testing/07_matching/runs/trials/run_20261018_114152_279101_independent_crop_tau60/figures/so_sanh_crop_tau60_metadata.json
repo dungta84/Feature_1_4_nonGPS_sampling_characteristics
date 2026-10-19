@@ -1,0 +1,34 @@
+{
+  "crop_rectangle": [
+    458,
+    421,
+    233,
+    299
+  ],
+  "pixel_equality_verified": true,
+  "reference_candidate_ids": [
+    96,
+    105,
+    115
+  ],
+  "crop_candidate_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "retained_crop_ids": [
+    1,
+    2,
+    3
+  ],
+  "source_image": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\examples\\rung-ngap-man-can-gio-viviu-14.jpg",
+  "source_image_sha256": "a887e13365ee9d3366bf62581de5f28232bd6be6414cb72556c2a3646b349589",
+  "query_metadata_sha256": "e463fc61a5aeb77db3eb0516faed8bb2fe08debdeb6a89080683c9bf1133a711",
+  "assignment_sha256": "9c2a24e74c84bc0a211c2e5d757ce4a1b0efd026e411f342494010ef06aecabd",
+  "figures": {
+    "so_sanh_crop_tau60_anh_goc_va_tu_phat_hien.png": "ad8d904fc62d0ceab4ade414cd453803d92522184b60b2feb2fb06f25a3f4a2d",
+    "crop_anh_goc_tau60.png": "e5eefb1b8198d39b68a8c7f68f8f257b8cfe0dfbf11d6abe015af53df9e9588d"
+  },
+  "note": "Visualization only; original run files and original manifest remain unchanged."
+}

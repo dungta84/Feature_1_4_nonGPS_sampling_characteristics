@@ -1,0 +1,20 @@
+{
+  "num_regions": 9,
+  "num_sites": 476,
+  "num_sdg_faces": 1872,
+  "num_order3_vertices": 11,
+  "num_stable": 9,
+  "num_stable_in_domain": 3,
+  "num_after_core_filter": 2,
+  "num_interface": 12,
+  "num_removed_low_entropy": 0,
+  "num_retained": 10,
+  "num_retained_voronoi": 1,
+  "otsu_threshold": 12.83779571484226,
+  "canopy_fraction": 0.17508888888888888,
+  "river_fraction": 0.7614777777777778,
+  "query_frame_origin": [
+    0.0,
+    0.0
+  ]
+}

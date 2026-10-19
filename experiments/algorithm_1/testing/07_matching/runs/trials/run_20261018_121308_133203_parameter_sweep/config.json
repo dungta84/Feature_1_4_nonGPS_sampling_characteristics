@@ -1,0 +1,20 @@
+{
+  "image": "examples/rung-ngap-man-can-gio-viviu-14.jpg",
+  "tau_values_px": [
+    20.0,
+    60.0,
+    120.0
+  ],
+  "radii_px": [
+    20.0,
+    60.0,
+    120.0
+  ],
+  "crop": {
+    "left": 458,
+    "top": 421,
+    "width": 233,
+    "height": 299
+  },
+  "figures": false
+}

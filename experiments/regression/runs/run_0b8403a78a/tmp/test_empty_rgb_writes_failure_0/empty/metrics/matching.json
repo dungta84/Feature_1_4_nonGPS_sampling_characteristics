@@ -1,0 +1,13 @@
+{
+  "status": "no_query_candidates",
+  "pairs": [],
+  "per_query": [],
+  "winner": null,
+  "runner_up": null,
+  "minimum_tie_count": 0,
+  "tied_minima": [],
+  "top_k": 5,
+  "distance_gap": null,
+  "tie_policy": "exact distance equality; query ID, then reference ID",
+  "acceptance_threshold": null
+}

@@ -1,0 +1,235 @@
+[
+  {
+    "path": "experiments/convex_partition/code/benchmark_convex_partition.py",
+    "reason": "Repair repository root after moving experiment script",
+    "before_sha256": "364e00237ffb594b0015b07e71fb40868656394373bbbb14446bd75af81b2758",
+    "after_sha256": "a50f097b6ee45fdda7a97536e8430490f5f848a5beabfbdd808dbdb9d6b5da14"
+  },
+  {
+    "path": "experiments/convex_partition/code/generate_partition_fixtures.py",
+    "reason": "Repair repository root after moving experiment script",
+    "before_sha256": "8a4e18e549a381cb8a363fe17080b9bb86a54cb9cc2f6e39bab9ada934245eba",
+    "after_sha256": "160e43059b60fcde15314ef274055100ec0b2fc27d1a561ad06e1ae57e7794ac"
+  },
+  {
+    "path": "experiments/convex_partition/code/generate_partition_fixtures.py",
+    "reason": "Default experimental fixture generation to a fresh experiment run",
+    "before_sha256": "160e43059b60fcde15314ef274055100ec0b2fc27d1a561ad06e1ae57e7794ac",
+    "after_sha256": "7dbdd86169b87beb1b4efe8a9b68e94ddc51988c0715d69ae3ce1e113388423d"
+  },
+  {
+    "path": "experiments/uav_localization/code/run_crop_rotate_scale.py",
+    "reason": "Keep input image path and route new experiment outputs to timestamped runs",
+    "before_sha256": "1629aa6322cf8edad57359fa8aa999da9a09531a738df66921ef7456b18875aa",
+    "after_sha256": "fe4e1bb824e5a7b7dbc24c2280d8e2141041397965bf61c59369c11dc7723e11"
+  },
+  {
+    "path": "experiments/uav_localization/code/run_pipeline_steps.py",
+    "reason": "Keep input image path and route new experiment outputs to timestamped runs",
+    "before_sha256": "9f3dcca0eece7816aa6db6e505a7980049b0d3bc3a5fac30cc4d78826540ddc9",
+    "after_sha256": "255ba369c5f6e29e8df55487be019e319ca7477edfb4aef51de90da7d29f92f6"
+  },
+  {
+    "path": "experiments/uav_localization/code/run_real_image.py",
+    "reason": "Keep input image path and route new experiment outputs to timestamped runs",
+    "before_sha256": "0c9498b8fb653fa517b55ee2dc5e6777de918330bc48cf041a112c17d3301e03",
+    "after_sha256": "492310ea813211f3e4a37cabcb9b946ecdcf0054657a8e68b2d56cab4e337f36"
+  },
+  {
+    "path": "experiments/uav_localization/code/run_voronoi_consistency.py",
+    "reason": "Keep input image path and route new experiment outputs to timestamped runs",
+    "before_sha256": "6a2a5204981f3220efce04b2a2ce838c5b11cf6d73c69062df1061b12ccd006a",
+    "after_sha256": "2fcdbf88588e38ce660e5731c4188d9b18aa2b901dc5b4cd936e2d46aa4c097b"
+  },
+  {
+    "path": "experiments/uav_localization/code/evaluate_fixed_heading.py",
+    "reason": "Keep input image path and route new experiment outputs to timestamped runs",
+    "before_sha256": "f94a70bed6071a50b64cbde69acf1e6e1d7c5afc5aca6c0fe002a77818ddfa58",
+    "after_sha256": "1c50b9af38c736a7dfe5f9471249cd32c727116d38df2c8eb63e4920975b4554"
+  },
+  {
+    "path": "experiments/uav_localization/code/run_uav_localization.py",
+    "reason": "Keep input image path and route new experiment outputs to timestamped runs",
+    "before_sha256": "18c867f7bc949a9213d418857bb6cd7c7277732154e340f8cf4f48f44acf123c",
+    "after_sha256": "6f1af4cdaab089ae8bd96d79835ea212172c3b9f472d15e7c3e2e3e6ac718307"
+  },
+  {
+    "path": "experiments/convex_partition/rerun_tests.py",
+    "reason": "Repair relocated experiment paths",
+    "before_sha256": "f2a8fe392645e04a5210208acada4d48ee02910ade9fdda05b6c412cfa1a0648",
+    "after_sha256": "4de2e64c80fdaf77cb297f42d70584a1c0ba2a73d3aac24ce914e67ca7b7411f"
+  },
+  {
+    "path": "experiments/convex_partition/verify_results.py",
+    "reason": "Repair relocated experiment paths",
+    "before_sha256": "44a179044fdfb14d42a93e43ab0fb151fbcb1864ba45062d98637d7cf5297a28",
+    "after_sha256": "fb87b65dd572317471f72feaf947737b3a53def52df83f74182f0563c04690b6"
+  },
+  {
+    "path": "experiments/convex_partition/write_index.py",
+    "reason": "Repair relocated experiment paths",
+    "before_sha256": "d71a8dc4e093c7e68d14be901bee9522760059ace01df45c12c39b9df8a04ce8",
+    "after_sha256": "4eea0a1bae1d45db25f8b6f7864d7c4928e753c4449e79372ce04d330dcd8650"
+  },
+  {
+    "path": "experiments/uav_localization/tex-examples/make_tex_tables.py",
+    "reason": "Read archived experiment output from its new location",
+    "before_sha256": "0bb309d214f9ebf3bfbae3c6295927dde0f551a321493803958382e291dfb676",
+    "after_sha256": "f38a35e8408c66fa77eddaf1bf151e0f3ffd3573634baf8567b32ce98b5b7153"
+  },
+  {
+    "path": "experiments/segmentation_comparison/code/compare_segmentations.py",
+    "reason": "Repair compact-set audit provenance lookup",
+    "before_sha256": "1666b1adf16c804e47f5ae83f1c12ac3ce2b08eacdd2ec3d0fe6d413b17cda41",
+    "after_sha256": "e755cb022e231a227cb55d01256e9d1b5aece9a2bfde68821559474747f45fe3"
+  },
+  {
+    "path": "experiments/polygon_boundary_preprocessing/code/ConvexHull/configs/default.json",
+    "reason": "Read unchanged GeoJSON from the relocated output directory",
+    "before_sha256": "9b5e8d24aacc0800003c7470911ec08e90f90eb96e603d8fe52b84491a84f1d1",
+    "after_sha256": "66c9ed22078ac3de45a4400733a3c7696a1f31a87679e8a6cdf263570fcebe6c"
+  },
+  {
+    "path": "experiments/polygon_boundary_preprocessing/code/RDP/configs/default.json",
+    "reason": "Read unchanged GeoJSON from the relocated output directory",
+    "before_sha256": "288a5f21a9ee475c6ff48562a7ec314d5d59f1841e9d96a786ed2960b26f0774",
+    "after_sha256": "74cf4df34d0fc5fb64a2bb4919c4ad8ab4209f028012d00315e1d66b3561fb10"
+  },
+  {
+    "path": "tests/test_fixed_heading.py",
+    "reason": "Repair regression references to moved experiment scripts/artifacts",
+    "before_sha256": "2602b9a7a106ce9ab36e46c625efce88c1993274b23423ab445b1edfed316ddf",
+    "after_sha256": "9469fc0b27b9d148e7b06feb9c6e5007e53102e4801559e8fcb5eb5510c76153"
+  },
+  {
+    "path": "tests/test_polygon_convexity.py",
+    "reason": "Repair regression references to moved experiment scripts/artifacts",
+    "before_sha256": "1c106c229548a7a4f2c3aa7e9dabaacf10d2de3f2bd954f3d8abf4360f6a79b3",
+    "after_sha256": "e0f567f257e1b859e424a7d55933ee3cdfc966f239dd74b26030162b031714ee"
+  },
+  {
+    "path": "tests/test_polygon_partition.py",
+    "reason": "Repair regression references to moved experiment scripts/artifacts",
+    "before_sha256": "2022f89d0d8f46da15080c2815b21a08a9e2240458a5a4a47f2019bdf8c2cc2b",
+    "after_sha256": "5442b63c5156cc3f473d139ab55f66c7dc376658813da08c96eb772b8353284c"
+  },
+  {
+    "path": "tests/test_query_generation.py",
+    "reason": "Repair moved query-generator entry point",
+    "before_sha256": "5997807bd642606e3363f44ba8c1e2925f27e11096828d299c2bdf84d2f40f31",
+    "after_sha256": "1984154c3d40bbc01326ca785186c4e279bc42eeda8fba7377e6df684a049dc5"
+  },
+  {
+    "path": "README.md",
+    "reason": "Repair current usage and artifact paths",
+    "before_sha256": "0caf7a98fb85fa78c33699b1c8d55d38fec914284d2e7481e2ad54fc450147ea",
+    "after_sha256": "b3c1404d60647433b780232f236c367b2c0ec50096c3c576c4a5fcf26922c926"
+  },
+  {
+    "path": "docs/Task01_Convex_and_Algo1/README.md",
+    "reason": "Update current output navigation",
+    "before_sha256": "dcb9ccc2ea69882363f5d37b6eb03737c8833d4573c2eaa5d1ac4bd4e12f99a7",
+    "after_sha256": "103bab871ee317cc95bd6db7442f9951a5020824a66cbe738a831931d50d2569"
+  },
+  {
+    "path": "docs/Task01_Convex_and_Algo1/convex/check_convex/DATA_PIPELINE.md",
+    "reason": "Repair Markdown link targets; preserve historical prose and dates",
+    "before_sha256": "4008c0e260126d25ab7773ed5b20b61444ca3005e18b1d53e26504f361a19379",
+    "after_sha256": "8452eef3da930c3a6c54146d3858729753843340a31c780abc7a8b1fab0b8332"
+  },
+  {
+    "path": "docs/Task01_Convex_and_Algo1/convex/check_convex/TECHNICAL_REPORT.md",
+    "reason": "Repair Markdown link targets; preserve historical prose and dates",
+    "before_sha256": "e2768b2e7ce5f6186bc8ab9e5bfb8e295e5993236bfd1459f8d9f13c920bd4b0",
+    "after_sha256": "928fcf644219ccbb532a6f88c01344b49d8ba5f4794ff89d6c3c3add3862bb07"
+  },
+  {
+    "path": "docs/Task01_Convex_and_Algo1/convex/COMBINED_COMPLEXITY_ANALYSIS.md",
+    "reason": "Repair Markdown link targets; preserve historical prose and dates",
+    "before_sha256": "f82b5f405dbb8c632bdcdb9abc25d49898bf1a1beeb6cefba6db333e1bb2c7a8",
+    "after_sha256": "ddc73e3efcc858090546d77e52b5c7f224da3a63700c1bef3e4a07252381cd59"
+  },
+  {
+    "path": "docs/Task01_Convex_and_Algo1/convex/partition/DATA_PIPELINE.md",
+    "reason": "Repair Markdown link targets; preserve historical prose and dates",
+    "before_sha256": "616ecc4927ead452a8631078c395d32d7af50d00728d8c138856adea8e1c41af",
+    "after_sha256": "8d7316cfcc093817410380d8288e8a169d5d0ea72a268f07af226aa5ad7513c3"
+  },
+  {
+    "path": "docs/Task01_Convex_and_Algo1/convex/partition/TECHNICAL_REPORT.md",
+    "reason": "Repair Markdown link targets; preserve historical prose and dates",
+    "before_sha256": "b9c1ccbba67967375d2df991cefc91fb17966ea900500abf89221bd09cd0df3a",
+    "after_sha256": "ae51783d038c19801f6ea701d4554bc2c8da688c9f6fe0c39f59f3c32aae8ae3"
+  },
+  {
+    "path": "docs/Task01_Convex_and_Algo1/README.md",
+    "reason": "Repair Markdown link targets; preserve historical prose and dates",
+    "before_sha256": "103bab871ee317cc95bd6db7442f9951a5020824a66cbe738a831931d50d2569",
+    "after_sha256": "4772910b98fbba4201e469749f12aaeadf5f1ca33b49fd1819a0411ad7459bf6"
+  },
+  {
+    "path": "experiments/convex_partition/BENCHMARK_COMPARISON_2026_10_09.md",
+    "reason": "Repair Markdown link targets; preserve historical prose and dates",
+    "before_sha256": "aa5185a963d4e03a2f225332de1f6314e50f3228ea47066af6535d7851411d95",
+    "after_sha256": "b28767028a53e6662a415ae01f318b48f0dbed8f906f11725c7efd415276170b"
+  },
+  {
+    "path": "experiments/convex_partition/check_convex/check_convex_non_convex/README.md",
+    "reason": "Repair Markdown link targets; preserve historical prose and dates",
+    "before_sha256": "e732c41854ec31a99ebc075a955aac54016cad214c503d8f10486b00bb9e0dac",
+    "after_sha256": "f979ba469208527d5daa2b0db43ff1c9f5a40dd9246789d2faee2434418659b1"
+  },
+  {
+    "path": "experiments/convex_partition/partition/partition_non_convex/README.md",
+    "reason": "Repair Markdown link targets; preserve historical prose and dates",
+    "before_sha256": "a8303e870bb479fc5fd3618d82d6e3eebd2c9cc643df957cdbcce2031f9c06b8",
+    "after_sha256": "ce599cbb406711496617cad94438cea799eba1e90e83ff984cd9a496205490c1"
+  },
+  {
+    "path": "experiments/convex_partition/README.md",
+    "reason": "Repair Markdown link targets; preserve historical prose and dates",
+    "before_sha256": "9d7f6d9e812304910834512fdd9d2c4becbfa354fec41e2f75659ce923816705",
+    "after_sha256": "cddfd592dfcf32157d77157d7478c55ab15abbc33d9da1e33ac9041f50718973"
+  },
+  {
+    "path": "tests/fixtures/partition/README.md",
+    "reason": "Repair Markdown link targets; preserve historical prose and dates",
+    "before_sha256": "6aa9718f0d73c27a322e69bdcc75468e8b6c3ef18f905c0ab272a9581374d3a2",
+    "after_sha256": "5a4aedeb0a7062a711d06aafe3cd2127ca8803ef225ad0d847636bc69c0c6c48"
+  },
+  {
+    "path": "AGENTS.md",
+    "reason": "Record the owner's experiment-first workflow and new artifact locations",
+    "before_sha256": "dc879953f59d83275edf415f6a7684ea6032578c670b022592a18b4235b65f33",
+    "after_sha256": "9dc8af22bb53f39a97f93c93b39dfc1adc47eb1cd04cdd106ccc1b3d12d0b06c"
+  },
+  {
+    "path": ".gitignore",
+    "reason": "Keep new generated runs ignored while retaining experiment source and archived tracked artifacts",
+    "before_sha256": "c062fa18008d6ccd9ea19e9bb0ae13697c5181354da5e9d2345c2923f25d3567",
+    "after_sha256": "555bbd0090f35151bd02849835d7c9cff8ce178d57371318f21571beaa1fdbe7"
+  },
+  {
+    "path": "python/gvd_uav/polygon_convexity.py",
+    "reason": "Repair only DEFAULT_GEOJSON after the authorized output move; no algorithm change",
+    "before_sha256": "7cfae73d0b06a0fc10f948f97d6b2a282d1621b14f29752ae1ac5c172118d267",
+    "after_sha256": "fc015354578af63fec4504e4f082f5eadd79c10d43ceda1e933e8d4bae6b00a9"
+  },
+  {
+    "path": "README.md",
+    "reason": "Update current CLI examples and experiment policy; fresh outputs under experiments",
+    "before_sha256": "b3c1404d60647433b780232f236c367b2c0ec50096c3c576c4a5fcf26922c926",
+    "after_sha256": "926f931a3fcbc29814d6a8a7dd43f85f0498093bc659714280e3eee32b1a04ef"
+  },
+  {
+    "path": "experiments/convex_partition/rerun_tests.py",
+    "reason": "Route regression replay through the experiment artifact runner",
+    "before_sha256": "4de2e64c80fdaf77cb297f42d70584a1c0ba2a73d3aac24ce914e67ca7b7411f",
+    "after_sha256": "14c0a18359a0523aaef35199f56963c20091b6c4941d91b2de00650010b2fabd"
+  },
+  {
+    "path": "docs/README.md",
+    "reason": "Add current experiment navigation/policy; historical dated text preserved",
+    "after_sha256": "9c77f6838ce1128f758ddf1e5e2645dc5f98d3a19622b584ee4a885d9464e830"
+  }
+]
