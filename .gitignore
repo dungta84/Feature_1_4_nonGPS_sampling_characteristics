@@ -1,4 +1,7 @@
-# Local Python environments and caches
+
+# ==========================================
+# Python environments and caches
+# ==========================================
 /.venv*/
 /venv/
 __pycache__/
@@ -10,7 +13,9 @@ __pycache__/
 .coverage.*
 htmlcov/
 
-# Local tool installations and Windows/CMake build outputs
+# ==========================================
+# Local tools and build outputs
+# ==========================================
 /.tools/
 /.tmp_build/
 /build/
@@ -27,10 +32,33 @@ CMakeFiles/
 CMakeCache.txt
 *.log
 
-# Local editor settings and credentials
+# ==========================================
+# Editor settings and credentials
+# ==========================================
 /.vscode/
 /.idea/
 .env
 .env.*
 !.env.example
 /.claude/
+
+# ==========================================
+# Algorithm 1 - Testing outputs
+# ==========================================
+
+# Ignore everything inside testing
+/experiments/algo_1/testing/**
+
+# ==========================================
+# Reference Query - Generated data
+# ==========================================
+
+# Ignore generated crops and databases
+/experiments/ref_query/cases/*/crops/
+/experiments/ref_query/cases/*/database/
+
+# Exception: can_gio_2
+!/experiments/ref_query/cases/can_gio_2/crops/
+!/experiments/ref_query/cases/can_gio_2/crops/**
+!/experiments/ref_query/cases/can_gio_2/database/
+!/experiments/ref_query/cases/can_gio_2/database/**
