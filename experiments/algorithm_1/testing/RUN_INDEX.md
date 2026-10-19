@@ -113,10 +113,12 @@ Trials là lịch sử/thử nghiệm, không thuộc output chính.
 | Chưa có output riêng của flow chính | - | - |
 
 <details>
-<summary>Trials / lịch sử (13 bộ)</summary>
+<summary>Trials / lịch sử (15 bộ)</summary>
 
 | Lượt thử | Báo cáo và metrics | Hình ảnh |
 |---|---|---|
+| [runs/trials/run_20261019_092237_463424_single_crop](phase_08_localization/runs/trials/run_20261019_092237_463424_single_crop/) | [query_candidates/metrics/summary.json](phase_08_localization/runs/trials/run_20261019_092237_463424_single_crop/query_candidates/metrics/summary.json) · [query_candidates/summary.md](phase_08_localization/runs/trials/run_20261019_092237_463424_single_crop/query_candidates/summary.md) · [query_descriptor/metrics/summary.json](phase_08_localization/runs/trials/run_20261019_092237_463424_single_crop/query_descriptor/metrics/summary.json) · [summary.json](phase_08_localization/runs/trials/run_20261019_092237_463424_single_crop/summary.json) | [figures/localization.png](phase_08_localization/runs/trials/run_20261019_092237_463424_single_crop/figures/localization.png) · [input/query.png](phase_08_localization/runs/trials/run_20261019_092237_463424_single_crop/input/query.png) · [query_candidates/figures/candidates_no_edt.png](phase_08_localization/runs/trials/run_20261019_092237_463424_single_crop/query_candidates/figures/candidates_no_edt.png) |
+| [runs/trials/pdf_review_20261019_091516](phase_08_localization/runs/trials/pdf_review_20261019_091516/) | - | [paper_page_10.png](phase_08_localization/runs/trials/pdf_review_20261019_091516/paper_page_10.png) · [paper_page_11.png](phase_08_localization/runs/trials/pdf_review_20261019_091516/paper_page_11.png) · [paper_page_8.png](phase_08_localization/runs/trials/pdf_review_20261019_091516/paper_page_8.png) |
 | [results/trials/output_verification_20261002](phase_08_localization/results/trials/output_verification_20261002/) | - | - |
 | [results/trials/output_steps](phase_08_localization/results/trials/output_steps/) | [steps_report.json](phase_08_localization/results/trials/output_steps/steps_report.json) | [figure_steps.png](phase_08_localization/results/trials/output_steps/figure_steps.png) |
 | [results/trials/output_real](phase_08_localization/results/trials/output_real/) | [results_real.json](phase_08_localization/results/trials/output_real/results_real.json) | [figure_real_image.png](phase_08_localization/results/trials/output_real/figure_real_image.png) |

@@ -19,3 +19,20 @@ Các module sẽ triển khai trong experiment sau khi chốt contract: `code/lo
 - [pose.py](../../../../python/gvd_uav/pose.py): `match_pose`.
 
 Production functions chỉ được liên kết ở đây, không sao chép hoặc tách thuật toán trong lần sắp xếp này.
+
+## Authorized single-crop experiment — 2026-10-19
+
+The owner approved the Phase 07 tau60/R60 pixel database (41 entries), a separate
+233x299 PNG query, fixed weights lambda_g=1/lambda_a=0.5, independent RGB candidate
+detection and raw two-block integration. Exhaustive Phase 07 matching feeds
+`localization.py`; Algorithm 1 returns the matched reference candidate pixel
+coordinate. `image_center_extension` separately assumes equal scale/zero rotation.
+`evaluation.py` reads crop ground truth only after prediction is frozen on disk.
+Both coordinate conventions, candidate/centre errors in pixels, Top-k, global
+runner-up/ties, empty outcomes, timings and hashes are exported.
+
+No GPS/map transform is invented, no production/native geometry is changed,
+and the approved tau80/R80 bundles remain unchanged. The historical status above
+describes the earlier baseline organization. This subset is a numerical pixel
+experiment, not full georeferenced Algorithm 1 or independent flight validation.
+See [commands, outputs and measured results](SINGLE_CROP_LOCALIZATION.md).

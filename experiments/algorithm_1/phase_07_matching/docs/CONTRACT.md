@@ -29,3 +29,15 @@ query fields and integrals are independently computed on the lossless crop.
 All outputs are fresh trials. No Phase 08 work or production algorithm change.
 Weights are caller-required in the distance interface; no ranking is executed.
 See [current guide](../README.md) for coordinates, selection and validation.
+
+## Authorized exhaustive ranking — 2026-10-19
+
+`rank_candidates()` implements all-pairs weighted Euclidean retrieval on raw
+64+64 vectors, per-query Top-k and the global argmin. Weights are supplied before
+evaluation. IDs remain mapped to original NPZ rows. Exact minimum ties are flagged;
+the representative is ordered by query ID, then reference ID. Empty inputs have
+explicit outcomes. Runner-up means the second globally ranked pair.
+No ratio/distance acceptance threshold or confidence calibration is added.
+The Phase 08 caller uses the existing tau60/R60 database and independently
+detected RGB crop candidates; see its [guide](../../phase_08_localization/docs/SINGLE_CROP_LOCALIZATION.md).
+The dated sections above retain their earlier scope; production is unchanged.

@@ -1,5 +1,9 @@
 # Algorithm 1 — quản lý theo phase
 
+2026-10-19: [Single-crop pixel localization](phase_08_localization/docs/SINGLE_CROP_LOCALIZATION.md)
+nối raw-128D exhaustive ranking với candidate lookup và centre extension riêng.
+Query phát hiện candidates độc lập; chưa có georeference/flight validation.
+
 2026-10-18: [Reusable phases 01-07, tau/R sweeps and configurable crop](docs/REUSABLE_PIPELINE.md).
 
 2026-10-14: [Testing](testing/README.md) chứa output so sánh và báo cáo của lượt

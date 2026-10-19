@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "scope": "phase organization and legacy baseline execution",
+  "scope": "phase contracts, reusable experimental tools and labelled legacy baselines",
   "production_reorganization": false,
   "phases": [
     {
@@ -203,7 +203,7 @@
         "parameter_sweep": "run_pipeline.py",
         "single_crop": "phase_07_matching/code/run_single_crop.py"
       },
-      "algorithm_1_status": "configurable_database_query_and_weighted_distance_interface; localization_not_integrated",
+      "algorithm_1_status": "raw_two_block_database_and_exhaustive_ranking_implemented; pixel_localization_caller_in_phase_08",
       "production_sources": [
         {
           "file": "python/gvd_uav/uav_localization.py",
@@ -238,9 +238,10 @@
         "real_image": "phase_08_localization/code/run_real_image.py",
         "crop_rotate_scale": "phase_08_localization/code/run_crop_rotate_scale.py",
         "synthetic_localization": "phase_08_localization/code/run_uav_localization.py",
-        "voronoi_consistency": "phase_08_localization/code/run_voronoi_consistency.py"
+        "voronoi_consistency": "phase_08_localization/code/run_voronoi_consistency.py",
+        "single_crop_algorithm_1": "phase_08_localization/code/run_algorithm_1.py"
       },
-      "algorithm_1_status": "not_implemented",
+      "algorithm_1_status": "experimental_pixel_candidate_lookup_and_center_extension; no_georeferenced_flight_validation",
       "production_sources": [
         {
           "file": "python/gvd_uav/reference_map.py",

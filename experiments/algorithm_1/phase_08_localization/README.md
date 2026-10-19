@@ -1,4 +1,8 @@
-> **Phase 08: Map position và evaluation.** Xem [contract](docs/CONTRACT.md), [code](code/), [config](configs/phase.json) và [phase index](../README.md). Algorithm 1 chưa được triển khai; script hiện có là baseline legacy.
+> **Phase 08: Map position và evaluation.** 2026-10-19: [raw-128D single-crop pixel localization](docs/SINGLE_CROP_LOCALIZATION.md) đã triển khai và chạy với query candidates phát hiện độc lập. Xem [contract](docs/CONTRACT.md), [code](code/), [config](configs/phase.json) và [phase index](../README.md). Chưa có georeferenced/flight validation.
+
+Runner mới: `code/run_algorithm_1.py`; config:
+`configs/single_crop_tau60_R60.json`. Luồng trả candidate reference theo paper
+và tâm ảnh như extension riêng. Các script trong bảng bên dưới là baseline legacy.
 
 # UAV / pipeline experiments
 
