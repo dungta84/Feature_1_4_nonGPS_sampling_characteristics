@@ -5,7 +5,7 @@ from PIL import Image
 
 from experiments.algo_1.common import new_run_path, long_path, sha256, write_json
 from experiments.algo_1.run_end_to_end import crop_rectangle
-from experiments.reference_query_workspace.run import (
+from experiments.ref_query.common import (
     HERE, safe_name, contained, load_case, draw_locations, manifest,
 )
 from gvd_uav.image_io import generate_query

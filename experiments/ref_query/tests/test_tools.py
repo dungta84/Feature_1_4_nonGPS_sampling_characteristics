@@ -6,8 +6,8 @@ from PIL import Image
 import pytest
 
 from experiments.algo_1.common import ROOT, long_path, read_json, sha256, write_json
-from experiments.reference_query_workspace import crop, database, locate
-from experiments.reference_query_workspace import run as workspace
+from experiments.ref_query import crop, database, locate
+from experiments.ref_query import common as workspace
 
 
 def case_config(case, reference='reference.png', **extra):

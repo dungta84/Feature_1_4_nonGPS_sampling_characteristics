@@ -4,7 +4,7 @@ Quy ước được chủ repository chốt ngày **2026-10-11**: mọi thử ng
 
 | Nhóm | Nội dung |
 |---|---|
-| [Reference / crop workspace](reference_query_workspace/README.md) | Mỗi ảnh lớn có nhiều crop theo tọa độ; dùng chung database và lưu output riêng cho từng crop |
+| [Reference / crop workspace](ref_query/README.md) | Mỗi ảnh lớn có nhiều crop theo tọa độ; dùng chung database và lưu output riêng cho từng crop |
 | [Algorithm 1 ? 8 phase](algorithm_1/README.md) | Input ? fields ? C_k ? GVD ? candidates ? descriptor ? matching ? position |
 | [Phase 02 ? segmentation](algorithm_1/phase_02_segmentation/README.md) | HSV + Components, Lab + Components, Lab + Watershed; overlay trên ảnh gốc |
 | [Phase 03 ? compact sets](algorithm_1/phase_03_compact_sets/README.md) | Audit compact sets, figures, geometry, metrics và script/log của lượt cũ |

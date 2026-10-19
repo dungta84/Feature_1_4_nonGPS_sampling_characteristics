@@ -9,8 +9,6 @@ Mỗi folder `cases/<ten_bo_anh>/` có **một ảnh reference lớn**. Có ba t
 | `locate.py` | Truy xuất vị trí ảnh crop trong một database đã chọn | Không |
 
 Cả ba chạy từ repository root bằng `.venv312/Scripts/python.exe -B -m`.
-`run.py` vẫn giữ cách chạy gộp nhiều crop trước đây; cách đó dựng database mới
-mỗi lượt. Dùng ba tool bên dưới khi muốn lưu database và truy xuất nhiều lần.
 
 ## 1. Đặt ảnh reference và cấu hình
 
@@ -60,13 +58,13 @@ các tọa độ crop người dùng nhập và vị trí trong báo cáo dùng 
 Ví dụ tạo một crop 256 × 256 px tại góc trên trái của reference:
 
 ```powershell
-.venv312/Scripts/python.exe -B -m experiments.reference_query_workspace.crop --case can_gio --name crop_01 --x0 0 --y0 0 --width 256 --height 256
+.venv312/Scripts/python.exe -B -m experiments.ref_query.crop --case can_gio --name crop_01 --x0 0 --y0 0 --width 256 --height 256
 ```
 
 Hoặc xuất tất cả crop trong `config.json`:
 
 ```powershell
-.venv312/Scripts/python.exe -B -m experiments.reference_query_workspace.crop --case can_gio --from-config
+.venv312/Scripts/python.exe -B -m experiments.ref_query.crop --case can_gio --from-config
 ```
 
 Kết quả nằm trong `cases/can_gio/crops/crop_01/input/run/`:
@@ -97,7 +95,7 @@ trong ảnh. Config mẫu có crop thứ hai kết thúc tại (384, 384), nên 
 ## 4. Tool tạo database descriptors
 
 ```powershell
-.venv312/Scripts/python.exe -B -m experiments.reference_query_workspace.database --case can_gio
+.venv312/Scripts/python.exe -B -m experiments.ref_query.database --case can_gio
 ```
 
 Tool chỉ xử lý ảnh lớn, không tạo hoặc xử lý các crop. Với mặc định, nó dùng
@@ -125,19 +123,19 @@ Database được giữ nguyên để dùng nhiều lần. Tạo lại sẽ ra `
 Dùng crop đã xuất ở bước 3 và database ở bước 4:
 
 ```powershell
-.venv312/Scripts/python.exe -B -m experiments.reference_query_workspace.locate --case can_gio --database-run run --crop crop_01 --crop-run run
+.venv312/Scripts/python.exe -B -m experiments.ref_query.locate --case can_gio --database-run run --crop crop_01 --crop-run run
 ```
 
 Muốn đo thêm sai số so với vị trí crop thật, thêm `--evaluate`:
 
 ```powershell
-.venv312/Scripts/python.exe -B -m experiments.reference_query_workspace.locate --case can_gio --database-run run --crop crop_01 --crop-run run --evaluate
+.venv312/Scripts/python.exe -B -m experiments.ref_query.locate --case can_gio --database-run run --crop crop_01 --crop-run run --evaluate
 ```
 
 Tool cũng nhận ảnh crop RGB có sẵn, không cần tạo bằng tool crop:
 
 ```powershell
-.venv312/Scripts/python.exe -B -m experiments.reference_query_workspace.locate --case can_gio --database-run run --query path/to/query.png --name query_external
+.venv312/Scripts/python.exe -B -m experiments.ref_query.locate --case can_gio --database-run run --query path/to/query.png --name query_external
 ```
 
 Đường dẫn `--query` tính từ nơi chạy lệnh; đường dẫn tuyệt đối cũng được chấp nhận.
@@ -166,20 +164,7 @@ Tool in vị trí tâm dự đoán với tọa độ pixel gốc trên trái. JS
 các trường gốc dưới trái có tên chỉ rõ quy ước. Candidate khớp và ước lượng tâm
 ảnh là hai kết quả riêng, không gộp chúng thành một tọa độ.
 
-## 6. Chạy gộp, trạng thái và giới hạn
-
-Cách chạy gộp cũ vẫn dùng được:
-
-```powershell
-.venv312/Scripts/python.exe -B -m experiments.reference_query_workspace.run --case can_gio
-.venv312/Scripts/python.exe -B -m experiments.reference_query_workspace.run --all
-.venv312/Scripts/python.exe -B -m experiments.reference_query_workspace.run --case can_gio --prepare-only
-```
-
-Chạy gộp lưu reference mới trong `output/run/reference`, không dùng database
-riêng ở `database/run`. Crop của chạy gộp nằm trong output của lượt chạy đó;
-`locate --crop` nhận crop được xuất bằng `crop.py`. Nếu muốn dùng ảnh từ output
-chạy gộp hoặc ảnh bất kỳ khác, truyền đường dẫn ảnh bằng `--query`.
+## 6. Trạng thái và giới hạn
 
 Các tool hỗ trợ `--cases-root <folder>` để chọn một nơi chứa case khác.
 Mọi nơi sinh kết quả dùng `run`, `run_2`, ...; không timestamp và không ghi đè.
@@ -194,10 +179,9 @@ phải tọa độ GPS. Các crop cùng ảnh không xác nhận độ chính x�
 
 Các tool độc lập trả `0` khi hoàn tất thành công (`locate`: trạng thái matched),
 `2` khi không có candidates/matching duy nhất hoặc CLI/config không hợp lệ.
-Chạy gộp tiếp tục các crop còn lại khi một crop lỗi; lỗi xử lý trả `1`.
 
 ## Kiểm tra
 
 ```powershell
-.venv312/Scripts/python.exe -B experiments/run_tests.py experiments/reference_query_workspace/tests
+.venv312/Scripts/python.exe -B experiments/run_tests.py experiments/ref_query/tests
 ```
