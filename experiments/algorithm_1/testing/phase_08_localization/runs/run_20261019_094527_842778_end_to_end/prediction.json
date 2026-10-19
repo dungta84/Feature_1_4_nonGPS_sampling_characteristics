@@ -1,0 +1,51 @@
+{
+  "status": "matched",
+  "prediction": {
+    "georeferenced": false,
+    "coordinate_units": "pixels",
+    "candidate": {
+      "query_id": 5,
+      "reference_id": 26,
+      "distance": 13.256080785655817,
+      "query_px_lower_left": [
+        113.23591595207404,
+        122.24249309047934
+      ],
+      "query_px_upper_left": [
+        113.23591595207404,
+        176.75750690952066
+      ],
+      "reference_px_lower_left": [
+        247.73983911611774,
+        469.0366214384724
+      ],
+      "reference_px_upper_left": [
+        247.73983911611774,
+        625.9633785615276
+      ]
+    },
+    "image_center_extension": {
+      "reference_px_lower_left": [
+        251.00392316404373,
+        496.294128347993
+      ],
+      "reference_px_upper_left": [
+        251.00392316404373,
+        598.705871652007
+      ],
+      "footprint_ref_lower_left_xywh": [
+        134.5039231640437,
+        346.7941283479931,
+        233,
+        299
+      ],
+      "assumptions": {
+        "same_scale": true,
+        "relative_rotation_degrees": 0
+      },
+      "formula": "reference_candidate + query_image_center - query_candidate",
+      "part_of_algorithm_1": false
+    }
+  },
+  "reference_image_id": "experiments/algorithm_1/testing/phase_08_localization/runs/trials/run_20261019_094527_842778_end_to_end/input/reference.png"
+}

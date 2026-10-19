@@ -1,0 +1,3308 @@
+[
+  {
+    "active_region_ids": [
+      41,
+      56,
+      59
+    ],
+    "seed_px": [
+      536.0,
+      12.0
+    ],
+    "solution_px": [
+      537.0564525332983,
+      11.273617314293334
+    ],
+    "solver_success": true,
+    "residual_px": 1.1546319456101628e-13,
+    "min_jacobian_singular_value": 0.7035638910777997,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      14,
+      33,
+      67
+    ],
+    "seed_px": [
+      230.0,
+      20.0
+    ],
+    "solution_px": [
+      231.0210013990924,
+      20.678383524050318
+    ],
+    "solver_success": true,
+    "residual_px": 0.0,
+    "min_jacobian_singular_value": 0.5586426312531675,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      41,
+      59,
+      65
+    ],
+    "seed_px": [
+      446.0,
+      34.0
+    ],
+    "solution_px": [
+      446.7616814397579,
+      34.763944237880644
+    ],
+    "solver_success": true,
+    "residual_px": 1.9984014443252818e-14,
+    "min_jacobian_singular_value": 0.5686363823019832,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      14,
+      64,
+      65
+    ],
+    "seed_px": [
+      442.0,
+      40.0
+    ],
+    "solution_px": [
+      442.06362112774843,
+      40.09697308272258
+    ],
+    "solver_success": true,
+    "residual_px": 4.440892098500626e-14,
+    "min_jacobian_singular_value": 1.3015386660362604,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      41,
+      64,
+      65
+    ],
+    "seed_px": [
+      444.0,
+      40.0
+    ],
+    "solution_px": [
+      442.5679758308157,
+      39.98489425981874
+    ],
+    "solver_success": true,
+    "residual_px": 7.771561172376096e-14,
+    "min_jacobian_singular_value": 1.2324937780752445,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      18,
+      27,
+      49
+    ],
+    "seed_px": [
+      860.0,
+      44.0
+    ],
+    "solution_px": [
+      860.6148538790663,
+      43.40928297275252
+    ],
+    "solver_success": true,
+    "residual_px": 5.440092820663267e-14,
+    "min_jacobian_singular_value": 0.8768920104797476,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      8,
+      14,
+      67
+    ],
+    "seed_px": [
+      280.0,
+      54.0
+    ],
+    "solution_px": [
+      279.7554660118151,
+      54.76922287912596
+    ],
+    "solver_success": true,
+    "residual_px": 5.551115123125783e-14,
+    "min_jacobian_singular_value": 1.230382306025884,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      9,
+      15,
+      33
+    ],
+    "seed_px": [
+      130.0,
+      60.0
+    ],
+    "solution_px": [
+      130.13519452346802,
+      59.557656257771875
+    ],
+    "solver_success": true,
+    "residual_px": 6.661338147750939e-15,
+    "min_jacobian_singular_value": 1.176543059126357,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      18,
+      40,
+      49
+    ],
+    "seed_px": [
+      836.0,
+      64.0
+    ],
+    "solution_px": [
+      835.3750299464965,
+      64.25542487462857
+    ],
+    "solver_success": true,
+    "residual_px": 3.774758283725532e-14,
+    "min_jacobian_singular_value": 1.0266681416789143,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      15,
+      33,
+      34
+    ],
+    "seed_px": [
+      136.0,
+      68.0
+    ],
+    "solution_px": [
+      137.15497016005023,
+      67.70662688006696
+    ],
+    "solver_success": true,
+    "residual_px": 2.6645352591003757e-14,
+    "min_jacobian_singular_value": 0.8916743731153169,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      39,
+      56,
+      57
+    ],
+    "seed_px": [
+      576.0,
+      68.0
+    ],
+    "solution_px": [
+      576.185054308107,
+      67.88749086150075
+    ],
+    "solver_success": true,
+    "residual_px": 1.554312234475219e-14,
+    "min_jacobian_singular_value": 1.1979397133217446,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      33,
+      34,
+      67
+    ],
+    "seed_px": [
+      210.0,
+      74.0
+    ],
+    "solution_px": [
+      210.94820737815436,
+      75.05807297853877
+    ],
+    "solver_success": true,
+    "residual_px": 2.55351295663786e-14,
+    "min_jacobian_singular_value": 1.3992255196631591,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      16,
+      18,
+      40
+    ],
+    "seed_px": [
+      758.0,
+      76.0
+    ],
+    "solution_px": [
+      758.2439185356799,
+      76.49911949461175
+    ],
+    "solver_success": true,
+    "residual_px": 8.881784197001252e-15,
+    "min_jacobian_singular_value": 0.5850666070033103,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      8,
+      34,
+      67
+    ],
+    "seed_px": [
+      212.0,
+      78.0
+    ],
+    "solution_px": [
+      211.94236879600152,
+      77.37796507240924
+    ],
+    "solver_success": true,
+    "residual_px": 6.550315845288424e-14,
+    "min_jacobian_singular_value": 1.2741660855606443,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      9,
+      10,
+      15
+    ],
+    "seed_px": [
+      36.0,
+      84.0
+    ],
+    "solution_px": [
+      36.41882353681183,
+      83.19804973671702
+    ],
+    "solver_success": true,
+    "residual_px": 6.106226635438361e-15,
+    "min_jacobian_singular_value": 1.066344723056486,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      16,
+      39,
+      57
+    ],
+    "seed_px": [
+      658.0,
+      88.0
+    ],
+    "solution_px": [
+      658.2241805767823,
+      88.4819552077076
+    ],
+    "solver_success": true,
+    "residual_px": 7.105427357601002e-14,
+    "min_jacobian_singular_value": 0.2807659022033817,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      41,
+      64,
+      72
+    ],
+    "seed_px": [
+      470.0,
+      96.0
+    ],
+    "solution_px": [
+      469.9034081068258,
+      94.77115206816667
+    ],
+    "solver_success": true,
+    "residual_px": 4.440892098500626e-15,
+    "min_jacobian_singular_value": 1.1629399665049678,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      16,
+      39,
+      71
+    ],
+    "seed_px": [
+      664.0,
+      100.0
+    ],
+    "solution_px": [
+      665.571581024567,
+      99.8662737679593
+    ],
+    "solver_success": true,
+    "residual_px": 3.552713678800501e-14,
+    "min_jacobian_singular_value": 0.48103575372105245,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      16,
+      54,
+      71
+    ],
+    "seed_px": [
+      668.0,
+      102.0
+    ],
+    "solution_px": [
+      668.4066152859755,
+      101.48231612526907
+    ],
+    "solver_success": true,
+    "residual_px": 8.881784197001252e-15,
+    "min_jacobian_singular_value": 0.19496442813124146,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      15,
+      34,
+      53
+    ],
+    "seed_px": [
+      144.0,
+      114.0
+    ],
+    "solution_px": [
+      143.77027898448137,
+      114.03908117741538
+    ],
+    "solver_success": true,
+    "residual_px": 1.970645868709653e-14,
+    "min_jacobian_singular_value": 1.0858314121570392,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      39,
+      41,
+      56
+    ],
+    "seed_px": [
+      520.0,
+      114.0
+    ],
+    "solution_px": [
+      520.0081228974184,
+      115.34214655161955
+    ],
+    "solver_success": true,
+    "residual_px": 3.9968028886505635e-14,
+    "min_jacobian_singular_value": 0.5017376786456519,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      16,
+      40,
+      54
+    ],
+    "seed_px": [
+      722.0,
+      114.0
+    ],
+    "solution_px": [
+      720.7537471339787,
+      113.34409400472012
+    ],
+    "solver_success": true,
+    "residual_px": 1.7763568394002505e-13,
+    "min_jacobian_singular_value": 1.1688635160853602,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      39,
+      41,
+      72
+    ],
+    "seed_px": [
+      520.0,
+      116.0
+    ],
+    "solution_px": [
+      519.9271326858195,
+      115.56042650251048
+    ],
+    "solver_success": true,
+    "residual_px": 7.549516567451064e-14,
+    "min_jacobian_singular_value": 0.9560902454701817,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      8,
+      14,
+      64
+    ],
+    "seed_px": [
+      408.0,
+      118.0
+    ],
+    "solution_px": [
+      407.057708110584,
+      117.21139340654156
+    ],
+    "solver_success": true,
+    "residual_px": 3.9968028886505635e-14,
+    "min_jacobian_singular_value": 0.7397555905642984,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      8,
+      34,
+      53
+    ],
+    "seed_px": [
+      194.0,
+      128.0
+    ],
+    "solution_px": [
+      194.10502329567558,
+      129.10102567383234
+    ],
+    "solver_success": true,
+    "residual_px": 1.7430501486614958e-13,
+    "min_jacobian_singular_value": 0.8330142156818808,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      8,
+      55,
+      64
+    ],
+    "seed_px": [
+      420.0,
+      134.0
+    ],
+    "solution_px": [
+      419.1502961426294,
+      132.8055326885141
+    ],
+    "solver_success": true,
+    "residual_px": 1.5543122344752192e-13,
+    "min_jacobian_singular_value": 1.0659934279730416,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      55,
+      64,
+      72
+    ],
+    "seed_px": [
+      434.0,
+      136.0
+    ],
+    "solution_px": [
+      432.67447744767964,
+      136.3412801297433
+    ],
+    "solver_success": true,
+    "residual_px": 5.773159728050814e-14,
+    "min_jacobian_singular_value": 0.8108803625502989,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      40,
+      43,
+      49
+    ],
+    "seed_px": [
+      854.0,
+      136.0
+    ],
+    "solution_px": [
+      854.5,
+      136.06003604326492
+    ],
+    "solver_success": true,
+    "residual_px": 5.551115123125783e-14,
+    "min_jacobian_singular_value": 1.029064964877161,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      40,
+      54,
+      84
+    ],
+    "seed_px": [
+      736.0,
+      140.0
+    ],
+    "solution_px": [
+      736.0268105133529,
+      140.40180095774895
+    ],
+    "solver_success": true,
+    "residual_px": 1.0658141036401503e-13,
+    "min_jacobian_singular_value": 0.5750167466652951,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      13,
+      40,
+      84
+    ],
+    "seed_px": [
+      788.0,
+      178.0
+    ],
+    "solution_px": [
+      788.9854738125518,
+      178.69257185728227
+    ],
+    "solver_success": true,
+    "residual_px": 1.4210854715202004e-13,
+    "min_jacobian_singular_value": 0.7035121103461432,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      12,
+      15,
+      53
+    ],
+    "seed_px": [
+      126.0,
+      180.0
+    ],
+    "solution_px": [
+      125.85467266979812,
+      179.1662730271409
+    ],
+    "solver_success": true,
+    "residual_px": 1.7763568394002505e-14,
+    "min_jacobian_singular_value": 0.8656376250906658,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      8,
+      12,
+      53
+    ],
+    "seed_px": [
+      194.0,
+      180.0
+    ],
+    "solution_px": [
+      194.0199114639013,
+      179.00145240694624
+    ],
+    "solver_success": true,
+    "residual_px": 7.549516567451064e-14,
+    "min_jacobian_singular_value": 1.3187536625807441,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      13,
+      40,
+      43
+    ],
+    "seed_px": [
+      806.0,
+      182.0
+    ],
+    "solution_px": [
+      806.7944720330943,
+      182.99815789278404
+    ],
+    "solver_success": true,
+    "residual_px": 3.9968028886505635e-14,
+    "min_jacobian_singular_value": 0.9729650152517184,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      13,
+      54,
+      84
+    ],
+    "seed_px": [
+      722.0,
+      184.0
+    ],
+    "solution_px": [
+      722.2575097117787,
+      182.51508172082055
+    ],
+    "solver_success": true,
+    "residual_px": 6.88338275267597e-14,
+    "min_jacobian_singular_value": 0.7090981700583677,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      10,
+      12,
+      15
+    ],
+    "seed_px": [
+      110.0,
+      186.0
+    ],
+    "solution_px": [
+      110.60600856690759,
+      185.32001641765174
+    ],
+    "solver_success": true,
+    "residual_px": 3.108624468950438e-14,
+    "min_jacobian_singular_value": 1.3919623980945413,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      39,
+      54,
+      71
+    ],
+    "seed_px": [
+      566.0,
+      186.0
+    ],
+    "solution_px": [
+      564.3601442694853,
+      187.26726781041972
+    ],
+    "solver_success": true,
+    "residual_px": 3.552713678800501e-14,
+    "min_jacobian_singular_value": 0.21642211109091403,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      8,
+      12,
+      89
+    ],
+    "seed_px": [
+      204.0,
+      188.0
+    ],
+    "solution_px": [
+      203.89241006978966,
+      187.96205034894834
+    ],
+    "solver_success": true,
+    "residual_px": 4.218847493575595e-14,
+    "min_jacobian_singular_value": 0.5373549802688039,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      39,
+      54,
+      71
+    ],
+    "seed_px": [
+      564.0,
+      188.0
+    ],
+    "solution_px": [
+      564.3601442694853,
+      187.26726781041967
+    ],
+    "solver_success": true,
+    "residual_px": 7.105427357601002e-14,
+    "min_jacobian_singular_value": 0.21642211349701992,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      39,
+      54,
+      72
+    ],
+    "seed_px": [
+      558.0,
+      192.0
+    ],
+    "solution_px": [
+      559.0301393366524,
+      191.32081314316443
+    ],
+    "solver_success": true,
+    "residual_px": 2.6645352591003757e-14,
+    "min_jacobian_singular_value": 1.0504403809573877,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      45,
+      54,
+      72
+    ],
+    "seed_px": [
+      558.0,
+      196.0
+    ],
+    "solution_px": [
+      557.4469161404745,
+      196.76883588288277
+    ],
+    "solver_success": true,
+    "residual_px": 6.217248937900877e-14,
+    "min_jacobian_singular_value": 1.259704299656452,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      13,
+      43,
+      95
+    ],
+    "seed_px": [
+      820.0,
+      204.0
+    ],
+    "solution_px": [
+      820.5971441903828,
+      202.95828651422968
+    ],
+    "solver_success": true,
+    "residual_px": 7.105427357601002e-14,
+    "min_jacobian_singular_value": 0.39808856251659946,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      45,
+      55,
+      72
+    ],
+    "seed_px": [
+      492.0,
+      206.0
+    ],
+    "solution_px": [
+      492.8318759003111,
+      206.41410164909897
+    ],
+    "solver_success": true,
+    "residual_px": 2.6645352591003757e-14,
+    "min_jacobian_singular_value": 0.74428452655003,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      8,
+      12,
+      89
+    ],
+    "seed_px": [
+      230.0,
+      214.0
+    ],
+    "solution_px": [
+      229.75355191686805,
+      215.15071038337362
+    ],
+    "solver_success": true,
+    "residual_px": 2.4980018054066022e-14,
+    "min_jacobian_singular_value": 0.9343495636564668,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      43,
+      78,
+      95
+    ],
+    "seed_px": [
+      862.0,
+      224.0
+    ],
+    "solution_px": [
+      861.6733802184531,
+      224.90165962957965
+    ],
+    "solver_success": true,
+    "residual_px": 5.551115123125783e-14,
+    "min_jacobian_singular_value": 1.0039733710371392,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      25,
+      45,
+      55
+    ],
+    "seed_px": [
+      462.0,
+      232.0
+    ],
+    "solution_px": [
+      461.1253249569164,
+      232.12489168102786
+    ],
+    "solver_success": true,
+    "residual_px": 4.440892098500626e-15,
+    "min_jacobian_singular_value": 0.7630692696537195,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      8,
+      25,
+      55
+    ],
+    "seed_px": [
+      440.0,
+      238.0
+    ],
+    "solution_px": [
+      440.70388638134074,
+      237.81838463012096
+    ],
+    "solver_success": true,
+    "residual_px": 3.108624468950438e-14,
+    "min_jacobian_singular_value": 1.4007452891621,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      13,
+      78,
+      95
+    ],
+    "seed_px": [
+      850.0,
+      240.0
+    ],
+    "solution_px": [
+      850.9953369074437,
+      240.66836406477228
+    ],
+    "solver_success": true,
+    "residual_px": 6.661338147750939e-15,
+    "min_jacobian_singular_value": 1.234760349941812,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      11,
+      13,
+      78
+    ],
+    "seed_px": [
+      862.0,
+      278.0
+    ],
+    "solution_px": [
+      862.8049880144702,
+      278.17389887757787
+    ],
+    "solver_success": true,
+    "residual_px": 9.547918011776346e-14,
+    "min_jacobian_singular_value": 0.6647868331045356,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      13,
+      45,
+      54
+    ],
+    "seed_px": [
+      608.0,
+      286.0
+    ],
+    "solution_px": [
+      608.1661748844447,
+      286.05056514634873
+    ],
+    "solver_success": true,
+    "residual_px": 3.552713678800501e-14,
+    "min_jacobian_singular_value": 0.7712399049662416,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      10,
+      12,
+      93
+    ],
+    "seed_px": [
+      54.0,
+      294.0
+    ],
+    "solution_px": [
+      52.7896524329504,
+      294.4102095725247
+    ],
+    "solver_success": true,
+    "residual_px": 1.7763568394002505e-14,
+    "min_jacobian_singular_value": 0.8575592722374398,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      13,
+      45,
+      74
+    ],
+    "seed_px": [
+      608.0,
+      296.0
+    ],
+    "solution_px": [
+      608.4637189346392,
+      295.851884926997
+    ],
+    "solver_success": true,
+    "residual_px": 1.0658141036401503e-13,
+    "min_jacobian_singular_value": 0.9541407554453266,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      8,
+      12,
+      82
+    ],
+    "seed_px": [
+      268.0,
+      312.0
+    ],
+    "solution_px": [
+      268.7287547497756,
+      311.4912377857705
+    ],
+    "solver_success": true,
+    "residual_px": 7.993605777301127e-14,
+    "min_jacobian_singular_value": 1.2045846190141927,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      22,
+      25,
+      45
+    ],
+    "seed_px": [
+      530.0,
+      320.0
+    ],
+    "solution_px": [
+      530.2399959967968,
+      320.7600040032032
+    ],
+    "solver_success": true,
+    "residual_px": 8.659739592076221e-14,
+    "min_jacobian_singular_value": 0.41419678565311996,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      22,
+      45,
+      74
+    ],
+    "seed_px": [
+      572.0,
+      320.0
+    ],
+    "solution_px": [
+      572.842835011619,
+      320.32804027885356
+    ],
+    "solver_success": true,
+    "residual_px": 1.4210854715202004e-13,
+    "min_jacobian_singular_value": 0.9631529682240074,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      8,
+      25,
+      100
+    ],
+    "seed_px": [
+      358.0,
+      324.0
+    ],
+    "solution_px": [
+      356.894141331429,
+      323.10585866857105
+    ],
+    "solver_success": true,
+    "residual_px": 4.218847493575595e-14,
+    "min_jacobian_singular_value": 0.8270247659166732,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      8,
+      82,
+      100
+    ],
+    "seed_px": [
+      334.0,
+      328.0
+    ],
+    "solution_px": [
+      335.17217836938545,
+      328.17685084858107
+    ],
+    "solver_success": true,
+    "residual_px": 7.993605777301127e-14,
+    "min_jacobian_singular_value": 1.313132699409011,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      12,
+      82,
+      92
+    ],
+    "seed_px": [
+      270.0,
+      358.0
+    ],
+    "solution_px": [
+      269.68347940958716,
+      357.0363703333081
+    ],
+    "solver_success": true,
+    "residual_px": 1.3322676295501878e-14,
+    "min_jacobian_singular_value": 0.9943586400019007,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      82,
+      92,
+      100
+    ],
+    "seed_px": [
+      334.0,
+      374.0
+    ],
+    "solution_px": [
+      334.7596046306838,
+      374.0861620739343
+    ],
+    "solver_success": true,
+    "residual_px": 4.440892098500626e-14,
+    "min_jacobian_singular_value": 0.9263468173793183,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      63,
+      92,
+      100
+    ],
+    "seed_px": [
+      340.0,
+      382.0
+    ],
+    "solution_px": [
+      341.4309179503301,
+      381.6531751021691
+    ],
+    "solver_success": true,
+    "residual_px": 1.5987211554602254e-13,
+    "min_jacobian_singular_value": 1.1387928980274742,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      25,
+      63,
+      100
+    ],
+    "seed_px": [
+      358.0,
+      382.0
+    ],
+    "solution_px": [
+      357.9106438896189,
+      381.00919842312743
+    ],
+    "solver_success": true,
+    "residual_px": 1.2434497875801753e-13,
+    "min_jacobian_singular_value": 0.6954294841703195,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      4,
+      12,
+      93
+    ],
+    "seed_px": [
+      72.0,
+      412.0
+    ],
+    "solution_px": [
+      71.55574112096225,
+      412.70201425586987
+    ],
+    "solver_success": true,
+    "residual_px": 3.552713678800501e-14,
+    "min_jacobian_singular_value": 0.7627247589094457,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      22,
+      25,
+      63
+    ],
+    "seed_px": [
+      426.0,
+      420.0
+    ],
+    "solution_px": [
+      425.1189488250303,
+      419.3790075688424
+    ],
+    "solver_success": true,
+    "residual_px": 4.884981308350689e-14,
+    "min_jacobian_singular_value": 1.0052744137083907,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      22,
+      74,
+      101
+    ],
+    "seed_px": [
+      566.0,
+      424.0
+    ],
+    "solution_px": [
+      565.1239700465696,
+      423.07317221670223
+    ],
+    "solver_success": true,
+    "residual_px": 1.021405182655144e-13,
+    "min_jacobian_singular_value": 1.3072508153320255,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      22,
+      81,
+      101
+    ],
+    "seed_px": [
+      540.0,
+      456.0
+    ],
+    "solution_px": [
+      538.7757587149234,
+      456.3860928081437
+    ],
+    "solver_success": true,
+    "residual_px": 5.773159728050814e-14,
+    "min_jacobian_singular_value": 0.904165264154156,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      13,
+      74,
+      101
+    ],
+    "seed_px": [
+      686.0,
+      458.0
+    ],
+    "solution_px": [
+      686.9393122271283,
+      458.7948441384127
+    ],
+    "solver_success": true,
+    "residual_px": 3.552713678800501e-14,
+    "min_jacobian_singular_value": 0.36413651395837854,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      4,
+      5,
+      12
+    ],
+    "seed_px": [
+      236.0,
+      470.0
+    ],
+    "solution_px": [
+      235.95070305272617,
+      470.3501772527669
+    ],
+    "solver_success": true,
+    "residual_px": 8.881784197001252e-14,
+    "min_jacobian_singular_value": 0.44721676573803965,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      5,
+      12,
+      92
+    ],
+    "seed_px": [
+      248.0,
+      470.0
+    ],
+    "solution_px": [
+      247.73983911611774,
+      469.0366214384724
+    ],
+    "solver_success": true,
+    "residual_px": 3.552713678800501e-14,
+    "min_jacobian_singular_value": 0.7268103027863108,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      11,
+      13,
+      26
+    ],
+    "seed_px": [
+      754.0,
+      474.0
+    ],
+    "solution_px": [
+      752.655571635314,
+      474.8205499276398
+    ],
+    "solver_success": true,
+    "residual_px": 4.1744385725905886e-13,
+    "min_jacobian_singular_value": 0.16334740647403828,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      5,
+      63,
+      92
+    ],
+    "seed_px": [
+      276.0,
+      478.0
+    ],
+    "solution_px": [
+      275.9178877017311,
+      479.2116927174023
+    ],
+    "solver_success": true,
+    "residual_px": 5.3290705182007514e-14,
+    "min_jacobian_singular_value": 0.6702875917166243,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      13,
+      37,
+      101
+    ],
+    "seed_px": [
+      704.0,
+      504.0
+    ],
+    "solution_px": [
+      705.0456237580163,
+      504.24367562871055
+    ],
+    "solver_success": true,
+    "residual_px": 1.0658141036401503e-13,
+    "min_jacobian_singular_value": 0.9397575742339793,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      13,
+      26,
+      37
+    ],
+    "seed_px": [
+      706.0,
+      504.0
+    ],
+    "solution_px": [
+      706.0871616730717,
+      504.8097484990786
+    ],
+    "solver_success": true,
+    "residual_px": 7.105427357601002e-14,
+    "min_jacobian_singular_value": 0.5767418883731842,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      37,
+      44,
+      101
+    ],
+    "seed_px": [
+      700.0,
+      506.0
+    ],
+    "solution_px": [
+      701.2176500665254,
+      505.96847049800425
+    ],
+    "solver_success": true,
+    "residual_px": 1.7763568394002505e-14,
+    "min_jacobian_singular_value": 0.2644425865450428,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      44,
+      81,
+      101
+    ],
+    "seed_px": [
+      576.0,
+      516.0
+    ],
+    "solution_px": [
+      576.0899653979238,
+      515.5242214532872
+    ],
+    "solver_success": true,
+    "residual_px": 1.021405182655144e-13,
+    "min_jacobian_singular_value": 0.30447900852701276,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      22,
+      63,
+      83
+    ],
+    "seed_px": [
+      430.0,
+      536.0
+    ],
+    "solution_px": [
+      429.48525659200453,
+      536.7805500425291
+    ],
+    "solver_success": true,
+    "residual_px": 1.7763568394002505e-14,
+    "min_jacobian_singular_value": 0.8608925861137042,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      22,
+      44,
+      81
+    ],
+    "seed_px": [
+      454.0,
+      538.0
+    ],
+    "solution_px": [
+      452.58883057812386,
+      538.0513952402113
+    ],
+    "solver_success": true,
+    "residual_px": 2.6645352591003757e-14,
+    "min_jacobian_singular_value": 0.25464739058414154,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      5,
+      63,
+      83
+    ],
+    "seed_px": [
+      356.0,
+      540.0
+    ],
+    "solution_px": [
+      356.8549631956481,
+      540.8375350739419
+    ],
+    "solver_success": true,
+    "residual_px": 2.6645352591003757e-14,
+    "min_jacobian_singular_value": 0.9613520377753163,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      22,
+      44,
+      83
+    ],
+    "seed_px": [
+      440.0,
+      542.0
+    ],
+    "solution_px": [
+      440.04727793696276,
+      543.1733524355301
+    ],
+    "solver_success": true,
+    "residual_px": 7.105427357601002e-14,
+    "min_jacobian_singular_value": 0.9893578644673715,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      37,
+      44,
+      51
+    ],
+    "seed_px": [
+      608.0,
+      594.0
+    ],
+    "solution_px": [
+      609.6625658161987,
+      593.3263477721665
+    ],
+    "solver_success": true,
+    "residual_px": 1.3322676295501878e-14,
+    "min_jacobian_singular_value": 0.10751437846327362,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      21,
+      26,
+      37
+    ],
+    "seed_px": [
+      782.0,
+      612.0
+    ],
+    "solution_px": [
+      782.6079534279985,
+      612.4724855445858
+    ],
+    "solver_success": true,
+    "residual_px": 5.3290705182007514e-14,
+    "min_jacobian_singular_value": 0.46725516919008137,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      5,
+      83,
+      104
+    ],
+    "seed_px": [
+      340.0,
+      614.0
+    ],
+    "solution_px": [
+      340.379350025372,
+      612.4717298138333
+    ],
+    "solver_success": true,
+    "residual_px": 3.552713678800501e-14,
+    "min_jacobian_singular_value": 0.5626006268610397,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      19,
+      21,
+      26
+    ],
+    "seed_px": [
+      786.0,
+      616.0
+    ],
+    "solution_px": [
+      786.8914651209273,
+      615.8015190885468
+    ],
+    "solver_success": true,
+    "residual_px": 7.105427357601002e-14,
+    "min_jacobian_singular_value": 0.7819460536309126,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      1,
+      3,
+      4
+    ],
+    "seed_px": [
+      98.0,
+      630.0
+    ],
+    "solution_px": [
+      98.02652252533247,
+      628.9734774746676
+    ],
+    "solver_success": true,
+    "residual_px": 1.0685896612017132e-13,
+    "min_jacobian_singular_value": 1.4127792921391233,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      3,
+      4,
+      5
+    ],
+    "seed_px": [
+      112.0,
+      630.0
+    ],
+    "solution_px": [
+      111.2418419433736,
+      630.1992232449619
+    ],
+    "solver_success": true,
+    "residual_px": 4.6074255521943996e-14,
+    "min_jacobian_singular_value": 1.0764621211164462,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      19,
+      23,
+      26
+    ],
+    "seed_px": [
+      872.0,
+      632.0
+    ],
+    "solution_px": [
+      872.2718322386451,
+      632.0
+    ],
+    "solver_success": true,
+    "residual_px": 1.7763568394002505e-14,
+    "min_jacobian_singular_value": 0.09434181223733763,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      44,
+      51,
+      83
+    ],
+    "seed_px": [
+      470.0,
+      644.0
+    ],
+    "solution_px": [
+      469.10023153166696,
+      644.7371997061558
+    ],
+    "solver_success": true,
+    "residual_px": 3.552713678800501e-14,
+    "min_jacobian_singular_value": 0.47674394437562545,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      51,
+      83,
+      102
+    ],
+    "seed_px": [
+      470.0,
+      646.0
+    ],
+    "solution_px": [
+      469.12035318713816,
+      645.6828029699687
+    ],
+    "solver_success": true,
+    "residual_px": 8.881784197001252e-14,
+    "min_jacobian_singular_value": 1.0951297491464882,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      83,
+      102,
+      103
+    ],
+    "seed_px": [
+      458.0,
+      658.0
+    ],
+    "solution_px": [
+      459.41262736882203,
+      657.1995048090657
+    ],
+    "solver_success": true,
+    "residual_px": 0.0,
+    "min_jacobian_singular_value": 0.4795851133940944,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      83,
+      103,
+      104
+    ],
+    "seed_px": [
+      360.0,
+      666.0
+    ],
+    "solution_px": [
+      359.13860399523315,
+      666.6809985383294
+    ],
+    "solver_success": true,
+    "residual_px": 7.993605777301127e-14,
+    "min_jacobian_singular_value": 1.2894290352631255,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      85,
+      103,
+      104
+    ],
+    "seed_px": [
+      352.0,
+      690.0
+    ],
+    "solution_px": [
+      352.4210165205348,
+      689.0890251006489
+    ],
+    "solver_success": true,
+    "residual_px": 7.105427357601002e-14,
+    "min_jacobian_singular_value": 1.1619621594420178,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      5,
+      85,
+      104
+    ],
+    "seed_px": [
+      336.0,
+      694.0
+    ],
+    "solution_px": [
+      336.8783008820972,
+      693.4920406256539
+    ],
+    "solver_success": true,
+    "residual_px": 9.325873406851315e-14,
+    "min_jacobian_singular_value": 1.209360261727316,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      88,
+      102,
+      103
+    ],
+    "seed_px": [
+      444.0,
+      702.0
+    ],
+    "solution_px": [
+      442.7724575830124,
+      701.9202664723639
+    ],
+    "solver_success": true,
+    "residual_px": 3.552713678800501e-14,
+    "min_jacobian_singular_value": 1.081176960836563,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      37,
+      51,
+      102
+    ],
+    "seed_px": [
+      566.0,
+      708.0
+    ],
+    "solution_px": [
+      565.9463356027233,
+      708.5957816045922
+    ],
+    "solver_success": true,
+    "residual_px": 5.3290705182007514e-14,
+    "min_jacobian_singular_value": 0.7335673237539646,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      85,
+      88,
+      103
+    ],
+    "seed_px": [
+      422.0,
+      710.0
+    ],
+    "solution_px": [
+      424.5249967244269,
+      709.8999993104059
+    ],
+    "solver_success": true,
+    "residual_px": 6.217248937900877e-14,
+    "min_jacobian_singular_value": 0.34753747469890295,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      21,
+      37,
+      102
+    ],
+    "seed_px": [
+      588.0,
+      748.0
+    ],
+    "solution_px": [
+      588.212986756334,
+      748.3267902667125
+    ],
+    "solver_success": true,
+    "residual_px": 1.0658141036401503e-13,
+    "min_jacobian_singular_value": 0.8549571650306469,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      5,
+      85,
+      91
+    ],
+    "seed_px": [
+      312.0,
+      750.0
+    ],
+    "solution_px": [
+      311.0864485391941,
+      750.4191287859152
+    ],
+    "solver_success": true,
+    "residual_px": 1.199040866595169e-13,
+    "min_jacobian_singular_value": 0.8493496947828556,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      88,
+      99,
+      102
+    ],
+    "seed_px": [
+      456.0,
+      752.0
+    ],
+    "solution_px": [
+      456.1517401608842,
+      751.9335739251072
+    ],
+    "solver_success": true,
+    "residual_px": 9.769962616701378e-14,
+    "min_jacobian_singular_value": 1.0378412474293448,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      3,
+      5,
+      91
+    ],
+    "seed_px": [
+      304.0,
+      756.0
+    ],
+    "solution_px": [
+      304.8699831739336,
+      755.4964605869883
+    ],
+    "solver_success": true,
+    "residual_px": 8.43769498715119e-14,
+    "min_jacobian_singular_value": 1.0613094794461335,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      85,
+      88,
+      91
+    ],
+    "seed_px": [
+      332.0,
+      758.0
+    ],
+    "solution_px": [
+      332.7881355932203,
+      758.0254237288136
+    ],
+    "solver_success": true,
+    "residual_px": 2.6645352591003757e-14,
+    "min_jacobian_singular_value": 0.7826083974375211,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      21,
+      102,
+      106
+    ],
+    "seed_px": [
+      586.0,
+      758.0
+    ],
+    "solution_px": [
+      585.9177971748164,
+      758.2110765338339
+    ],
+    "solver_success": true,
+    "residual_px": 1.1546319456101628e-13,
+    "min_jacobian_singular_value": 0.7274511075212964,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      99,
+      102,
+      106
+    ],
+    "seed_px": [
+      484.0,
+      776.0
+    ],
+    "solution_px": [
+      484.1455592105263,
+      775.5057565789473
+    ],
+    "solver_success": true,
+    "residual_px": 4.440892098500626e-15,
+    "min_jacobian_singular_value": 1.0421268151156933,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      21,
+      86,
+      106
+    ],
+    "seed_px": [
+      590.0,
+      778.0
+    ],
+    "solution_px": [
+      590.7480372201221,
+      777.9044780459436
+    ],
+    "solver_success": true,
+    "residual_px": 7.993605777301127e-14,
+    "min_jacobian_singular_value": 0.5402115642089125,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      77,
+      88,
+      91
+    ],
+    "seed_px": [
+      348.0,
+      782.0
+    ],
+    "solution_px": [
+      349.23668812522646,
+      782.038681346344
+    ],
+    "solver_success": true,
+    "residual_px": 1.4432899320127035e-13,
+    "min_jacobian_singular_value": 1.190828915528057,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      2,
+      3,
+      91
+    ],
+    "seed_px": [
+      298.0,
+      788.0
+    ],
+    "solution_px": [
+      297.8578686005256,
+      787.1152338874073
+    ],
+    "solver_success": true,
+    "residual_px": 1.554312234475219e-14,
+    "min_jacobian_singular_value": 1.1195889246299893,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      68,
+      77,
+      88
+    ],
+    "seed_px": [
+      400.0,
+      788.0
+    ],
+    "solution_px": [
+      401.66055749036144,
+      787.9136587159637
+    ],
+    "solver_success": true,
+    "residual_px": 2.220446049250313e-14,
+    "min_jacobian_singular_value": 0.49118257500706153,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      68,
+      88,
+      99
+    ],
+    "seed_px": [
+      416.0,
+      790.0
+    ],
+    "solution_px": [
+      415.57616091616427,
+      790.4833016925497
+    ],
+    "solver_success": true,
+    "residual_px": 4.884981308350689e-14,
+    "min_jacobian_singular_value": 1.2215653620837204,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      1,
+      2,
+      3
+    ],
+    "seed_px": [
+      82.0,
+      800.0
+    ],
+    "solution_px": [
+      82.58279793856416,
+      799.6994448064752
+    ],
+    "solver_success": true,
+    "residual_px": 6.369904603786836e-14,
+    "min_jacobian_singular_value": 1.2349203381440146,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      86,
+      97,
+      106
+    ],
+    "seed_px": [
+      566.0,
+      806.0
+    ],
+    "solution_px": [
+      566.468656716418,
+      806.1880597014925
+    ],
+    "solver_success": true,
+    "residual_px": 9.769962616701378e-14,
+    "min_jacobian_singular_value": 0.3634083200946162,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      2,
+      77,
+      91
+    ],
+    "seed_px": [
+      318.0,
+      810.0
+    ],
+    "solution_px": [
+      318.27796052631584,
+      810.7220394736843
+    ],
+    "solver_success": true,
+    "residual_px": 1.021405182655144e-13,
+    "min_jacobian_singular_value": 0.8395580034404003,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      97,
+      99,
+      106
+    ],
+    "seed_px": [
+      484.0,
+      820.0
+    ],
+    "solution_px": [
+      483.7551575914091,
+      819.2214900639074
+    ],
+    "solver_success": true,
+    "residual_px": 2.3092638912203256e-13,
+    "min_jacobian_singular_value": 0.988517941531189,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      2,
+      68,
+      77
+    ],
+    "seed_px": [
+      332.0,
+      828.0
+    ],
+    "solution_px": [
+      330.73454290410547,
+      827.2041059832088
+    ],
+    "solver_success": true,
+    "residual_px": 1.1324274851176597e-13,
+    "min_jacobian_singular_value": 0.8546691330391905,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      1,
+      2,
+      7
+    ],
+    "seed_px": [
+      50.0,
+      830.0
+    ],
+    "solution_px": [
+      49.9056203587983,
+      829.7878579728398
+    ],
+    "solver_success": true,
+    "residual_px": 7.188694084447889e-14,
+    "min_jacobian_singular_value": 0.8082584118956682,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      75,
+      97,
+      99
+    ],
+    "seed_px": [
+      476.0,
+      832.0
+    ],
+    "solution_px": [
+      474.41479736732487,
+      831.8945531438036
+    ],
+    "solver_success": true,
+    "residual_px": 2.220446049250313e-14,
+    "min_jacobian_singular_value": 1.1045598241261785,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      19,
+      23,
+      66
+    ],
+    "seed_px": [
+      852.0,
+      832.0
+    ],
+    "solution_px": [
+      851.6334283925031,
+      831.2904716536157
+    ],
+    "solver_success": true,
+    "residual_px": 1.4654943925052066e-13,
+    "min_jacobian_singular_value": 1.127185019293607,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      42,
+      68,
+      99
+    ],
+    "seed_px": [
+      432.0,
+      840.0
+    ],
+    "solution_px": [
+      431.60578056272254,
+      839.7978403064037
+    ],
+    "solver_success": true,
+    "residual_px": 7.993605777301127e-14,
+    "min_jacobian_singular_value": 0.7026428516770313,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      42,
+      75,
+      99
+    ],
+    "seed_px": [
+      438.0,
+      844.0
+    ],
+    "solution_px": [
+      437.15056908953727,
+      843.7998735356584
+    ],
+    "solver_success": true,
+    "residual_px": 6.217248937900877e-14,
+    "min_jacobian_singular_value": 1.1074457902914212,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      21,
+      86,
+      105
+    ],
+    "seed_px": [
+      646.0,
+      848.0
+    ],
+    "solution_px": [
+      647.102812677384,
+      847.9898371482121
+    ],
+    "solver_success": true,
+    "residual_px": 1.9539925233402755e-13,
+    "min_jacobian_singular_value": 1.2158712570370116,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      19,
+      21,
+      90
+    ],
+    "seed_px": [
+      758.0,
+      848.0
+    ],
+    "solution_px": [
+      758.756715958363,
+      847.1118402634137
+    ],
+    "solver_success": true,
+    "residual_px": 2.353672812205332e-13,
+    "min_jacobian_singular_value": 0.7425696905987299,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      19,
+      66,
+      90
+    ],
+    "seed_px": [
+      762.0,
+      848.0
+    ],
+    "solution_px": [
+      761.7339700402829,
+      847.9024930677069
+    ],
+    "solver_success": true,
+    "residual_px": 2.9753977059954195e-13,
+    "min_jacobian_singular_value": 0.6997045141053371,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      23,
+      66,
+      79
+    ],
+    "seed_px": [
+      875.5,
+      850.0
+    ],
+    "solution_px": [
+      875.9285714285714,
+      850.5
+    ],
+    "solver_success": true,
+    "residual_px": 1.2989609388114332e-13,
+    "min_jacobian_singular_value": 0.49610858211381487,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      21,
+      90,
+      105
+    ],
+    "seed_px": [
+      704.0,
+      858.0
+    ],
+    "solution_px": [
+      703.5000000000001,
+      858.7100839404127
+    ],
+    "solver_success": true,
+    "residual_px": 1.7763568394002505e-14,
+    "min_jacobian_singular_value": 0.9989249760755871,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      2,
+      42,
+      68
+    ],
+    "seed_px": [
+      350.0,
+      872.0
+    ],
+    "solution_px": [
+      350.37582903850245,
+      872.2731266418027
+    ],
+    "solver_success": true,
+    "residual_px": 7.327471962526033e-14,
+    "min_jacobian_singular_value": 1.2684850524823124,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      66,
+      73,
+      79
+    ],
+    "seed_px": [
+      860.0,
+      882.0
+    ],
+    "solution_px": [
+      859.3322259869498,
+      882.5
+    ],
+    "solver_success": true,
+    "residual_px": 3.441691376337985e-14,
+    "min_jacobian_singular_value": 0.5510845705158476,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      69,
+      86,
+      105
+    ],
+    "seed_px": [
+      634.0,
+      884.0
+    ],
+    "solution_px": [
+      634.2490706319702,
+      883.7618064160814
+    ],
+    "solver_success": true,
+    "residual_px": 2.220446049250313e-13,
+    "min_jacobian_singular_value": 0.976056786439119,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      50,
+      66,
+      73
+    ],
+    "seed_px": [
+      854.0,
+      886.0
+    ],
+    "solution_px": [
+      852.8800875298292,
+      886.4482591396069
+    ],
+    "solver_success": true,
+    "residual_px": 1.7541523789077473e-13,
+    "min_jacobian_singular_value": 1.079890019235964,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      61,
+      66,
+      90
+    ],
+    "seed_px": [
+      782.0,
+      888.0
+    ],
+    "solution_px": [
+      782.4840389193373,
+      886.5946020080507
+    ],
+    "solver_success": true,
+    "residual_px": 1.5432100042289676e-13,
+    "min_jacobian_singular_value": 0.8981055874448498,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      17,
+      69,
+      86
+    ],
+    "seed_px": [
+      624.0,
+      892.0
+    ],
+    "solution_px": [
+      623.5562053218571,
+      892.4831148388406
+    ],
+    "solver_success": true,
+    "residual_px": 9.769962616701378e-14,
+    "min_jacobian_singular_value": 1.331088788429467,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      50,
+      61,
+      66
+    ],
+    "seed_px": [
+      790.0,
+      892.0
+    ],
+    "solution_px": [
+      790.3838730839782,
+      891.9179875331995
+    ],
+    "solver_success": true,
+    "residual_px": 2.2426505097428162e-13,
+    "min_jacobian_singular_value": 1.0912524907065102,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      17,
+      75,
+      97
+    ],
+    "seed_px": [
+      520.0,
+      896.0
+    ],
+    "solution_px": [
+      520.6861150296055,
+      895.5450701301809
+    ],
+    "solver_success": true,
+    "residual_px": 6.217248937900877e-14,
+    "min_jacobian_singular_value": 1.0907775064526366,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      17,
+      86,
+      97
+    ],
+    "seed_px": [
+      542.0,
+      898.0
+    ],
+    "solution_px": [
+      541.669524554717,
+      897.3421698410912
+    ],
+    "solver_success": true,
+    "residual_px": 8.881784197001252e-15,
+    "min_jacobian_singular_value": 0.7604997128293636,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      17,
+      75,
+      98
+    ],
+    "seed_px": [
+      514.0,
+      902.0
+    ],
+    "solution_px": [
+      514.6525478909163,
+      901.3007950362954
+    ],
+    "solver_success": true,
+    "residual_px": 2.220446049250313e-14,
+    "min_jacobian_singular_value": 0.5649605059711303,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      2,
+      42,
+      60
+    ],
+    "seed_px": [
+      342.0,
+      918.0
+    ],
+    "solution_px": [
+      341.43688658214484,
+      918.2613352885842
+    ],
+    "solver_success": true,
+    "residual_px": 4.884981308350689e-14,
+    "min_jacobian_singular_value": 1.1983882978640965,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      69,
+      90,
+      105
+    ],
+    "seed_px": [
+      696.0,
+      918.0
+    ],
+    "solution_px": [
+      696.2696297523299,
+      919.1387647367968
+    ],
+    "solver_success": true,
+    "residual_px": 2.398081733190338e-13,
+    "min_jacobian_singular_value": 0.8045105624602087,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      2,
+      46,
+      60
+    ],
+    "seed_px": [
+      340.0,
+      922.0
+    ],
+    "solution_px": [
+      338.9734304152095,
+      921.173996412348
+    ],
+    "solver_success": true,
+    "residual_px": 6.869504964868156e-14,
+    "min_jacobian_singular_value": 0.8003668795499289,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      28,
+      42,
+      75
+    ],
+    "seed_px": [
+      446.0,
+      922.0
+    ],
+    "solution_px": [
+      445.6189810190685,
+      921.7733374907463
+    ],
+    "solver_success": true,
+    "residual_px": 4.884981308350689e-14,
+    "min_jacobian_singular_value": 1.165425817199821,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      61,
+      69,
+      90
+    ],
+    "seed_px": [
+      700.0,
+      922.0
+    ],
+    "solution_px": [
+      698.5064688530797,
+      921.2900653226702
+    ],
+    "solver_success": true,
+    "residual_px": 2.6201263381153694e-13,
+    "min_jacobian_singular_value": 1.0275638580765962,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      28,
+      42,
+      94
+    ],
+    "seed_px": [
+      444.0,
+      924.0
+    ],
+    "solution_px": [
+      444.46761931159057,
+      923.3018035526449
+    ],
+    "solver_success": true,
+    "residual_px": 4.440892098500626e-15,
+    "min_jacobian_singular_value": 0.38533251732399426,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      28,
+      75,
+      98
+    ],
+    "seed_px": [
+      476.0,
+      930.0
+    ],
+    "solution_px": [
+      475.6672808842011,
+      930.3747783630163
+    ],
+    "solver_success": true,
+    "residual_px": 1.554312234475219e-14,
+    "min_jacobian_singular_value": 0.5565116448708914,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      48,
+      61,
+      69
+    ],
+    "seed_px": [
+      706.0,
+      936.0
+    ],
+    "solution_px": [
+      705.9423543705922,
+      936.7947957456644
+    ],
+    "solver_success": true,
+    "residual_px": 1.021405182655144e-13,
+    "min_jacobian_singular_value": 1.1518017631334692,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      48,
+      50,
+      61
+    ],
+    "seed_px": [
+      778.0,
+      936.0
+    ],
+    "solution_px": [
+      778.3423783029608,
+      935.2962022231694
+    ],
+    "solver_success": true,
+    "residual_px": 1.0935696792557792e-13,
+    "min_jacobian_singular_value": 1.2434612633205469,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      42,
+      60,
+      94
+    ],
+    "seed_px": [
+      398.0,
+      938.0
+    ],
+    "solution_px": [
+      398.0397173107158,
+      938.929057446437
+    ],
+    "solver_success": true,
+    "residual_px": 3.219646771412954e-14,
+    "min_jacobian_singular_value": 0.9857574595242312,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      47,
+      48,
+      50
+    ],
+    "seed_px": [
+      800.0,
+      946.0
+    ],
+    "solution_px": [
+      801.063477485532,
+      946.6370779199033
+    ],
+    "solver_success": true,
+    "residual_px": 8.798517470154366e-14,
+    "min_jacobian_singular_value": 1.0996515585727549,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      17,
+      28,
+      98
+    ],
+    "seed_px": [
+      496.0,
+      948.0
+    ],
+    "solution_px": [
+      495.41105286409646,
+      947.6356341353245
+    ],
+    "solver_success": true,
+    "residual_px": 7.993605777301127e-14,
+    "min_jacobian_singular_value": 1.2839381478767569,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      2,
+      6,
+      46
+    ],
+    "seed_px": [
+      318.0,
+      958.0
+    ],
+    "solution_px": [
+      317.35379061371845,
+      957.3537906137184
+    ],
+    "solver_success": true,
+    "residual_px": 0.0,
+    "min_jacobian_singular_value": 4.833103019394718e-17,
+    "rejection_reason": "failed_exact_hull_distance_validation"
+  },
+  {
+    "active_region_ids": [
+      47,
+      50,
+      73
+    ],
+    "seed_px": [
+      870.0,
+      958.0
+    ],
+    "solution_px": [
+      870.9088397790056,
+      957.5883977900552
+    ],
+    "solver_success": true,
+    "residual_px": 9.547918011776346e-14,
+    "min_jacobian_singular_value": 0.4078926566028227,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      17,
+      69,
+      76
+    ],
+    "seed_px": [
+      638.0,
+      960.0
+    ],
+    "solution_px": [
+      637.5084080806488,
+      959.4915919193512
+    ],
+    "solver_success": true,
+    "residual_px": 2.220446049250313e-14,
+    "min_jacobian_singular_value": 0.9943735918552867,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      6,
+      46,
+      60
+    ],
+    "seed_px": [
+      344.0,
+      962.0
+    ],
+    "solution_px": [
+      344.0830464785243,
+      961.9023037176132
+    ],
+    "solver_success": true,
+    "residual_px": 4.3298697960381105e-14,
+    "min_jacobian_singular_value": 1.0858767810630106,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      36,
+      48,
+      69
+    ],
+    "seed_px": [
+      710.0,
+      966.0
+    ],
+    "solution_px": [
+      710.1702902677495,
+      966.032148194119
+    ],
+    "solver_success": true,
+    "residual_px": 7.882583474838611e-14,
+    "min_jacobian_singular_value": 1.3938812681117982,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      28,
+      60,
+      94
+    ],
+    "seed_px": [
+      416.0,
+      970.0
+    ],
+    "solution_px": [
+      415.7039536912591,
+      971.7698036114507
+    ],
+    "solver_success": true,
+    "residual_px": 8.881784197001252e-15,
+    "min_jacobian_singular_value": 0.20962614334774896,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      2,
+      7,
+      52
+    ],
+    "seed_px": [
+      38.0,
+      974.0
+    ],
+    "solution_px": [
+      38.308528091941284,
+      973.4583994619305
+    ],
+    "solver_success": true,
+    "residual_px": 1.4301060335952798e-13,
+    "min_jacobian_singular_value": 1.4080672244077175,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      36,
+      58,
+      69
+    ],
+    "seed_px": [
+      704.0,
+      976.0
+    ],
+    "solution_px": [
+      703.5573413406361,
+      975.5246037482586
+    ],
+    "solver_success": true,
+    "residual_px": 1.0602629885170245e-13,
+    "min_jacobian_singular_value": 0.7121461605969124,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      58,
+      69,
+      76
+    ],
+    "seed_px": [
+      666.0,
+      978.0
+    ],
+    "solution_px": [
+      666.6184510603962,
+      977.2941898060533
+    ],
+    "solver_success": true,
+    "residual_px": 1.3655743202889425e-13,
+    "min_jacobian_singular_value": 1.134797554693115,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      6,
+      28,
+      60
+    ],
+    "seed_px": [
+      412.0,
+      980.0
+    ],
+    "solution_px": [
+      412.55427952439965,
+      978.8213118447416
+    ],
+    "solver_success": true,
+    "residual_px": 1.376676550535194e-13,
+    "min_jacobian_singular_value": 1.3137096389746532,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      32,
+      36,
+      48
+    ],
+    "seed_px": [
+      770.0,
+      984.0
+    ],
+    "solution_px": [
+      769.698849468785,
+      984.8096389360292
+    ],
+    "solver_success": true,
+    "residual_px": 9.159339953157541e-15,
+    "min_jacobian_singular_value": 1.0376154635247696,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      32,
+      47,
+      48
+    ],
+    "seed_px": [
+      790.0,
+      986.0
+    ],
+    "solution_px": [
+      789.6488790938834,
+      986.63028465967
+    ],
+    "solver_success": true,
+    "residual_px": 7.105427357601002e-14,
+    "min_jacobian_singular_value": 1.1166355151693514,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      17,
+      58,
+      76
+    ],
+    "seed_px": [
+      632.0,
+      1000.0
+    ],
+    "solution_px": [
+      632.1590184243771,
+      1001.8409815756228
+    ],
+    "solver_success": true,
+    "residual_px": 9.992007221626409e-14,
+    "min_jacobian_singular_value": 0.43500556981733585,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      2,
+      38,
+      52
+    ],
+    "seed_px": [
+      32.0,
+      1028.0
+    ],
+    "solution_px": [
+      32.456043366757655,
+      1028.5439566332425
+    ],
+    "solver_success": true,
+    "residual_px": 1.1601830607332886e-13,
+    "min_jacobian_singular_value": 0.824769708324576,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      17,
+      24,
+      58
+    ],
+    "seed_px": [
+      628.0,
+      1032.0
+    ],
+    "solution_px": [
+      628.4532897523765,
+      1031.566095792838
+    ],
+    "solver_success": true,
+    "residual_px": 1.8207657603852567e-13,
+    "min_jacobian_singular_value": 0.9755207322211804,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      31,
+      32,
+      47
+    ],
+    "seed_px": [
+      816.0,
+      1032.0
+    ],
+    "solution_px": [
+      815.0506894932346,
+      1032.9493105067654
+    ],
+    "solver_success": true,
+    "residual_px": 1.1657341758564144e-14,
+    "min_jacobian_singular_value": 1.0172646479742173,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      24,
+      36,
+      58
+    ],
+    "seed_px": [
+      700.0,
+      1036.0
+    ],
+    "solution_px": [
+      699.9591374015057,
+      1035.574810456965
+    ],
+    "solver_success": true,
+    "residual_px": 3.275157922644212e-13,
+    "min_jacobian_singular_value": 0.9572682438838905,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      2,
+      38,
+      62
+    ],
+    "seed_px": [
+      36.0,
+      1042.0
+    ],
+    "solution_px": [
+      36.60002736219691,
+      1042.4841457125026
+    ],
+    "solver_success": true,
+    "residual_px": 1.0325074129013956e-13,
+    "min_jacobian_singular_value": 1.3185375788664446,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      29,
+      32,
+      36
+    ],
+    "seed_px": [
+      742.0,
+      1042.0
+    ],
+    "solution_px": [
+      741.0707712324302,
+      1042.2728925082808
+    ],
+    "solver_success": true,
+    "residual_px": 1.0547118733938987e-13,
+    "min_jacobian_singular_value": 0.7094344454216073,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      17,
+      28,
+      80
+    ],
+    "seed_px": [
+      524.0,
+      1044.0
+    ],
+    "solution_px": [
+      525.3396223669303,
+      1043.9683599799635
+    ],
+    "solver_success": true,
+    "residual_px": 1.9539925233402755e-13,
+    "min_jacobian_singular_value": 1.3779946050850447,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      24,
+      29,
+      36
+    ],
+    "seed_px": [
+      716.0,
+      1044.0
+    ],
+    "solution_px": [
+      715.6394477270617,
+      1044.6573696805424
+    ],
+    "solver_success": true,
+    "residual_px": 1.2212453270876722e-13,
+    "min_jacobian_singular_value": 1.0981156324265298,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      17,
+      80,
+      96
+    ],
+    "seed_px": [
+      600.0,
+      1046.0
+    ],
+    "solution_px": [
+      600.8188277657949,
+      1046.2343396671758
+    ],
+    "solver_success": true,
+    "residual_px": 1.5543122344752192e-13,
+    "min_jacobian_singular_value": 0.7169275659963507,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      17,
+      24,
+      96
+    ],
+    "seed_px": [
+      608.0,
+      1046.0
+    ],
+    "solution_px": [
+      608.0926449787835,
+      1045.279349363508
+    ],
+    "solver_success": true,
+    "residual_px": 1.4210854715202004e-13,
+    "min_jacobian_singular_value": 0.7282061815317048,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      20,
+      38,
+      62
+    ],
+    "seed_px": [
+      36.0,
+      1048.0
+    ],
+    "solution_px": [
+      35.927225701441074,
+      1047.2397198271633
+    ],
+    "solver_success": true,
+    "residual_px": 2.6645352591003757e-14,
+    "min_jacobian_singular_value": 1.3562476885021977,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      2,
+      35,
+      62
+    ],
+    "seed_px": [
+      82.0,
+      1052.0
+    ],
+    "solution_px": [
+      83.61053502008257,
+      1051.5625885687325
+    ],
+    "solver_success": true,
+    "residual_px": 0.0,
+    "min_jacobian_singular_value": 0.0,
+    "rejection_reason": "failed_exact_hull_distance_validation"
+  },
+  {
+    "active_region_ids": [
+      28,
+      70,
+      80
+    ],
+    "seed_px": [
+      522.0,
+      1052.0
+    ],
+    "solution_px": [
+      521.1008536944411,
+      1051.9040745294187
+    ],
+    "solver_success": true,
+    "residual_px": 2.042810365310288e-13,
+    "min_jacobian_singular_value": 0.7389384301219528,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      28,
+      70,
+      87
+    ],
+    "seed_px": [
+      500.0,
+      1062.0
+    ],
+    "solution_px": [
+      500.38586007126855,
+      1061.279810605784
+    ],
+    "solver_success": true,
+    "residual_px": 2.0650148258027912e-13,
+    "min_jacobian_singular_value": 0.7428573010082352,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      6,
+      28,
+      87
+    ],
+    "seed_px": [
+      478.0,
+      1064.0
+    ],
+    "solution_px": [
+      477.2619025139439,
+      1064.424525015696
+    ],
+    "solver_success": true,
+    "residual_px": 2.1094237467877974e-13,
+    "min_jacobian_singular_value": 1.2352445829757515,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      2,
+      30,
+      35
+    ],
+    "seed_px": [
+      132.0,
+      1070.0
+    ],
+    "solution_px": [
+      131.2450970899234,
+      1070.4940697190357
+    ],
+    "solver_success": true,
+    "residual_px": 1.7388868123191514e-13,
+    "min_jacobian_singular_value": 1.3056390204361752,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      20,
+      35,
+      62
+    ],
+    "seed_px": [
+      66.0,
+      1078.0
+    ],
+    "solution_px": [
+      66.36437701028142,
+      1079.4214798385347
+    ],
+    "solver_success": true,
+    "residual_px": 1.609823385706477e-14,
+    "min_jacobian_singular_value": 1.0223432754646706,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      29,
+      31,
+      32
+    ],
+    "seed_px": [
+      828.0,
+      1082.0
+    ],
+    "solution_px": [
+      829.0150626570002,
+      1082.7905104042768
+    ],
+    "solver_success": true,
+    "residual_px": 1.8207657603852567e-13,
+    "min_jacobian_singular_value": 0.5041861287969592,
+    "rejection_reason": null
+  },
+  {
+    "active_region_ids": [
+      70,
+      80,
+      96
+    ],
+    "seed_px": [
+      590.0,
+      1084.0
+    ],
+    "solution_px": [
+      589.4852071005918,
+      1084.6656804733727
+    ],
+    "solver_success": true,
+    "residual_px": 8.215650382226158e-14,
+    "min_jacobian_singular_value": 1.0849032057516599,
+    "rejection_reason": null
+  }
+]

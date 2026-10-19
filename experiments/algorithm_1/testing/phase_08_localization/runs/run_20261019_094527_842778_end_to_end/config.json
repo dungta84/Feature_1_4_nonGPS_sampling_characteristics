@@ -1,0 +1,30 @@
+{
+  "gsd": 0.1,
+  "tau_s": 60.0,
+  "radius": 60.0,
+  "lambda_g": 1.0,
+  "lambda_a": 0.5,
+  "top_k": 5,
+  "reference": "examples/rung-ngap-man-can-gio-viviu-14.jpg",
+  "crop_size": [
+    233,
+    299
+  ],
+  "crop_rectangle_upper_left": [
+    321,
+    398,
+    233,
+    299
+  ],
+  "reference_source_mode": "RGB",
+  "reference_size_wh": [
+    876,
+    1095
+  ],
+  "query_size_wh": [
+    233,
+    299
+  ],
+  "conversion": "RGB uint8 PNG; no resizing or rotation",
+  "gsd_assumed": true
+}

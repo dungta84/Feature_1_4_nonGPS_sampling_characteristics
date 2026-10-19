@@ -1,0 +1,33 @@
+{
+  "schema": "descriptor_sweep_v1",
+  "taus_px": [
+    60.0
+  ],
+  "radii_px": [
+    60.0
+  ],
+  "results": [
+    {
+      "tau_s_px": 60.0,
+      "radius_px": 60.0,
+      "retained_count": 3,
+      "clipped_count": 1,
+      "path": "tau_60/R_60"
+    }
+  ],
+  "descriptor_evaluations": 3,
+  "unique_candidate_count": 3,
+  "naive_evaluations": 3,
+  "source_run": "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\testing\\phase_08_localization\\runs\\trials\\run_20261019_092237_463424_single_crop\\query_candidates",
+  "input_sha256": {
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\testing\\phase_08_localization\\runs\\trials\\run_20261019_092237_463424_single_crop\\query_candidates\\metrics\\summary.json": "a8a298e2af6dcec3161982d478c7fb4278f621474377c3b3fb8ed52f53c780e8",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\testing\\phase_08_localization\\runs\\trials\\run_20261019_092237_463424_single_crop\\query_candidates\\metrics\\tau_60.json": "adc8a20ea0c692a0a99717821178797b20f74a6f2d44324ddecf5b6987eed067",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\testing\\phase_08_localization\\runs\\trials\\run_20261019_092237_463424_single_crop\\input\\query.png": "e5eefb1b8198d39b68a8c7f68f8f257b8cfe0dfbf11d6abe015af53df9e9588d"
+  },
+  "seconds": 0.050408199999992576,
+  "full_image_audit": true,
+  "coordinate_convention": "(col+.5,H-row-.5); lower-left origin; +y up",
+  "limitations": [
+    "Pixel-center quadrature; no normalization; numerical GVD completeness is not certified."
+  ]
+}

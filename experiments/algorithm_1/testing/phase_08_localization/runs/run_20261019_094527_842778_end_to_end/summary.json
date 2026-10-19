@@ -1,0 +1,145 @@
+{
+  "schema": "end_to_end_pixel_localization_v1",
+  "complete": true,
+  "status": "matched",
+  "configuration": {
+    "gsd": 0.1,
+    "tau_s": 60.0,
+    "radius": 60.0,
+    "lambda_g": 1.0,
+    "lambda_a": 0.5,
+    "top_k": 5,
+    "reference": "examples/rung-ngap-man-can-gio-viviu-14.jpg",
+    "crop_size": [
+      233,
+      299
+    ]
+  },
+  "reference_size_wh": [
+    876,
+    1095
+  ],
+  "query_size_wh": [
+    233,
+    299
+  ],
+  "crop_rectangle_upper_left": [
+    321,
+    398,
+    233,
+    299
+  ],
+  "reference_count": 41,
+  "query_count": 3,
+  "query_stage_skipped": false,
+  "prediction": {
+    "georeferenced": false,
+    "coordinate_units": "pixels",
+    "candidate": {
+      "query_id": 5,
+      "reference_id": 26,
+      "distance": 13.256080785655817,
+      "query_px_lower_left": [
+        113.23591595207404,
+        122.24249309047934
+      ],
+      "query_px_upper_left": [
+        113.23591595207404,
+        176.75750690952066
+      ],
+      "reference_px_lower_left": [
+        247.73983911611774,
+        469.0366214384724
+      ],
+      "reference_px_upper_left": [
+        247.73983911611774,
+        625.9633785615276
+      ]
+    },
+    "image_center_extension": {
+      "reference_px_lower_left": [
+        251.00392316404373,
+        496.294128347993
+      ],
+      "reference_px_upper_left": [
+        251.00392316404373,
+        598.705871652007
+      ],
+      "footprint_ref_lower_left_xywh": [
+        134.5039231640437,
+        346.7941283479931,
+        233,
+        299
+      ],
+      "assumptions": {
+        "same_scale": true,
+        "relative_rotation_degrees": 0
+      },
+      "formula": "reference_candidate + query_image_center - query_candidate",
+      "part_of_algorithm_1": false
+    }
+  },
+  "evaluation": {
+    "status": "evaluated",
+    "units": "pixels",
+    "ground_truth_center_px_upper_left": [
+      437.5,
+      547.5
+    ],
+    "ground_truth_center_px_lower_left": [
+      437.5,
+      547.5
+    ],
+    "crop_reference_upper_left_xywh": [
+      321,
+      398,
+      233,
+      299
+    ],
+    "same_source_crop": true,
+    "flight_accuracy_established": false,
+    "ground_truth_candidate_px_lower_left": [
+      434.23591595207404,
+      520.2424930904793
+    ],
+    "candidate_error_px": 193.39810745414425,
+    "image_center_error_px": 193.39810745414425
+  },
+  "georeferenced": false,
+  "coordinate_units": "pixels",
+  "historical_cache_used": false,
+  "reference_built_from_rgb": true,
+  "ground_truth_used_for_inference": false,
+  "reference_centers_used_for_query_detection": false,
+  "reference_descriptor_bundle": "reference/phase_06_descriptor/tau_60/R_60",
+  "query_result": "query/summary.json",
+  "input_sha256": {
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\examples\\rung-ngap-man-can-gio-viviu-14.jpg": "a887e13365ee9d3366bf62581de5f28232bd6be6414cb72556c2a3646b349589",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\testing\\phase_08_localization\\runs\\trials\\run_20261019_094527_842778_end_to_end\\evaluation\\ground_truth.json": "f8fab2d89b1cf6bc66aeb06ec7ade186ba6df4c1b2f021883b317f475cd1708b"
+  },
+  "inputs_unchanged": true,
+  "timings_seconds": {
+    "input_preparation": 0.14132969999991474,
+    "reference_pipeline": 44.61783710000009,
+    "query_localization": 3.338158399999884,
+    "total_before_final_reports": 48.099503899999945
+  },
+  "query_stage_timings_seconds": {
+    "load_inputs": 0.026874600000155624,
+    "query_detection": 2.4071539999999914,
+    "query_descriptor": 0.08155799999985902,
+    "matching": 0.0007209000000329979,
+    "localization": 0.000553300000319723,
+    "evaluation": 0.004649099999824102,
+    "visualization": 0.728878800000075,
+    "total": 3.2609768000002077
+  },
+  "limitations": [
+    "Reference coordinates are pixels; there is no georeference or GPS position.",
+    "The numerical no-EDT nearest-hull candidate backend is not certified complete.",
+    "A minimum distance is retrieval evidence, not a calibrated match-correctness threshold.",
+    "The image-centre extension assumes equal scale and zero relative rotation.",
+    "Same-source crop evaluation does not establish independent flight accuracy.",
+    "Clipped support disks follow the existing disk-intersect-image descriptor policy."
+  ]
+}
