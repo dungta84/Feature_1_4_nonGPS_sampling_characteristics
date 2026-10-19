@@ -3,8 +3,8 @@ import numpy as np
 import pytest
 from PIL import Image
 
-from experiments.algorithm_1.common import ROOT, long_path, read_json, sha256, write_json
-from experiments.algorithm_1 import run_end_to_end as pipeline
+from experiments.algo_1.common import ROOT, long_path, read_json, sha256, write_json
+from experiments.algo_1 import run_end_to_end as pipeline
 
 
 @pytest.mark.parametrize('size,query,expected', [
@@ -59,7 +59,7 @@ def test_fresh_reference_build_and_query_are_independent(fresh_rgb_trial):
     assert summary['ground_truth_used_for_inference'] is False
     assert summary['reference_centers_used_for_query_detection'] is False
     assert summary['status'] in ('matched', 'ambiguous')
-    for relative in ('reference/phase_05_candidates', 'query/query_candidates'):
+    for relative in ('reference/05_candidates', 'query/query_candidates'):
         meta = read_json(run/relative/'metrics/summary.json')
         assert not meta['raw_cache_reused'] and meta['source_run'] == ''
         assert str(run) in str(long_path(ROOT/meta['reference_image']))
@@ -172,7 +172,7 @@ def test_cli_output_is_resolved_against_repository_root(tmp_path, monkeypatch):
         captured.append(output)
         return result
     monkeypatch.setattr(pipeline, 'run_end_to_end', fake_run)
-    relative = 'experiments/algorithm_1/testing/phase_08_localization/runs/trials/test_cli_target'
+    relative = 'experiments/algo_1/testing/08_localization/runs/trials/test_cli_target'
     assert pipeline.main(['--reference', 'ref.png', '--crop-size', '20', '30', '--out', relative]) == 0
     assert captured == [(ROOT/relative).resolve()]
 

@@ -1,16 +1,20 @@
 import json
+from importlib import import_module
 
 import numpy as np
 import pytest
 
-from experiments.algorithm_1.common import paper_example_fields
-from experiments.algorithm_1.phase_07_matching.code.reference_database import (
-    CONFIG, load_cached, load_database, validate_arrays, write_database,
-)
-from experiments.algorithm_1.phase_07_matching.code.query_crop import (
-    compute_query, crop_coordinates, inside_crop, select_crop,
-)
-from experiments.algorithm_1.phase_07_matching.code.weighted_matching import weighted_distances
+from experiments.algo_1.common import paper_example_fields
+CONFIG = import_module('experiments.algo_1.07_matching.code.reference_database').CONFIG
+load_cached = import_module('experiments.algo_1.07_matching.code.reference_database').load_cached
+load_database = import_module('experiments.algo_1.07_matching.code.reference_database').load_database
+validate_arrays = import_module('experiments.algo_1.07_matching.code.reference_database').validate_arrays
+write_database = import_module('experiments.algo_1.07_matching.code.reference_database').write_database
+compute_query = import_module('experiments.algo_1.07_matching.code.query_crop').compute_query
+crop_coordinates = import_module('experiments.algo_1.07_matching.code.query_crop').crop_coordinates
+inside_crop = import_module('experiments.algo_1.07_matching.code.query_crop').inside_crop
+select_crop = import_module('experiments.algo_1.07_matching.code.query_crop').select_crop
+weighted_distances = import_module('experiments.algo_1.07_matching.code.weighted_matching').weighted_distances
 
 
 @pytest.fixture(scope='module')
@@ -36,7 +40,7 @@ def test_missing_cache(tmp_path):
 
 
 def test_missing_candidate_file(cached, tmp_path):
-    from experiments.algorithm_1.common import load_source
+    from experiments.algo_1.common import load_source
     (tmp_path/'metrics').mkdir()
     (tmp_path/'metrics/summary.json').write_text(json.dumps(dict(
         method='Connected Components + Original Medoid', geometry='unchanged convex hulls, no EDT')))

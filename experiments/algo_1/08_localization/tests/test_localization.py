@@ -1,17 +1,19 @@
 """Pixel localization, honest crop evaluation and independent query integration."""
+from importlib import import_module
 import copy
 from pathlib import Path
 import numpy as np
 import pytest
 from PIL import Image
 
-from experiments.algorithm_1.common import ROOT, long_path, read_json, sha256, write_json
-from experiments.algorithm_1.phase_08_localization.code.localization import localize_match, upper_left
-from experiments.algorithm_1.phase_08_localization.code.evaluation import evaluate_crop
-from experiments.algorithm_1.phase_08_localization.code import run_algorithm_1 as runner
+from experiments.algo_1.common import ROOT, long_path, read_json, sha256, write_json
+localize_match = import_module('experiments.algo_1.08_localization.code.localization').localize_match
+upper_left = import_module('experiments.algo_1.08_localization.code.localization').upper_left
+evaluate_crop = import_module('experiments.algo_1.08_localization.code.evaluation').evaluate_crop
+runner = import_module('experiments.algo_1.08_localization.code.run_algorithm_1')
 
-BUNDLE = ('experiments/algorithm_1/testing/phase_07_matching/runs/trials/'
-          'run_20261018_121325_448783/tau_60_R60')
+BUNDLE = ('experiments/algo_1/testing/07_matching/runs/trials/'
+          'run_/tau_60_R60')
 QUERY = BUNDLE+'/query_crop_001/crop.png'
 GT = BUNDLE+'/query_crop_001/crop.json'
 DATABASE = BUNDLE+'/database'

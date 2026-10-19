@@ -20,9 +20,10 @@ self-localization study on that image:
 Assumptions: GSD = 0.10 m/px (estimated from the ~8 m boat, ~80 px long);
 R = 6 m, N_r x N_theta = 4 x 16.
 
-Usage:  python experiments/algorithm_1/phase_08_localization/code/run_real_image.py [path/to/image.jpg] [--gsd 0.10]
+Usage:  python experiments/algo_1/08_localization/code/run_real_image.py [path/to/image.jpg] [--gsd 0.10]
 """
 from __future__ import annotations
+from experiments.algo_1.common import new_run_path
 
 import argparse
 import csv
@@ -30,7 +31,6 @@ import io as _io
 import json
 import time
 from pathlib import Path
-from datetime import datetime
 
 import numpy as np
 from PIL import Image
@@ -42,10 +42,10 @@ from gvd_uav.image_io import load_rgb, segment_rgb
 from gvd_uav.uav_localization import extract_candidates, localize
 
 ROOT = Path(__file__).resolve().parents[4]
-EXPERIMENT = ROOT / "experiments/algorithm_1/testing/phase_08_localization"
-RUN_ID = datetime.now().strftime("run_%Y%m%d_%H%M%S_%f")
+EXPERIMENT = ROOT / "experiments/algo_1/testing/08_localization"
+RUN_ID = 'run'
 HERE = ROOT / "examples"
-OUT = EXPERIMENT / "runs/trials/real_image" / RUN_ID
+OUT = new_run_path(EXPERIMENT / "runs/trials/real_image", RUN_ID)
 SEED = 0
 
 

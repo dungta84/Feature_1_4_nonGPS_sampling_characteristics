@@ -20,7 +20,7 @@ from gvd_uav.uav_localization import separate_touching, extract_candidates
 
 from uuid import uuid4
 ROOT=Path(__file__).resolve().parents[4]
-OUT=ROOT/"experiments/algorithm_1/testing/phase_03_compact_sets/runs/trials"/("run_"+uuid4().hex[:10])
+OUT=ROOT/"experiments/algo_1/testing/03_compact_sets/runs/trials"/("run_"+uuid4().hex[:10])
 OUT.mkdir(parents=True,exist_ok=False)
 for directory in ("figures","geometry","metrics","logs"):
     (OUT/directory).mkdir()

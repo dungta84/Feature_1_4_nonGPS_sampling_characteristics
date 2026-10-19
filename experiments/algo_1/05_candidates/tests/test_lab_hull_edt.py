@@ -1,9 +1,11 @@
 from types import SimpleNamespace
+from importlib import import_module
 
 import numpy as np
 from shapely.geometry import box, Polygon, MultiPolygon
 
-from experiments.algorithm_1.phase_04_gvd.code.geometry import to_regions, validate_vertices
+to_regions = import_module('experiments.algo_1.04_gvd.code.geometry').to_regions
+validate_vertices = import_module('experiments.algo_1.04_gvd.code.geometry').validate_vertices
 from gvd_uav.canopy_regions import region_geometry
 from gvd_uav.voronoi_wrapper import region_voronoi_vertices
 from experiments.trials.overlap_resolution.common import prepare, export_geometries

@@ -24,7 +24,7 @@ from . import _gvd_engine
 
 
 REPOSITORY = Path(__file__).resolve().parents[2]
-DEFAULT_GEOJSON = REPOSITORY / "experiments/algorithm_1/testing/phase_08_localization/results/trials/output_steps/C_k_crowns.geojson"
+DEFAULT_GEOJSON = REPOSITORY / "experiments/algo_1/testing/08_localization/results/trials/output_steps/C_k_crowns.geojson"
 DEFAULT_IMAGE = REPOSITORY / "examples/rung-ngap-man-can-gio-viviu-14.jpg"
 DEFAULT_OUTPUT = REPOSITORY / "results/convex_partition/check_convex"
 DOMAIN = (0.0, 87.6, 0.0, 109.5)

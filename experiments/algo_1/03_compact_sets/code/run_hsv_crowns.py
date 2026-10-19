@@ -1,5 +1,5 @@
 """Run HSV + watershed using existing segmentation and line-1 audit helpers."""
-from datetime import datetime
+from experiments.algo_1.common import new_run_path
 import hashlib
 import importlib.metadata
 import json
@@ -26,8 +26,7 @@ ROOT, GSD = AUDIT["ROOT"], AUDIT["GSD"]
 
 
 def main():
-    started = datetime.now(AUDIT["SAIGON"])
-    run = AUDIT["RUNS"] / ("run_" + started.strftime("%Y%m%d_%H%M%S_%f") + "_hsv_crowns")
+    run = new_run_path(AUDIT["RUNS"], 'run_hsv_crowns')
     run.mkdir(parents=True, exist_ok=False)
     for name in ("figures", "metrics", "geometry", "logs"):
         (run/name).mkdir()
@@ -88,7 +87,7 @@ def main():
     AUDIT["write_json"](run/"metrics/compact_sets_metrics.json", compact)
     warning_messages = sorted(set(str(w.message) for w in captured))
     ready = segmentation["status"] == "PASS" and compact["status"] == "PASS"
-    evidence = dict(command=command, started_at=started.isoformat(), elapsed_seconds=time.perf_counter()-start,
+    evidence = dict(command=command, elapsed_seconds=time.perf_counter()-start,
                     python=sys.version, source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
                     git_head=subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
                     versions={m:importlib.metadata.version(m) for m in ("numpy", "scipy", "scikit-image", "shapely", "Pillow", "matplotlib")},

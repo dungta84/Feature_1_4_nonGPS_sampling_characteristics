@@ -1,5 +1,5 @@
 """Render four saved segmentation region families together, without rerunning algorithms."""
-from datetime import datetime, timedelta, timezone
+from experiments.algo_1.common import new_run_path
 import hashlib
 import json
 from pathlib import Path
@@ -22,11 +22,11 @@ from shapely.geometry.polygon import orient
 
 TESTING = Path(__file__).resolve().parents[1]
 ROOT = TESTING.parents[2]
-RUNS = TESTING/"phase_03_compact_sets/runs/trials"
+RUNS = TESTING/"03_compact_sets/runs/trials"
 BUNDLE = RUNS/"segmentation_comparison"
 OLD = BUNDLE/"sources/baseline"
 HSV = BUNDLE/"sources/hsv_crowns"
-AUDIT = runpy.run_path(str(TESTING.parent/"phase_03_compact_sets/code/validate_phase_01_03.py"))
+AUDIT = runpy.run_path(str(TESTING.parent/"03_compact_sets/code/validate_phase_01_03.py"))
 
 
 def write_json(path, value):
@@ -60,8 +60,8 @@ def draw(ax, rgb, rows, title, metrics):
 
 
 def main():
-    now = datetime.now(timezone(timedelta(hours=7)))
-    run = RUNS/("run_"+now.strftime("%Y%m%d_%H%M%S_%f")+"_four_segmentations")
+
+    run = new_run_path(RUNS, 'run_four_segmentations')
     run.mkdir(parents=True, exist_ok=False)
     for folder in ("figures", "metrics", "logs"):
         (run/folder).mkdir()

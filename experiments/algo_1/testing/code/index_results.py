@@ -31,7 +31,7 @@ def main():
              "Output chuẩn là artifact chính để sử dụng; không chứng nhận kết quả định vị đúng.",
              "Trials là lịch sử/thử nghiệm, không thuộc output chính.", ""]
     count = 0
-    for phase in sorted(HERE.glob("phase_*")):
+    for phase in sorted(HERE.glob("[0-9][0-9]_*")):
         lines += [f"## {phase.name}", "", "| Nhóm / lượt | Báo cáo và metrics | Hình ảnh |", "|---|---|---|"]
         runs = [p for kind in ('runs', 'results') for p in output_folders(phase/kind)]
         primary = [p for p in runs if 'trials' not in p.relative_to(phase).parts]

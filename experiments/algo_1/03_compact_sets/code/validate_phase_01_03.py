@@ -1,9 +1,9 @@
 """Reproducible Algorithm 1 line-1 audit only; no downstream pipeline calls."""
 from __future__ import annotations
+from experiments.algo_1.common import new_run_path
 
 import argparse
 from dataclasses import asdict
-from datetime import datetime, timedelta, timezone
 import hashlib
 import importlib.metadata
 import json
@@ -28,11 +28,10 @@ from gvd_uav.image_io import load_rgb, segment_rgb, SegmentationParams
 from gvd_uav.canopy_regions import find_canopy_regions
 
 ROOT = Path(__file__).resolve().parents[4]
-RUNS = ROOT / "experiments/algorithm_1/testing/phase_03_compact_sets/runs/trials"
+RUNS = ROOT / "experiments/algo_1/testing/03_compact_sets/runs/trials"
 IMAGE = ROOT / "examples/rung-ngap-man-can-gio-viviu-14.jpg"
 GSD = 0.10
 DOMAIN_TOL_M = 1e-10
-SAIGON = timezone(timedelta(hours=7), "Asia/Saigon")
 
 
 def write_json(path, value):
@@ -204,12 +203,12 @@ def render_comparison(path, rgb, outputs, compact):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--out", type=Path, help="New directory inside algorithm_1/testing/phase_03_compact_sets/runs/trials")
+    parser.add_argument("--out", type=Path, help="New directory inside algo_1/testing/03_compact_sets/runs/trials")
     args = parser.parse_args()
-    now = datetime.now(SAIGON)
-    run = args.out.resolve() if args.out else RUNS/("run_"+now.strftime("%Y%m%d_%H%M%S_%f"))
+
+    run = args.out.resolve() if args.out else new_run_path(RUNS, 'run')
     if not run.resolve().is_relative_to(RUNS.resolve()):
-        parser.error("--out must be inside algorithm_1/testing/phase_03_compact_sets/runs/trials")
+        parser.error("--out must be inside algo_1/testing/03_compact_sets/runs/trials")
     run.mkdir(parents=True, exist_ok=False)
     def note(message):
         print(message, flush=True)
@@ -219,7 +218,7 @@ def main():
     command = subprocess.list2cmdline([sys.executable, "-B", *sys.argv])
     note("COMMAND: "+command)
     source = ROOT.parent/"Feature4_leaf_tree_non_GPS-2026100615h.pdf"
-    evidence = dict(started_at=now.isoformat(), command=command, python=sys.version,
+    evidence = dict(command=command, python=sys.version,
                     executable=sys.executable, platform=platform.platform(),
                     git_head=subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
                     runner_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
@@ -274,7 +273,7 @@ def main():
     warning_messages = sorted(set(str(w.message) for w in captured))
     write_json(run/"warnings.json", warning_messages)
     regression_command = [sys.executable, "-B", "experiments/run_tests.py", "tests/test_query_generation.py",
-                          "experiments/algorithm_1/testing/code/test_phase_01_03.py"]
+                          "experiments/algo_1/testing/code/test_phase_01_03.py"]
     note("REGRESSION COMMAND: "+subprocess.list2cmdline(regression_command))
     existing = set((ROOT/"experiments/regression/runs").glob("run_*"))
     result = subprocess.run(regression_command, cwd=ROOT, capture_output=True, text=True)
@@ -290,8 +289,7 @@ def main():
     readiness = {mode: sm[mode]["status"] == "PASS" and cm[mode]["status"] == "PASS" and result.returncode == 0 for mode in sm}
     ready = metadata["status"] == "PASS" and all(readiness.values())
     evidence.update(elapsed_seconds=time.perf_counter()-start, ready_for_phase_04=ready,
-                    mode_ready_for_phase_04=readiness,
-                    finished_at=datetime.now(SAIGON).isoformat())
+                    mode_ready_for_phase_04=readiness)
     write_json(run/"execution.json", evidence)
     lines = ["# Algorithm 1 line 1: Phase 01-03 validation", "", f"Run: `{run.relative_to(ROOT).as_posix()}`",
              "", "Mathematical authority: NEW manuscript, Section 2 physical pp. 3-4 and Section 3 p. 8 (Algorithm 1 line 1).",
@@ -322,7 +320,7 @@ def main():
               f"Historical counts: crowns 106 vs observed {cm['crowns']['K']}; components 39 vs observed {cm['components']['K']}. Counts are comparisons, not acceptance thresholds.",
               "No independent segmentation labels, GSD calibration, georeference, or flight accuracy ground truth. IDs identify regions within each mode; they are not cross-mode correspondences. Topology fixtures exercise holes, disconnected sets, border closure and diagonal adjacency independently of their presence in this image.",
               f"Unlabelled canopy pixels: crowns={sm['crowns']['unlabelled_canopy_pixels']}; components={sm['components']['unlabelled_canopy_pixels']}. Any missing coverage fails Phase 02; the explicit strict xfail test records the known crown acceptance defect and does not change phase status.",
-              f"Captured execution warnings: {warning_messages or 'none'}. First development launch failed before output creation because Windows lacks tzdata; experiment-only timestamp uses fixed UTC+07:00. No production fixes applied. Later-phase tests were excluded to keep this run limited to Phase 01-03; no GVD, candidates, descriptors, matching or localization computed.",
+              f"Captured execution warnings: {warning_messages or 'none'}. No production fixes applied. Later-phase tests were excluded to keep this run limited to Phase 01-03; no GVD, candidates, descriptors, matching or localization computed.",
               "", "## Outputs and handoff", "",
               "`segmentation_comparison.png`, `compact_sets_comparison.png`; each mode folder contains binary mask PNG, Phi/g/labels figures, RGB instance overlay and lossless fields_and_labels.npz. `C_k_crowns.geojson` and `C_k_components.geojson` retain original IDs and holes/components.",
               f"Ready for Phase 04 input handoff: {readiness}; both modes accepted: {'YES' if ready else 'NO'} (line-1 contract only; no GVD execution or downstream acceptance claimed).",

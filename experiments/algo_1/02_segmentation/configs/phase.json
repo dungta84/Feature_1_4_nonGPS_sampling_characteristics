@@ -20,6 +20,6 @@
     "code/fields.py"
   ],
   "baseline_tasks": {
-    "compare_segmentations": "phase_02_segmentation/code/compare_segmentations.py"
+    "compare_segmentations": "02_segmentation/code/compare_segmentations.py"
   }
 }

@@ -1,8 +1,8 @@
 """Read-only source inventory using Git, text and AST; never import audited scripts."""
+from experiments.algo_1.common import new_run_path
 import argparse
 import ast
 import csv
-from datetime import datetime, timedelta, timezone
 import hashlib
 from importlib.util import resolve_name
 import json
@@ -10,9 +10,9 @@ from pathlib import Path
 import re
 import subprocess
 
-from experiments.algorithm_1.common import ROOT, long_path, write_json
+from experiments.algo_1.common import ROOT, long_path, write_json
 
-BASE = 'experiments/algorithm_1/'
+BASE = 'experiments/algo_1/'
 EXTENSIONS = {'.py': 'Python', '.cpp': 'C++', '.h': 'C++ header', '.hpp': 'C++ header'}
 ACTIVE_PHASE_FILES = {
     1: {'generate_query.py'}, 2: set(), 3: set(), 4: {'geometry.py'},
@@ -55,7 +55,8 @@ def analyze_file(path, text):
     path = Path(path)
     lines = text.splitlines()
     parts = path.parts
-    phase = next((int(p[6:8]) for p in parts if re.fullmatch(r'phase_\d\d_.+', p)), None)
+    phase = next((int(match.group(1)) for p in parts
+                  if (match := re.fullmatch(r'(?:phase_)?(\d\d)_.+', p))), None)
     dependencies, functions, classes = [], 0, 0
     if path.suffix == '.py':
         tree = ast.parse(text, filename=path.as_posix())
@@ -64,6 +65,11 @@ def analyze_file(path, text):
             classes += isinstance(node, ast.ClassDef)
             if isinstance(node, ast.Import):
                 dependencies.extend(alias.name for alias in node.names)
+            elif (isinstance(node, ast.Call) and isinstance(node.func, ast.Name)
+                  and node.func.id == 'import_module' and node.args
+                  and isinstance(node.args[0], ast.Constant)
+                  and isinstance(node.args[0].value, str)):
+                dependencies.append(node.args[0].value)
             elif isinstance(node, ast.ImportFrom):
                 name = node.module or ''
                 if node.level:
@@ -119,7 +125,7 @@ def link_tests(records):
             by_path[name]['related_tests'].append(test['path'])
     # This auditor is loaded by runpy in its regression, not a static import.
     dynamic_test = BASE+'testing/code/test_phase_01_03.py'
-    dynamic_source = BASE+'phase_03_compact_sets/code/validate_phase_01_03.py'
+    dynamic_source = BASE+'03_compact_sets/code/validate_phase_01_03.py'
     if dynamic_test in by_path and dynamic_source in by_path:
         by_path[dynamic_source]['related_tests'].append(dynamic_test)
     # Native bindings have no Python import edge to the C++ translation units.
@@ -165,7 +171,7 @@ def totals(records):
     phases = []
     for phase in range(1, 9):
         rows = [r for r in records if r['phase'] == phase]
-        code = [r for r in rows if f'/phase_{phase:02d}_' in r['path']
+        code = [r for r in rows if (f'/{phase:02d}_' in r['path'] or f'/phase_{phase:02d}_' in r['path'])
                 and '/code/' in r['path'] and '/testing/' not in r['path']]
         tests = [r for r in rows if r['role'] == 'test']
         phases.append(dict(phase=phase, code_files=len(code), code_lines=sum(r['lines_total'] for r in code),
@@ -220,8 +226,7 @@ def main(argv=None):
     parser.add_argument('--baseline', default='f2e4e5c')
     parser.add_argument('--out', type=Path)
     args = parser.parse_args(argv)
-    default = ROOT/'experiments/algorithm_1/testing/phase_08_localization/runs/trials'/datetime.now(
-        timezone(timedelta(hours=7))).strftime('run_%Y%m%d_%H%M%S_%f_source_audit')
+    default = new_run_path(ROOT/'experiments/algo_1/testing/08_localization/runs/trials', 'run_source_audit')
     export_audit(args.out or default, args.baseline)
 
 

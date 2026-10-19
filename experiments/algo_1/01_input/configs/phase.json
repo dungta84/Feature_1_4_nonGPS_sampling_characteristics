@@ -25,6 +25,6 @@
     "code/prepare_input.py"
   ],
   "baseline_tasks": {
-    "generate_query": "phase_01_input/code/generate_query.py"
+    "generate_query": "01_input/code/generate_query.py"
   }
 }

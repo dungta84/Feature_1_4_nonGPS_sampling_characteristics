@@ -4,6 +4,7 @@ This is not the CGAL engine or a certified complete Voronoi construction.
 Grid ownership seeds continuous nearest-polygon distance equations. No EDT,
 centroid approximation, region merging, overlap removal or inward offset is used.
 """
+from importlib import import_module
 from itertools import combinations
 from collections import Counter
 import time
@@ -13,7 +14,7 @@ import numpy as np
 import shapely
 from scipy.optimize import least_squares
 
-from experiments.algorithm_1.phase_04_gvd.code.geometry import validate_vertices
+validate_vertices = import_module('experiments.algo_1.04_gvd.code.geometry').validate_vertices
 
 
 def nearest_hull_labels(hulls, extent, gsd, step_px, progress=None):

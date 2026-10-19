@@ -1,7 +1,8 @@
 """Fresh reference RGB + independent query RGB -> raw 128D pixel localization."""
+from experiments.algo_1.common import new_run_path
+from importlib import import_module
 import argparse
 from dataclasses import asdict
-from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import shutil
 import sys
@@ -10,14 +11,14 @@ import time
 import numpy as np
 from PIL import Image
 
-from experiments.algorithm_1.common import ROOT, long_path, positive_values, read_json, sha256, write_json
-from experiments.algorithm_1.run_pipeline import run_pipeline
-from experiments.algorithm_1.phase_01_input.code.generate_query import generate_query
-from experiments.algorithm_1.phase_08_localization.code.run_algorithm_1 import (
-    LIMITATIONS, OUTPUT_ROOT, run_localization,
-)
-from experiments.algorithm_1.phase_08_localization.code.evaluation import evaluate_crop
-from experiments.algorithm_1.phase_08_localization.code.visualization import plot_localization
+from experiments.algo_1.common import ROOT, long_path, positive_values, read_json, sha256, write_json
+from experiments.algo_1.run_pipeline import run_pipeline
+generate_query = import_module('experiments.algo_1.01_input.code.generate_query').generate_query
+LIMITATIONS = import_module('experiments.algo_1.08_localization.code.run_algorithm_1').LIMITATIONS
+OUTPUT_ROOT = import_module('experiments.algo_1.08_localization.code.run_algorithm_1').OUTPUT_ROOT
+run_localization = import_module('experiments.algo_1.08_localization.code.run_algorithm_1').run_localization
+evaluate_crop = import_module('experiments.algo_1.08_localization.code.evaluation').evaluate_crop
+plot_localization = import_module('experiments.algo_1.08_localization.code.visualization').plot_localization
 from gvd_uav.image_io import SegmentationParams
 
 DEFAULTS = dict(gsd=.1, tau_s=60, radius=60, lambda_g=1., lambda_a=.5, top_k=5)
@@ -85,8 +86,7 @@ def run_end_to_end(config, output=None):
         rect = crop_rectangle(reference_size, crop_size=cfg.get('crop_size'), crop=cfg.get('crop'))
     sources = [reference_source]+([query_source] if query_source else [])
     hashes = {str(p): sha256(p) for p in sources}
-    run = long_path(output or OUTPUT_ROOT/datetime.now(timezone(timedelta(hours=7))).strftime(
-        'run_%Y%m%d_%H%M%S_%f_end_to_end'))
+    run = long_path(output or new_run_path(OUTPUT_ROOT, 'run_end_to_end'))
     run.mkdir(parents=True, exist_ok=False)
     for folder in ('input', 'evaluation', 'figures', 'logs'):
         (run/folder).mkdir()
@@ -116,7 +116,7 @@ def run_end_to_end(config, output=None):
         segmentation=asdict(SegmentationParams(veg_feature='lab', region_mode='crowns'))),
         output=run/'reference')
     timings['reference_pipeline'] = time.perf_counter()-tick
-    descriptor = reference_run/f'phase_06_descriptor/tau_{cfg["tau_s"]:g}/R_{cfg["radius"]:g}'
+    descriptor = reference_run/f'06_descriptor/tau_{cfg["tau_s"]:g}/R_{cfg["radius"]:g}'
     reference_meta = read_json(descriptor/'metadata.json')
     database = descriptor/'database'
     tick = time.perf_counter()
@@ -176,7 +176,7 @@ def run_end_to_end(config, output=None):
     if 'image_center_error_px' in evaluation:
         lines += ['', f'Image-centre error: {evaluation["image_center_error_px"]:.9f} px.']
     lines += ['', 'Outputs: prediction.json, evaluation/result.json, figures/localization.png,',
-        'reference/phase_05_candidates, reference/phase_06_descriptor, query/metrics.',
+        'reference/05_candidates, reference/06_descriptor, query/metrics.',
         '', *['- '+item for item in LIMITATIONS], '']
     (run/'summary.md').write_text('\n'.join(lines), encoding='utf-8')
     write_json(run/'manifest.json', dict(complete=True, input_sha256=hashes,
@@ -211,7 +211,7 @@ def main(argv=None):
     if args.out is not None:
         destination = (ROOT/args.out).resolve()
         if not destination.is_relative_to(OUTPUT_ROOT.resolve()) or destination == OUTPUT_ROOT.resolve():
-            parser.error('--out must be a fresh subdirectory of phase_08 testing/runs')
+            parser.error('--out must be a fresh subdirectory of 08_localization testing/runs')
     try:
         cfg = resolved_config(cfg)
     except ValueError as exc:

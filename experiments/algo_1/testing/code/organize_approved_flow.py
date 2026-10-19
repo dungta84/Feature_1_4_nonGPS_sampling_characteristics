@@ -3,8 +3,8 @@
 Default is a read-only inventory; --apply builds the selected outputs and archives
 whole old runs. No segmentation, candidate generation or descriptor is rerun.
 """
+from experiments.algo_1.common import long_path
 import argparse
-from datetime import datetime, timedelta, timezone
 import hashlib
 import json
 import os
@@ -17,12 +17,12 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[4]
 if os.name == 'nt':
     ROOT = Path('\\\\?\\'+str(ROOT))
-TESTING = ROOT/'experiments/algorithm_1/testing'
-P05 = TESTING/'phase_05_candidates/runs'
-LAB = P05/'trials/run_20261014_222936_729740_lab_hull_edt'
-RAW = P05/'trials/run_20261015_094735_784843_hull_distance_no_edt'
-MEDOID = P05/'run_20261015_100607_826001_cc_medoid_convex_hull_no_edt'
-INTEGRAL = TESTING/'phase_06_descriptor/runs/run_20261016_102125_241657_integral_tau80'
+TESTING = ROOT/'experiments/algo_1/testing'
+P05 = TESTING/'05_candidates/runs'
+LAB = P05/'trials/run_lab_hull_edt'
+RAW = P05/'trials/run_hull_distance_no_edt'
+MEDOID = P05/'run_cc_medoid_convex_hull_no_edt'
+INTEGRAL = TESTING/'06_descriptor/runs/run_integral_tau80'
 
 
 def relative(path):
@@ -30,11 +30,11 @@ def relative(path):
 
 
 def digest(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    return hashlib.sha256(long_path(path).read_bytes()).hexdigest()
 
 
 def read(path):
-    return json.loads(path.read_text(encoding='utf-8'))
+    return json.loads(long_path(path).read_text(encoding='utf-8'))
 
 
 def write(path, obj):
@@ -55,7 +55,7 @@ def snapshot(folder):
 
 def archive_moves():
     moves = []
-    for phase in sorted(TESTING.glob('phase_*')):
+    for phase in sorted(TESTING.glob('[0-9][0-9]_*')):
         for kind in ('runs', 'results'):
             parent = phase/kind
             if not parent.exists():
@@ -78,9 +78,8 @@ def apply():
     moves = archive_moves()
     before = {relative(src): snapshot(src) for src, _ in moves}
     tracked = set(subprocess.check_output(['git', 'ls-files'], cwd=ROOT, text=True).splitlines())
-    stamp = datetime.now(timezone(timedelta(hours=7))).strftime('%Y%m%d_%H%M%S_%f')
-    name = f'run_{stamp}_approved_flow'
-    runs = {phase: TESTING/f'phase_{phase:02d}_{suffix}/runs'/name for phase, suffix in
+    name = 'run_approved_flow'
+    runs = {phase: TESTING/f'{phase:02d}_{suffix}/runs'/name for phase, suffix in
             [(3, 'compact_sets'), (5, 'candidates'), (6, 'descriptor')]}
     for folder in runs.values():
         safe(folder).mkdir(parents=True, exist_ok=False)
@@ -203,7 +202,7 @@ def apply():
                     ring_edges_px=[0,20,40,60,80], sectors=16, pixel_area=1, normalized=False),
                     phase_runs={str(k): relative(v) for k,v in runs.items()},
                     image=relative(image), image_sha256=digest(image), stage='descriptor_computed_matching_not_implemented',
-                    archive_manifest='experiments/algorithm_1/testing/docs/APPROVED_FLOW_RELOCATION.json')
+                    archive_manifest='experiments/algo_1/testing/docs/APPROVED_FLOW_RELOCATION.json')
     write(TESTING/'APPROVED_FLOW.json', manifest)
     write(TESTING/'docs/APPROVED_FLOW_RELOCATION.json', dict(schema_version=1, flow_id=name,
           copied_artifacts=copies, relocated_files=relocations, tracked_relocations=tracked_moves,

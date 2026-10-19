@@ -1,7 +1,8 @@
 """Compare strict-distance connected clusters; retain one original medoid each."""
+from experiments.algo_1.common import new_run_path
+from importlib import import_module
 import argparse
 import csv
-from datetime import datetime, timezone, timedelta
 import hashlib
 import json
 from pathlib import Path
@@ -16,7 +17,8 @@ import numpy as np
 from scipy.sparse.csgraph import connected_components
 
 from experiments.trials.overlap_resolution.common import load_geometries
-from experiments.algorithm_1.phase_04_gvd.code.geometry import to_regions, validate_vertices
+to_regions = import_module('experiments.algo_1.04_gvd.code.geometry').to_regions
+validate_vertices = import_module('experiments.algo_1.04_gvd.code.geometry').validate_vertices
 from gvd_uav.image_io import load_rgb
 
 ROOT = Path(__file__).resolve().parents[4]
@@ -112,8 +114,7 @@ def main():
     original = json.loads(inputs[0].read_text(encoding='utf-8'))
     checked = revalidate(original,geoms,extent,cfg['tie_tolerance_px']*gsd)
     valid = [r for r in checked if r['valid']]
-    run = ROOT/'experiments/algorithm_1/testing/phase_05_candidates/runs/trials'/(
-        'run_'+datetime.now(timezone(timedelta(hours=7))).strftime('%Y%m%d_%H%M%S_%f')+'_candidate_clustering')
+    run = new_run_path(ROOT/'experiments/algo_1/testing/05_candidates/runs/trials', 'run_candidate_clustering')
     run.mkdir(parents=True,exist_ok=False)
     for name in ('figures','metrics','geometry','logs'):
         (run/name).mkdir()

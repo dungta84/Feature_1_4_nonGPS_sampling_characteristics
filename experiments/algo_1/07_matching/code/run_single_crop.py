@@ -1,7 +1,7 @@
 """Build a configured reference database and one same-source query crop."""
+from experiments.algo_1.common import new_run_path
 import argparse
 import csv
-from datetime import datetime, timedelta, timezone
 import sys
 import time
 
@@ -13,11 +13,11 @@ import numpy as np
 from PIL import Image
 
 from gvd_uav.image_io import generate_query
-from experiments.algorithm_1.common import (
+from experiments.algo_1.common import (
     ROOT, long_path, paper_example_fields, sha256, write_json,
 )
 from .reference_database import DEFAULT_CACHE, load_cached, load_database, write_database
-from experiments.algorithm_1.common import descriptor_config
+from experiments.algo_1.common import descriptor_config
 from .query_crop import compute_query, crop_coordinates, inside_crop, select_crop
 
 
@@ -84,8 +84,7 @@ def main(argv=None):
         selection = dict(rect=args.crop, indices=indices, rule='explicit caller rectangle')
     if args.crop is None and selection != select_crop(arrays['centers_px'], arrays['candidate_ids'], rgb.shape, radius=radius):
         raise AssertionError('Crop selection is not deterministic')
-    run = long_path(ROOT/'experiments/algorithm_1/testing/phase_07_matching/runs/trials'/
-                    datetime.now(timezone(timedelta(hours=7))).strftime('run_%Y%m%d_%H%M%S_%f')/f'tau_{config["tau_s_px"]:g}_R{radius:g}')
+    run = long_path(new_run_path(ROOT/'experiments/algo_1/testing/07_matching/runs/trials', 'run')/f'tau_{config["tau_s_px"]:g}_R{radius:g}')
     run.mkdir(parents=True, exist_ok=False)
     query = run/'query_crop_001'
     reports = run/'reports'
@@ -171,7 +170,7 @@ def main(argv=None):
         'Crop and both coordinate conventions: query_crop_001/crop_metadata.json.\n'
         'Measured block sums/norms and comparisons: reports/descriptor_validation.csv.\n'
         'Summary and timing: reports/experiment_summary.json.\n\n'
-        'Run: `.venv312/Scripts/python.exe -B -m experiments.algorithm_1.phase_07_matching.code.run_single_crop`\n',
+        'Run: `.venv312/Scripts/python.exe -B -m experiments.algo_1.07_matching.code.run_single_crop`\n',
         encoding='utf-8')
     # Completion manifest audits every expected file, including the lossless crop.
     write_json(run/'manifest.json', dict(complete=True, files={p.relative_to(run).as_posix(): sha256(p)

@@ -1,10 +1,10 @@
 import numpy as np
+from importlib import import_module
 import pytest
 
-from experiments.algorithm_1.phase_06_descriptor.code.descriptor import (
-    compute_integral_descriptor, descriptor_samples,
-)
-from experiments.algorithm_1.common import paper_example_fields
+compute_integral_descriptor = import_module('experiments.algo_1.06_descriptor.code.descriptor').compute_integral_descriptor
+descriptor_samples = import_module('experiments.algo_1.06_descriptor.code.descriptor').descriptor_samples
+from experiments.algo_1.common import paper_example_fields
 
 
 def test_empty_dimensions_dtype_and_concatenation():

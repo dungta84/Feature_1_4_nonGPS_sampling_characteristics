@@ -2,10 +2,12 @@
 
 Run as a module from the repository root; production algorithms are unchanged.
 """
-from experiments.algorithm_1.phase_04_gvd.code.geometry import to_regions, validate_vertices
+from experiments.algo_1.common import new_run_path
+from importlib import import_module
+to_regions = import_module('experiments.algo_1.04_gvd.code.geometry').to_regions
+validate_vertices = import_module('experiments.algo_1.04_gvd.code.geometry').validate_vertices
 import argparse
 from dataclasses import asdict
-from datetime import datetime, timezone, timedelta
 import hashlib
 import json
 from pathlib import Path
@@ -35,8 +37,7 @@ def main():
     parser.add_argument("--config", type=Path, default=Path(__file__).parents[1]/"configs/lab_hull_edt.json")
     args = parser.parse_args()
     cfg = json.loads(args.config.read_text(encoding="utf-8"))
-    run = ROOT/"experiments/algorithm_1/testing/phase_05_candidates/runs/trials"/(
-        "run_"+datetime.now(timezone(timedelta(hours=7))).strftime("%Y%m%d_%H%M%S_%f")+"_lab_hull_edt")
+    run = new_run_path(ROOT/"experiments/algo_1/testing/05_candidates/runs/trials", 'run_lab_hull_edt')
     run.mkdir(parents=True, exist_ok=False)
     for name in ("figures", "geometry", "metrics", "logs"):
         (run/name).mkdir()

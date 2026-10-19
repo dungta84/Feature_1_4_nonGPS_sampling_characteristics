@@ -1,11 +1,12 @@
 """Audit selected outputs against source hashes and direct Phi/g integrals."""
-from datetime import datetime, timedelta, timezone
+from experiments.algo_1.common import new_run_path
+from importlib import import_module
 import json
 
 import numpy as np
 
-from experiments.algorithm_1.phase_06_descriptor.code.bins import partition_labels
-from experiments.algorithm_1.common import load_source
+partition_labels = import_module('experiments.algo_1.06_descriptor.code.bins').partition_labels
+from experiments.algo_1.common import load_source, long_path, canonical_path
 from .organize_approved_flow import ROOT, TESTING, digest, read, write
 
 
@@ -18,8 +19,8 @@ def validate():
     for entry in relocation['copied_artifacts']:
         assert digest(ROOT/entry['target']) == entry['sha256'], entry['target']
         assert digest(ROOT/entry['source']) == entry.get('source_sha256', entry['sha256'])
-    runs = {int(k): ROOT/v for k,v in flow['phase_runs'].items()}
-    for phase in TESTING.glob('phase_*'):
+    runs = {int(k): long_path(ROOT/v) for k,v in flow['phase_runs'].items()}
+    for phase in TESTING.glob('[0-9][0-9]_*'):
         for kind in ('runs', 'results'):
             parent = phase/kind
             if parent.exists():
@@ -33,8 +34,8 @@ def validate():
     assert {f['properties']['region_id'] for f in original} == {f['properties']['region_id'] for f in hulls}
     with np.load(p3/'geometry/labels.npz', allow_pickle=False) as labels:
         assert set(labels.files) == {'original_labels', 'separated_labels'}
-        source = ROOT/next(r['source'] for r in relocation['copied_artifacts']
-                           if r['target'] == (p3/'geometry/labels.npz').relative_to(ROOT).as_posix())
+        source = long_path(ROOT/next(r['source'] for r in relocation['copied_artifacts']
+                           if canonical_path(ROOT/r['target']) == canonical_path(p3/'geometry/labels.npz')))
         with np.load(source, allow_pickle=False) as saved:
             for key in labels.files:
                 np.testing.assert_array_equal(labels[key], saved[key])
@@ -85,8 +86,7 @@ def validate():
 
 
 def main():
-    folder = TESTING/'phase_06_descriptor/runs/trials'/datetime.now(timezone(timedelta(hours=7))).strftime(
-        'run_%Y%m%d_%H%M%S_%f_flow_audit')
+    folder = new_run_path(TESTING/'06_descriptor/runs/trials', 'run_flow_audit')
     result = validate()
     write(folder/'summary.json', result)
     print(json.dumps(result, indent=2))

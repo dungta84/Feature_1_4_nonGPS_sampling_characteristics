@@ -3,9 +3,10 @@
 No candidate regeneration, NMS, geometry edits or production changes.
 Run as a module from the repository root.
 """
+from experiments.algo_1.common import new_run_path
+from importlib import import_module
 import argparse
-from experiments.algorithm_1.common import resolve_history, long_path
-from datetime import datetime, timedelta, timezone
+from experiments.algo_1.common import resolve_history, long_path, canonical_path
 import json
 import os
 from pathlib import Path
@@ -19,9 +20,13 @@ from matplotlib.collections import LineCollection
 import numpy as np
 from PIL import Image
 
-from experiments.algorithm_1.phase_05_candidates.code.filter_candidates import cluster_candidates, revalidate, write_csv
-from experiments.algorithm_1.phase_05_candidates.code.run_hull_distance_candidates import snapshot, write_json, geojson
-from experiments.algorithm_1.phase_04_gvd.code.geometry import to_regions
+cluster_candidates = import_module('experiments.algo_1.05_candidates.code.filter_candidates').cluster_candidates
+revalidate = import_module('experiments.algo_1.05_candidates.code.filter_candidates').revalidate
+write_csv = import_module('experiments.algo_1.05_candidates.code.filter_candidates').write_csv
+snapshot = import_module('experiments.algo_1.05_candidates.code.run_hull_distance_candidates').snapshot
+write_json = import_module('experiments.algo_1.05_candidates.code.run_hull_distance_candidates').write_json
+geojson = import_module('experiments.algo_1.05_candidates.code.run_hull_distance_candidates').geojson
+to_regions = import_module('experiments.algo_1.04_gvd.code.geometry').to_regions
 from experiments.trials.overlap_resolution.common import load_geometries
 
 ROOT = Path(__file__).resolve().parents[4]
@@ -44,7 +49,8 @@ def load_inputs(cfg, config_path):
     protected = [source, upstream, image, config_path]
     hashes = snapshot(protected)
     for key, digest in meta['input_sha256'].items():
-        actual = hashes.get(key) or hashes.get(key.replace('/runs/', '/runs/trials/', 1))
+        current_key = canonical_path(ROOT/key).relative_to(ROOT).as_posix()
+        actual = hashes.get(current_key) or hashes.get(current_key.replace('/runs/', '/runs/trials/', 1))
         if actual != digest:
             raise ValueError(f'Source provenance hash mismatch: {key}')
     gsd = float(meta['gsd_m_per_px'])
@@ -140,8 +146,7 @@ def main():
     if cfg['benchmark_warmups']<0 or cfg['benchmark_repetitions']<1:
         raise ValueError('Invalid timing repetition count')
     rgb,hulls,raw,checked,gsd,extent,protected,hashes = load_inputs(cfg,args.config.resolve())
-    run = ROOT/'experiments/algorithm_1/testing/phase_05_candidates/runs/trials'/datetime.now(
-        timezone(timedelta(hours=7))).strftime('run_%Y%m%d_%H%M%S_%f_cc_medoid_convex_hull_no_edt')
+    run = new_run_path(ROOT/'experiments/algo_1/testing/05_candidates/runs/trials', 'run_cc_medoid_convex_hull_no_edt')
     print(run,flush=True)
     # Explicit Windows extended path syntax keeps descriptive filenames usable
     # in this deeply nested checkout without changing TEMP or environment setup.

@@ -6,24 +6,24 @@
     {
       "id": "phase07_reference_tau60",
       "source": "experiments/algorithm_1/testing/phase_07_matching/runs/trials/run_20261018_121325_448783",
-      "target": "experiments/algorithm_1/testing/phase_07_matching/runs/run_20261018_121325_448783",
+      "target": "experiments/algo_1/testing/07_matching/runs/run_",
       "file_count": 17,
       "note": "Selected tau60/R60 database and controlled crop used by the Phase08 baseline; pixel-only."
     },
     {
       "id": "phase08_single_crop_tau60",
       "source": "experiments/algorithm_1/testing/phase_08_localization/runs/trials/run_20261019_092237_463424_single_crop",
-      "target": "experiments/algorithm_1/testing/phase_08_localization/runs/run_20261019_092237_463424_single_crop",
+      "target": "experiments/algo_1/testing/08_localization/runs/run_single_crop",
       "file_count": 41,
       "note": "Reported independent-query baseline; image-centre error 3.5846642611386006 px."
     },
     {
       "id": "phase08_end_to_end_center_crop",
       "source": "experiments/algorithm_1/testing/phase_08_localization/runs/trials/run_20261019_094527_842778_end_to_end",
-      "target": "experiments/algorithm_1/testing/phase_08_localization/runs/run_20261019_094527_842778_end_to_end",
+      "target": "experiments/algo_1/testing/08_localization/runs/run_end_to_end",
       "file_count": 88,
       "note": "Current fresh-RGB pipeline output; retrieval is wrong, image-centre error 193.39810745414425 px."
     }
   ],
-  "relocation_manifest": "experiments/algorithm_1/testing/docs/CURRENT_OUTPUT_RELOCATION_20261019.json"
+  "relocation_manifest": "experiments/algo_1/testing/docs/CURRENT_OUTPUT_RELOCATION_20261019.json"
 }

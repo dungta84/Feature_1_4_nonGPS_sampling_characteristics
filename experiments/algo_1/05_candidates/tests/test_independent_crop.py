@@ -1,18 +1,20 @@
 import numpy as np
+from importlib import import_module
 import pytest
 from gvd_uav.image_io import load_rgb, segment_rgb, SegmentationParams
 from gvd_uav.canopy_regions import find_canopy_regions
-from experiments.algorithm_1.common import ROOT, long_path, read_json
-from experiments.algorithm_1.phase_05_candidates.code.hull_distance_candidates import union_candidates
-SOURCE = "experiments/algorithm_1/testing/phase_07_matching/runs/trials/run_20261018_100519_969464/tau_60_R60/query_crop_001"
-from experiments.algorithm_1.phase_05_candidates.code.filter_candidates import cluster_candidates, revalidate
+from experiments.algo_1.common import ROOT, long_path, read_json
+union_candidates = import_module('experiments.algo_1.05_candidates.code.hull_distance_candidates').union_candidates
+SOURCE = "experiments/algo_1/testing/07_matching/runs/trials/run_/tau_60_R60/query_crop_001"
+cluster_candidates = import_module('experiments.algo_1.05_candidates.code.filter_candidates').cluster_candidates
+revalidate = import_module('experiments.algo_1.05_candidates.code.filter_candidates').revalidate
 
 
 @pytest.fixture(scope='module')
 def detection():
     # Only RGB enters inference: reference candidate positions are not loaded.
     rgb=load_rgb(str(long_path(ROOT/SOURCE/'crop.png')))
-    cfg=read_json(ROOT/'experiments/algorithm_1/phase_05_candidates/configs/lab_hull_edt.json')
+    cfg=read_json(ROOT/'experiments/algo_1/05_candidates/configs/lab_hull_edt.json')
     seg=segment_rgb(rgb,cfg['gsd_m_per_px'],SegmentationParams(**cfg['segmentation']))
     original=find_canopy_regions(seg.raster)
     hulls={k:g.convex_hull for k,g in original.geoms.items()}

@@ -5,7 +5,7 @@
   "phases": [
     {
       "id": 1,
-      "folder": "phase_01_input",
+      "folder": "01_input",
       "title": "Input và tọa độ",
       "paper_steps": [],
       "roadmap": "B0",
@@ -16,7 +16,7 @@
         "code/prepare_input.py"
       ],
       "tasks": {
-        "generate_query": "phase_01_input/code/generate_query.py"
+        "generate_query": "01_input/code/generate_query.py"
       },
       "algorithm_1_status": "pixel_RGB_and_independent_crop_input_implemented",
       "production_sources": [
@@ -36,7 +36,7 @@
     },
     {
       "id": 2,
-      "folder": "phase_02_segmentation",
+      "folder": "02_segmentation",
       "title": "Segmentation và fields Φ, g",
       "paper_steps": [
         1
@@ -50,7 +50,7 @@
         "code/fields.py"
       ],
       "tasks": {
-        "compare_segmentations": "phase_02_segmentation/code/compare_segmentations.py"
+        "compare_segmentations": "02_segmentation/code/compare_segmentations.py"
       },
       "algorithm_1_status": "segmentation_and_explicit_fields_integrated; known_watershed_coverage_xfail",
       "production_sources": [
@@ -62,7 +62,7 @@
     },
     {
       "id": 3,
-      "folder": "phase_03_compact_sets",
+      "folder": "03_compact_sets",
       "title": "Compact sets C_k",
       "paper_steps": [
         1
@@ -76,8 +76,8 @@
         "code/validate_regions.py"
       ],
       "tasks": {
-        "audit_compact_sets": "phase_03_compact_sets/code/audit_compact_sets.py",
-        "validate_input_regions": "phase_03_compact_sets/code/validate_phase_01_03.py"
+        "audit_compact_sets": "03_compact_sets/code/audit_compact_sets.py",
+        "validate_input_regions": "03_compact_sets/code/validate_phase_01_03.py"
       },
       "algorithm_1_status": "labelled_compact_sets_and_hulls_integrated; original_IDs_preserved",
       "production_sources": [
@@ -93,7 +93,7 @@
     },
     {
       "id": 4,
-      "folder": "phase_04_gvd",
+      "folder": "04_gvd",
       "title": "Generalized Voronoi",
       "paper_steps": [
         2
@@ -121,7 +121,7 @@
     },
     {
       "id": 5,
-      "folder": "phase_05_candidates",
+      "folder": "05_candidates",
       "title": "Candidate extraction",
       "paper_steps": [
         3
@@ -136,7 +136,7 @@
         "code/candidate_validation.py"
       ],
       "tasks": {
-        "generate_candidates": "phase_05_candidates/code/run_hull_distance_candidates.py"
+        "generate_candidates": "05_candidates/code/run_hull_distance_candidates.py"
       },
       "algorithm_1_status": "numerical_interior_candidates_and_CC_medoids_integrated; prescribed_Gamma_not_implemented",
       "production_sources": [
@@ -152,7 +152,7 @@
     },
     {
       "id": 6,
-      "folder": "phase_06_descriptor",
+      "folder": "06_descriptor",
       "title": "Radial–angular descriptor",
       "paper_steps": [
         4,
@@ -170,7 +170,7 @@
         "code/run_integral_descriptor.py"
       ],
       "tasks": {
-        "descriptor_sweep": "phase_06_descriptor/code/run_integral_descriptor.py"
+        "descriptor_sweep": "06_descriptor/code/run_integral_descriptor.py"
       },
       "algorithm_1_status": "raw_two_block_pixel_quadrature_integrated",
       "production_sources": [
@@ -186,7 +186,7 @@
     },
     {
       "id": 7,
-      "folder": "phase_07_matching",
+      "folder": "07_matching",
       "title": "Reference database và matching",
       "paper_steps": [
         8
@@ -201,7 +201,7 @@
       ],
       "tasks": {
         "parameter_sweep": "run_pipeline.py",
-        "single_crop": "phase_07_matching/code/run_single_crop.py"
+        "single_crop": "07_matching/code/run_single_crop.py"
       },
       "algorithm_1_status": "raw_two_block_pixel_database_and_exhaustive_ranking_integrated",
       "production_sources": [
@@ -217,7 +217,7 @@
     },
     {
       "id": 8,
-      "folder": "phase_08_localization",
+      "folder": "08_localization",
       "title": "Map position và evaluation",
       "paper_steps": [
         9,
@@ -233,13 +233,13 @@
         "code/run_algorithm_1.py"
       ],
       "tasks": {
-        "fixed_heading": "phase_08_localization/code/evaluate_fixed_heading.py",
-        "pipeline_steps": "phase_08_localization/code/run_pipeline_steps.py",
-        "real_image": "phase_08_localization/code/run_real_image.py",
-        "crop_rotate_scale": "phase_08_localization/code/run_crop_rotate_scale.py",
-        "synthetic_localization": "phase_08_localization/code/run_uav_localization.py",
-        "voronoi_consistency": "phase_08_localization/code/run_voronoi_consistency.py",
-        "single_crop_algorithm_1": "phase_08_localization/code/run_algorithm_1.py",
+        "fixed_heading": "08_localization/code/evaluate_fixed_heading.py",
+        "pipeline_steps": "08_localization/code/run_pipeline_steps.py",
+        "real_image": "08_localization/code/run_real_image.py",
+        "crop_rotate_scale": "08_localization/code/run_crop_rotate_scale.py",
+        "synthetic_localization": "08_localization/code/run_uav_localization.py",
+        "voronoi_consistency": "08_localization/code/run_voronoi_consistency.py",
+        "single_crop_algorithm_1": "08_localization/code/run_algorithm_1.py",
         "end_to_end": "run_end_to_end.py"
       },
       "algorithm_1_status": "fresh_reference_query_pixel_pipeline_integrated; no_georeferenced_flight_validation",

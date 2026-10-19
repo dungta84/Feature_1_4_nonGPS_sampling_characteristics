@@ -2,8 +2,9 @@
 
 Run as a module from the repository root. Only new Phase 05 output is written.
 """
+from experiments.algo_1.common import new_run_path, canonical_path
+from importlib import import_module
 import argparse
-from datetime import datetime, timedelta, timezone
 import hashlib
 import json
 from pathlib import Path
@@ -16,10 +17,10 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
 
-from experiments.algorithm_1.phase_05_candidates.code.filter_candidates import (
-    cluster_candidates, revalidate, write_csv,
-)
-from experiments.algorithm_1.phase_05_candidates.code.spatial_nms import spatial_nms
+cluster_candidates = import_module('experiments.algo_1.05_candidates.code.filter_candidates').cluster_candidates
+revalidate = import_module('experiments.algo_1.05_candidates.code.filter_candidates').revalidate
+write_csv = import_module('experiments.algo_1.05_candidates.code.filter_candidates').write_csv
+spatial_nms = import_module('experiments.algo_1.05_candidates.code.spatial_nms').spatial_nms
 from experiments.trials.overlap_resolution.common import load_geometries
 from gvd_uav.image_io import load_rgb
 
@@ -56,9 +57,11 @@ def load_inputs(cfg, config_path):
     hashes = snapshot(protected)
     if hashes[image.relative_to(ROOT).as_posix()] != summary['image_sha256']:
         raise ValueError('RGB hash differs from source provenance')
+    saved_hashes = {canonical_path(ROOT/k).relative_to(ROOT).as_posix(): v
+                    for k, v in old_summary['input_sha256'].items()}
     for p in required[:3] + [image]:
         key = p.relative_to(ROOT).as_posix()
-        if hashes[key] != old_summary['input_sha256'].get(key, old_summary['input_sha256'].get(key.replace('/runs/trials/', '/runs/'))):
+        if hashes[key] != saved_hashes.get(key, saved_hashes.get(key.replace('/runs/trials/', '/runs/'))):
             raise ValueError(f'Source input differs from CC experiment: {key}')
     rgb = load_rgb(str(image))
     gsd = float(summary['config']['gsd_m_per_px'])
@@ -184,8 +187,7 @@ def main(argv=None):
     if len(cfg['coverage_grid_shape']) != 2 or any(not isinstance(v, int) or v <= 0 for v in cfg['coverage_grid_shape']):
         raise ValueError('Invalid coverage grid')
     rgb, raw, checked, valid, gsd, geoms, extent, hashes, protected = load_inputs(cfg, args.config.resolve())
-    run = ROOT / 'experiments/algorithm_1/testing/phase_05_candidates/runs/trials' / datetime.now(
-        timezone(timedelta(hours=7))).strftime('run_%Y%m%d_%H%M%S_%f_spatial_nms')
+    run = new_run_path(ROOT / 'experiments/algo_1/testing/05_candidates/runs/trials', 'run_spatial_nms')
     run.mkdir(parents=True, exist_ok=False)
     for name in ('figures', 'geometry', 'metrics', 'logs'):
         (run / name).mkdir()
@@ -279,7 +281,7 @@ def main(argv=None):
     write_json(run / 'metrics/summary.json', summary)
     write_csv(run / 'metrics/comparison.csv', rows, list(rows[0]))
     lines = ['# Phase 05: Quality-aware Spatial NMS', '',
-             'Command: `'+ ' '.join([sys.executable, '-B', '-m', 'experiments.algorithm_1.phase_05_candidates.code.run_spatial_nms', *sys.argv[1:]])+'`',
+             'Command: `'+ ' '.join([sys.executable, '-B', '-m', 'experiments.algo_1.05_candidates.code.run_spatial_nms', *sys.argv[1:]])+'`',
              '', f'{len(raw)} source candidates; {len(valid)} geometry-valid; GSD {gsd} m/px (assumed).',
              f'Geometry tolerance {cfg["tie_tolerance_px"]} px; residual priority tie tolerance {cfg["residual_tie_tolerance_px"]} px.',
              'Priority is an experimental geometric heuristic, not a manuscript-prescribed quality score.',

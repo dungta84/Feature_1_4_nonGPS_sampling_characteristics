@@ -1,13 +1,14 @@
 """Reusable phases 01-07: RGB/crop or cached geometry -> tau/R sweep -> databases."""
+from experiments.algo_1.common import new_run_path
+from importlib import import_module
 import argparse
-from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import sys
 
-from experiments.algorithm_1.common import ROOT, long_path, read_json, write_json, sha256, positive_values
-from experiments.algorithm_1.phase_01_input.code.generate_query import generate_query
-from experiments.algorithm_1.phase_05_candidates.code.run_hull_distance_candidates import run_candidates
-from experiments.algorithm_1.phase_06_descriptor.code.run_integral_descriptor import run_sweep
+from experiments.algo_1.common import ROOT, long_path, read_json, write_json, sha256, positive_values
+generate_query = import_module('experiments.algo_1.01_input.code.generate_query').generate_query
+run_candidates = import_module('experiments.algo_1.05_candidates.code.run_hull_distance_candidates').run_candidates
+run_sweep = import_module('experiments.algo_1.06_descriptor.code.run_integral_descriptor').run_sweep
 
 
 def run_pipeline(config, output=None):
@@ -19,21 +20,20 @@ def run_pipeline(config, output=None):
         raise ValueError('Choose one image, raw_cache, or hull_source')
     if config.get('crop') is not None and inputs['image'] is None:
         raise ValueError('Crop requires RGB image input, not a full-image candidate cache')
-    run = long_path(output or ROOT/'experiments/algorithm_1/testing/phase_07_matching/runs/trials'/datetime.now(
-        timezone(timedelta(hours=7))).strftime('run_%Y%m%d_%H%M%S_%f_parameter_sweep'))
+    run = long_path(output or new_run_path(ROOT/'experiments/algo_1/testing/07_matching/runs/trials', 'run_parameter_sweep'))
     run.mkdir(parents=True, exist_ok=False)
     write_json(run/'config.json', config)
     image = inputs['image']
     if config.get('crop') is not None:
         rect = config['crop']
-        image = run/'phase_01_input/crop.png'
+        image = run/'01_input/crop.png'
         generate_query(long_path(ROOT/inputs['image']), rect['left'], rect['top'],
                        rect['width'], rect['height'], image)
     candidates = run_candidates(image=image, raw_cache=inputs['raw_cache'], source_run=inputs['hull_source'],
                                 taus=taus, steps=config.get('steps_px', [2, 1, .5]),
                                 gsd=config.get('gsd_m_per_px', .1), segmentation=config.get('segmentation'),
-                                output=run/'phase_05_candidates')
-    descriptors = run_sweep(str(candidates), taus, radii, output=run/'phase_06_descriptor',
+                                output=run/'05_candidates')
+    descriptors = run_sweep(str(candidates), taus, radii, output=run/'06_descriptor',
                             figures=config.get('figures', True), audit=config.get('audit', False), databases=True)
     write_json(run/'summary.json', dict(complete=True, config=config, candidate_bundle=str(candidates),
                descriptor_bundle=str(descriptors), combinations=len(taus)*len(radii),

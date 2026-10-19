@@ -1,17 +1,17 @@
 """Reproduce the fixed-heading RGB crop milestone (GSD is assumed, not measured).
 
 Run with a fresh output directory:
-  python experiments/algorithm_1/phase_08_localization/code/evaluate_fixed_heading.py
+  python experiments/algo_1/08_localization/code/evaluate_fixed_heading.py
 Or evaluate an existing crop:
-  python experiments/algorithm_1/phase_08_localization/code/evaluate_fixed_heading.py --query query.png --gt query.json
+  python experiments/algo_1/08_localization/code/evaluate_fixed_heading.py --query query.png --gt query.json
 """
 from __future__ import annotations
 
 import argparse
 from dataclasses import asdict
 import json
+from experiments.algo_1.common import new_run_path
 from pathlib import Path
-from datetime import datetime
 
 import matplotlib
 matplotlib.use("Agg")
@@ -27,8 +27,8 @@ from gvd_uav.reference_map import (DroneParams, ReferenceMap, default_map_filter
 from gvd_uav.uav_localization import extract_candidates
 
 ROOT = Path(__file__).resolve().parents[4]
-EXPERIMENT = ROOT / "experiments/algorithm_1/testing/phase_08_localization"
-RUN_ID = datetime.now().strftime("run_%Y%m%d_%H%M%S_%f")
+EXPERIMENT = ROOT / "experiments/algo_1/testing/08_localization"
+RUN_ID = 'run'
 HERE = ROOT / "examples"
 WINDOWS = {
     "non_square": (100, 400, 360, 240),
@@ -136,7 +136,7 @@ def main(argv=None):
     ap.add_argument("--reference", type=Path, default=HERE / "rung-ngap-man-can-gio-viviu-14.jpg")
     ap.add_argument("--query", type=Path)
     ap.add_argument("--gt", type=Path, help="evaluation-only crop sidecar")
-    ap.add_argument("--out", type=Path, default=EXPERIMENT / "runs/trials/fixed_heading" / RUN_ID)
+    ap.add_argument("--out", type=Path, default=new_run_path(EXPERIMENT / "runs/trials/fixed_heading", RUN_ID))
     a = ap.parse_args(argv)
     if bool(a.query) != bool(a.gt):
         ap.error("--query and --gt must be supplied together")

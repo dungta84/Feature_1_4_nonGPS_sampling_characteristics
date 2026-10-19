@@ -2,12 +2,13 @@
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import numpy as np
 from PIL import Image
 ROOT = Path(__file__).resolve().parents[2]
-CANDIDATE_SOURCE = ('experiments/algorithm_1/testing/phase_05_candidates/runs/trials/'
-                    'run_20261015_100607_826001_cc_medoid_convex_hull_no_edt')
+CANDIDATE_SOURCE = ('experiments/algo_1/testing/05_candidates/runs/trials/'
+                    'run_cc_medoid_convex_hull_no_edt')
 
 
 def positive_values(values, name):
@@ -43,25 +44,67 @@ def compatible_configs(query, reference):
     validate_config(query)
     validate_config(reference)
     return all(query[k] == reference[k] for k in query if k != 'tau_s_px')
+
+
+def canonical_path(path, *, keep_timestamp=False):
+    """Map saved pre-rename locations without changing historical artifact bytes."""
+    value = str(path).replace('\\', '/')
+    value = value.removeprefix('//?/')
+    value = value.replace('experiments/algorithm_1', 'experiments/algo_1')
+    value = re.sub(r'(?<=/)phase_(0[1-8]_[a-z_]+)', r'\1', value)
+    if not keep_timestamp:
+        value = re.sub(r'(?<=run_)\d{8}_\d{6}_\d{6}_?', '', value)
+    # Saved absolute paths can refer to an older checkout location.
+    marker = 'experiments/algo_1/'
+    if marker in value and Path(value).is_absolute():
+        value = str(ROOT / (marker + value.split(marker, 1)[1]))
+    return Path(value).resolve()
+
+
 def long_path(path):
-    path = Path(str(path).removeprefix('\\\\?\\')).resolve()
-    extended = Path('\\\\?\\'+str(path)) if os.name == 'nt' else path
-    if not extended.exists():
-        # Relocation aliases preserve frozen JSON/log bytes in promoted outputs.
-        locations = ROOT/'experiments/algorithm_1/testing/CURRENT_OUTPUTS.json'
+    original = Path(str(path).removeprefix('\\\\?\\')).resolve()
+    path = original
+    if not original.exists():
+        path = canonical_path(original)
+        locations = ROOT/'experiments/algo_1/testing/CURRENT_OUTPUTS.json'
         if locations.is_file():
             entries = json.loads(locations.read_text(encoding='utf-8'))['outputs']
             for entry in sorted(entries, key=lambda row: len(row['source']), reverse=True):
-                source = (ROOT/entry['source']).resolve()
-                target = (ROOT/entry['target']).resolve()
-                testing = (ROOT/'experiments/algorithm_1/testing').resolve()
+                legacy_source = (ROOT/entry['source']).resolve()
+                source = canonical_path(legacy_source)
+                target = canonical_path(ROOT/entry['target'])
+                testing = (ROOT/'experiments/algo_1/testing').resolve()
                 if (not source.is_relative_to(testing) or not target.is_relative_to(testing)
                         or source == testing or target == testing):
                     raise ValueError('Output relocation escapes testing')
-                if path.is_relative_to(source):
+                # Match historical names before stripping timestamps: different
+                # saved runs can have the same shortened basename.
+                original_key = canonical_path(original, keep_timestamp=True)
+                legacy_key = canonical_path(legacy_source, keep_timestamp=True)
+                if original_key.is_relative_to(legacy_key):
+                    path = canonical_path(target/original_key.relative_to(legacy_key))
+                    break
+                if not path.exists() and path.is_relative_to(source):
                     path = target/path.relative_to(source)
                     break
-    return Path('\\\\?\\'+str(path)) if os.name == 'nt' and not str(path).startswith('\\\\?\\') else path
+        if not path.exists() and '/runs/' in path.as_posix() and '/runs/trials/' not in path.as_posix():
+            archived = Path(path.as_posix().replace('/runs/', '/runs/trials/', 1))
+            if archived.exists():
+                path = archived
+    return Path('\\\\?\\'+str(path)) if os.name == 'nt' else path
+
+
+def new_run_path(parent, name):
+    """Select a timestamp-free output path; callers create it with exist_ok=False."""
+    if not name or Path(name).name != name or name in ('.', '..'):
+        raise ValueError('Run name must be a single directory name')
+    parent = long_path(parent)
+    candidate = parent/name
+    number = 2
+    while candidate.exists():
+        candidate = parent/f'{name}_{number}'
+        number += 1
+    return Path(str(candidate).removeprefix('\\\\?\\'))
 
 
 def read_json(path):
@@ -81,8 +124,8 @@ def resolve_history(relative):
     path = long_path(ROOT/relative)
     if path.exists():
         return path
-    base = long_path(ROOT/'experiments/algorithm_1/testing/phase_05_candidates')
-    matches = [p for p in base.rglob(Path(relative).name) if p.is_dir()]
+    base = long_path(ROOT/'experiments/algo_1/testing/05_candidates')
+    matches = [p for p in base.rglob(canonical_path(relative).name) if p.is_dir()]
     if len(matches) != 1:
         raise ValueError(f'Expected one relocated source for {relative}, found {len(matches)}')
     return matches[0]

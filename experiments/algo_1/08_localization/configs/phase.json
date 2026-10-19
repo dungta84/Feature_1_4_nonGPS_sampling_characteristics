@@ -30,15 +30,15 @@
     "code/run_algorithm_1.py"
   ],
   "experimental_tasks": {
-    "single_crop_algorithm_1": "phase_08_localization/code/run_algorithm_1.py",
+    "single_crop_algorithm_1": "08_localization/code/run_algorithm_1.py",
     "end_to_end": "run_end_to_end.py"
   },
   "baseline_tasks": {
-    "fixed_heading": "phase_08_localization/code/evaluate_fixed_heading.py",
-    "pipeline_steps": "phase_08_localization/code/run_pipeline_steps.py",
-    "real_image": "phase_08_localization/code/run_real_image.py",
-    "crop_rotate_scale": "phase_08_localization/code/run_crop_rotate_scale.py",
-    "synthetic_localization": "phase_08_localization/code/run_uav_localization.py",
-    "voronoi_consistency": "phase_08_localization/code/run_voronoi_consistency.py"
+    "fixed_heading": "08_localization/code/evaluate_fixed_heading.py",
+    "pipeline_steps": "08_localization/code/run_pipeline_steps.py",
+    "real_image": "08_localization/code/run_real_image.py",
+    "crop_rotate_scale": "08_localization/code/run_crop_rotate_scale.py",
+    "synthetic_localization": "08_localization/code/run_uav_localization.py",
+    "voronoi_consistency": "08_localization/code/run_voronoi_consistency.py"
   }
 }

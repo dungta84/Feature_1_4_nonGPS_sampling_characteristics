@@ -1,8 +1,9 @@
 """Compute raw descriptors for one or many tau selections and support radii."""
+from experiments.algo_1.common import new_run_path
+from importlib import import_module
 import argparse
 import csv
-from experiments.algorithm_1.common import (ROOT, long_path, read_json, write_json, sha256, resolve_history, paper_example_fields, descriptor_config, positive_values, load_source)
-from datetime import datetime, timedelta, timezone
+from experiments.algo_1.common import (ROOT, long_path, read_json, write_json, sha256, resolve_history, paper_example_fields, descriptor_config, positive_values, load_source)
 from pathlib import Path
 import sys
 import time
@@ -92,8 +93,7 @@ def run_sweep(source_run, taus, radii, *, output=None, figures=True, audit=False
         reference_image = Path(reference_image).relative_to(ROOT).as_posix()
     except ValueError:
         pass
-    run = long_path(output or ROOT/'experiments/algorithm_1/testing/phase_06_descriptor/runs/trials'/datetime.now(
-        timezone(timedelta(hours=7))).strftime('run_%Y%m%d_%H%M%S_%f_descriptor_sweep'))
+    run = long_path(output or new_run_path(ROOT/'experiments/algo_1/testing/06_descriptor/runs/trials', 'run_descriptor_sweep'))
     run.mkdir(parents=True, exist_ok=False)
     (run/'metrics').mkdir()
     phi, g = paper_example_fields(rgb)
@@ -137,7 +137,7 @@ def run_sweep(source_run, taus, radii, *, output=None, figures=True, audit=False
                 overview(rgb, records, radius, folder/'candidate_visualization.png', tau_s_px=tau)
                 candidate_figure(rgb, records[0], radius, arrays['W_geom'][0], arrays['W_app'][0], folder/'descriptor_visualization.png')
             if databases and records:
-                from experiments.algorithm_1.phase_07_matching.code.reference_database import write_database
+                write_database = import_module('experiments.algo_1.07_matching.code.reference_database').write_database
                 write_database(folder/'database', arrays, dict(config=config, reference_image_id=reference_image,
                                reference_image_sha256=sha256(image_path),
                                image_size_wh=[rgb.shape[1], rgb.shape[0]], provenance=hashes), records)

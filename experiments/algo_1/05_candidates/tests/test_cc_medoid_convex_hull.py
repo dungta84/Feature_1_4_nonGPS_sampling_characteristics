@@ -1,13 +1,15 @@
 from copy import deepcopy
+from importlib import import_module
 import json
 
 import pytest
 
-from experiments.algorithm_1.phase_05_candidates.code.filter_candidates import cluster_candidates
-from experiments.algorithm_1.phase_05_candidates.code.run_cc_medoid_convex_hull import (
-    DEFAULT_CONFIG, ROOT, load_inputs, validate_selection,
-)
-from experiments.algorithm_1.phase_05_candidates.code.run_hull_distance_candidates import snapshot
+cluster_candidates = import_module('experiments.algo_1.05_candidates.code.filter_candidates').cluster_candidates
+DEFAULT_CONFIG = import_module('experiments.algo_1.05_candidates.code.run_cc_medoid_convex_hull').DEFAULT_CONFIG
+ROOT = import_module('experiments.algo_1.05_candidates.code.run_cc_medoid_convex_hull').ROOT
+load_inputs = import_module('experiments.algo_1.05_candidates.code.run_cc_medoid_convex_hull').load_inputs
+validate_selection = import_module('experiments.algo_1.05_candidates.code.run_cc_medoid_convex_hull').validate_selection
+snapshot = import_module('experiments.algo_1.05_candidates.code.run_hull_distance_candidates').snapshot
 
 
 def point(i,x,residual=0,margin=1):

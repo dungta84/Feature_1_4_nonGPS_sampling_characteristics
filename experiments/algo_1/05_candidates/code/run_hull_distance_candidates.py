@@ -3,9 +3,10 @@
 Sample nearest continuous hull distances, refine junctions numerically and audit
 against every hull. This does not invoke EDT or modify production algorithms.
 """
+from experiments.algo_1.common import new_run_path
+from importlib import import_module
 import argparse
 from collections import Counter
-from datetime import datetime, timedelta, timezone
 import hashlib
 import json
 from pathlib import Path
@@ -20,19 +21,20 @@ from matplotlib.collections import LineCollection
 import numpy as np
 from PIL import Image
 
-from experiments.algorithm_1.phase_05_candidates.code.hull_distance_candidates import union_candidates
-from experiments.algorithm_1.common import long_path, read_json, resolve_history, positive_values, sha256
-from experiments.algorithm_1.phase_05_candidates.code.filter_candidates import cluster_candidates, revalidate
+union_candidates = import_module('experiments.algo_1.05_candidates.code.hull_distance_candidates').union_candidates
+from experiments.algo_1.common import long_path, read_json, resolve_history, positive_values, sha256
+cluster_candidates = import_module('experiments.algo_1.05_candidates.code.filter_candidates').cluster_candidates
+revalidate = import_module('experiments.algo_1.05_candidates.code.filter_candidates').revalidate
 from gvd_uav.image_io import load_rgb, segment_rgb, SegmentationParams
 from gvd_uav.canopy_regions import find_canopy_regions
 from shapely.geometry import mapping
-DEFAULT_SOURCE = Path(__file__).resolve().parents[4]/'experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261014_222936_729740_lab_hull_edt'
-from experiments.algorithm_1.phase_04_gvd.code.geometry import to_regions
+DEFAULT_SOURCE = Path(__file__).resolve().parents[4]/'experiments/algo_1/testing/05_candidates/runs/trials/run_lab_hull_edt'
+to_regions = import_module('experiments.algo_1.04_gvd.code.geometry').to_regions
 from experiments.trials.overlap_resolution.common import load_geometries
 from experiments.trials.overlap_resolution.metrics import family_report
 
 ROOT = Path(__file__).resolve().parents[4]
-OUTPUT_ROOT = ROOT/'experiments/algorithm_1/testing/phase_05_candidates/runs/trials'
+OUTPUT_ROOT = ROOT/'experiments/algo_1/testing/05_candidates/runs/trials'
 
 
 def snapshot(paths):
@@ -135,8 +137,7 @@ def run_candidates(*, image=None, source_run=None, raw_cache=None, taus=(), step
     checked = revalidate(candidates, hulls, extent, .001*gsd) if candidates else []
     if any(not r['valid'] for r in checked):
         raise ValueError('Raw candidate failed unchanged geometric validation')
-    run = long_path(output or OUTPUT_ROOT/datetime.now(timezone(timedelta(hours=7))).strftime(
-        'run_%Y%m%d_%H%M%S_%f_candidates'))
+    run = long_path(output or new_run_path(OUTPUT_ROOT, 'run_candidates'))
     run.mkdir(parents=True, exist_ok=False)
     for name in ('figures', 'geometry', 'metrics', 'logs'):
         (run/name).mkdir()

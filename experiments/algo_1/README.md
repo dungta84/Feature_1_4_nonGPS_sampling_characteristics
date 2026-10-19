@@ -1,5 +1,26 @@
 # Algorithm 1 — quản lý theo phase
 
+## Tên thư mục và lượt chạy hiện tại
+
+Code/config dùng `experiments/algo_1/01_input` đến `08_localization`;
+output nằm trong `testing/01_input` đến `testing/08_localization`.
+Tên lượt chạy dùng mô tả như `run_candidates`, `run_descriptor_sweep`;
+nếu đã tồn tại thì thêm `_2`, `_3`, ...; không thêm timestamp hay ghi thời điểm
+bắt đầu/kết thúc. Thời gian xử lý (`elapsed_seconds`) vẫn được đo.
+`--out` chỉ định một thư mục mới và không ghi đè kết quả cũ.
+
+Chạy từ repository root:
+
+```powershell
+.venv312/Scripts/python.exe -B -m experiments.algo_1.run_phase --list
+.venv312/Scripts/python.exe -B -m experiments.algo_1.run_end_to_end --help
+```
+
+Các thư mục bắt đầu bằng số được import qua `importlib.import_module`.
+`common.long_path` đọc được đường dẫn trước khi đổi tên trong provenance cũ;
+không sửa nội dung hoặc SHA-256 của các output đã lưu.
+
+
 2026-10-19: [Pipeline reference → query chạy từ đầu tới cuối](docs/END_TO_END_PIPELINE.md)
 tự dựng reference database từ RGB, hỗ trợ crop giữa ảnh/crop chỉ định/query riêng.
 Xem [audit từng file và mức đáp ứng paper](docs/PIPELINE_CODE_AUDIT.md).

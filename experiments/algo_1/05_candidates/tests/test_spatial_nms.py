@@ -1,15 +1,20 @@
 from copy import deepcopy
+from importlib import import_module
 import json
 from pathlib import Path
 
 import numpy as np
 import pytest
 
-from experiments.algorithm_1.phase_05_candidates.code.spatial_nms import priority_order, spatial_nms
-from experiments.algorithm_1.phase_05_candidates.code.run_spatial_nms import (
-    DEFAULT_CONFIG, ROOT, load_inputs, snapshot, spatial_metrics, validate_nms,
-)
-from experiments.algorithm_1.phase_05_candidates.code.filter_candidates import cluster_candidates
+priority_order = import_module('experiments.algo_1.05_candidates.code.spatial_nms').priority_order
+spatial_nms = import_module('experiments.algo_1.05_candidates.code.spatial_nms').spatial_nms
+DEFAULT_CONFIG = import_module('experiments.algo_1.05_candidates.code.run_spatial_nms').DEFAULT_CONFIG
+ROOT = import_module('experiments.algo_1.05_candidates.code.run_spatial_nms').ROOT
+load_inputs = import_module('experiments.algo_1.05_candidates.code.run_spatial_nms').load_inputs
+snapshot = import_module('experiments.algo_1.05_candidates.code.run_spatial_nms').snapshot
+spatial_metrics = import_module('experiments.algo_1.05_candidates.code.run_spatial_nms').spatial_metrics
+validate_nms = import_module('experiments.algo_1.05_candidates.code.run_spatial_nms').validate_nms
+cluster_candidates = import_module('experiments.algo_1.05_candidates.code.filter_candidates').cluster_candidates
 
 
 def point(index, x, y=0, residual=0, margin=1):

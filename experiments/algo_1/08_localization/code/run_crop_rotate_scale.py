@@ -24,13 +24,13 @@ Configurations: "paper" (all candidates) and "entropy0.3" (extension: drop x*
                 all mass in a few cells -- such descriptors fit many headings).
 """
 from __future__ import annotations
+from experiments.algo_1.common import new_run_path
 
 import csv
 import io as _io
 import json
 import time
 from pathlib import Path
-from datetime import datetime
 
 import numpy as np
 from PIL import Image
@@ -43,10 +43,10 @@ from gvd_uav.image_io import SegmentationParams, load_rgb, segment_rgb
 from gvd_uav.pose import build_map_database, localize_pose, localize_unknown_scale
 
 ROOT = Path(__file__).resolve().parents[4]
-EXPERIMENT = ROOT / "experiments/algorithm_1/testing/phase_08_localization"
-RUN_ID = datetime.now().strftime("run_%Y%m%d_%H%M%S_%f")
+EXPERIMENT = ROOT / "experiments/algo_1/testing/08_localization"
+RUN_ID = 'run'
 HERE = ROOT / "examples"
-OUT = EXPERIMENT / "runs/trials/crop_rotate_scale" / RUN_ID
+OUT = new_run_path(EXPERIMENT / "runs/trials/crop_rotate_scale", RUN_ID)
 IMAGE = HERE / "rung-ngap-man-can-gio-viviu-14.jpg"
 GSD = 0.10
 Q_M = 30.0
@@ -105,7 +105,7 @@ def main():
     args = ap.parse_args()
     SEG_BASE = dict(veg_feature=args.veg, region_mode=args.regions)
     if (args.veg, args.regions) != ("lab", "crowns"):
-        OUT = EXPERIMENT / f"runs/trials/crop_rotate_scale_{args.veg}_{args.regions}" / RUN_ID
+        OUT = new_run_path(EXPERIMENT / f"runs/trials/crop_rotate_scale_{args.veg}_{args.regions}", RUN_ID)
     OUT.mkdir(parents=True, exist_ok=True)
     print(f"segmentation: veg_feature={args.veg}, region_mode={args.regions}")
     allsum = {}

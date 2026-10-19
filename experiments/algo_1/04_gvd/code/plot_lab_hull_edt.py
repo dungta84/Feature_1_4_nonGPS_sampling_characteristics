@@ -1,6 +1,7 @@
 """Show sampled nearest-set cells, CGAL bisectors and existing candidates clearly."""
+from experiments.algo_1.common import new_run_path
+from importlib import import_module
 import argparse
-from datetime import datetime, timezone, timedelta
 import hashlib
 import json
 from pathlib import Path
@@ -14,7 +15,7 @@ import numpy as np
 import shapely
 
 from experiments.trials.overlap_resolution.common import load_geometries
-from experiments.algorithm_1.phase_04_gvd.code.geometry import to_regions
+to_regions = import_module('experiments.algo_1.04_gvd.code.geometry').to_regions
 from gvd_uav.image_io import load_rgb
 from gvd_uav.voronoi_wrapper import region_voronoi_vertices
 
@@ -57,8 +58,7 @@ def main():
     rng.shuffle(palette)
     palette[:,:3] = .65*palette[:,:3]+.35
     cmap = ListedColormap(palette)
-    run = ROOT/'experiments/algorithm_1/testing/phase_04_gvd/runs/trials'/(
-        'run_'+datetime.now(timezone(timedelta(hours=7))).strftime('%Y%m%d_%H%M%S_%f')+'_colored_gvd')
+    run = new_run_path(ROOT/'experiments/algo_1/testing/04_gvd/runs/trials', 'run_colored_gvd')
     run.mkdir(parents=True, exist_ok=False)
     for name in ('figures','metrics','geometry'):
         (run/name).mkdir()
@@ -99,7 +99,7 @@ def main():
                   preview_cell_size_px=[w/nx,h/ny], color_method='nearest polygonal set at raster sample centers',
                   color_limit='Raster visualization only; boundaries have approximately 4 px display resolution.',
                   geometry_sha256=hashlib.sha256((source/'geometry/handoff.geojson').read_bytes()).hexdigest(),
-                  phases_order=['phase_03_compact_sets','phase_04_gvd','phase_05_candidates'])
+                  phases_order=['03_compact_sets','04_gvd','05_candidates'])
     (run/'metrics/summary.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
     (run/'summary.md').write_text(f'''# Colored GVD preview
 

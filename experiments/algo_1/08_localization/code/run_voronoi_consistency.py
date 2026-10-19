@@ -19,14 +19,14 @@ scale with s, kappa is unchanged.
 Part A checks the lemma exactly (geometric windows, no image resampling).
 Part B measures what survives in real test images: crops of the reference
 image that are rotated, resized, perturbed and segmented again.
-Outputs: experiments/algorithm_1/testing/phase_08_localization/results/trials/output_consistency/.
+Outputs: experiments/algo_1/testing/08_localization/results/trials/output_consistency/.
 """
 from __future__ import annotations
+from experiments.algo_1.common import new_run_path
 
 import csv
 import json
 from pathlib import Path
-from datetime import datetime
 
 import numpy as np
 import shapely
@@ -40,10 +40,10 @@ from gvd_uav.region_voronoi import generalized_voronoi_of_regions
 from gvd_uav.voronoi_wrapper import region_voronoi_vertices
 
 ROOT = Path(__file__).resolve().parents[4]
-EXPERIMENT = ROOT / "experiments/algorithm_1/testing/phase_08_localization"
-RUN_ID = datetime.now().strftime("run_%Y%m%d_%H%M%S_%f")
+EXPERIMENT = ROOT / "experiments/algo_1/testing/08_localization"
+RUN_ID = 'run'
 HERE = ROOT / "examples"
-OUT = EXPERIMENT / "runs/trials/voronoi_consistency" / RUN_ID
+OUT = new_run_path(EXPERIMENT / "runs/trials/voronoi_consistency", RUN_ID)
 IMAGE = HERE / "rung-ngap-man-can-gio-viviu-14.jpg"
 GSD = 0.10
 Q_M = 30.0

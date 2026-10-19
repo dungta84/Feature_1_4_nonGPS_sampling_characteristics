@@ -24,6 +24,6 @@
     "code/validate_regions.py"
   ],
   "baseline_tasks": {
-    "audit_compact_sets": "phase_03_compact_sets/code/audit_compact_sets.py"
+    "audit_compact_sets": "03_compact_sets/code/audit_compact_sets.py"
   }
 }

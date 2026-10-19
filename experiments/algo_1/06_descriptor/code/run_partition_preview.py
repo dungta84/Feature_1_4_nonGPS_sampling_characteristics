@@ -1,7 +1,7 @@
 """Preview A_i only from a Phase 05 tau_60px GeoJSON; no field integration."""
+from experiments.algo_1.common import new_run_path
 import argparse
-from experiments.algorithm_1.common import load_source as shared_source, resolve_history, CANDIDATE_SOURCE, long_path
-from datetime import datetime, timedelta, timezone
+from experiments.algo_1.common import load_source as shared_source, resolve_history, CANDIDATE_SOURCE, long_path
 import hashlib
 import json
 from pathlib import Path
@@ -21,8 +21,8 @@ else:
     from bins import N_THETA, partition_labels, validate_partition
 
 ROOT = Path(__file__).resolve().parents[4]
-DEFAULT_SOURCE = ROOT / 'experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261014_224719_348455_candidate_clustering'
-DEFAULT_OUTPUT = ROOT / 'experiments/algorithm_1/testing/phase_06_descriptor/runs/trials'
+DEFAULT_SOURCE = ROOT / 'experiments/algo_1/testing/05_candidates/runs/trials/run_candidate_clustering'
+DEFAULT_OUTPUT = ROOT / 'experiments/algo_1/testing/06_descriptor/runs/trials'
 
 
 def write_json(path, value):
@@ -150,7 +150,7 @@ def main(argv=None):
     rgb, records, gsd, hashes = load_source(args.source_run.resolve(), args.tau_s)
     selected = choose_candidates(records, rgb.shape[:2], args.count, args.candidate_ids,
                                  radius=radius, all_candidates=args.all_candidates)
-    run = long_path(args.out_root.resolve()) / datetime.now(timezone(timedelta(hours=7))).strftime('run_%Y%m%d_%H%M%S_%f_partition_preview')
+    run = new_run_path(long_path(args.out_root.resolve()), 'run_partition_preview')
     run.mkdir(parents=True, exist_ok=False)
     print(run, flush=True)
     results = []

@@ -3,14 +3,14 @@ import csv
 
 import numpy as np
 
-from experiments.algorithm_1.common import (
+from experiments.algo_1.common import (
     ROOT, load_source, long_path, read_json, sha256, write_json,
 )
-from experiments.algorithm_1.common import CANDIDATE_SOURCE as SOURCE, descriptor_config, validate_config
+from experiments.algo_1.common import CANDIDATE_SOURCE as SOURCE, descriptor_config, validate_config
 
 CONFIG = descriptor_config()
-DEFAULT_CACHE = ('experiments/algorithm_1/testing/phase_06_descriptor/runs/trials/'
-                 'run_20261018_100213_853199/tau_60_R60')
+DEFAULT_CACHE = ('experiments/algo_1/testing/06_descriptor/runs/trials/'
+                 'run_/tau_60_R60')
 ARRAYS = ('candidate_ids', 'centers_px', 'W_geom', 'W_app', 'S')
 
 

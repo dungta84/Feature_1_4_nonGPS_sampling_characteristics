@@ -1,6 +1,6 @@
 """Raw block weighted Euclidean distances; weights must be supplied explicitly."""
 import numpy as np
-from experiments.algorithm_1.common import compatible_configs
+from experiments.algo_1.common import compatible_configs
 
 
 def weighted_distances(query, reference, *, lambda_g, lambda_a, query_config, reference_config):

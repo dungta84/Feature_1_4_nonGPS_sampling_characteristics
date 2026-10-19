@@ -1,12 +1,13 @@
 import numpy as np
+from importlib import import_module
 import pytest
 from shapely.geometry import box
 
-from experiments.algorithm_1.phase_05_candidates.code.hull_distance_candidates import (
-    nearest_hull_labels, refine_seeds, search_candidates,
-)
-from experiments.algorithm_1.phase_04_gvd.code.geometry import attempt_candidates
-from experiments.algorithm_1.phase_04_gvd.code.geometry import to_regions
+nearest_hull_labels = import_module('experiments.algo_1.05_candidates.code.hull_distance_candidates').nearest_hull_labels
+refine_seeds = import_module('experiments.algo_1.05_candidates.code.hull_distance_candidates').refine_seeds
+search_candidates = import_module('experiments.algo_1.05_candidates.code.hull_distance_candidates').search_candidates
+attempt_candidates = import_module('experiments.algo_1.04_gvd.code.geometry').attempt_candidates
+to_regions = import_module('experiments.algo_1.04_gvd.code.geometry').to_regions
 from gvd_uav.voronoi_wrapper import region_voronoi_vertices
 
 
@@ -74,16 +75,13 @@ def test_raw_only_cli(tmp_path, monkeypatch):
     import hashlib
     import json
     import sys
-    from types import SimpleNamespace
     from PIL import Image
     from experiments.trials.overlap_resolution.common import geojson
-    from experiments.algorithm_1.phase_05_candidates.code import run_hull_distance_candidates as runner
-    from experiments.algorithm_1.phase_05_candidates.code import spatial_nms as nms_module
+    runner = import_module('experiments.algo_1.05_candidates.code.run_hull_distance_candidates')
+    nms_module = import_module('experiments.algo_1.05_candidates.code.spatial_nms')
 
     monkeypatch.setattr(runner, 'ROOT', tmp_path)
     monkeypatch.setattr(runner, 'OUTPUT_ROOT', tmp_path/'out')
-    # Short test-only ID avoids Windows path-length limits in nested pytest temp paths.
-    monkeypatch.setattr(runner, 'datetime', SimpleNamespace(now=lambda *args: SimpleNamespace(strftime=lambda fmt:'r')))
     def forbidden(*args, **kwargs):
         raise AssertionError('Raw generation must not call spatial NMS')
     monkeypatch.setattr(nms_module, 'spatial_nms', forbidden)

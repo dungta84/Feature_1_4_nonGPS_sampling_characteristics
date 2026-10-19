@@ -1,8 +1,10 @@
 """Ranking is candidate-centric, exhaustive and independent of input row order."""
+from importlib import import_module
 import numpy as np
 import pytest
-from experiments.algorithm_1.common import descriptor_config
-from experiments.algorithm_1.phase_07_matching.code.weighted_matching import rank_candidates, weighted_distances
+from experiments.algo_1.common import descriptor_config
+rank_candidates = import_module('experiments.algo_1.07_matching.code.weighted_matching').rank_candidates
+weighted_distances = import_module('experiments.algo_1.07_matching.code.weighted_matching').weighted_distances
 
 
 def blocks(values):
