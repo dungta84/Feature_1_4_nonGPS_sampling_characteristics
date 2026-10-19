@@ -20,11 +20,16 @@ from matplotlib.collections import LineCollection
 import numpy as np
 from PIL import Image
 
-from experiments.algorithm_1.phase_05_candidates.code.hull_distance_candidates import search_candidates
-from experiments.algorithm_1.phase_05_candidates.code.run_lab_hull_no_edt import DEFAULT_SOURCE
-from experiments.algorithm_1.phase_05_candidates.code.run_lab_hull_edt import to_regions
-from experiments.overlap_resolution.common import load_geometries
-from experiments.overlap_resolution.metrics import family_report
+from experiments.algorithm_1.phase_05_candidates.code.hull_distance_candidates import union_candidates
+from experiments.algorithm_1.common import long_path, read_json, resolve_history, positive_values, sha256
+from experiments.algorithm_1.phase_05_candidates.code.filter_candidates import cluster_candidates, revalidate
+from gvd_uav.image_io import load_rgb, segment_rgb, SegmentationParams
+from gvd_uav.canopy_regions import find_canopy_regions
+from shapely.geometry import mapping
+DEFAULT_SOURCE = Path(__file__).resolve().parents[4]/'experiments/algorithm_1/testing/phase_05_candidates/runs/trials/run_20261014_222936_729740_lab_hull_edt'
+from experiments.algorithm_1.phase_04_gvd.code.geometry import to_regions
+from experiments.trials.overlap_resolution.common import load_geometries
+from experiments.trials.overlap_resolution.metrics import family_report
 
 ROOT = Path(__file__).resolve().parents[4]
 OUTPUT_ROOT = ROOT/'experiments/algorithm_1/testing/phase_05_candidates/runs/trials'
@@ -57,102 +62,155 @@ def draw(ax, rgb, hulls, records, gsd, title):
     ax.set(xlim=(0,w), ylim=(0,h), aspect='equal', xlabel='x (px, right)', ylabel='y (px, up)', title=title)
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--source-run', type=Path, default=DEFAULT_SOURCE)
-    parser.add_argument('--steps-px', type=float, nargs='+', default=[2,1,.5])
-    args = parser.parse_args()
-    if any(not np.isfinite(s) or s <= 0 for s in args.steps_px):
-        parser.error('Sampling steps must be finite and positive')
-    source = args.source_run.resolve()
-    meta = json.loads((source/'metrics/summary.json').read_text(encoding='utf-8'))
-    image = ROOT/meta['config']['image']
-    protected = [source, image]
-    hashes = snapshot(protected)
-    if hashes[image.relative_to(ROOT).as_posix()] != meta['image_sha256']:
-        raise ValueError('Source image hash mismatch')
-    hulls = load_geometries(source/'geometry/hulls.geojson')
-    original = load_geometries(source/'geometry/original.geojson')
-    if hulls.keys() != original.keys() or any(not hulls[k].equals(original[k].convex_hull) for k in hulls):
-        raise ValueError('Stored hulls differ from convex hulls of original regions')
-    rgb = np.asarray(Image.open(image).convert('RGB'))
-    h,w = rgb.shape[:2]
-    gsd = float(meta['config']['gsd_m_per_px'])
-    extent = (0,w*gsd,0,h*gsd)
-    run = OUTPUT_ROOT/datetime.now(
-        timezone(timedelta(hours=7))).strftime('run_%Y%m%d_%H%M%S_%f_hull_distance_no_edt')
+def json_safe(value):
+    if isinstance(value, dict):
+        return {k: json_safe(v) for k, v in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [json_safe(v) for v in value]
+    if isinstance(value, float) and not np.isfinite(value):
+        return None
+    return value
+
+
+def run_candidates(*, image=None, source_run=None, raw_cache=None, taus=(), steps=(2, 1, .5),
+                   gsd=.1, segmentation=None, output=None):
+    if sum(x is not None for x in (image, source_run, raw_cache)) != 1:
+        raise ValueError('Choose exactly one RGB image, saved hull source, or raw-candidate cache')
+    steps = positive_values(list(steps), 'grid steps')
+    taus = positive_values(list(taus), 'tau values') if taus else []
+    positive_values([gsd], 'gsd')
+    started = time.perf_counter()
+    protected, cached, original, seg = [], None, None, None
+    if image is not None:
+        image = long_path(ROOT/image)
+        rgb = load_rgb(str(image))
+        params = SegmentationParams(**(segmentation or dict(veg_feature='lab', region_mode='crowns')))
+        seg = segment_rgb(rgb, gsd, params)
+        original = find_canopy_regions(seg.raster)
+        hulls = {k: geom.convex_hull for k, geom in original.geoms.items()}
+    else:
+        source = resolve_history(raw_cache or source_run)
+        meta = read_json(source/'metrics/summary.json')
+        if raw_cache is not None:
+            if meta.get('used_edt') or meta.get('spatial_filter_applied'):
+                raise ValueError('Raw cache must be an unfiltered no-EDT candidate result')
+            upstream = resolve_history(meta['source_run']) if 'reference_image' not in meta else source
+            parent = read_json(upstream/'metrics/summary.json')
+            image = long_path(ROOT/meta.get('reference_image', parent['config']['image']))
+            gsd = meta['gsd_m_per_px']
+            hull_path = source/'geometry/hulls_no_edt.geojson'
+            cached = read_json(source/'metrics/candidates.json')
+            for record in cached:
+                if record.get('fourth_site_margin_m') is None:
+                    record['fourth_site_margin_m'] = float('inf')
+            if len(cached) != meta['raw_candidate_count']:
+                raise ValueError('Cached raw count mismatch')
+            protected.append(source/'metrics/candidates.json')
+        else:
+            image = long_path(ROOT/meta['config']['image'])
+            gsd = meta['config']['gsd_m_per_px']
+            hull_path = source/'geometry/hulls.geojson'
+            originals = load_geometries(source/'geometry/original.geojson')
+            protected.append(source/'geometry/original.geojson')
+        hulls = load_geometries(hull_path)
+        if raw_cache is None and (hulls.keys() != originals.keys() or any(not hulls[k].equals(originals[k].convex_hull) for k in hulls)):
+            raise ValueError('Stored hulls differ from convex hulls of original regions')
+        protected += [hull_path, source/'metrics/summary.json']
+        expected = meta.get('image_sha256') or meta.get('input_sha256', {}).get(str(image).removeprefix('\\\\?\\').replace('\\', '/'))
+        # Historical image hash is recorded with a repository-relative key.
+        expected = expected or meta.get('input_sha256', {}).get(Path(str(image).removeprefix('\\\\?\\')).relative_to(ROOT).as_posix())
+        if expected and sha256(image) != expected:
+            raise ValueError('Source RGB hash mismatch')
+        rgb = np.asarray(Image.open(image).convert('RGB'))
+    protected.append(image)
+    hashes = {str(p): sha256(p) for p in protected}
+    positive_values([gsd], 'gsd')
+    extent = (0, rgb.shape[1]*gsd, 0, rgb.shape[0]*gsd)
+    if cached is not None:
+        candidates, passes, artifacts = cached, [], []
+    elif len(hulls) >= 3:
+        candidates, passes, artifacts = union_candidates(hulls, extent, gsd, steps)
+    else:
+        candidates, passes, artifacts = [], [], []
+    checked = revalidate(candidates, hulls, extent, .001*gsd) if candidates else []
+    if any(not r['valid'] for r in checked):
+        raise ValueError('Raw candidate failed unchanged geometric validation')
+    run = long_path(output or OUTPUT_ROOT/datetime.now(timezone(timedelta(hours=7))).strftime(
+        'run_%Y%m%d_%H%M%S_%f_candidates'))
     run.mkdir(parents=True, exist_ok=False)
-    for name in ('figures','geometry','metrics','logs'):
+    for name in ('figures', 'geometry', 'metrics', 'logs'):
         (run/name).mkdir()
-    print(run, flush=True)
-    shutil.copyfile(source/'geometry/hulls.geojson', run/'geometry/hulls_no_edt.geojson')
-    write_json(run/'logs/command.json', dict(interpreter=sys.executable,argv=sys.argv,cwd=str(Path.cwd())))
-    candidates, passes = [], []
-    for step in args.steps_px:
-        started = time.perf_counter()
-        found, attempts, labels, xs, ys = search_candidates(hulls, extent, gsd, step,
-                                                          progress=lambda message: print(message,flush=True))
-        new = 0
-        for record in found:
-            matches = [c for c in candidates if c['active_region_ids'] == record['active_region_ids']
-                       and np.hypot(c['x_m']-record['x_m'],c['y_m']-record['y_m'])/gsd <= .001]
-            if not matches:
-                candidates.append(dict(record))
-                new += 1
-            elif record['tie_residual_m'] < matches[0]['tie_residual_m']:
-                matches[0].update(record)
-        key = f'{step:g}px'
-        np.savez_compressed(run/f'geometry/nearest_hull_owners_{key}.npz', labels=labels, x_px=xs, y_px=ys)
-        write_json(run/f'metrics/refinement_{key}.json',dict(candidates=found,attempts=attempts))
-        entry = dict(step_px=step,grid_shape=list(labels.shape),seed_count=len(attempts),candidate_count=len(found),
-                     new_in_union=new,union_count=len(candidates),elapsed_seconds=time.perf_counter()-started,
-                     rejection_counts=dict(Counter(r['rejection_reason'] for r in attempts if r['rejection_reason'])))
-        passes.append(entry)
-        print(entry,flush=True)
-    candidates.sort(key=lambda r:(r['x_m'],r['y_m'],r['active_region_ids']))
-    for i,record in enumerate(candidates):
-        record.update(index=i, candidate_type='numerically_refined_interior_order_three',
-                      candidate_id_scope='this no-EDT run only; not historical CGAL candidate IDs')
-    write_json(run/'geometry/candidates.geojson', geojson(candidates))
-    write_json(run/'metrics/candidates.json', candidates)
-    fig,ax = plt.subplots(figsize=(10,12),constrained_layout=True)
-    draw(ax,rgb,hulls,candidates,gsd,f'All raw numerical candidates, no EDT, no spatial filtering: {len(candidates)} points')
-    fig.savefig(run/'figures/candidates_no_edt.png',dpi=170)
-    plt.close(fig)
-    if snapshot(protected) != hashes:
-        raise AssertionError('Source inputs/history changed')
-    summary = dict(source_run=source.relative_to(ROOT).as_posix(),input_sha256=hashes,inputs_unchanged=True,
-                   backend='experimental numerical nearest-hull distances + bounded least-squares refinement',
-                   used_edt=False,applied_inset=False,merged_regions=False,parent_ids_preserved=True,
-                   hull_file_byte_identical=hashlib.sha256((run/'geometry/hulls_no_edt.geojson').read_bytes()).hexdigest()
-                     == hashes[(source/'geometry/hulls.geojson').relative_to(ROOT).as_posix()],
-                   family=family_report(hulls),gsd_m_per_px=gsd,passes=passes,
-                   raw_candidate_count=len(candidates),spatial_filter_applied=False,
-                   max_tie_residual_px=max((r['tie_residual_m']/gsd for r in candidates),default=None),
-                   min_fourth_margin_px=min((r['fourth_site_margin_m']/gsd for r in candidates),default=None),
-                   tie_tolerance_px=.001,dedup_tolerance_px=.001,min_jacobian_singular_value=1e-8,
-                   certified_complete=False)
-    write_json(run/'metrics/summary.json',summary)
-    lines = ['# Convex hull candidates without EDT', '',
-             f'{len(hulls)} original convex hulls retained unchanged, including overlap; no EDT/inset/merge.',
-             f'Raw numerically validated candidates: **{len(candidates)}**. No tau_s, NMS or CC selection applied.',
-             '', 'Backend: float64 continuous polygon-distance evaluation with sampled junction seeds and bounded numerical refinement.',
-             'CGAL cannot directly accept these intersecting hull boundaries; this output is not CGAL-certified.',
-             '', '| Sampling step px | Seeds | Valid distinct candidates | New in accumulated union | Time seconds |',
-             '|---|---|---|---|---|']
-    for p in passes:
-        lines.append(f'| {p["step_px"]} | {p["seed_count"]} | {p["candidate_count"]} | {p["new_in_union"]} | {p["elapsed_seconds"]:.3f} |')
-    lines += ['', 'All retained numerical points pass distances to all 106 original hulls: outside union, three distinct nearest IDs,',
-              'triple residual <=0.001 px and fourth-site gap >0.001 px. Nonisolated/numerically singular ties are excluded (Jacobian sigma_min <=1e-8).',
-              'Roots are merged only for equal active-region triples within 0.001 px. Final raw output is the union of validated roots from all sampling passes.',
-              'Sampled ownership is a diagnostic raster; it does not cut polygons or assign overlapping geometry to a single site for distance evaluation.',
-              '', 'Candidate indices are new and local to this run; original region IDs and hull geometry are preserved.',
-              'Grid refinement is a sensitivity check, not a proof of completeness. Thin Voronoi cells, near-degeneracies or missed seeds can cause omissions.',
-              'No full continuous GVD edges/cells, boundary Gamma candidates, Phase 06 descriptors, weights or localization are constructed.',
-              'GSD 0.1 m/px is assumed. Source segmentation limitations remain. Source hashes verified unchanged.',
-              '', '![Raw no-EDT candidates](figures/candidates_no_edt.png)']
-    (run/'summary.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
-    print(f'COMPLETE: {len(candidates)} raw numerical candidates; no spatial filtering',flush=True)
+    if image is not None and seg is not None:
+        Image.fromarray(np.rint(rgb*255).astype(np.uint8)).save(run/'input.png')
+        np.savez_compressed(run/'geometry/labels.npz', original_labels=seg.raster.labels, separated_labels=original.labels)
+        write_json(run/'geometry/original.geojson', dict(type='FeatureCollection', features=[dict(
+            type='Feature', properties=dict(region_id=int(k)), geometry=mapping(g)) for k, g in original.geoms.items()]))
+    write_json(run/'geometry/hulls_no_edt.geojson', dict(type='FeatureCollection', features=[dict(
+        type='Feature', properties=dict(region_id=int(k)), geometry=mapping(g)) for k, g in hulls.items()]))
+    # Preserve exact saved hull bytes when reusing an upstream hull file.
+    if raw_cache is not None or source_run is not None:
+        shutil.copyfile(hull_path, run/'geometry/hulls_no_edt.geojson')
+    write_json(run/'metrics/candidates.json', json_safe(candidates))
+    write_json(run/'geometry/candidates.geojson', json_safe(geojson(candidates)))
+    for step, attempts, labels, xs, ys in artifacts:
+        np.savez_compressed(run/f'geometry/nearest_hull_owners_{step:g}px.npz', labels=labels, x_px=xs, y_px=ys)
+        write_json(run/f'metrics/refinement_{step:g}px.json', json_safe(attempts))
+    import csv
+    results = []
+    for tau in taus:
+        clusters, assignments = cluster_candidates(checked, tau, gsd)
+        records = [dict(candidate_id=r['index'], center_px=[r['x_m']/gsd, r['y_m']/gsd],
+                        source_properties=json_safe(r)) for r in assignments if r['retained']]
+        write_json(run/f'metrics/tau_{tau:g}.json', dict(tau_s_px=tau, retained_count=len(records),
+                   records=records, clusters=clusters, assignments=json_safe(assignments)))
+        with (run/f'metrics/candidates_tau_{tau:g}.csv').open('x', newline='', encoding='utf-8') as f:
+            writer = csv.writer(f); writer.writerow(['candidate_id', 'x_px', 'y_px'])
+            writer.writerows([r['candidate_id'], *r['center_px']] for r in records)
+        results.append(dict(tau_s_px=tau, retained_count=len(records)))
+        fig, ax = plt.subplots(figsize=(8, 9), constrained_layout=True)
+        draw(ax, rgb, hulls, [r for r in assignments if r['retained']], gsd, f'tau_s={tau:g} px; {len(records)} retained')
+        fig.savefig(run/f'figures/tau_{tau:g}.png', dpi=130); plt.close(fig)
+    fig, ax = plt.subplots(figsize=(8, 9), constrained_layout=True)
+    draw(ax, rgb, hulls, candidates, gsd, f'{len(hulls)} hulls; {len(candidates)} raw no-EDT candidates')
+    fig.savefig(run/'figures/candidates_no_edt.png', dpi=130); plt.close(fig)
+    image_key = str(image).removeprefix('\\\\?\\')
+    try: image_key = Path(image_key).relative_to(ROOT).as_posix()
+    except ValueError: pass
+    summary = dict(schema='candidate_bundle_v1', reference_image=image_key, image_sha256=sha256(image),
+                   config=dict(image=image_key, gsd_m_per_px=gsd, segmentation=segmentation or dict(veg_feature='lab', region_mode='crowns')),
+                   image_size_wh=[rgb.shape[1], rgb.shape[0]], gsd_m_per_px=gsd, hull_count=len(hulls),
+                   raw_candidate_count=len(candidates), results=results, passes=passes,
+                   status='completed' if len(hulls) >= 3 else 'insufficient_regions',
+                   raw_cache_reused=raw_cache is not None, source_run=str(raw_cache or source_run or ''),
+                   used_edt=False, spatial_filter_applied=False, parent_ids_preserved=True,
+                   hull_file_byte_identical=(sha256(hull_path) == sha256(run/'geometry/hulls_no_edt.geojson')) if seg is None else None,
+                   input_sha256=hashes, inputs_unchanged=all(sha256(p) == h for p, h in hashes.items()),
+                   seconds=time.perf_counter()-started, certified_complete=False)
+    if not summary['inputs_unchanged']: raise ValueError('Source changed during run')
+    write_json(run/'metrics/summary.json', summary)
+    write_json(run/'logs/command.json', dict(interpreter=sys.executable, argv=sys.argv))
+    (run/'summary.md').write_text(f'# Candidate sweep\n\n{len(hulls)} hulls; {len(candidates)} raw vertices.\n'
+        'Same no-EDT numerical method; original region IDs retained. No completeness certification.\n'+
+        '\n'.join(f'- tau={r["tau_s_px"]:g}: {r["retained_count"]} retained' for r in results)+'\n', encoding='utf-8')
+    write_json(run/'manifest.json', dict(complete=True, files={p.relative_to(run).as_posix(): sha256(p)
+               for p in sorted(run.rglob('*')) if p.is_file()}))
+    print(str(run), flush=True)
+    return run
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument('--source-run', type=Path)
+    group.add_argument('--image', type=Path)
+    group.add_argument('--raw-cache', type=Path)
+    parser.add_argument('--steps-px', type=float, nargs='+', default=[2, 1, .5])
+    parser.add_argument('--tau-s', type=float, nargs='+', default=[])
+    parser.add_argument('--gsd', type=float, default=.1)
+    args = parser.parse_args(argv)
+    run_candidates(image=args.image, raw_cache=args.raw_cache,
+                   source_run=args.source_run or (DEFAULT_SOURCE if args.image is None and args.raw_cache is None else None),
+                   taus=args.tau_s, steps=args.steps_px, gsd=args.gsd)
 
 
 if __name__ == '__main__':

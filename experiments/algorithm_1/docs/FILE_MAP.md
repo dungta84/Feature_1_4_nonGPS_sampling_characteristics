@@ -18,3 +18,5 @@ Các link production dưới đây trỏ tới nguồn hiện tại; code produc
 Các khác biệt cần xử lý khi triển khai: single-block normalized SABD → raw two-block descriptor; river-interface samples → nearest pairwise ties trên prescribed Γ; image-center pose → matched reference candidate map position. Không tự thay những hành vi này trong lần sắp xếp folder.
 
 Nguồn: [PAPER_NOTES](../../../docs/PAPER_NOTES.md) và [Algorithm 1 roadmap](../../../docs/Task01_Convex_and_Algo1/IMPLEMENTATION_PLAN.md#algorithm-1-decisions-and-validation); manuscript Section 3, physical pp. 8–10.
+
+2026-10-18: [Current reusable phases 01-07, code consolidation and CLI guide](REUSABLE_PIPELINE.md). Earlier tables describe the original organization.

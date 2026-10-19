@@ -5,7 +5,7 @@ import json
 import numpy as np
 
 from experiments.algorithm_1.phase_06_descriptor.code.bins import partition_labels
-from experiments.algorithm_1.phase_06_descriptor.code.run_integral_descriptor import load_source
+from experiments.algorithm_1.common import load_source
 from .organize_approved_flow import ROOT, TESTING, digest, read, write
 
 

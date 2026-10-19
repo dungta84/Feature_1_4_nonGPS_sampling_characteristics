@@ -70,3 +70,7 @@ The 09:47 run supersedes it and contains raw generation only. On the owner's
 cleanup request, 10 byte-identical files in the 09:43 draft were removed and
 mapped to the canonical 09:47 copies. Unique prior files were preserved.
 See [cleanup manifest](../../testing/phase_05_candidates/DEDUPLICATION_20261015.json).
+
+## Source consolidation (2026-10-18)
+
+The earlier standalone CGAL no-EDT diagnostic runner is now retained as historical source text. Its unchanged `attempt_candidates()` function lives in `phase_04_gvd/code/geometry.py`. Numerical candidate generation uses the reusable Phase05 runner; see [current guide](../../docs/REUSABLE_PIPELINE.md). Historical run reports remain unchanged.

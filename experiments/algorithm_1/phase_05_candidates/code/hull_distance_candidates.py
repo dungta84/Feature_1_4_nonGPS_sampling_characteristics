@@ -5,13 +5,15 @@ Grid ownership seeds continuous nearest-polygon distance equations. No EDT,
 centroid approximation, region merging, overlap removal or inward offset is used.
 """
 from itertools import combinations
+from collections import Counter
+import time
 from types import SimpleNamespace
 
 import numpy as np
 import shapely
 from scipy.optimize import least_squares
 
-from experiments.algorithm_1.phase_05_candidates.code.run_lab_hull_edt import validate_vertices
+from experiments.algorithm_1.phase_04_gvd.code.geometry import validate_vertices
 
 
 def nearest_hull_labels(hulls, extent, gsd, step_px, progress=None):
@@ -111,3 +113,30 @@ def search_candidates(hulls, extent, gsd, step_px, progress=None):
     seeds = junction_seeds(labels, xs, ys)
     candidates, attempts = refine_seeds(hulls, seeds, extent, gsd, step_px)
     return candidates, attempts, labels, xs, ys
+
+
+def union_candidates(hulls, extent, gsd, steps=(2, 1, .5)):
+    """Use identical multigrid search, union and tie-residual dedup as full image."""
+    candidates, passes, artifacts = [], [], []
+    for step in steps:
+        start = time.perf_counter()
+        found, attempts, labels, xs, ys = search_candidates(hulls, extent, gsd, step)
+        new = 0
+        for record in found:
+            matches = [c for c in candidates if c['active_region_ids'] == record['active_region_ids']
+                       and np.hypot(c['x_m']-record['x_m'], c['y_m']-record['y_m'])/gsd <= .001]
+            if not matches:
+                candidates.append(dict(record))
+                new += 1
+            elif record['tie_residual_m'] < matches[0]['tie_residual_m']:
+                matches[0].update(record)
+        passes.append(dict(step_px=step, candidate_count=len(found), new_in_union=new,
+                           union_count=len(candidates), seed_count=len(attempts),
+                           rejection_counts=dict(Counter(a['rejection_reason'] for a in attempts if a['rejection_reason'])),
+                           seconds=time.perf_counter()-start))
+        artifacts.append((step, attempts, labels, xs, ys))
+    candidates.sort(key=lambda c:(c['x_m'], c['y_m'], c['active_region_ids']))
+    for i, c in enumerate(candidates):
+        c.update(index=i, candidate_type='numerically_refined_interior_order_three',
+                 candidate_id_scope='this crop run only; not reference IDs')
+    return candidates, passes, artifacts

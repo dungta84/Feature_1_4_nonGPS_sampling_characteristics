@@ -18,3 +18,14 @@ Các module sẽ triển khai trong experiment sau khi chốt contract: `code/re
 - [reference_map.py](../../../../python/gvd_uav/reference_map.py): `ReferenceMap.build; ReferenceMap.save; ReferenceMap.load`.
 
 Production functions chỉ được liên kết ở đây, không sao chép hoặc tách thuật toán trong lần sắp xếp này.
+
+## Authorized controlled subset — 2026-10-18
+
+The owner requested a tau60/R60 reference database and exactly one same-source
+crop containing three retained centers with full descriptor disks. This subset
+is implemented in the Phase 07 experiment source package; the historical status
+above records the earlier organization work. Database vectors reuse Phase 06;
+query fields and integrals are independently computed on the lossless crop.
+All outputs are fresh trials. No Phase 08 work or production algorithm change.
+Weights are caller-required in the distance interface; no ranking is executed.
+See [current guide](../README.md) for coordinates, selection and validation.

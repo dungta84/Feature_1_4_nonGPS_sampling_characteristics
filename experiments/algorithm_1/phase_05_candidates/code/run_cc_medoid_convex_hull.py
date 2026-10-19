@@ -4,6 +4,7 @@ No candidate regeneration, NMS, geometry edits or production changes.
 Run as a module from the repository root.
 """
 import argparse
+from experiments.algorithm_1.common import resolve_history, long_path
 from datetime import datetime, timedelta, timezone
 import json
 import os
@@ -20,8 +21,8 @@ from PIL import Image
 
 from experiments.algorithm_1.phase_05_candidates.code.filter_candidates import cluster_candidates, revalidate, write_csv
 from experiments.algorithm_1.phase_05_candidates.code.run_hull_distance_candidates import snapshot, write_json, geojson
-from experiments.algorithm_1.phase_05_candidates.code.run_lab_hull_edt import to_regions
-from experiments.overlap_resolution.common import load_geometries
+from experiments.algorithm_1.phase_04_gvd.code.geometry import to_regions
+from experiments.trials.overlap_resolution.common import load_geometries
 
 ROOT = Path(__file__).resolve().parents[4]
 DEFAULT_CONFIG = Path(__file__).resolve().parents[1]/'configs/cc_medoid_convex_hull.json'
@@ -36,13 +37,15 @@ def load_inputs(cfg, config_path):
     meta = json.loads(paths[0].read_text(encoding='utf-8'))
     if meta['used_edt'] or meta['spatial_filter_applied']:
         raise ValueError('Source must be raw convex-hull candidates without EDT or spatial filtering')
-    upstream = ROOT/meta['source_run']
+    resolved = str(resolve_history(meta['source_run']))
+    upstream = Path(resolved[4:] if os.name == 'nt' else resolved)
     original_meta = json.loads((upstream/'metrics/summary.json').read_text(encoding='utf-8'))
     image = ROOT/original_meta['config']['image']
     protected = [source, upstream, image, config_path]
     hashes = snapshot(protected)
     for key, digest in meta['input_sha256'].items():
-        if hashes.get(key) != digest:
+        actual = hashes.get(key) or hashes.get(key.replace('/runs/', '/runs/trials/', 1))
+        if actual != digest:
             raise ValueError(f'Source provenance hash mismatch: {key}')
     gsd = float(meta['gsd_m_per_px'])
     if not np.isfinite(gsd) or gsd <= 0 or gsd != original_meta['config']['gsd_m_per_px']:

@@ -1,5 +1,22 @@
-# Phase 07 — Reference database và matching
+# Phase 07 - reusable database and matching interfaces
 
-> **Phase 07: Reference database và matching.** Xem [contract](docs/CONTRACT.md), [code](code/), [config](configs/phase.json) và [phase index](../README.md). Algorithm 1 chưa được triển khai; script hiện có là baseline legacy.
+See [phases 01-07 guide](../docs/REUSABLE_PIPELINE.md) for the current entry point,
+configurable crop, tau/R sweeps, output layout, migration and validation.
 
-Mỗi lượt mới vào `../testing/phase_07_matching/runs/<run_id>/`; không ghi đè archive.
+- `reference_database.py`: raw 64+64 descriptor storage with dynamic tau/R
+  metadata, hash checks, row mappings and explicit pixel-only coordinates.
+- `query_crop.py`: configurable-radius deterministic three-center selection,
+  coordinate conversion and independent descriptor calculation on a crop.
+- `run_single_crop.py --cache <descriptor-bundle>`: use any supported tau/R;
+  optionally `--crop LEFT TOP WIDTH HEIGHT`. This controlled experiment uses
+  inherited reference centers, while the root pipeline independently detects
+  crop vertices.
+- `weighted_matching.py`: all-pairs block weighted Euclidean distance with
+  caller-supplied positive weights. Same descriptor fields/partition/radius/units
+  are required. Tau may differ because it controls selection, not integrals.
+- `plot_crop_comparison_vi.py --query <query-folder> --detection <candidate-run>
+  --tau-s 60`: Vietnamese side-by-side plot; no fixed source run.
+
+New runs default to fresh folders in testing/phase_07_matching/runs/trials.
+No normalization, chosen experimental weights or localization is introduced.
+The approved tau80/R80 flow and all historical outputs remain unchanged.

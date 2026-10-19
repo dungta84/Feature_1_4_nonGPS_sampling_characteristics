@@ -2,6 +2,7 @@
 
 Run as a module from the repository root; production algorithms are unchanged.
 """
+from experiments.algorithm_1.phase_04_gvd.code.geometry import to_regions, validate_vertices
 import argparse
 from dataclasses import asdict
 from datetime import datetime, timezone, timedelta
@@ -22,48 +23,11 @@ from gvd_uav.image_io import load_rgb, segment_rgb, SegmentationParams
 from gvd_uav.canopy_regions import find_canopy_regions
 from gvd_uav.data_types import Region
 from gvd_uav.voronoi_wrapper import region_voronoi_vertices
-from experiments.overlap_resolution.common import prepare, export_geometries, geojson
-from experiments.overlap_resolution.exact_edt.implementation import resolve
-from experiments.overlap_resolution.metrics import evaluate, family_report
+from experiments.trials.overlap_resolution.common import prepare, export_geometries, geojson
+from experiments.trials.overlap_resolution.exact_edt.implementation import resolve
+from experiments.trials.overlap_resolution.metrics import evaluate, family_report
 
 ROOT = Path(__file__).resolve().parents[4]
-
-
-def to_regions(geometries):
-    regions = []
-    for ident, geom in sorted(geometries.items()):
-        rings, holes = [], []
-        for part in shapely.get_parts(geom):
-            if part.geom_type != "Polygon":
-                raise ValueError(f"Nonpolygonal region {ident}")
-            for ring, hole in [(part.exterior, False), *[(r, True) for r in part.interiors]]:
-                rings.append(np.asarray(ring.coords)[:-1])
-                holes.append(hole)
-        regions.append(Region(ident, rings, holes))
-    return regions
-
-
-def validate_vertices(gvd, geometries, extent, tolerance):
-    ids = sorted(geometries)
-    geoms = np.array([geometries[k] for k in ids], dtype=object)
-    records = []
-    for i, xy in enumerate(gvd.vertices):
-        x, y = map(float, xy)
-        if not (extent[0] < x < extent[1] and extent[2] < y < extent[3]):
-            continue
-        point = shapely.Point(x, y)
-        distances = shapely.distance(geoms, point)
-        active = list(map(int, gvd.regions[i]))
-        triple = np.array([distances[ids.index(k)] for k in active])
-        others = [distances[j] for j, k in enumerate(ids) if k not in active]
-        residual = float(np.ptp(triple))
-        margin = float(min(others) - max(triple)) if others else float("inf")
-        outside = not any(g.covers(point) for g in geoms)
-        valid = len(set(active)) == 3 and outside and residual <= tolerance and margin > tolerance
-        records.append(dict(index=i, x_m=x, y_m=y, active_region_ids=active,
-                            rho_m=float(np.mean(triple)), tie_residual_m=residual,
-                            fourth_site_margin_m=margin, outside_union=outside, valid=bool(valid)))
-    return records
 
 
 def main():

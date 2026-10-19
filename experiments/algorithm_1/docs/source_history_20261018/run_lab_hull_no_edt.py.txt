@@ -18,8 +18,8 @@ from matplotlib.collections import LineCollection
 from shapely.plotting import plot_polygon
 
 from experiments.algorithm_1.phase_05_candidates.code.run_lab_hull_edt import to_regions, validate_vertices
-from experiments.overlap_resolution.common import load_geometries
-from experiments.overlap_resolution.metrics import family_report
+from experiments.trials.overlap_resolution.common import load_geometries
+from experiments.trials.overlap_resolution.metrics import family_report
 from gvd_uav.image_io import load_rgb
 from gvd_uav.voronoi_wrapper import region_voronoi_vertices
 

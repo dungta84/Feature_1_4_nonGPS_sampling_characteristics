@@ -5,8 +5,8 @@ from shapely.geometry import box
 from experiments.algorithm_1.phase_05_candidates.code.hull_distance_candidates import (
     nearest_hull_labels, refine_seeds, search_candidates,
 )
-from experiments.algorithm_1.phase_05_candidates.code.run_lab_hull_no_edt import attempt_candidates
-from experiments.algorithm_1.phase_05_candidates.code.run_lab_hull_edt import to_regions
+from experiments.algorithm_1.phase_04_gvd.code.geometry import attempt_candidates
+from experiments.algorithm_1.phase_04_gvd.code.geometry import to_regions
 from gvd_uav.voronoi_wrapper import region_voronoi_vertices
 
 
@@ -76,7 +76,7 @@ def test_raw_only_cli(tmp_path, monkeypatch):
     import sys
     from types import SimpleNamespace
     from PIL import Image
-    from experiments.overlap_resolution.common import geojson
+    from experiments.trials.overlap_resolution.common import geojson
     from experiments.algorithm_1.phase_05_candidates.code import run_hull_distance_candidates as runner
     from experiments.algorithm_1.phase_05_candidates.code import spatial_nms as nms_module
 

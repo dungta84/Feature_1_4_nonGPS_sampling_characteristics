@@ -1,5 +1,7 @@
 # Phase 04 — Generalized Voronoi
 
+2026-10-18: [Reusable phases 01-07, tau/R sweeps and configurable crop](../docs/REUSABLE_PIPELINE.md).
+
 > **Phase 04: Generalized Voronoi.** Xem [contract](docs/CONTRACT.md), [code](code/), [config](configs/phase.json) và [phase index](../README.md). Algorithm 1 chưa được triển khai; script hiện có là baseline legacy.
 
 Mỗi lượt mới vào `../testing/phase_04_gvd/runs/<run_id>/`; không ghi đè archive.

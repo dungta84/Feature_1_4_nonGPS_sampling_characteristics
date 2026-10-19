@@ -1,5 +1,7 @@
 # Algorithm 1 — quản lý theo phase
 
+2026-10-18: [Reusable phases 01-07, tau/R sweeps and configurable crop](docs/REUSABLE_PIPELINE.md).
+
 2026-10-14: [Testing](testing/README.md) chứa output so sánh và báo cáo của lượt
 validation và kết quả mọi phase; code giữ ở phase tương ứng, output ghi vào `testing/<phase>/runs/`.
 

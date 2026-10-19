@@ -1,0 +1,162 @@
+"""Reuse the audited tau=60 CC medoids and compute raw R=60 integrals.
+
+Run from the repository root with the verified Python 3.12 environment.
+Candidate filtering is cached, not regenerated; no geometry is changed.
+"""
+import csv
+from datetime import datetime, timedelta, timezone
+import sys
+import time
+
+import numpy as np
+
+from .bins import partition_labels, validate_partition
+from .descriptor import compute_integral_descriptor
+from .run_integral_descriptor import (
+    ROOT, candidate_figure, load_source, long_path, overview,
+    paper_example_fields, read_json, resolve_history, sha256, write_json,
+)
+
+SOURCE = ('experiments/algorithm_1/testing/phase_05_candidates/runs/trials/'
+          'run_20261015_100607_826001_cc_medoid_convex_hull_no_edt')
+
+
+def main():
+    started = time.perf_counter()
+    cfg = dict(source_run=SOURCE, tau_s_px=60)
+    rgb, records, gsd, hashes = load_source(cfg)
+    source_meta = read_json(ROOT/SOURCE/'metrics/summary.json')
+    raw = resolve_history(source_meta['config']['source_run'])
+    raw_path = raw/'metrics/candidates.json'
+    raw_records = read_json(raw_path)
+    historical_key = source_meta['config']['source_run']+'/metrics/candidates.json'
+    assert sha256(raw_path) == source_meta['input_sha256'][historical_key]
+    hashes[str(raw_path)] = sha256(raw_path)
+    raw_by_id = {r['index']: r for r in raw_records}
+    for record in records:
+        original = raw_by_id[record['candidate_id']]
+        props = record['source_properties']
+        for key in ('x_m', 'y_m', 'active_region_ids'):
+            assert props[key] == original[key]
+    assert len(raw_records) == source_meta['raw_count'] == 171
+    assert len(records) == 41
+    phi, g = paper_example_fields(rgb)
+    edges = np.linspace(0, 60, 5)
+    centers = np.array([r['center_px'] for r in records])
+    ids = np.array([r['candidate_id'] for r in records], dtype=np.int64)
+    h, w = phi.shape
+    assert ((centers >= 0) & (centers < [w, h])).all()
+    geoms, apps, audits = [], [], []
+    compute_started = time.perf_counter()
+    for record in records:
+        center = record['center_px']
+        geom, app, s = compute_integral_descriptor(center, phi, g, edges)
+        repeat = compute_integral_descriptor(center, phi, g, edges)
+        for actual, again in zip((geom, app, s), repeat):
+            np.testing.assert_array_equal(actual, again)
+        labels = partition_labels(phi.shape, center, edges)
+        ref_geom = np.array([phi[labels == i].sum() for i in range(64)])
+        ref_app = np.array([(g[labels == i]*phi[labels == i]).sum() for i in range(64)])
+        np.testing.assert_allclose(geom, ref_geom, rtol=1e-12, atol=1e-9)
+        np.testing.assert_allclose(app, ref_app, rtol=1e-12, atol=1e-9)
+        cx, cy = center
+        audits.append(dict(candidate_id=record['candidate_id'],
+                           boundary_clipped=not (60 <= cx <= w-60 and 60 <= cy <= h-60),
+                           visible_pixels=int((labels >= 0).sum()),
+                           oracle_max_abs_error=float(max(abs(geom-ref_geom).max(), abs(app-ref_app).max()))))
+        geoms.append(geom)
+        apps.append(app)
+    compute_audit_seconds = time.perf_counter()-compute_started
+    geom, app = np.array(geoms), np.array(apps)
+    s = np.concatenate([geom, app], axis=1)
+    assert geom.shape == app.shape == (len(records), 64)
+    assert s.shape == (len(records), 128) and np.isfinite(s).all()
+    np.testing.assert_array_equal(s[:, :64], geom)
+    np.testing.assert_array_equal(s[:, 64:], app)
+    # Re-read the cached selection to check deterministic ID/coordinate mapping.
+    _, repeated_records, _, repeated_hashes = load_source(cfg)
+    assert records == repeated_records
+    assert all(hashes[k] == v for k, v in repeated_hashes.items())
+    # Validate actual raster partition for one retained candidate independently.
+    labels = partition_labels(phi.shape, centers[0], edges)
+    partition_audit, _ = validate_partition(labels, centers[0], edges)
+    assert partition_audit['passed']
+    run = long_path(ROOT/'experiments/algorithm_1/testing/phase_06_descriptor/runs/trials'/
+                    datetime.now(timezone(timedelta(hours=7))).strftime('run_%Y%m%d_%H%M%S_%f')/'tau_60_R60')
+    run.mkdir(parents=True, exist_ok=False)
+    with (run/'candidates.csv').open('x', newline='', encoding='utf-8') as f:
+        writer = csv.writer(f)
+        writer.writerow(['candidate_id', 'x_px', 'y_px', 'image_col_px', 'image_row_px'])
+        writer.writerows((i, x, y, x, h-y) for i, (x, y) in zip(ids, centers))
+    np.savez_compressed(run/'descriptors.npz', candidate_ids=ids, centers_px=centers,
+                        W_geom=geom, W_app=app, S=s)
+    overview(rgb, records, 60, run/'candidate_visualization.png', tau_s_px=60)
+    candidate_figure(rgb, records[0], 60, geom[0], app[0], run/'descriptor_visualization.png')
+    # Reload the actual saved artifacts, including the CSV -> NPZ row mapping.
+    with (run/'candidates.csv').open(newline='', encoding='utf-8') as f:
+        rows = list(csv.DictReader(f))
+    with np.load(run/'descriptors.npz', allow_pickle=False) as saved:
+        np.testing.assert_array_equal(saved['candidate_ids'], [int(r['candidate_id']) for r in rows])
+        np.testing.assert_array_equal(saved['centers_px'], [[float(r['x_px']), float(r['y_px'])] for r in rows])
+        np.testing.assert_array_equal(saved['S'], np.c_[saved['W_geom'], saved['W_app']])
+        assert np.isfinite(saved['S']).all()
+    for path, digest in hashes.items():
+        assert sha256(path) == digest
+    reused = [ROOT/'experiments/algorithm_1/phase_06_descriptor/code'/name for name in
+              ('run_integral_descriptor.py', 'descriptor.py', 'bins.py')]
+    hashes.update({str(p): sha256(p) for p in reused})
+    hashes[str(long_path(__file__))] = sha256(__file__)
+    metadata = dict(
+        tau_s=60, R=60, tau_s_px=60, radius_px=60,
+        reference_image='examples/rung-ngap-man-can-gio-viviu-14.jpg', image_size_wh=[w, h],
+        image_sha256=sha256(ROOT/'examples/rung-ngap-man-can-gio-viviu-14.jpg'),
+        candidate_generation='cached numerical nearest-hull distances + bounded least-squares refinement; no EDT',
+        spatial_filter='cached Connected Components + Original Medoid; strict distance < tau_s; transitive chains allowed',
+        candidate_source=SOURCE, raw_source=str(raw), raw_candidate_count=len(raw_records),
+        retained_candidate_count=len(records), radial_bins=4, angular_sectors=16,
+        ring_edges_px=edges.tolist(), geometric_dimension=64, appearance_dimension=64,
+        combined_dimension=128, successful_descriptors=len(records), failed_descriptors=0,
+        boundary_limited_descriptors=sum(a['boundary_clipped'] for a in audits),
+        boundary_policy='disk intersect image; pixel centers with r < 60; outside pixels contribute nothing; no discard or radius adjustment',
+        coordinates='origin lower-left, +x right, +y up; image row=h-y; pixel center=(col+.5,h-row-.5)',
+        ordering='ring-major, 16 CCW sectors from +x; S=[W_geom,W_app]; half-open intervals, no snapping',
+        Phi='clip((2G-R-B-5)/87,0,1) on raw RGB',
+        g='(.299R+.587G+.114B)/255', pixel_area_px2=1, normalized=False, dtype='float64',
+        numerical_convention='pixel-center sums approximate Lebesgue integrals; no fractional pixel coverage',
+        limitations=['Numerical candidate search is not a certified full CGAL GVD; hulls overlap.',
+                     'Cached filtering reused; direct filter module import currently fails: experiments.overlap_resolution missing.',
+                     'Reference is 876x1095, different from manuscript 2048x1536 example.'],
+        validation=dict(passed=True, repeated_arrays_bitwise_equal=True, repeated_cached_selection_equal=True,
+                        saved_csv_npz_mapping=True, source_bytes_unchanged=True,
+                        oracle_rtol=1e-12, oracle_atol=1e-9,
+                        oracle_max_abs_error=max(a['oracle_max_abs_error'] for a in audits),
+                        partition=partition_audit),
+        candidates=audits, input_sha256=hashes,
+        execution=dict(interpreter=sys.executable, argv=sys.argv, cwd=str(ROOT),
+                       compute_repeat_audit_seconds=compute_audit_seconds,
+                       total_seconds=time.perf_counter()-started))
+    write_json(run/'metadata.json', metadata)
+    lines = ['# tau_s=60 px, R=60 px', '',
+             'Cached no-EDT numerical candidates: 171 raw -> 41 CC medoids.',
+             'Four rings [0,15,30,45,60] px, 16 sectors; raw 64D + 64D = 128D.',
+             f'Computed: 41; failed: 0; boundary clipped: {metadata["boundary_limited_descriptors"]}.',
+             f'Total execution: {metadata["execution"]["total_seconds"]:.6f} s (includes repeated computation, audit and plots).',
+             '', 'Validation PASS: saved mapping, finite dimensions, concatenation, bitwise repeated arrays,',
+             'full-image interval sums (rtol=1e-12, atol=1e-9), partition membership and source hashes.',
+             '', 'Boundary policy: disk intersect image, pixel-center sums; all candidates retained.',
+             'Pixel y points up; CSV additionally supplies image-row coordinates.',
+             '', 'Candidate filtering is reused from the audited cache; it was not rerun.',
+             'Direct filtering import has a pre-existing missing experiments.overlap_resolution dependency.',
+             'The numerical candidate search is not a certified complete CGAL GVD.',
+             'Integrals use pixel-center quadrature rather than exact continuous integration.',
+             '', 'Command: `.venv312/Scripts/python.exe -B -m experiments.algorithm_1.phase_06_descriptor.code.run_tau60_R60`',
+             '', '![Candidates and R60 disks](candidate_visualization.png)',
+             '![Actual partition and blocks](descriptor_visualization.png)']
+    (run/'summary.md').write_text('\n'.join(lines)+'\n', encoding='utf-8')
+    print(str(run), flush=True)
+    print(f'PASS: 171 -> 41; W_geom {geom.shape}, W_app {app.shape}, S {s.shape}; '
+          f'clipped={metadata["boundary_limited_descriptors"]}; seconds={metadata["execution"]["total_seconds"]:.6f}')
+
+
+if __name__ == '__main__':
+    main()

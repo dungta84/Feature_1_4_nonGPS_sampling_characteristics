@@ -20,3 +20,11 @@ Run from the repository root:
 
 See [SPATIAL_NMS.md](../docs/SPATIAL_NMS.md) for measured results, tolerances,
 tests, exact output links and limitations. No production or Phase 06 changes.
+
+## Reusable flow (2026-10-18)
+
+Use `run_hull_distance_candidates.py` for RGB, saved hulls or cached raw vertices.
+`hull_distance_candidates.union_candidates()` is shared by full-image and crop runs.
+Use `experiments.algorithm_1.run_pipeline` to sweep tau/R and build databases.
+Geometry validation now lives in Phase04 `code/geometry.py`.
+[Commands and migration](../../docs/REUSABLE_PIPELINE.md).

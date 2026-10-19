@@ -20,7 +20,7 @@ from experiments.algorithm_1.phase_05_candidates.code.filter_candidates import (
     cluster_candidates, revalidate, write_csv,
 )
 from experiments.algorithm_1.phase_05_candidates.code.spatial_nms import spatial_nms
-from experiments.overlap_resolution.common import load_geometries
+from experiments.trials.overlap_resolution.common import load_geometries
 from gvd_uav.image_io import load_rgb
 
 ROOT = Path(__file__).resolve().parents[4]
@@ -58,7 +58,7 @@ def load_inputs(cfg, config_path):
         raise ValueError('RGB hash differs from source provenance')
     for p in required[:3] + [image]:
         key = p.relative_to(ROOT).as_posix()
-        if hashes[key] != old_summary['input_sha256'][key]:
+        if hashes[key] != old_summary['input_sha256'].get(key, old_summary['input_sha256'].get(key.replace('/runs/trials/', '/runs/'))):
             raise ValueError(f'Source input differs from CC experiment: {key}')
     rgb = load_rgb(str(image))
     gsd = float(summary['config']['gsd_m_per_px'])

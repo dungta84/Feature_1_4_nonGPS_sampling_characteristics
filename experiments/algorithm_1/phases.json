@@ -76,7 +76,8 @@
         "code/validate_regions.py"
       ],
       "tasks": {
-        "audit_compact_sets": "phase_03_compact_sets/code/audit_compact_sets.py"
+        "audit_compact_sets": "phase_03_compact_sets/code/audit_compact_sets.py",
+        "validate_input_regions": "phase_03_compact_sets/code/validate_phase_01_03.py"
       },
       "algorithm_1_status": "not_implemented",
       "production_sources": [
@@ -134,7 +135,9 @@
         "code/boundary_candidates.py",
         "code/candidate_validation.py"
       ],
-      "tasks": {},
+      "tasks": {
+        "generate_candidates": "phase_05_candidates/code/run_hull_distance_candidates.py"
+      },
       "algorithm_1_status": "not_implemented",
       "production_sources": [
         {
@@ -166,7 +169,9 @@
         "code/descriptor.py",
         "code/run_integral_descriptor.py"
       ],
-      "tasks": {},
+      "tasks": {
+        "descriptor_sweep": "phase_06_descriptor/code/run_integral_descriptor.py"
+      },
       "algorithm_1_status": "experiment_descriptor_implemented_pipeline_not_integrated",
       "production_sources": [
         {
@@ -194,8 +199,11 @@
         "code/reference_database.py",
         "code/weighted_matching.py"
       ],
-      "tasks": {},
-      "algorithm_1_status": "not_implemented",
+      "tasks": {
+        "parameter_sweep": "run_pipeline.py",
+        "single_crop": "phase_07_matching/code/run_single_crop.py"
+      },
+      "algorithm_1_status": "configurable_database_query_and_weighted_distance_interface; localization_not_integrated",
       "production_sources": [
         {
           "file": "python/gvd_uav/uav_localization.py",

@@ -21,7 +21,7 @@ def main(argv=None):
         for phase in registry["phases"]:
             tasks = ", ".join(phase["tasks"]) or "no standalone baseline task"
             print(f"{phase['id']:02d} {phase['folder']}: {tasks}")
-        print("Registry scope: existing legacy experiments; manuscript Algorithm 1 remains unimplemented.")
+        print("Registry includes reusable phase tools and explicitly labelled legacy experiments; full localization compliance is not established.")
         return 0
     if args.phase is None:
         parser.error("choose --list or --phase")
@@ -36,8 +36,9 @@ def main(argv=None):
     if not interpreter.is_file():
         raise FileNotFoundError(f"Verified interpreter not found: {interpreter}")
     arguments = args.arguments[1:] if args.arguments[:1] == ["--"] else args.arguments
-    print(f"Phase {args.phase:02d}, legacy task {args.task}: {script.relative_to(ROOT).as_posix()}", flush=True)
-    return subprocess.run([str(interpreter), "-B", str(script), *arguments], cwd=ROOT).returncode
+    print(f"Phase {args.phase:02d}, task {args.task}: {script.relative_to(ROOT).as_posix()}", flush=True)
+    module = ".".join(script.relative_to(ROOT).with_suffix("").parts)
+    return subprocess.run([str(interpreter), "-B", "-m", module, *arguments], cwd=ROOT).returncode
 
 
 if __name__ == "__main__":

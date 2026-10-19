@@ -3,12 +3,12 @@ from types import SimpleNamespace
 import numpy as np
 from shapely.geometry import box, Polygon, MultiPolygon
 
-from experiments.algorithm_1.phase_05_candidates.code.run_lab_hull_edt import to_regions, validate_vertices
+from experiments.algorithm_1.phase_04_gvd.code.geometry import to_regions, validate_vertices
 from gvd_uav.canopy_regions import region_geometry
 from gvd_uav.voronoi_wrapper import region_voronoi_vertices
-from experiments.overlap_resolution.common import prepare, export_geometries
-from experiments.overlap_resolution.exact_edt.implementation import resolve
-from experiments.overlap_resolution.metrics import evaluate, family_report
+from experiments.trials.overlap_resolution.common import prepare, export_geometries
+from experiments.trials.overlap_resolution.exact_edt.implementation import resolve
+from experiments.trials.overlap_resolution.metrics import evaluate, family_report
 
 
 def test_geometry_roundtrip_preserves_holes_components_and_parent_id():

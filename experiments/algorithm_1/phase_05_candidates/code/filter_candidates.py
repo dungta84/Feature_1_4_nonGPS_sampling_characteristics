@@ -15,8 +15,8 @@ from matplotlib.collections import LineCollection
 import numpy as np
 from scipy.sparse.csgraph import connected_components
 
-from experiments.overlap_resolution.common import load_geometries
-from experiments.algorithm_1.phase_05_candidates.code.run_lab_hull_edt import to_regions, validate_vertices
+from experiments.trials.overlap_resolution.common import load_geometries
+from experiments.algorithm_1.phase_04_gvd.code.geometry import to_regions, validate_vertices
 from gvd_uav.image_io import load_rgb
 
 ROOT = Path(__file__).resolve().parents[4]

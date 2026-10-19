@@ -13,8 +13,8 @@ from matplotlib.colors import ListedColormap
 import numpy as np
 import shapely
 
-from experiments.overlap_resolution.common import load_geometries
-from experiments.algorithm_1.phase_05_candidates.code.run_lab_hull_edt import to_regions
+from experiments.trials.overlap_resolution.common import load_geometries
+from experiments.algorithm_1.phase_04_gvd.code.geometry import to_regions
 from gvd_uav.image_io import load_rgb
 from gvd_uav.voronoi_wrapper import region_voronoi_vertices
 

@@ -24,3 +24,10 @@ generation or matching. See [report](../docs/INTEGRAL_DESCRIPTOR.md).
 
 The earlier partition preview still computes no integrals. A separate
 `integral_blocks.py` is unnecessary: both blocks share the descriptor ROI.
+
+## Configurable sweep (2026-10-18)
+
+`run_integral_descriptor.py --source-run <candidate-bundle> --tau-s 20 60 120 --radii 20 60 120 --databases` replaces parameter-specific runners.
+The shipped default config is still tau80/R80; the code is not restricted to it.
+I/O, fixed RGB fields and configuration validation are shared through `experiments.algorithm_1.common`.
+[Full guide](../../docs/REUSABLE_PIPELINE.md).

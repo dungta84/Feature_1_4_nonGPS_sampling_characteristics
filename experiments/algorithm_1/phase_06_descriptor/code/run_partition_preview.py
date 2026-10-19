@@ -1,5 +1,6 @@
 """Preview A_i only from a Phase 05 tau_60px GeoJSON; no field integration."""
 import argparse
+from experiments.algorithm_1.common import load_source as shared_source, resolve_history, CANDIDATE_SOURCE, long_path
 from datetime import datetime, timedelta, timezone
 import hashlib
 import json
@@ -32,13 +33,13 @@ def sha256(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def load_source(source):
+def _legacy_source(source, tau=60):
     """Use source image provenance and its fixed lower-left (0,0) world frame."""
     summary_path = source / 'metrics/summary.json'
     summary = json.loads(summary_path.read_text(encoding='utf-8'))
-    geometry = source / 'geometry/tau_60px.geojson'
-    upstream = ROOT / summary['config']['source_run'] / 'metrics/summary.json'
-    if sha256(upstream) != summary['input_sha256'][upstream.relative_to(ROOT).as_posix()]:
+    geometry = source / f'geometry/tau_{tau:g}px.geojson'
+    upstream = resolve_history(summary['config']['source_run']) / 'metrics/summary.json'
+    if sha256(upstream) != summary['input_sha256'][summary['config']['source_run']+'/metrics/summary.json']:
         raise ValueError('Upstream summary hash mismatch')
     original = json.loads(upstream.read_text(encoding='utf-8'))
     image = ROOT / original['config']['image']
@@ -60,11 +61,18 @@ def load_source(source):
                             source_properties=p))
     if not records or len({r['candidate_id'] for r in records}) != len(records):
         raise ValueError('Empty or duplicate candidate IDs')
-    stats = next(t for t in summary['thresholds'] if t['threshold_px'] == 60)
+    stats = next(t for t in summary['thresholds'] if t['threshold_px'] == tau)
     if stats['retained_count'] != len(records):
         raise ValueError('tau_60px candidate count disagrees with summary')
     paths = [summary_path, geometry, upstream, image]
     return rgb, records, gsd, {str(p.relative_to(ROOT)): sha256(p) for p in paths}
+
+
+def load_source(source, tau=60):
+    meta = json.loads((long_path(source)/'metrics/summary.json').read_text(encoding='utf-8'))
+    if meta.get('schema') == 'candidate_bundle_v1' or meta.get('method') == 'Connected Components + Original Medoid':
+        return shared_source(dict(source_run=str(source), tau_s_px=tau))
+    return _legacy_source(source, tau)
 
 
 def choose_candidates(records, shape, count=3, ids=None, radius=160, all_candidates=False):
@@ -127,6 +135,7 @@ def save_overlay(rgb, labels, center, candidate_id, path, r_edges):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-run', type=Path, default=DEFAULT_SOURCE)
+    parser.add_argument('--tau-s', type=float, default=60)
     parser.add_argument('--out-root', type=Path, default=DEFAULT_OUTPUT)
     selection = parser.add_mutually_exclusive_group()
     selection.add_argument('--candidate-ids', type=int, nargs='+')
@@ -138,10 +147,10 @@ def main(argv=None):
         parser.error('--radius-px must be finite and positive')
     radius = args.radius_px
     r_edges = np.linspace(0, radius, 5).tolist()
-    rgb, records, gsd, hashes = load_source(args.source_run.resolve())
+    rgb, records, gsd, hashes = load_source(args.source_run.resolve(), args.tau_s)
     selected = choose_candidates(records, rgb.shape[:2], args.count, args.candidate_ids,
                                  radius=radius, all_candidates=args.all_candidates)
-    run = args.out_root.resolve() / datetime.now(timezone(timedelta(hours=7))).strftime('run_%Y%m%d_%H%M%S_%f_partition_preview')
+    run = long_path(args.out_root.resolve()) / datetime.now(timezone(timedelta(hours=7))).strftime('run_%Y%m%d_%H%M%S_%f_partition_preview')
     run.mkdir(parents=True, exist_ok=False)
     print(run, flush=True)
     results = []
@@ -183,11 +192,11 @@ def main(argv=None):
         ax.annotate(str(record['candidate_id']), center, xytext=(3, 3), textcoords='offset points',
                     fontsize=7, color='yellow', bbox=dict(facecolor='black', alpha=.5, pad=.3))
     ax.set(xlim=(0, w), ylim=(0, h), aspect='equal', xlabel='x (px, right)', ylabel='y (px, up)',
-           title=f'{len(selected)} candidates from tau_s=60 px; R={radius:g} px; 64 cells each')
+           title=f'{len(selected)} candidates from tau_s={args.tau_s:g} px; R={radius:g} px; 64 cells each')
     fig.savefig(run / 'figure_partition_overview.png', dpi=170)
     plt.close(fig)
     summary = dict(scope='A_i partition preview only', command=shlex.join([sys.executable, '-B', *sys.argv]),
-                   source_run=str(args.source_run.resolve()), tau_s_px=60, source_candidate_count=len(records),
+                   source_run=str(args.source_run.resolve()), tau_s_px=args.tau_s, source_candidate_count=len(records),
                    image_shape=list(rgb.shape), assumed_gsd_m_per_px=gsd, input_sha256=hashes,
                    radius_px=radius, r_edges_px=r_edges, n_theta=N_THETA,
                    selected_candidate_count=len(selected), all_candidates=args.all_candidates,
@@ -196,7 +205,7 @@ def main(argv=None):
                    candidates=results)
     write_json(run / 'summary.json', summary)
     lines = ['# Phase 06 partition preview', '', f'Command: `{summary["command"]}`', '',
-             f'Source: `{args.source_run.resolve()}`; tau_s=60 px; {len(records)} retained candidates.',
+             f'Source: `{args.source_run.resolve()}`; tau_s={args.tau_s:g} px; {len(records)} retained candidates.',
              f'Generated: {len(selected)} candidates; outer radius {radius:g} px.',
              '', '![Partition overview](figure_partition_overview.png)',
              '', summary['coordinates'], summary['intervals'], '',
