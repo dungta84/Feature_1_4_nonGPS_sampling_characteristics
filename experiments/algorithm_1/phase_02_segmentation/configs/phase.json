@@ -5,7 +5,7 @@
     1
   ],
   "roadmap": "B1 (fields/labels)",
-  "algorithm_1_status": "not_implemented",
+  "algorithm_1_status": "segmentation_and_explicit_fields_integrated; known_watershed_coverage_xfail",
   "inputs": "RGB, segmentation parameters, observation domain Ω.",
   "outputs": "Vegetation/water masks, labels, Φ, g và segmentation overlay.",
   "acceptance": "Φ nằm trong [0,1], g không âm/hữu hạn; công thức field và scale được ghi rõ.",

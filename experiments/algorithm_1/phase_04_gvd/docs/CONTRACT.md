@@ -18,3 +18,9 @@ Các module sẽ triển khai trong experiment sau khi chốt contract: `code/ge
 - [voronoi_wrapper.py](../../../../python/gvd_uav/voronoi_wrapper.py): `region_voronoi_vertices`.
 
 Production functions chỉ được liên kết ở đây, không sao chép hoặc tách thuật toán trong lần sắp xếp này.
+
+## Fresh reference/query integration ? 2026-10-19
+
+Lu?ng pixel d?ng sampled nearest-hull ownership v? continuous distance refinement. Ch?a certified complete GVD/cells; kh?ng ??i native geometry.
+
+Xem [pipeline hi?n t?i](../../docs/END_TO_END_PIPELINE.md) v? [audit code/paper](../../docs/PIPELINE_CODE_AUDIT.md). C?c ghi nh?n l?ch s? ? tr?n gi? nguy?n.

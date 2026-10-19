@@ -55,3 +55,9 @@ The runner defaults to `[0,10,20,30,40]` px with 16 sectors, preserving 64 cells
 It accepts `--radius-px` for four equal-width rings; `--radius-px 160` retains
 the manuscript example. All validation and outside=-1 semantics use the chosen
 radius. This changes experiment preview configuration only; no field integration.
+
+## Fresh reference/query integration ? 2026-10-19
+
+Raw two-block descriptor ?? n?i cho reference/query trong c?ng fresh run. Database m?i ghi direct reference_image_sha256; kh?ng normalize.
+
+Xem [pipeline hi?n t?i](../../docs/END_TO_END_PIPELINE.md) v? [audit code/paper](../../docs/PIPELINE_CODE_AUDIT.md). C?c ghi nh?n l?ch s? ? tr?n gi? nguy?n.

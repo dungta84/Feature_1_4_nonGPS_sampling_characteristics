@@ -3,7 +3,7 @@
   "title": "Input và tọa độ",
   "paper_steps": [],
   "roadmap": "B0",
-  "algorithm_1_status": "not_implemented",
+  "algorithm_1_status": "pixel_RGB_and_independent_crop_input_implemented",
   "inputs": "Ảnh reference/query, nguồn ảnh, GSD hoặc tọa độ pixel, crop parameters.",
   "outputs": "RGB chuẩn hóa, image metadata, query PNG và ground-truth JSON riêng.",
   "acceptance": "Khai báo kích thước/kênh màu, gốc tọa độ, chiều y và đơn vị; không suy ra GPS từ crop.",

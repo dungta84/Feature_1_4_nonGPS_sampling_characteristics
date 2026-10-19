@@ -136,7 +136,7 @@ def test_constructed_scaling_geometry(feature_index,algorithm):
 def test_fixture_generator_reproducible(tmp_path):
     source=ROOT/"tests/fixtures/partition/partition_cases.geojson"
     target=tmp_path/"generated.geojson"
-    subprocess.run([sys.executable,"-B",str(ROOT/"experiments/convex_partition/code/generate_partition_fixtures.py"),
+    subprocess.run([sys.executable,"-B",str(ROOT/"experiments/trials/convex_partition/code/generate_partition_fixtures.py"),
                     "--out",str(target)],check=True,capture_output=True)
     assert source.read_bytes()==target.read_bytes()
 

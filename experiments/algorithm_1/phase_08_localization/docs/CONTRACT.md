@@ -36,3 +36,9 @@ and the approved tau80/R80 bundles remain unchanged. The historical status above
 describes the earlier baseline organization. This subset is a numerical pixel
 experiment, not full georeferenced Algorithm 1 or independent flight validation.
 See [commands, outputs and measured results](SINGLE_CROP_LOCALIZATION.md).
+
+## Fresh reference/query integration ? 2026-10-19
+
+run_end_to_end nh?n reference RGB v? crop-size/crop/query ri?ng; d?ng database m?i, g?i independent query localization r?i evaluation. Ch? c? pixel coordinates, ch?a map georeference.
+
+Xem [pipeline hi?n t?i](../../docs/END_TO_END_PIPELINE.md) v? [audit code/paper](../../docs/PIPELINE_CODE_AUDIT.md). C?c ghi nh?n l?ch s? ? tr?n gi? nguy?n.

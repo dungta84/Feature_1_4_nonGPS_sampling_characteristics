@@ -1,0 +1,10 @@
+{
+  "reference": "examples/rung-ngap-man-can-gio-viviu-14.jpg",
+  "crop_size": [233, 299],
+  "gsd": 0.1,
+  "tau_s": 60,
+  "radius": 60,
+  "lambda_g": 1.0,
+  "lambda_a": 0.5,
+  "top_k": 5
+}

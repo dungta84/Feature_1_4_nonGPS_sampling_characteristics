@@ -5,7 +5,7 @@
     2
   ],
   "roadmap": "B2",
-  "algorithm_1_status": "not_implemented",
+  "algorithm_1_status": "sampled_nearest_hull_distance_backend_integrated; not_certified_complete_GVD",
   "inputs": "C_k và Ω; các pieces phải được nhóm theo ID cha.",
   "outputs": "Distances/lower envelope, V_k, bisectors, ownership-consistency figures/metrics.",
   "acceptance": "Khoảng cách tới set, không tới centroid; convex pieces không thành sites độc lập; tolerances được ghi rõ.",

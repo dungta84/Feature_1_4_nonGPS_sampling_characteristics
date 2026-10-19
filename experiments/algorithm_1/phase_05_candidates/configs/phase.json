@@ -5,7 +5,7 @@
     3
   ],
   "roadmap": "B3",
-  "algorithm_1_status": "not_implemented",
+  "algorithm_1_status": "numerical_interior_candidates_and_CC_medoids_integrated; prescribed_Gamma_not_implemented",
   "inputs": "GVD/distance fields, C_k, optional prescribed boundary Γ.",
   "outputs": "Candidates với x,y,type,active_region_ids,tie_residual; candidate overlay.",
   "acceptance": "Interior ties có 3 ID gốc khác nhau, ngoài union; Γ candidates là nearest pairwise ties; kiểm tra residual và degeneracies.",

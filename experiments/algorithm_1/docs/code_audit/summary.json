@@ -1,0 +1,177 @@
+{
+  "baseline": "f2e4e5c",
+  "before": {
+    "source_files": 143,
+    "physical_lines": 19406,
+    "nonblank_lines": 17152,
+    "python_files": 130,
+    "phases": [
+      {
+        "phase": 1,
+        "code_files": 1,
+        "code_lines": 27,
+        "test_files": 0,
+        "test_lines": 0
+      },
+      {
+        "phase": 2,
+        "code_files": 1,
+        "code_lines": 172,
+        "test_files": 0,
+        "test_lines": 0
+      },
+      {
+        "phase": 3,
+        "code_files": 3,
+        "code_lines": 695,
+        "test_files": 0,
+        "test_lines": 0
+      },
+      {
+        "phase": 4,
+        "code_files": 2,
+        "code_lines": 178,
+        "test_files": 0,
+        "test_lines": 0
+      },
+      {
+        "phase": 5,
+        "code_files": 7,
+        "code_lines": 1359,
+        "test_files": 6,
+        "test_lines": 509
+      },
+      {
+        "phase": 6,
+        "code_files": 4,
+        "code_lines": 566,
+        "test_files": 2,
+        "test_lines": 227
+      },
+      {
+        "phase": 7,
+        "code_files": 5,
+        "code_lines": 561,
+        "test_files": 2,
+        "test_lines": 275
+      },
+      {
+        "phase": 8,
+        "code_files": 10,
+        "code_lines": 1654,
+        "test_files": 1,
+        "test_lines": 173
+      }
+    ]
+  },
+  "after": {
+    "source_files": 147,
+    "physical_lines": 20078,
+    "nonblank_lines": 17754,
+    "python_files": 134,
+    "phases": [
+      {
+        "phase": 1,
+        "code_files": 1,
+        "code_lines": 27,
+        "test_files": 0,
+        "test_lines": 0
+      },
+      {
+        "phase": 2,
+        "code_files": 1,
+        "code_lines": 172,
+        "test_files": 0,
+        "test_lines": 0
+      },
+      {
+        "phase": 3,
+        "code_files": 3,
+        "code_lines": 695,
+        "test_files": 0,
+        "test_lines": 0
+      },
+      {
+        "phase": 4,
+        "code_files": 2,
+        "code_lines": 178,
+        "test_files": 0,
+        "test_lines": 0
+      },
+      {
+        "phase": 5,
+        "code_files": 7,
+        "code_lines": 1359,
+        "test_files": 6,
+        "test_lines": 509
+      },
+      {
+        "phase": 6,
+        "code_files": 4,
+        "code_lines": 567,
+        "test_files": 2,
+        "test_lines": 227
+      },
+      {
+        "phase": 7,
+        "code_files": 5,
+        "code_lines": 561,
+        "test_files": 2,
+        "test_lines": 275
+      },
+      {
+        "phase": 8,
+        "code_files": 10,
+        "code_lines": 1654,
+        "test_files": 1,
+        "test_lines": 173
+      }
+    ]
+  },
+  "changes": [
+    {
+      "path": "experiments/algorithm_1/phase_06_descriptor/code/run_integral_descriptor.py",
+      "before_lines": 180,
+      "after_lines": 181,
+      "added": false
+    },
+    {
+      "path": "experiments/algorithm_1/run_end_to_end.py",
+      "before_lines": 0,
+      "after_lines": 224,
+      "added": true
+    },
+    {
+      "path": "experiments/algorithm_1/testing/code/audit_sources.py",
+      "before_lines": 0,
+      "after_lines": 229,
+      "added": true
+    },
+    {
+      "path": "experiments/algorithm_1/testing/code/test_end_to_end.py",
+      "before_lines": 0,
+      "after_lines": 189,
+      "added": true
+    },
+    {
+      "path": "experiments/algorithm_1/testing/code/test_source_audit.py",
+      "before_lines": 0,
+      "after_lines": 29,
+      "added": true
+    },
+    {
+      "path": "tests/test_polygon_partition.py",
+      "before_lines": 196,
+      "after_lines": 196,
+      "added": false
+    }
+  ],
+  "counting": "Physical splitlines; nonblank counts include comments/docstrings.",
+  "method": "Git tracked + unignored new source; text/AST only; no audited module imports.",
+  "limitations": [
+    "Static import links plus explicit native/runpy test links are not measured test coverage.",
+    "C++ includes are inventoried; no C++ parser/complexity proof is claimed.",
+    "File-level phase coverage describes scope, not certification.",
+    "Ignored runs/builds/environments and archived .py.txt copies are excluded."
+  ]
+}

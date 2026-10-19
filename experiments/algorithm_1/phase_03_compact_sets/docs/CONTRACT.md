@@ -18,3 +18,9 @@ Các module sẽ triển khai trong experiment sau khi chốt contract: `code/co
 - [uav_localization.py](../../../../python/gvd_uav/uav_localization.py): `separate_touching; masks_to_regions`.
 
 Production functions chỉ được liên kết ở đây, không sao chép hoặc tách thuật toán trong lần sắp xếp này.
+
+## Fresh reference/query integration ? 2026-10-19
+
+Lu?ng pixel d?ng validated compact polygons v? hulls gi? ID qua runner hi?n c?; audit scripts v?n t?ch ri?ng.
+
+Xem [pipeline hi?n t?i](../../docs/END_TO_END_PIPELINE.md) v? [audit code/paper](../../docs/PIPELINE_CODE_AUDIT.md). C?c ghi nh?n l?ch s? ? tr?n gi? nguy?n.

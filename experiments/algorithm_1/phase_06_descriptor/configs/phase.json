@@ -8,7 +8,7 @@
     7
   ],
   "roadmap": "B4",
-  "algorithm_1_status": "experiment_descriptor_implemented_pipeline_not_integrated",
+  "algorithm_1_status": "raw_two_block_pixel_quadrature_integrated",
   "inputs": "Candidates, Φ, g, radius, radial/angular bins và pixel-area weights.",
   "outputs": "W_geom, W_app, S=W_geom⊕W_app, bin metadata và descriptor figures.",
   "acceptance": "Ví dụ paper: 4 rings ×16 sectors → N=64, S=128D; finite/nonnegative; disk∩Ω; không tự normalize.",

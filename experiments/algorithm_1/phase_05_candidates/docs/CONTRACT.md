@@ -18,3 +18,9 @@ Các module sẽ triển khai trong experiment sau khi chốt contract: `code/in
 - [voronoi_wrapper.py](../../../../python/gvd_uav/voronoi_wrapper.py): `region_voronoi_vertices`.
 
 Production functions chỉ được liên kết ở đây, không sao chép hoặc tách thuật toán trong lần sắp xếp này.
+
+## Fresh reference/query integration ? 2026-10-19
+
+Interior numerical candidates, geometric revalidation v? CC original medoids ?? n?i cho hai ?nh. Prescribed Gamma ch?a tri?n khai.
+
+Xem [pipeline hi?n t?i](../../docs/END_TO_END_PIPELINE.md) v? [audit code/paper](../../docs/PIPELINE_CODE_AUDIT.md). C?c ghi nh?n l?ch s? ? tr?n gi? nguy?n.

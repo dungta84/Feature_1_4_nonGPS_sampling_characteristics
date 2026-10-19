@@ -18,7 +18,7 @@
       "tasks": {
         "generate_query": "phase_01_input/code/generate_query.py"
       },
-      "algorithm_1_status": "not_implemented",
+      "algorithm_1_status": "pixel_RGB_and_independent_crop_input_implemented",
       "production_sources": [
         {
           "file": "python/gvd_uav/image_io.py",
@@ -52,7 +52,7 @@
       "tasks": {
         "compare_segmentations": "phase_02_segmentation/code/compare_segmentations.py"
       },
-      "algorithm_1_status": "not_implemented",
+      "algorithm_1_status": "segmentation_and_explicit_fields_integrated; known_watershed_coverage_xfail",
       "production_sources": [
         {
           "file": "python/gvd_uav/image_io.py",
@@ -79,7 +79,7 @@
         "audit_compact_sets": "phase_03_compact_sets/code/audit_compact_sets.py",
         "validate_input_regions": "phase_03_compact_sets/code/validate_phase_01_03.py"
       },
-      "algorithm_1_status": "not_implemented",
+      "algorithm_1_status": "labelled_compact_sets_and_hulls_integrated; original_IDs_preserved",
       "production_sources": [
         {
           "file": "python/gvd_uav/canopy_regions.py",
@@ -107,7 +107,7 @@
         "code/validate_ownership.py"
       ],
       "tasks": {},
-      "algorithm_1_status": "not_implemented",
+      "algorithm_1_status": "sampled_nearest_hull_distance_backend_integrated; not_certified_complete_GVD",
       "production_sources": [
         {
           "file": "python/gvd_uav/region_voronoi.py",
@@ -138,7 +138,7 @@
       "tasks": {
         "generate_candidates": "phase_05_candidates/code/run_hull_distance_candidates.py"
       },
-      "algorithm_1_status": "not_implemented",
+      "algorithm_1_status": "numerical_interior_candidates_and_CC_medoids_integrated; prescribed_Gamma_not_implemented",
       "production_sources": [
         {
           "file": "python/gvd_uav/uav_localization.py",
@@ -172,7 +172,7 @@
       "tasks": {
         "descriptor_sweep": "phase_06_descriptor/code/run_integral_descriptor.py"
       },
-      "algorithm_1_status": "experiment_descriptor_implemented_pipeline_not_integrated",
+      "algorithm_1_status": "raw_two_block_pixel_quadrature_integrated",
       "production_sources": [
         {
           "file": "python/gvd_uav/uav_localization.py",
@@ -203,7 +203,7 @@
         "parameter_sweep": "run_pipeline.py",
         "single_crop": "phase_07_matching/code/run_single_crop.py"
       },
-      "algorithm_1_status": "raw_two_block_database_and_exhaustive_ranking_implemented; pixel_localization_caller_in_phase_08",
+      "algorithm_1_status": "raw_two_block_pixel_database_and_exhaustive_ranking_integrated",
       "production_sources": [
         {
           "file": "python/gvd_uav/uav_localization.py",
@@ -239,9 +239,10 @@
         "crop_rotate_scale": "phase_08_localization/code/run_crop_rotate_scale.py",
         "synthetic_localization": "phase_08_localization/code/run_uav_localization.py",
         "voronoi_consistency": "phase_08_localization/code/run_voronoi_consistency.py",
-        "single_crop_algorithm_1": "phase_08_localization/code/run_algorithm_1.py"
+        "single_crop_algorithm_1": "phase_08_localization/code/run_algorithm_1.py",
+        "end_to_end": "run_end_to_end.py"
       },
-      "algorithm_1_status": "experimental_pixel_candidate_lookup_and_center_extension; no_georeferenced_flight_validation",
+      "algorithm_1_status": "fresh_reference_query_pixel_pipeline_integrated; no_georeferenced_flight_validation",
       "production_sources": [
         {
           "file": "python/gvd_uav/reference_map.py",

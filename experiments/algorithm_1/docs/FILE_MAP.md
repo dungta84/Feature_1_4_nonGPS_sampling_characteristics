@@ -1,5 +1,29 @@
 # Phase → file → hàm
 
+## Current pixel pipeline — 2026-10-19
+
+Entry point: [run_end_to_end.py](../run_end_to_end.py);
+[commands](END_TO_END_PIPELINE.md), [source inventory / paper audit](PIPELINE_CODE_AUDIT.md).
+This path builds the reference database from RGB in the same run, then processes
+the query independently. The earlier table below is retained as organization history.
+
+| Phase | Current implementation in this route |
+|---|---|
+| 01 | `run_end_to_end.crop_rectangle`, `image_io.generate_query`; plain RGB inputs |
+| 02 | `image_io.segment_rgb`; descriptor fields from `common.paper_example_fields` |
+| 03 | `canopy_regions.find_canopy_regions` and original-ID convex hulls |
+| 04 | `hull_distance_candidates.nearest_hull_labels`, continuous hull distances; `geometry.validate_vertices` |
+| 05 | `union_candidates`, `filter_candidates.cluster_candidates/revalidate`, `run_candidates` |
+| 06 | `bins`, `descriptor.compute_integral_descriptor`, `run_integral_descriptor.run_sweep` |
+| 07 | `reference_database.write_database/load_database`, `weighted_matching.rank_candidates` |
+| 08 | `run_algorithm_1.run_localization`, `localization.localize_match`, `evaluation.evaluate_crop` |
+
+No extra standalone module is required merely to give each logical phase a file.
+Numerical ownership/refinement is not a certified complete GVD; no prescribed Gamma,
+georeference or independent flight accuracy is established.
+
+## Earlier organization table
+
 Các link production dưới đây trỏ tới nguồn hiện tại; code production chưa được tách thành các phase. File trong cột “Triển khai tiếp” là tên/vị trí dự kiến, chưa phải implementation đã hoàn tất.
 
 | Phase | Production file / hàm hiện tại | Code đã sắp xếp trong experiment | Triển khai tiếp trong `phase_XX/code/` |

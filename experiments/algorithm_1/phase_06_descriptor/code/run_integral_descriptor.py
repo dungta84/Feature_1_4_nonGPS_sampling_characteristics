@@ -139,6 +139,7 @@ def run_sweep(source_run, taus, radii, *, output=None, figures=True, audit=False
             if databases and records:
                 from experiments.algorithm_1.phase_07_matching.code.reference_database import write_database
                 write_database(folder/'database', arrays, dict(config=config, reference_image_id=reference_image,
+                               reference_image_sha256=sha256(image_path),
                                image_size_wh=[rgb.shape[1], rgb.shape[0]], provenance=hashes), records)
             rows.append(dict(tau_s_px=tau, radius_px=radius, retained_count=len(records), clipped_count=int(clipped),
                              path=folder.relative_to(run).as_posix()))

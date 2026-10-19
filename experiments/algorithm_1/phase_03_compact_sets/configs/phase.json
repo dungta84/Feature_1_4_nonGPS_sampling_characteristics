@@ -5,7 +5,7 @@
     1
   ],
   "roadmap": "B1 (regions)",
-  "algorithm_1_status": "not_implemented",
+  "algorithm_1_status": "labelled_compact_sets_and_hulls_integrated; original_IDs_preserved",
   "inputs": "Labels/masks từ phase 02 và observation domain Ω.",
   "outputs": "C_k theo ID gốc, labels sau xử lý, compact-set GeoJSON và topology report.",
   "acceptance": "Nonempty compact sets; ID gốc được giữ; báo cáo holes/components/separation và diện tích bị đổi.",

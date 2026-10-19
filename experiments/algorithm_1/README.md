@@ -1,5 +1,10 @@
 # Algorithm 1 — quản lý theo phase
 
+2026-10-19: [Pipeline reference → query chạy từ đầu tới cuối](docs/END_TO_END_PIPELINE.md)
+tự dựng reference database từ RGB, hỗ trợ crop giữa ảnh/crop chỉ định/query riêng.
+Xem [audit từng file và mức đáp ứng paper](docs/PIPELINE_CODE_AUDIT.md).
+Ví dụ crop giữa ảnh retrieval sai 193.398 px; chưa có georeferenced/flight validation.
+
 2026-10-19: [Single-crop pixel localization](phase_08_localization/docs/SINGLE_CROP_LOCALIZATION.md)
 nối raw-128D exhaustive ranking với candidate lookup và centre extension riêng.
 Query phát hiện candidates độc lập; chưa có georeference/flight validation.

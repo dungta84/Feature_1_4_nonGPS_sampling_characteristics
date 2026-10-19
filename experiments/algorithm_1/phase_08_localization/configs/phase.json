@@ -6,7 +6,7 @@
     10
   ],
   "roadmap": "B5 (position), B6",
-  "algorithm_1_status": "experimental_pixel_candidate_lookup_and_center_extension; no_georeferenced_flight_validation",
+  "algorithm_1_status": "fresh_reference_query_pixel_pipeline_integrated; no_georeferenced_flight_validation",
   "inputs": "Matched reference candidate và justified map position; ground truth dùng sau inference.",
   "outputs": "Returned candidate map position, predictions, evaluation figures, per-stage timing/failure logs.",
   "acceptance": "Truy vết query candidate → reference candidate → map position; image-center pose là extension riêng; same-image crop không chứng minh flight accuracy.",
@@ -30,7 +30,8 @@
     "code/run_algorithm_1.py"
   ],
   "experimental_tasks": {
-    "single_crop_algorithm_1": "phase_08_localization/code/run_algorithm_1.py"
+    "single_crop_algorithm_1": "phase_08_localization/code/run_algorithm_1.py",
+    "end_to_end": "run_end_to_end.py"
   },
   "baseline_tasks": {
     "fixed_heading": "phase_08_localization/code/evaluate_fixed_heading.py",
