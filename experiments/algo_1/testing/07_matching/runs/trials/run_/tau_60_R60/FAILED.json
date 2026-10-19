@@ -1,4 +1,0 @@
-{
-  "complete": false,
-  "reason": "Initial runner failed at crop metadata serialization: NumPy int64 index. Source fixed; partial artifacts preserved; no root completion manifest."
-}

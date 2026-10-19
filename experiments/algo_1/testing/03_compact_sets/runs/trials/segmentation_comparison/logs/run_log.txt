@@ -1,2 +1,0 @@
-All saved-data checks passed; rendered four saved region families.
-OUTPUT_RUN=C:\TuanNghia\Work\IVS\Task04_UAVSeg\Task01_Convex_and_Algo1\Feature_1_4_nonGPS_sampling_characteristics\experiments\algorithm_1\testing\phase_03_compact_sets\runs\run_20261014_221051_783415_four_segmentations

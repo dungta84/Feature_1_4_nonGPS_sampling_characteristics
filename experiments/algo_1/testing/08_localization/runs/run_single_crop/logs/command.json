@@ -1,9 +1,0 @@
-{
-  "interpreter": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\.venv312\\Scripts\\python.exe",
-  "argv": [
-    "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\algorithm_1\\phase_08_localization\\code\\run_algorithm_1.py",
-    "--config",
-    "experiments/algorithm_1/phase_08_localization/configs/single_crop_tau60_R60.json"
-  ],
-  "cwd": "C:\\TuanNghia\\Work\\IVS\\Task04_UAVSeg\\Task01_Convex_and_Algo1\\Feature_1_4_nonGPS_sampling_characteristics"
-}
