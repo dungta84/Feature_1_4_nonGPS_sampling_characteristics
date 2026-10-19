@@ -1,0 +1,33 @@
+{
+  "schema": "descriptor_sweep_v1",
+  "taus_px": [
+    60.0
+  ],
+  "radii_px": [
+    60.0
+  ],
+  "results": [
+    {
+      "tau_s_px": 60.0,
+      "radius_px": 60.0,
+      "retained_count": 71,
+      "clipped_count": 16,
+      "path": "tau_60/R_60"
+    }
+  ],
+  "descriptor_evaluations": 71,
+  "unique_candidate_count": 71,
+  "naive_evaluations": 71,
+  "source_run": "\\\\?\\C:\\TuanNghia\\Work\\IVS\\UAVSeg\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\ref_query\\cases\\can_gio_2\\database\\run\\pipeline\\05_candidates",
+  "input_sha256": {
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\UAVSeg\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\ref_query\\cases\\can_gio_2\\database\\run\\pipeline\\05_candidates\\metrics\\summary.json": "58ac0e7513b093cb09c17525183930d115d1f8cf28a5912d90b38921b315d82d",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\UAVSeg\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\ref_query\\cases\\can_gio_2\\database\\run\\pipeline\\05_candidates\\metrics\\tau_60.json": "6b9828c2fa787208be55666d32c3bebd7abba7e781c878b5cf93dbb88237e064",
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\UAVSeg\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\ref_query\\cases\\can_gio_2\\database\\run\\input\\reference.png": "e37d7587e275888fc84108f6a5cb030c03c790f49012c61a6e40654a945fb730"
+  },
+  "seconds": 19.294555599999512,
+  "full_image_audit": true,
+  "coordinate_convention": "(col+.5,H-row-.5); lower-left origin; +y up",
+  "limitations": [
+    "Pixel-center quadrature; no normalization; numerical GVD completeness is not certified."
+  ]
+}

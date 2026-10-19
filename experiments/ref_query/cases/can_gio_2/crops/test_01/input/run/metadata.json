@@ -1,0 +1,19 @@
+{
+  "name": "test_01",
+  "run": "run",
+  "query_size_wh": [
+    512,
+    512
+  ],
+  "reference_size_wh": [
+    2000,
+    1125
+  ],
+  "source_reference_sha256": "cf3f6e6d1ddad2a2f71b0d1feb2d4a1e7011b4bd805477320f81ae9db53c184c",
+  "normalized_reference_sha256": "e37d7587e275888fc84108f6a5cb030c03c790f49012c61a6e40654a945fb730",
+  "query_sha256": "2a257201f42e5c2c31c616e8d732b744851429621e1fac673685f06dd07dd5a8",
+  "conversion": "RGB PNG; no resize or rotation",
+  "ground_truth": "ground_truth.json",
+  "coordinate_units": "pixels",
+  "coordinate_origin": "upper-left; +x right; +y down"
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "workspace_reference_database_v1",
+  "status": "ready",
+  "parameters": {
+    "gsd": 0.1,
+    "tau_s": 60.0,
+    "radius": 60.0,
+    "lambda_g": 1.0,
+    "lambda_a": 0.5,
+    "top_k": 5
+  },
+  "reference_size_wh": [
+    2000,
+    1125
+  ],
+  "count": 71,
+  "source_reference_sha256": "cf3f6e6d1ddad2a2f71b0d1feb2d4a1e7011b4bd805477320f81ae9db53c184c",
+  "normalized_reference_sha256": "e37d7587e275888fc84108f6a5cb030c03c790f49012c61a6e40654a945fb730",
+  "descriptor_config": {
+    "tau_s_px": 60.0,
+    "radius_px": 60.0,
+    "ring_edges_px": [
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0
+    ],
+    "sectors": 16,
+    "pixel_area_px2": 1,
+    "normalized": false,
+    "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+    "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+    "boundary": "disk intersect image; half-open r<R; no snapping",
+    "Phi": "clip((2G-R-B-5)/87,0,1)",
+    "g": "(.299R+.587G+.114B)/255"
+  },
+  "radial_rings": 4,
+  "angular_sectors": 16,
+  "angular_sector_degrees": 22.5,
+  "cells": 64,
+  "descriptor_dimension": 128,
+  "normalized": false,
+  "database": "descriptors",
+  "reference": "input/reference.png"
+}

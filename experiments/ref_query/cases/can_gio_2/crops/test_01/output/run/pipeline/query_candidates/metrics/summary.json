@@ -1,0 +1,92 @@
+{
+  "schema": "candidate_bundle_v1",
+  "reference_image": "experiments/ref_query/cases/can_gio_2/crops/test_01/output/run/pipeline/input/query.png",
+  "image_sha256": "2a257201f42e5c2c31c616e8d732b744851429621e1fac673685f06dd07dd5a8",
+  "config": {
+    "image": "experiments/ref_query/cases/can_gio_2/crops/test_01/output/run/pipeline/input/query.png",
+    "gsd_m_per_px": 0.1,
+    "segmentation": {
+      "veg_feature": "lab",
+      "hsv_hue_deg": [
+        55.0,
+        170.0
+      ],
+      "hsv_s_min": 0.3,
+      "hsv_soft_hue_deg": 4.0,
+      "hsv_soft_s": 0.03,
+      "phi_softness": 2.0,
+      "veg_threshold": null,
+      "feature_sigma_m": 0.1,
+      "open_radius_m": 0.2,
+      "min_crown_m2": 1.5,
+      "dist_sigma_m": 0.2,
+      "marker_min_distance_m": 3.0,
+      "marker_h_m": 0.1,
+      "g_max_exg": 1.5,
+      "water_max_exg": 0.05,
+      "water_open_m": 0.3,
+      "water_hole_m2": 20.0,
+      "water_min_frac": 0.02,
+      "region_mode": "crowns"
+    }
+  },
+  "image_size_wh": [
+    512,
+    512
+  ],
+  "gsd_m_per_px": 0.1,
+  "hull_count": 30,
+  "raw_candidate_count": 36,
+  "results": [
+    {
+      "tau_s_px": 60.0,
+      "retained_count": 12
+    }
+  ],
+  "passes": [
+    {
+      "step_px": 2.0,
+      "candidate_count": 36,
+      "new_in_union": 36,
+      "union_count": 36,
+      "seed_count": 39,
+      "rejection_counts": {
+        "failed_exact_hull_distance_validation": 1
+      },
+      "seconds": 0.3730293000007805
+    },
+    {
+      "step_px": 1.0,
+      "candidate_count": 36,
+      "new_in_union": 0,
+      "union_count": 36,
+      "seed_count": 38,
+      "rejection_counts": {
+        "failed_exact_hull_distance_validation": 1
+      },
+      "seconds": 1.383312300000398
+    },
+    {
+      "step_px": 0.5,
+      "candidate_count": 36,
+      "new_in_union": 0,
+      "union_count": 36,
+      "seed_count": 36,
+      "rejection_counts": {},
+      "seconds": 5.116750799999863
+    }
+  ],
+  "status": "completed",
+  "raw_cache_reused": false,
+  "source_run": "",
+  "used_edt": false,
+  "spatial_filter_applied": false,
+  "parent_ids_preserved": true,
+  "hull_file_byte_identical": null,
+  "input_sha256": {
+    "\\\\?\\C:\\TuanNghia\\Work\\IVS\\UAVSeg\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\ref_query\\cases\\can_gio_2\\crops\\test_01\\output\\run\\pipeline\\input\\query.png": "2a257201f42e5c2c31c616e8d732b744851429621e1fac673685f06dd07dd5a8"
+  },
+  "inputs_unchanged": true,
+  "seconds": 7.869124099999681,
+  "certified_complete": false
+}
