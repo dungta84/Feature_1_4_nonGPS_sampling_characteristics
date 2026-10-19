@@ -1,5 +1,10 @@
 # Audit Phase 01–08 và source inventory — 2026-10-19
 
+Sau snapshot integration bên dưới, owner yêu cầu đưa
+[output chuẩn ra ngoài trials](../testing/docs/CURRENT_OUTPUTS.md).
+Inventory được giữ như snapshot source tại thời điểm audit, không viết lại
+hash/counts lịch sử cho thay đổi tổ chức output sau đó.
+
 ## Kết luận
 
 Đã nối một pipeline **numerical pixel localization** chạy từ reference RGB và

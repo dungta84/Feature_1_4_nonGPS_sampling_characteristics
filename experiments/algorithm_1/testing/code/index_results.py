@@ -26,7 +26,9 @@ def output_folders(parent):
 def main():
     lines = ["# Mục lục kết quả Algorithm 1", "", "[Hướng dẫn testing](README.md)", "",
              "[Flow đã duyệt](docs/APPROVED_FLOW.md) · [Flow manifest](APPROVED_FLOW.json)", "",
-             "Output chính: tau_s=80 px, R=80 px; W_geom + W_app -> S=128D cho 21 điểm.",
+             "[Output chuẩn hiện tại](CURRENT_OUTPUTS.json) · [Lịch sử chuyển output](docs/CURRENT_OUTPUT_RELOCATION_20261019.json).",
+             "Bộ descriptor đã duyệt: tau_s=80 px, R=80 px. Pixel matching/localization chuẩn: tau60/R60.",
+             "Output chuẩn là artifact chính để sử dụng; không chứng nhận kết quả định vị đúng.",
              "Trials là lịch sử/thử nghiệm, không thuộc output chính.", ""]
     count = 0
     for phase in sorted(HERE.glob("phase_*")):
@@ -45,6 +47,7 @@ def main():
                 files = sorted(p for p in run.rglob('*') if p.is_file())
                 reports = [p for p in files if p.name in ('summary.md', 'README.md', 'summary.json',
                            'steps_report.json', 'results.json', 'results_real.json', 'audit.json', 'compact_sets_metrics.json')]
+                reports.sort(key=lambda p: (len(p.relative_to(run).parts), p.name != 'summary.md', p.as_posix()))
                 figures = [p for p in files if p.suffix.lower() in ('.png', '.jpg', '.jpeg')]
                 figures.sort(key=lambda p: ('overview_R80' not in p.name, 'comparison' not in p.name,
                                             'overview' not in p.name, not p.name.startswith('figure'), p.as_posix()))

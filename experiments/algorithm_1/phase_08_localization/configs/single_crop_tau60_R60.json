@@ -1,7 +1,7 @@
 {
-  "database": "experiments/algorithm_1/testing/phase_07_matching/runs/trials/run_20261018_121325_448783/tau_60_R60/database",
-  "query": "experiments/algorithm_1/testing/phase_07_matching/runs/trials/run_20261018_121325_448783/tau_60_R60/query_crop_001/crop.png",
-  "ground_truth": "experiments/algorithm_1/testing/phase_07_matching/runs/trials/run_20261018_121325_448783/tau_60_R60/query_crop_001/crop.json",
+  "database": "experiments/algorithm_1/testing/phase_07_matching/runs/run_20261018_121325_448783/tau_60_R60/database",
+  "query": "experiments/algorithm_1/testing/phase_07_matching/runs/run_20261018_121325_448783/tau_60_R60/query_crop_001/crop.png",
+  "ground_truth": "experiments/algorithm_1/testing/phase_07_matching/runs/run_20261018_121325_448783/tau_60_R60/query_crop_001/crop.json",
   "lambda_g": 1.0,
   "lambda_a": 0.5,
   "tau_s": 60,

@@ -1,5 +1,8 @@
 # Localization một crop độc lập — 2026-10-19
 
+[Output chuẩn và vị trí mới](../../testing/docs/CURRENT_OUTPUTS.md): baseline
+đã chuyển từ trials ra trực tiếp `runs/`, không thay bytes trong run.
+
 ## Paper và phạm vi
 
 Bản thảo chính [Generalized Voronoi–Integral Descriptors](../../../../Feature4_leaf_tree_non_GPS-2026100615h.pdf),
@@ -41,7 +44,7 @@ Runner cũng nhận `--database`, `--query`, `--lambda-g`, `--lambda-a`,
 `--ground-truth` (tùy chọn), `--gsd`, `--tau-s`, `--top-k`, `--out`.
 Trọng số bắt buộc từ caller/config, không chọn lại theo ground truth.
 R/fields/bins/units lấy từ database; tau có thể khác vì chỉ điều khiển selection.
-Mặc định tạo fresh run dưới `testing/phase_08_localization/runs/trials/`;
+Mặc định tạo fresh run dưới `testing/phase_08_localization/runs/`;
 CLI chỉ chấp nhận `--out` là subdirectory mới tại đó.
 
 ## Luồng và giao diện
@@ -86,7 +89,7 @@ W_app là grayscale chuẩn hóa nhân px²; không gọi score matching là pix
 
 ## Output và kết quả đã chạy
 
-[Run 2026-10-19](../../testing/phase_08_localization/runs/trials/run_20261019_092237_463424_single_crop/)
+[Run 2026-10-19](../../testing/phase_08_localization/runs/run_20261019_092237_463424_single_crop/)
 có `summary.json/.md`, `prediction.json`, config, input PNG,
 query candidates/geometry/labels, descriptors/fields, all-pairs CSV,
 Top-5 CSV, winner/runner-up CSV, distance NPZ + ID mapping,

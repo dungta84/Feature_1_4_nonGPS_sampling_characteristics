@@ -1,5 +1,9 @@
 # Flow đã duyệt — 2026-10-16
 
+2026-10-19: [Output chuẩn mới của Phase 07/08](CURRENT_OUTPUTS.md) đã đưa ra ngoài
+trials theo yêu cầu owner. Approved tau80/R80 descriptor bundles trong tài liệu
+này giữ nguyên; các ghi nhận và kết quả ngày 2026-10-16 bên dưới không bị viết lại.
+
 Ảnh Can Gio → Lab/Otsu → watershed crowns → 106 vùng → convex hull giữ ID →
 171 candidate không EDT → CC + medoid tau_s=80 px → 21 điểm x* →
 4 vòng × 16 sector tại R=80 px → W_geom, W_app → descriptor S=128D.

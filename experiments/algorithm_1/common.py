@@ -44,7 +44,23 @@ def compatible_configs(query, reference):
     validate_config(reference)
     return all(query[k] == reference[k] for k in query if k != 'tau_s_px')
 def long_path(path):
-    path = Path(path).resolve()
+    path = Path(str(path).removeprefix('\\\\?\\')).resolve()
+    extended = Path('\\\\?\\'+str(path)) if os.name == 'nt' else path
+    if not extended.exists():
+        # Relocation aliases preserve frozen JSON/log bytes in promoted outputs.
+        locations = ROOT/'experiments/algorithm_1/testing/CURRENT_OUTPUTS.json'
+        if locations.is_file():
+            entries = json.loads(locations.read_text(encoding='utf-8'))['outputs']
+            for entry in sorted(entries, key=lambda row: len(row['source']), reverse=True):
+                source = (ROOT/entry['source']).resolve()
+                target = (ROOT/entry['target']).resolve()
+                testing = (ROOT/'experiments/algorithm_1/testing').resolve()
+                if (not source.is_relative_to(testing) or not target.is_relative_to(testing)
+                        or source == testing or target == testing):
+                    raise ValueError('Output relocation escapes testing')
+                if path.is_relative_to(source):
+                    path = target/path.relative_to(source)
+                    break
     return Path('\\\\?\\'+str(path)) if os.name == 'nt' and not str(path).startswith('\\\\?\\') else path
 
 

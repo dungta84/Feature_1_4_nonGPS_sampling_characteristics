@@ -211,7 +211,7 @@ def main(argv=None):
     if args.out is not None:
         destination = (ROOT/args.out).resolve()
         if not destination.is_relative_to(OUTPUT_ROOT.resolve()) or destination == OUTPUT_ROOT.resolve():
-            parser.error('--out must be a fresh subdirectory of phase_08 testing/runs/trials')
+            parser.error('--out must be a fresh subdirectory of phase_08 testing/runs')
     try:
         cfg = resolved_config(cfg)
     except ValueError as exc:

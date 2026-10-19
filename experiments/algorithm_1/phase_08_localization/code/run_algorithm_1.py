@@ -23,7 +23,7 @@ from .evaluation import evaluate_crop
 from .localization import localize_match
 from .visualization import plot_localization
 
-OUTPUT_ROOT = ROOT/'experiments/algorithm_1/testing/phase_08_localization/runs/trials'
+OUTPUT_ROOT = ROOT/'experiments/algorithm_1/testing/phase_08_localization/runs'
 LIMITATIONS = [
     'Reference coordinates are pixels; there is no georeference or GPS position.',
     'The numerical no-EDT nearest-hull candidate backend is not certified complete.',
@@ -211,7 +211,7 @@ def main(argv=None):
     if config.get('output') is not None:
         destination = (ROOT/config['output']).resolve()
         if not destination.is_relative_to(OUTPUT_ROOT.resolve()) or destination == OUTPUT_ROOT.resolve():
-            parser.error('--out must name a fresh subdirectory of phase_08 testing/runs/trials')
+            parser.error('--out must name a fresh subdirectory of phase_08 testing/runs')
         config['output'] = destination
     run = run_localization(**config)
     return 0 if read_json(run/'summary.json')['status'] == 'matched' else 2

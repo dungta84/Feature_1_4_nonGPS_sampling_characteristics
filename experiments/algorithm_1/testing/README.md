@@ -1,5 +1,16 @@
 # Testing Algorithm 1
 
+## Output chuẩn — cập nhật 2026-10-19
+
+[Mở các bộ output chuẩn hiện tại](docs/CURRENT_OUTPUTS.md) ·
+[Manifest vị trí](CURRENT_OUTPUTS.json) · [Mục lục](RUN_INDEX.md).
+Output chính đã hoàn thành để trực tiếp dưới `runs/`; comparisons, previews,
+debug và audits ở `runs/trials/`. Phase 07 tau60/R60 và hai output Phase 08
+vừa hoàn thành đã đưa ra ngoài trials, giữ nguyên toàn bộ bytes.
+Hai runner localization/pipeline chính cũng ghi trực tiếp vào `runs/` mặc định.
+Kết quả end-to-end vẫn sai 193.398 px; vị trí thư mục không chứng nhận accuracy.
+Ghi nhận flow 2026-10-16 bên dưới được giữ nguyên như lịch sử.
+
 ## Flow chính hiện tại — 2026-10-16
 
 **[Mở flow và output đã duyệt](docs/APPROVED_FLOW.md)** ·

@@ -5,6 +5,10 @@ tự dựng database reference từ RGB và phát hiện query candidates độc
 Không cần historical runs/cache. Đây chưa phải hệ thống định vị địa lý hoàn chỉnh
 theo manuscript: xem [audit code và mức đáp ứng paper](PIPELINE_CODE_AUDIT.md).
 
+Theo [quy tắc output chuẩn mới](../testing/docs/CURRENT_OUTPUTS.md), run chính
+nằm trực tiếp dưới Phase 08 `runs/`; trials dành cho so sánh/debug/audit.
+Các paths đã đóng băng trong output cũ được giữ và có relocation aliases.
+
 ## Setup và một lệnh chạy
 
 Dùng Python 3.12 và editable native package theo
@@ -41,7 +45,7 @@ Không tự tìm crop offsets từ nội dung RGB.
 | `--lambda-a` | 0.5 | Trọng số block appearance |
 | `--top-k` | 5 | Số reference matches xuất cho từng query |
 | `--ground-truth` | Không có | Sidecar evaluation chỉ cho query có sẵn |
-| `--out` | Fresh timestamp run | Chỉ subdirectory mới dưới Phase 08 testing/runs/trials |
+| `--out` | Fresh timestamp run | Chỉ subdirectory mới dưới Phase 08 testing/runs |
 
 JSON config tương đương:
 
@@ -82,7 +86,7 @@ nearest-hull candidates. Không thay native geometry/segmentation trong integrat
 
 ## Output và trạng thái
 
-Mỗi run nằm dưới `testing/phase_08_localization/runs/trials/`:
+Mỗi run nằm dưới `testing/phase_08_localization/runs/`:
 
 ```text
 run_<timestamp>_end_to_end/
@@ -111,7 +115,7 @@ Sai số báo bằng px; distance descriptor không phải spatial error.
 
 ## Ví dụ crop giữa ảnh đã chạy
 
-[Run mới từ RGB](../testing/phase_08_localization/runs/trials/run_20261019_094527_842778_end_to_end/)
+[Run mới từ RGB](../testing/phase_08_localization/runs/run_20261019_094527_842778_end_to_end/)
 dùng reference 876×1095 và crop `[321,398,233,299]`, đúng cấu hình mặc định.
 Reference mới có 41 candidates; query có 3 candidates (123 cặp so sánh).
 
