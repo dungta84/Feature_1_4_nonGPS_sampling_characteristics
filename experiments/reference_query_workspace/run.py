@@ -42,8 +42,8 @@ def contained(case, relative):
     return path
 
 
-def load_case(case):
-    """Validate the entire case, including every rectangle, before creating output."""
+def load_case(case, *, validate_crops=True):
+    """Validate reference/parameters and optionally all crops before creating output."""
     case = Path(case).resolve(strict=True)
     config_path = contained(case, 'config.json')
     config = read_json(config_path)
@@ -59,8 +59,8 @@ def load_case(case):
     with Image.open(long_path(reference)) as image:
         size = list(image.size)
         mode = image.mode
-    crops = config.get('crops')
-    if not isinstance(crops, list) or not crops:
+    crops = config.get('crops') if validate_crops else []
+    if not isinstance(crops, list) or (validate_crops and not crops):
         raise ValueError('crops must be a nonempty list')
     names = set()
     for crop in crops:
@@ -80,7 +80,7 @@ def load_case(case):
     if not isinstance(parameters, dict) or set(parameters)-set(DEFAULTS):
         raise ValueError(f'parameters accepts {sorted(DEFAULTS)} only')
     validated = resolved_config(dict(parameters, reference=str(reference),
-                                     crop=[crops[0][k] for k in ('x0', 'y0', 'width', 'height')]))
+                                     crop=[crops[0][k] for k in ('x0', 'y0', 'width', 'height')] if crops else [0, 0, 1, 1]))
     return dict(case=case, reference=reference, reference_size_wh=size, reference_mode=mode,
                 parameters={k: validated[k] for k in DEFAULTS}, crops=crops, input_sha256=protected)
 
@@ -147,7 +147,7 @@ def without_reference(query, reference, truth, output, parameters):
         query_rgb = np.asarray(image.convert('RGB'))
     with Image.open(reference) as image:
         reference_rgb = np.asarray(image.convert('RGB'))
-    evaluation = evaluate_crop(None, read_json(truth), list(query_rgb.shape[1::-1]), list(reference_rgb.shape[1::-1]))
+    evaluation = evaluate_crop(None, read_json(truth) if truth is not None else None, list(query_rgb.shape[1::-1]), list(reference_rgb.shape[1::-1]))
     empty = dict(candidate_ids=np.empty(0, dtype=np.int64), centers_px=np.empty((0, 2)))
     (pipeline/'figures').mkdir()
     plot_localization(reference_rgb, query_rgb, arrays, empty, dict(status=status), None,

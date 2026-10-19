@@ -1,3 +1,5 @@
 # Generated runs stay local; source configurations remain versioned.
 cases/*/output/
 cases/*/crops/
+cases/*/database/
+cases/*/queries/
