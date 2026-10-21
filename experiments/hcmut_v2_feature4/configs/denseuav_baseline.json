@@ -1,0 +1,13 @@
+{
+  "source": "User-provided completed DenseUAV V2 results; saved notebook independently supplies geographic threshold recalls",
+  "query_count": 112,
+  "gallery_count": 393,
+  "reported_unqualified_recall_at_1": 0.5268,
+  "reported_unqualified_recall_at_5": 0.9286,
+  "unqualified_recall_target_definition": "Not established by the locally saved notebook; do not equate with spatial threshold recall or nearest-gallery identity without evidence",
+  "mean_top1_error_m": 31.46,
+  "median_top1_error_m": 10.89,
+  "p90_top1_error_m": 30.22,
+  "max_top1_error_m": 431.36,
+  "success_at_m": {"10": 0.4554, "20": 0.8214, "50": 0.9196}
+}

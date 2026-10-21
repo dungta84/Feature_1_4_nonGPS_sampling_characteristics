@@ -1,0 +1,24 @@
+{
+  "schema": "hcmut_feature4_exploratory_policy_v1",
+  "scientific_status": "exploratory_fixed_assumptions_not_calibrated",
+  "gsd_policy": "relative_altitude_times_36mm_over_35mm_focal_over_image_width",
+  "equivalent_horizontal_width_mm": 36.0,
+  "heading_policy": "DJI_gimbal_yaw_assumed_clockwise_grid_north_to_image_top",
+  "target_gsd_m_per_px": 0.1953125,
+  "lambda_g": 1.0,
+  "lambda_a": 0.5,
+  "top_k": 5,
+  "query_chunk": 16,
+  "reference_chunk": 256,
+  "tie_policy": "exact_global_minimum_ties_are_primary_failures_diagnostic_representative_qid_then_rid",
+  "gallery_ranking": "minimum_original_weighted_candidate_pair_distance_per_gallery",
+  "center_policy": "existing_equal_scale_zero_heading_image_center_extension_after_preprocessing",
+  "assumptions": [
+    "Relative altitude above takeoff is used as a proxy for height above the imaged plane.",
+    "The reported 35mm-equivalent focal length is treated as a horizontal 36mm-frame equivalence; active sensor crop calibration is unverified.",
+    "DJI gimbal yaw is treated as clockwise UTM grid-north heading of image top; north reference and mounting alignment are unverified.",
+    "Near-nadir pinhole model, square source pixels and a locally flat imaged plane.",
+    "No calibration search, heading offset search, GSD search or test-result parameter selection.",
+    "Gallery aggregation and query-image-center extension are explicitly reported adapters around unchanged raw Feature 4 primitives."
+  ]
+}
