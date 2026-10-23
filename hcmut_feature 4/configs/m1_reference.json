@@ -1,0 +1,20 @@
+{
+  "schema": "hcmut_m1_reference_v1",
+  "analysis_gsd_m": 0.2,
+  "analysis_crs": "EPSG:32648",
+  "native_size_wh": [24708, 29878],
+  "resampling": "bilinear",
+  "valid_output_min_fraction": 0.99,
+  "segmentation": "unchanged Lab/Otsu crowns on whole analysis RGB; mask labels outside reviewed valid domain afterwards",
+  "compact_sites": "convex hulls of existing separated canopy regions, original parent IDs",
+  "grid_steps_analysis_px": [2.0, 1.0, 0.5],
+  "tie_tolerance_analysis_px": 0.001,
+  "dedup_tolerance_analysis_px": 0.001,
+  "minimum_jacobian_singular_value": 1e-8,
+  "spatial_clustering": "none; retain all unique valid isolated interior order-three detections",
+  "higher_order_policy": "export as ambiguous raw detections; do not retain as strict order-three",
+  "boundary_pairwise_candidates": false,
+  "pilot_size_px": 640,
+  "pilot_selection": "first row-major nonoverlapping 640px block with >=99.9% reviewed valid analysis pixels and >=5% RGB ExG>5 pixels",
+  "completeness": "sampled numerical discovery, not exhaustive; full spatial coverage at 0.2m resolution, not native-resolution equivalence"
+}

@@ -1,0 +1,27 @@
+param([Parameter(ValueFromRemainingArguments=$true)][string[]]$TaskArguments)
+$ErrorActionPreference = 'Stop'
+$taskProject = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '..')).Path
+$taskRepository = Split-Path -Parent $taskProject
+$taskScratch = Join-Path $taskProject ('outputs/milestone_1/tmp/launch_' + [guid]::NewGuid().ToString('N').Substring(0,10))
+New-Item -ItemType Directory -Path $taskScratch -Force | Out-Null
+$taskEnvironment = @{
+    TEMP=$taskScratch; TMP=$taskScratch; TMPDIR=$taskScratch;
+    PYTHONDONTWRITEBYTECODE='1'; PYTHONPYCACHEPREFIX=(Join-Path $taskScratch 'bytecode');
+    MPLCONFIGDIR=(Join-Path $taskScratch 'matplotlib'); XDG_CACHE_HOME=(Join-Path $taskScratch 'xdg');
+    NUMBA_CACHE_DIR=(Join-Path $taskScratch 'numba'); JOBLIB_TEMP_FOLDER=$taskScratch;
+    CPL_TMPDIR=$taskScratch; GDAL_PAM_ENABLED='NO'; PROJ_NETWORK='OFF'
+}
+$taskPrevious = @{}
+foreach($taskKey in $taskEnvironment.Keys){
+    $taskPrevious[$taskKey]=[Environment]::GetEnvironmentVariable($taskKey,'Process')
+    [Environment]::SetEnvironmentVariable($taskKey,$taskEnvironment[$taskKey],'Process')
+}
+Push-Location -LiteralPath $taskRepository
+try {
+    & (Join-Path $taskRepository '.venv312/Scripts/python.exe') -B -m 'hcmut_feature 4.scripts.milestone1' @TaskArguments
+    $taskExitCode=$LASTEXITCODE
+} finally {
+    Pop-Location
+    foreach($taskKey in $taskEnvironment.Keys){[Environment]::SetEnvironmentVariable($taskKey,$taskPrevious[$taskKey],'Process')}
+}
+exit $taskExitCode

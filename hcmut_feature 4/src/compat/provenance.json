@@ -1,0 +1,12 @@
+{
+  "preprocessing.py": {
+    "original_path": "experiments/hcmut_v2_feature4/preprocessing.py",
+    "git_revision": "22d072e7beabc7d4986c18d73237050ffb6c1b03",
+    "sha256": "054f5271a76c07f452bf464b78cbd2d1f1393eef395bfd5c760753913be5f90a"
+  },
+  "georeference.py": {
+    "original_path": "experiments/hcmut_v2_feature4/georeference.py",
+    "git_revision": "22d072e7beabc7d4986c18d73237050ffb6c1b03",
+    "sha256": "7d1ca8783c0e6153f87eb57564962e238158231bf9670ecf975ca17fdb2bba05"
+  }
+}
