@@ -114,3 +114,55 @@ All consumed input and execution-source checksums passed before completion and
 again in artifact tests. Existing M1 source/artifact hashes and every original
 retained vertex's nearest-site geometry also passed the existing checks. No
 M1/M2/M3 bundle was modified or promoted to a new matching benchmark.
+
+## Additional run: tau_s=20 px — 2026-10-25
+
+At the owner's request, the same 4,408 M1 vertices were filtered again using
+[reference_filter_tau20.json](../configs/reference_filter_tau20.json):
+**tau_s=20 analysis pixels =4 m**. The original 80px configuration, source
+kernel, M1 geometry and previous output bundles remain unchanged. The no-argument
+CLI still uses the original configuration; select the 20px configuration explicitly:
+
+```powershell
+& '.\.venv312\Scripts\python.exe' -B -m 'hcmut_feature 4.scripts.reference_filter' run --config 'hcmut_feature 4/configs/reference_filter_tau20.json'
+& '.\.venv312\Scripts\python.exe' -B -m 'hcmut_feature 4.scripts.reference_filter' test --run 'hcmut_feature 4/outputs/reference_candidate_filter/run_83904dc4a9'
+```
+
+The new [frozen run](../outputs/reference_candidate_filter/run_83904dc4a9/metadata/manifest.json)
+retains **2,124 original medoids**, removing **2,284 vertices (51.814882%)**.
+
+| Measurement | tau_s=80 px (16 m) | tau_s=20 px (4 m) |
+|---|---:|---:|
+| Input vertices | 4,408 | 4,408 |
+| Retained medoids / components | 6 | 2,124 |
+| Removed | 4,402 | 2,284 |
+| Reduction | 99.863884% | 51.814882% |
+| Largest component by member count | 4,393 | 27 |
+| Components chaining beyond tau_s | 2 | 340 |
+| Maximum component diameter, px | 3,895.980872 | 158.913525 |
+| Maximum component diameter, m | 779.196174 | 31.782705 |
+| Maximum member-to-medoid distance, m | 416.587496 | 18.785997 |
+
+The 27-member component shown in the detail figure has diameter 101.101047 px /
+20.220209 m. The maximum diameter in the table belongs to a different, 22-member
+component. Chaining remains possible at 20px; reducing the threshold splits the
+previous giant component into smaller groups. These counts precede descriptor
+support checks and do not measure matching or localization accuracy.
+
+Filtering/accounting took **1.498 s**; the complete filter function, including
+input checks, exports and figures, took **3.920 s**. Both output figures were
+visually inspected. All consumed input and source hashes passed unchanged.
+
+- [Whole-R before / after at 20px](../outputs/reference_candidate_filter/run_83904dc4a9/figures/before_after.png)
+- [Largest component and medoid at 20px](../outputs/reference_candidate_filter/run_83904dc4a9/figures/largest_component.png)
+- [Retained vertices](../outputs/reference_candidate_filter/run_83904dc4a9/candidates/retained_vertices.csv)
+- [Summary](../outputs/reference_candidate_filter/run_83904dc4a9/metrics/summary.json)
+
+Validation [run_9ddbdf72f8](../outputs/reference_candidate_filter/run_9ddbdf72f8/metrics/execution.json)
+passed **350 tests**, zero failures/errors/skips, in **41.16 s**, with the same
+8 existing deprecation warnings. Artifact checks now obtain the configuration
+from the verified run manifest and compare tau_s with that frozen configuration,
+so verification supports the explicit 20px configuration as well as the 80px one.
+The independent spatial-tree graph and medoid checks cover all 2,124 components.
+A separate [compatibility check](../outputs/reference_candidate_filter/run_54ff9e0ef5/metrics/execution.json)
+passed both real-artifact tests on the original 80px run (2 passed in 1.41 s).

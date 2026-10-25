@@ -1,0 +1,7 @@
+{
+  "schema": "hcmut_reference_candidate_filter_v1",
+  "source_run": "full_867dd819c5",
+  "expected_candidate_count": 4408,
+  "analysis_gsd_m": 0.2,
+  "tau_s_px": 20.0
+}

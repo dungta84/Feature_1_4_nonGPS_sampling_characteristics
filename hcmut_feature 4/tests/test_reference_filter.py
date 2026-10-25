@@ -142,12 +142,18 @@ def real_run():
     if not run:
         pytest.skip('Use run_reference_filter.ps1 test --run <completed run> for artifact checks')
     folder = common.contained(run)
-    cfg, source_frame, rgb, valid, records, hashes = filtering.load_inputs()
     manifest = common.read_json(folder/'metadata/manifest.json')
-    assert manifest['complete'] and manifest['source_run'] == cfg['source_run']
-    filtering.verify_hashes(hashes)
+    assert manifest['complete']
     filtering.verify_hashes(manifest['input_sha256'])
     filtering.verify_hashes(manifest['source_sha256'])
+    config_paths = [common.contained(path) for path in manifest['input_sha256']
+                    if Path(path).suffix == '.json'
+                    and common.read_json(path).get('schema') == 'hcmut_reference_candidate_filter_v1']
+    assert len(config_paths) == 1, 'Exactly one frozen filter configuration is required'
+    cfg, source_frame, rgb, valid, records, hashes = filtering.load_inputs(config_paths[0])
+    assert manifest['source_run'] == cfg['source_run']
+    assert cfg == common.read_json(folder/'metadata/config_snapshot.json')['config']
+    filtering.verify_hashes(hashes)
     for name, digest in manifest['artifacts'].items():
         path = (folder/name).resolve()
         assert path.is_relative_to(folder) and common.sha(path) == digest
@@ -189,12 +195,13 @@ def test_real_partition(real_run):
 
 
 def test_real_summary_and_figures(real_run):
-    folder, _, _, records, rows = real_run
+    folder, cfg, source_frame, records, rows = real_run
     summary = common.read_json(folder/'metrics/summary.json')
     assert summary['input_count'] == len(records)
     assert summary['retained_count'] == sum(r['retained'] == 'True' for r in rows)
     assert summary['input_count'] == summary['retained_count']+summary['removed_count']
-    assert summary['tau_s_px'] == 80 and summary['tau_s_m'] == 16
+    assert summary['tau_s_px'] == cfg['tau_s_px']
+    assert summary['tau_s_m'] == cfg['tau_s_px']*source_frame['gsd_m']
     assert summary['inputs_unchanged'] and summary['selection_verified'] and summary['csv_roundtrip_verified']
     assert not any(summary[k] for k in ('gvd_recomputed', 'descriptors_computed', 'queries_processed', 'ground_truth_read'))
     for name in ('before_after.png', 'largest_component.png'):

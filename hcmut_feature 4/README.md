@@ -10,6 +10,13 @@ Verified 2026-10-25: **4,408 -> 6 candidates**, reduction **99.864%**; the large
 connected component contains 4,393 points. **350 tests passed**. See the linked
 report for before/after images and the measured long-chain behavior.
 
+Additional run, 2026-10-25: **tau_s=20px (4m): 4,408 -> 2,124 candidates**,
+reduction **51.815%**, largest component **27 points**; **350 tests passed**.
+Use `run --config 'hcmut_feature 4/configs/reference_filter_tau20.json'`;
+the [filter report](docs/reference_filter.md#additional-run-tau_s20-px--2026-10-25)
+compares both thresholds and links the new figures. The original 80px config
+and all prior runs are preserved.
+
 **2026-10-23:** [M3 completion and failure diagnosis](docs/milestone_3_completion.md):
 112/112 predictions frozen; candidate-proxy Success@10/20/50 m = 1/112, 2/112,
 9/112. M3 acceptance: 123 tests passed; repository regression: 595 passed.
