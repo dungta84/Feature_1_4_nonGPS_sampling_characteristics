@@ -343,3 +343,36 @@ Evaluation/tests create fresh directories. M3 preserves inherited TEMP/TMP and
 import paths, using explicit output/cache paths instead of M1's historical
 launcher isolation requirement. Generated outputs remain ignored; source-byte
 line endings are preserved by this project's `.gitattributes`.
+
+## tau_s reference-filter ablation benchmark — 2026-10-25
+
+A four-point tau_s ablation study connects the reference_candidate_filter step
+to the localization pipeline. Each filtered M2 reference DB is built from the
+corresponding filter run and fed to M3. All 112 queries are re-evaluated at each
+threshold; benchmark results are aggregated in `outputs/benchmark_results/`.
+
+| tau_s (px) | tau_s (m) | Ref. candidates (M1) | Descriptors | M2 DB run |
+|---|---|---|---|---|
+| 0 (no filter) | — | 4,408 | 3,483 | `run_0bdfeb70d2` |
+| 10 | 2.0 | 3,341 | 2,649 | `run_32b48ba763` |
+| 20 | 4.0 | 2,124 | 1,667 | `run_bd4485cab0` |
+| 40 | 8.0 | 505 | 386 | `run_3a073f44ca` |
+
+Each filtered DB is built with `milestone2.py build_filtered --filter-run <path>`.
+M3 inference uses `--protocol configs/m3_protocol_tau{10,20,40}.json`; evaluation
+is unchanged. Benchmark results (per_query.csv, summary.csv, tau_ablation.csv,
+config.json, report.md, figures/) are written by `milestone_benchmark.py export`.
+
+```powershell
+# Reproduce a filtered M2 build (tau_s=20px example):
+& '.\.venv312\Scripts\python.exe' -B -m 'hcmut_feature 4.scripts.milestone2' build_filtered `
+    --filter-run 'hcmut_feature 4/outputs/reference_candidate_filter/run_83904dc4a9'
+
+# Reproduce M3 inference for the filtered DB:
+& '.\.venv312\Scripts\python.exe' -B -m 'hcmut_feature 4.scripts.milestone3' infer `
+    --protocol 'hcmut_feature 4/configs/m3_protocol_tau20.json'
+```
+
+Outputs (filter runs, M2 filtered DBs, M3 benchmark/evaluation runs and
+`benchmark_results/`) are gitignored. New source/config/test files are tracked.
+See [docs/reference_filter.md](docs/reference_filter.md) for filter-run statistics.

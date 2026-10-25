@@ -1,0 +1,23 @@
+{
+  "schema": "hcmut_m3_frozen_protocol_v1",
+  "database": "outputs/m2_reference_db/run_bd4485cab0",
+  "reuse_pilot": "outputs/m2_queries/run_99b82bc2cd",
+  "query_count": 112,
+  "development_count": 3,
+  "workers": 3,
+  "worker_blas_threads": 1,
+  "parameters": "unchanged configs/m2_descriptor.json; no scale/heading inference",
+  "scientific_status": "ablation; tau_s=20px reference spatial filter; historical V2 queries/results have already been inspected",
+  "split": "3 pre-reserved development; remaining 109 are remainder, not certified fresh held-out",
+  "primary_feature4_target": "predicted_candidate_position vs existing provisional query GT; proxy localization error only",
+  "corrected_query_center": "unavailable; keep null; report coverage rather than invent center positions",
+  "primary_failure_policy": "no candidate, processing exceptions, or exact-minimum ambiguity => error infinity; retain all denominators",
+  "thresholds_m": [10, 20, 50],
+  "percentile": "linear empirical; infinity if upper interpolation endpoint is infinite",
+  "denseuav_target": "documented nearest-ranked gallery center; separate from Feature4 candidate proxy",
+  "baseline_policy": "reuse verified existing per-query artifacts if available; otherwise clearly label notebook/config aggregate evidence only",
+  "evaluation_gate": "all 112 predictions and SHA256 manifest frozen before reading query metadata/GT or geographic QA",
+  "tuning": "none; no post-score parameter or threshold changes",
+  "outputs": "all new code/config/tests/cache/logs/figures/results under hcmut_feature 4",
+  "milestone_4_authorized": false
+}

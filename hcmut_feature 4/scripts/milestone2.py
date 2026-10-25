@@ -14,18 +14,25 @@ from ..src import m2_io as io
 def main(argv=None):
     isolation()
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('stage', choices=['build', 'pilot', 'verify', 'test'])
+    parser.add_argument('stage', choices=['build', 'build_filtered', 'pilot', 'verify', 'test'])
     parser.add_argument('--database', type=Path)
     parser.add_argument('--pilot', type=Path)
     parser.add_argument('--dataset-root', type=Path)
     parser.add_argument('--limit', type=int)
     parser.add_argument('--reuse', type=Path)
     parser.add_argument('--calibrations', type=Path)
+    parser.add_argument('--filter-run', type=Path,
+                        help='Completed reference_candidate_filter run for build_filtered')
     args = parser.parse_args(argv)
     cfg = io.config()
     if args.stage == 'build':
         from ..src.m2_reference import build
         build(cfg)
+    elif args.stage == 'build_filtered':
+        if args.filter_run is None:
+            parser.error('build_filtered requires --filter-run')
+        from ..src.m2_filtered import build_filtered
+        build_filtered(cfg, args.filter_run)
     elif args.stage == 'pilot':
         if args.database is None:
             parser.error('--database is required; no implicit database rebuild')

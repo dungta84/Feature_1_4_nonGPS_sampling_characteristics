@@ -166,3 +166,29 @@ so verification supports the explicit 20px configuration as well as the 80px one
 The independent spatial-tree graph and medoid checks cover all 2,124 components.
 A separate [compatibility check](../outputs/reference_candidate_filter/run_54ff9e0ef5/metrics/execution.json)
 passed both real-artifact tests on the original 80px run (2 passed in 1.41 s).
+
+## Ablation runs: tau_s ∈ {10, 20, 40} px — 2026-10-25
+
+Four reference filter thresholds were run to support the tau_s ablation benchmark.
+All use the same 4,408 M1 input vertices, kernel, and M1 frame. Existing configs
+and outputs are not modified; each threshold uses an explicit named configuration.
+
+| tau_s (px) | tau_s (m) | Retained / components | Removed | Reduction | Chains > tau_s | Largest cluster | Max diameter (px) |
+|---|---|---|---|---|---|---|---|
+| 10 | 2.0 | 3,341 | 1,067 | 24.21% | 116 | 5 | 20.78 |
+| 20 | 4.0 | 2,124 | 2,284 | 51.81% | 340 | 27 | 158.91 |
+| 40 | 8.0 | 505 | 3,903 | 88.54% | 211 | 619 | 1,435.60 |
+| 80 | 16.0 | 6 | 4,402 | 99.86% | 2 | 4,393 | 3,896.0 |
+
+**tau_s=10px** (`run_be4b0721c5`): 3,341 medoids; max diameter 20.78 px / 4.16 m;
+max member-to-medoid distance 16.47 px / 3.29 m. No giant component; largest is 5 members.
+
+**tau_s=40px** (`run_d74cb5b464`): 505 medoids; largest component 619 members with
+diameter 1,435.60 px / 287.12 m. Connected-component chaining extends well beyond 40px.
+This is the consequence of transitive connectivity on the full map.
+
+Each filter run feeds `milestone2.py build_filtered` to produce a filtered M2 reference DB
+(configs: `reference_filter_tau10.json`, `reference_filter_tau40.json`).
+M3 inference is run per filtered DB; localization results are aggregated in
+`benchmark_results/` via `scripts/milestone_benchmark.py export`.
+Benchmark results are gitignored; reproduce using `scripts/run_benchmark.ps1`.

@@ -14,7 +14,12 @@ def main(argv=None):
     parser.add_argument('--baseline',type=Path)
     parser.add_argument('--evaluation',type=Path)
     parser.add_argument('--reuse-run',type=Path)
+    parser.add_argument('--protocol',type=Path,
+                        help='Override m3_protocol.json path for ablation runs')
     args=parser.parse_args(argv)
+    if args.protocol:
+        from ..src import m3_io as _m3io
+        _m3io.PROTOCOL = args.protocol.resolve()
     if args.stage=='infer':
         from ..src.m3_predict import infer
         infer(args.run,reuse_run=args.reuse_run)

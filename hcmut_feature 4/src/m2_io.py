@@ -137,3 +137,31 @@ def dataset_root(path=None):
     if any(not (root/name).is_dir() for name in ('gallery', 'queries', 'metadata')):
         raise FileNotFoundError('Existing dataset_root with gallery/, queries/, metadata/ required')
     return root
+
+
+def filtered_m1_inputs(cfg, filter_run_path):
+    """Like m1_inputs() but also validates a completed reference_candidate_filter run.
+
+    Returns the same dict as m1_inputs() plus:
+      filter_run          - resolved Path to the filter run directory
+      filter_manifest     - parsed manifest dict
+      filtered_vertices   - Path to the filter run's retained_vertices.csv
+    """
+    filter_run = contained(Path(filter_run_path))
+    filter_manifest = read_json(filter_run/'metadata/manifest.json')
+    if filter_manifest.get('complete') is not True:
+        raise ValueError('reference_candidate_filter run is not complete')
+    if filter_manifest.get('query_ground_truth_read'):
+        raise ValueError('Filter run manifest has forbidden query_ground_truth_read flag')
+    for name, digest in filter_manifest['artifacts'].items():
+        path = (filter_run/name).resolve()
+        if not path.is_relative_to(filter_run) or sha(path) != digest:
+            raise ValueError(f'Filter run artifact changed or unsafe path: {name}')
+    retained = filter_run/'candidates/retained_vertices.csv'
+    if not retained.is_file():
+        raise ValueError('Filter run retained_vertices.csv missing')
+    upstream = m1_inputs(cfg)
+    if filter_manifest.get('source_run') != cfg.get('m1_run_id'):
+        raise ValueError('Filter run source_run does not match M2 config m1_run_id')
+    return dict(upstream, filter_run=filter_run, filter_manifest=filter_manifest,
+                filtered_vertices=retained)
