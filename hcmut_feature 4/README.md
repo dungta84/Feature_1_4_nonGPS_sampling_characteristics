@@ -1,5 +1,15 @@
 # HCMUT Feature 4 — full-reference GVD, descriptors and evaluation
 
+**Reference candidate filtering:** [method, commands and verified result](docs/reference_filter.md).
+The added step selects original CC medoids from the complete M1 vertex set at
+`tau_s=80px` (16m), before descriptor support. Code/config/tests stay in this
+project; each execution has a fresh `outputs/reference_candidate_filter/run_<id>/`.
+The existing M1/M2/M3 bundles remain unchanged; this step produces selection
+counts and figures without rerunning descriptors, matching or query evaluation.
+Verified 2026-10-25: **4,408 -> 6 candidates**, reduction **99.864%**; the largest
+connected component contains 4,393 points. **350 tests passed**. See the linked
+report for before/after images and the measured long-chain behavior.
+
 **2026-10-23:** [M3 completion and failure diagnosis](docs/milestone_3_completion.md):
 112/112 predictions frozen; candidate-proxy Success@10/20/50 m = 1/112, 2/112,
 9/112. M3 acceptance: 123 tests passed; repository regression: 595 passed.
