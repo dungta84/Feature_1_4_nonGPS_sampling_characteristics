@@ -7,6 +7,7 @@ import re
 from uuid import uuid4
 
 from .common import DATASET, PROJECT, REPOSITORY, contained, read_json, sha, write_json
+from .reference_filter_paths import NAMES as FILTER_RUN_NAMES, resolve_filter_path
 
 CONFIG = PROJECT/'configs/m2_descriptor.json'
 
@@ -43,7 +44,8 @@ def rows(path):
 
 def source_hashes():
     paths = [CONFIG, *sorted((PROJECT/'src').glob('m2_*.py')),
-             PROJECT/'scripts/milestone2.py', PROJECT/'scripts/run_m2.ps1']
+             PROJECT/'scripts/milestone2.py', PROJECT/'scripts/run_m2.ps1',
+             PROJECT/'src/reference_filter_paths.py', FILTER_RUN_NAMES]
     paths += sorted((PROJECT/'src/compat').glob('*'))
     paths += [REPOSITORY/p for p in (
         'experiments/algo_1/common.py', 'experiments/algo_1/run_pipeline.py',
@@ -147,7 +149,7 @@ def filtered_m1_inputs(cfg, filter_run_path):
       filter_manifest     - parsed manifest dict
       filtered_vertices   - Path to the filter run's retained_vertices.csv
     """
-    filter_run = contained(Path(filter_run_path))
+    filter_run = contained(resolve_filter_path(filter_run_path))
     filter_manifest = read_json(filter_run/'metadata/manifest.json')
     if filter_manifest.get('complete') is not True:
         raise ValueError('reference_candidate_filter run is not complete')

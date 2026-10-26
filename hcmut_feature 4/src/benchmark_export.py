@@ -23,6 +23,7 @@ from uuid import uuid4
 import numpy as np
 
 from .common import PROJECT, REPOSITORY, contained, read_json, sha, write_csv, write_json
+from .reference_filter_paths import resolve_filter_path
 
 BENCHMARK_OUTPUTS = PROJECT / 'outputs/benchmark_results'
 SUCCESS_THRESHOLDS_M = [10, 20, 50]
@@ -115,7 +116,7 @@ def export(runs: list[dict], *, dataset_root=None) -> Path:
         eval_run = contained(Path(entry['evaluation_run']))
         bench_run = contained(Path(entry['benchmark_run']))
         m2_db = contained(Path(entry['m2_db_run']))
-        filter_run = Path(entry['filter_run']) if entry.get('filter_run') else None
+        filter_run = resolve_filter_path(entry['filter_run']) if entry.get('filter_run') else None
 
         # Load evaluation per_query.csv
         pq_rows = _rows(eval_run / 'per_query.csv')

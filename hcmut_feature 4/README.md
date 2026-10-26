@@ -1,6 +1,9 @@
 # HCMUT Feature 4 — full-reference GVD, descriptors and evaluation
 
 **Reference candidate filtering:** [method, commands and verified result](docs/reference_filter.md).
+Saved filter outputs are named `tau_010px`, `tau_020px`, `tau_040px` and
+`tau_080px` under `outputs/reference_candidate_filter/`; historical test outputs
+use `tests_tau_*`. See the [current-name index](docs/reference_filter.md#current-output-names--2026-10-26).
 The added step selects original CC medoids from the complete M1 vertex set at
 `tau_s=80px` (16m), before descriptor support. Code/config/tests stay in this
 project; each execution has a fresh `outputs/reference_candidate_filter/run_<id>/`.
@@ -366,7 +369,7 @@ config.json, report.md, figures/) are written by `milestone_benchmark.py export`
 ```powershell
 # Reproduce a filtered M2 build (tau_s=20px example):
 & '.\.venv312\Scripts\python.exe' -B -m 'hcmut_feature 4.scripts.milestone2' build_filtered `
-    --filter-run 'hcmut_feature 4/outputs/reference_candidate_filter/run_83904dc4a9'
+    --filter-run 'hcmut_feature 4/outputs/reference_candidate_filter/tau_020px'
 
 # Reproduce M3 inference for the filtered DB:
 & '.\.venv312\Scripts\python.exe' -B -m 'hcmut_feature 4.scripts.milestone3' infer `

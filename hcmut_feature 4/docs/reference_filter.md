@@ -1,5 +1,39 @@
 # Reference candidate filtering
 
+## Current output names — 2026-10-26
+
+Saved filter outputs now use their analysis-pixel threshold as the folder name.
+Validation outputs have a `tests_` prefix. All folders below are relative to
+`outputs/reference_candidate_filter/`:
+
+| Current folder | Original run ID | Contents |
+|---|---|---|
+| [`tau_010px/`](../outputs/reference_candidate_filter/tau_010px/) | `run_be4b0721c5` | 3,341 retained candidates; [before/after](../outputs/reference_candidate_filter/tau_010px/figures/before_after.png) |
+| [`tau_020px/`](../outputs/reference_candidate_filter/tau_020px/) | `run_83904dc4a9` | 2,124 retained candidates; [before/after](../outputs/reference_candidate_filter/tau_020px/figures/before_after.png) |
+| [`tau_040px/`](../outputs/reference_candidate_filter/tau_040px/) | `run_d74cb5b464` | 505 retained candidates; [before/after](../outputs/reference_candidate_filter/tau_040px/figures/before_after.png) |
+| [`tau_080px/`](../outputs/reference_candidate_filter/tau_080px/) | `run_b95f699d0c` | 6 retained candidates; [before/after](../outputs/reference_candidate_filter/tau_080px/figures/before_after.png) |
+| [`tests_tau_020px/`](../outputs/reference_candidate_filter/tests_tau_020px/) | `run_9ddbdf72f8` | Original 350-test validation at 20 px |
+| [`tests_tau_080px/`](../outputs/reference_candidate_filter/tests_tau_080px/) | `run_d9cb95760b` | Original 350-test validation at 80 px |
+| [`tests_tau_080px_compatibility/`](../outputs/reference_candidate_filter/tests_tau_080px_compatibility/) | `run_54ff9e0ef5` | Original two-test compatibility check at 80 px |
+
+Run contents, figures, CSVs, logs and frozen manifests retain their original bytes.
+Historical IDs and recorded command lines below identify the original execution;
+use the corresponding current folder when repeating a command. For example:
+
+```powershell
+& '.\.venv312\Scripts\python.exe' -B -m 'hcmut_feature 4.scripts.reference_filter' test --run 'hcmut_feature 4/outputs/reference_candidate_filter/tau_020px'
+```
+
+The [name mapping](../configs/reference_filter_run_names.json) also lets the M2
+filtered-database builder and benchmark exporter resolve old run paths, including
+descendant files recorded in historical provenance. New executions still create
+fresh run IDs; these names identify the seven existing output bundles.
+
+The [relocation audit](../../experiments/reorganization/runs/reference_filter_names_a9a5919ea4/verification.json)
+verified unchanged SHA-256 hashes for all 326 files across seven folders, including
+test caches. After relocation, 24 path/database tests and the two existing real
+artifact tests at each of the four thresholds passed (32 checks total).
+
 The reusable reference selection step follows M1 and precedes descriptor support:
 **full-R M1 vertices -> tau_s connected components -> original medoids**.
 Code, configuration, tests and generated artifacts all live in `hcmut_feature 4/`.
@@ -65,9 +99,9 @@ reference-selection policy remain historical results, not filtered evaluations.
 ## Verified result
 
 Executed **2026-10-25**, using default configuration and the original CC/medoid
-kernel. The frozen [filter run](../outputs/reference_candidate_filter/run_b95f699d0c/metadata/manifest.json)
-contains [assignments for every point](../outputs/reference_candidate_filter/run_b95f699d0c/candidates/assignments.csv)
-and [the six retained vertices](../outputs/reference_candidate_filter/run_b95f699d0c/candidates/retained_vertices.csv).
+kernel. The frozen [filter run](../outputs/reference_candidate_filter/tau_080px/metadata/manifest.json)
+contains [assignments for every point](../outputs/reference_candidate_filter/tau_080px/candidates/assignments.csv)
+and [the six retained vertices](../outputs/reference_candidate_filter/tau_080px/candidates/retained_vertices.csv).
 
 | Measurement | Result |
 |---|---:|
@@ -92,11 +126,11 @@ behavior only; it does not establish improved matching or localization accuracy.
 Both generated images were visually inspected: the background, metre axes,
 point placement, retained stars, counts and legends agree with the saved data.
 
-- [Whole-R before / after](../outputs/reference_candidate_filter/run_b95f699d0c/figures/before_after.png)
-- [Largest connected component and medoid](../outputs/reference_candidate_filter/run_b95f699d0c/figures/largest_component.png)
-- [Machine-readable summary](../outputs/reference_candidate_filter/run_b95f699d0c/metrics/summary.json)
+- [Whole-R before / after](../outputs/reference_candidate_filter/tau_080px/figures/before_after.png)
+- [Largest connected component and medoid](../outputs/reference_candidate_filter/tau_080px/figures/largest_component.png)
+- [Machine-readable summary](../outputs/reference_candidate_filter/tau_080px/metrics/summary.json)
 
-Validation run [run_d9cb95760b](../outputs/reference_candidate_filter/run_d9cb95760b/metrics/execution.json)
+Validation run [run_d9cb95760b](../outputs/reference_candidate_filter/tests_tau_080px/metrics/execution.json)
 passed **350 tests**, zero failures/errors/skips, in **52.76 s** (8 existing
 scikit-image/NumPy deprecation warnings). This includes 21 new tests, the production
 suite, existing CC/medoid and numerical-hull controls, and immutable M1 artifact
@@ -128,7 +162,7 @@ CLI still uses the original configuration; select the 20px configuration explici
 & '.\.venv312\Scripts\python.exe' -B -m 'hcmut_feature 4.scripts.reference_filter' test --run 'hcmut_feature 4/outputs/reference_candidate_filter/run_83904dc4a9'
 ```
 
-The new [frozen run](../outputs/reference_candidate_filter/run_83904dc4a9/metadata/manifest.json)
+The new [frozen run](../outputs/reference_candidate_filter/tau_020px/metadata/manifest.json)
 retains **2,124 original medoids**, removing **2,284 vertices (51.814882%)**.
 
 | Measurement | tau_s=80 px (16 m) | tau_s=20 px (4 m) |
@@ -153,18 +187,18 @@ Filtering/accounting took **1.498 s**; the complete filter function, including
 input checks, exports and figures, took **3.920 s**. Both output figures were
 visually inspected. All consumed input and source hashes passed unchanged.
 
-- [Whole-R before / after at 20px](../outputs/reference_candidate_filter/run_83904dc4a9/figures/before_after.png)
-- [Largest component and medoid at 20px](../outputs/reference_candidate_filter/run_83904dc4a9/figures/largest_component.png)
-- [Retained vertices](../outputs/reference_candidate_filter/run_83904dc4a9/candidates/retained_vertices.csv)
-- [Summary](../outputs/reference_candidate_filter/run_83904dc4a9/metrics/summary.json)
+- [Whole-R before / after at 20px](../outputs/reference_candidate_filter/tau_020px/figures/before_after.png)
+- [Largest component and medoid at 20px](../outputs/reference_candidate_filter/tau_020px/figures/largest_component.png)
+- [Retained vertices](../outputs/reference_candidate_filter/tau_020px/candidates/retained_vertices.csv)
+- [Summary](../outputs/reference_candidate_filter/tau_020px/metrics/summary.json)
 
-Validation [run_9ddbdf72f8](../outputs/reference_candidate_filter/run_9ddbdf72f8/metrics/execution.json)
+Validation [run_9ddbdf72f8](../outputs/reference_candidate_filter/tests_tau_020px/metrics/execution.json)
 passed **350 tests**, zero failures/errors/skips, in **41.16 s**, with the same
 8 existing deprecation warnings. Artifact checks now obtain the configuration
 from the verified run manifest and compare tau_s with that frozen configuration,
 so verification supports the explicit 20px configuration as well as the 80px one.
 The independent spatial-tree graph and medoid checks cover all 2,124 components.
-A separate [compatibility check](../outputs/reference_candidate_filter/run_54ff9e0ef5/metrics/execution.json)
+A separate [compatibility check](../outputs/reference_candidate_filter/tests_tau_080px_compatibility/metrics/execution.json)
 passed both real-artifact tests on the original 80px run (2 passed in 1.41 s).
 
 ## Ablation runs: tau_s ∈ {10, 20, 40} px — 2026-10-25
