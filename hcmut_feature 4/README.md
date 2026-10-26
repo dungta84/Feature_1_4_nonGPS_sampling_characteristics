@@ -1,5 +1,11 @@
 # HCMUT Feature 4 — full-reference GVD, descriptors and evaluation
 
+**2026-10-26 workspace cleanup:** the retired per-gallery experiment
+`experiments/hcmut_v2_feature4/` has been removed. Its historical runs are
+[archived here](../experiments/reorganization/runs/retired_hcmut_v2_feature4_20261026/historical_runs/).
+The current query pipeline imports the byte-preserved preprocessing helpers
+from `src/compat/`; their original source hashes remain in `src/compat/provenance.json`.
+
 **Reference candidate filtering:** [method, commands and verified result](docs/reference_filter.md).
 Saved filter outputs are named `tau_010px`, `tau_020px`, `tau_040px` and
 `tau_080px` under `outputs/reference_candidate_filter/`; historical test outputs

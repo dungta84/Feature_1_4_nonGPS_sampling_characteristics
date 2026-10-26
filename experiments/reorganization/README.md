@@ -1,5 +1,26 @@
 # Output relocation — 2026-10-11
 
+## Retired per-gallery HCMUT experiment — 2026-10-26
+
+The owner requested removal of `experiments/hcmut_v2_feature4/`. Its code remains
+recoverable from Git revision `28c2a512d41eb9b256b6be7c23d3d44599cc6c1d`.
+All original run contents are preserved under
+[`retired_hcmut_v2_feature4_20261026/historical_runs/`](runs/retired_hcmut_v2_feature4_20261026/historical_runs/),
+with a [before/after hash verification](runs/retired_hcmut_v2_feature4_20261026/verification.json).
+Archived paths inside these frozen files describe their creation-time locations.
+
+The full-reference workspace remains `hcmut_feature 4/`. Its query adapter uses
+the existing byte-preserved `src/compat/preprocessing.py` and `georeference.py`.
+Historical source paths still resolve through `m2_io.source_file()` with the
+recorded SHA-256 check; geometry, descriptors and matching are unchanged.
+
+Verification preserved all 1,619 files in 11 historical runs byte for byte.
+Six compatibility checks and 122 current M2/M3 regression checks passed. One
+optional historical M3 prediction/evaluation replay was skipped because no
+benchmark/evaluation arguments were supplied; localization was not rerun.
+
+## Earlier relocation records
+
 Theo yêu cầu của chủ repository, chuyển output và script thử nghiệm vào `experiments/` trước khi chốt thay đổi production. Không chạy lại segmentation để thay thế kết quả cũ.
 
 | Đường dẫn trước | Đường dẫn hiện tại |

@@ -10,12 +10,7 @@ from PIL import Image
 
 from experiments.algo_1.run_pipeline import run_pipeline
 from experiments.algo_1.common import canonical_path
-try:
-    from experiments.hcmut_v2_feature4.preprocessing import QueryFrame, prepare_rgb
-except ModuleNotFoundError as exc:
-    if exc.name not in ('experiments.hcmut_v2_feature4','experiments.hcmut_v2_feature4.preprocessing'):
-        raise
-    from .compat.preprocessing import QueryFrame, prepare_rgb
+from .compat.preprocessing import QueryFrame, prepare_rgb
 
 from .common import PROJECT, contained, read_json, sha, write_csv, write_json
 from . import m2_io as io
