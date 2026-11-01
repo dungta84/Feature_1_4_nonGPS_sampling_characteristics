@@ -9,6 +9,18 @@ Không có mẫu đánh dấu tay, mô hình tải thêm hoặc thay đổi prod
 phương pháp để lọc descriptor. Xem [báo cáo nghiên cứu](docs/FIRST_COMPARISON.md)
 và [trạng thái chuyển Phase 02](docs/PHASE02_RESULT.md).
 
+**Bổ sung theo yêu cầu chỉ loại sông lớn:** đã thử lọc lõi vùng nước rộng,
+giữ các nhánh nước hẹp và dải gần bờ. Xem [phương pháp và kết quả](docs/MAIN_RIVER.md),
+[hình 6 cấu hình](outputs/main_river/run/comparison.png). Đây là hậu xử lý
+mask để nghiên cứu, chưa áp dụng lên descriptor.
+
+```powershell
+.venv312/Scripts/python.exe -B -m experiments.algo_1.river_tree_research.code.main_river
+```
+
+Cấu hình riêng `configs/main_river.json` đọc segmentation bundle đã đóng băng;
+mọi output mới nằm ở `outputs/main_river/run*`, không chạy lại hoặc sửa run cũ.
+
 ## Mở kết quả hiện tại
 
 - [Hình so sánh ảnh gốc / Lab-Otsu / Random Walker / mask nước cũ](outputs/run_4/figures/comparison.png).
