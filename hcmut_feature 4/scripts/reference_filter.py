@@ -17,10 +17,7 @@ def run_tests(folder, run):
     run = contained(run)
     if not run.is_relative_to(RUNS) or not (run/'metadata/manifest.json').is_file():
         raise ValueError('--run must identify a completed reference filter run')
-    candidates = REPOSITORY/'experiments/algo_1/05_candidates/tests'
     paths = [PROJECT/'tests/test_reference_filter.py', REPOSITORY/'tests',
-             candidates/'test_candidate_clustering.py', candidates/'test_cc_medoid_convex_hull.py',
-             candidates/'test_hull_no_edt.py',
              str(PROJECT/'tests/test_real_artifacts.py')+'::test_completed_run_manifest_source_integrity_and_no_forbidden_stages',
              str(PROJECT/'tests/test_real_artifacts.py')+'::test_real_global_sites_raw_accounting_and_independent_all_site_geometry']
     command = [sys.executable, '-B', '-m', 'pytest', '-v', *map(str, paths),

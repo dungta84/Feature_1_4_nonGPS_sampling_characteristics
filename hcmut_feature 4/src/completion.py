@@ -144,7 +144,7 @@ def render_report(result, paths, snapshot, out):
         f'Original process completed successfully before continuation. Reused run `{s["run_id"]}`; no second full instance, segmentation or grid search was started.', '',
         '## Executed method', '',
         'One global Lab/Otsu crown watershed, globally separated original labels, and unchanged convex hull compact sets. Complete labelled contours are extracted in bounding boxes; these are not independently segmented tiles. All nearest-site sampling/refinement uses the same global polygon-set universe. No centroid substitution, halo cutoff or spatial medoid clustering.', '',
-        'Reused: gvd_uav.image_io.segment_rgb; uav_localization.separate_touching/masks_to_regions; canopy_regions.region_geometry; experiments/algo_1/05_candidates/code/hull_distance_candidates nearest_hull_labels, junction_seeds, refine_seeds and existing all-site geometry validation.', '',
+        'Reused: gvd_uav.image_io.segment_rgb; uav_localization.separate_touching/masks_to_regions; canopy_regions.region_geometry; experiments/algo_1/hull_distance nearest_hull_labels, junction_seeds, refine_seeds and existing all-site geometry validation.', '',
         '## Counts and coverage', '',
         '| Measurement | Result |', '|---|---:|',
         f'| Compact sets / rejected site geometries | {s["compact_set_count"]} / {s["rejected_site_count"]} |',

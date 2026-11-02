@@ -19,7 +19,7 @@ from .common import read_json, sha, write_csv, write_json
 from . import m2_io as io
 from .pipeline import peak_rss
 
-kernel = import_module('experiments.algo_1.06_descriptor.code.descriptor')
+kernel = import_module('experiments.algo_1.descriptor')
 
 
 def build_filtered(cfg, filter_run_path):

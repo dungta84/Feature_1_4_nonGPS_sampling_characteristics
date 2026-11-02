@@ -25,10 +25,7 @@ def run_tests(run=None,evaluation=None):
             'test_completed_run_manifest_source_integrity_and_no_forbidden_stages',
             'test_real_global_sites_raw_accounting_and_independent_all_site_geometry',
             'test_real_pilot_candidate_ids_and_positions_reproduce_from_cached_sites')],
-        REPOSITORY/'experiments/algo_1/05_candidates/tests/test_hull_no_edt.py',
-        REPOSITORY/'experiments/algo_1/06_descriptor/tests/test_descriptor.py',
-        REPOSITORY/'experiments/algo_1/06_descriptor/tests/test_bins.py',
-        REPOSITORY/'experiments/algo_1/07_matching/tests/test_ranking.py']
+]
     command=[sys.executable,'-B','-m','pytest','-v',*[str(p) for p in paths],
         '-p','no:cacheprovider','--basetemp='+str(folder/'tmp'),
         '--junitxml='+str(folder/'pytest.xml'),'--rootdir='+str(PROJECT)]

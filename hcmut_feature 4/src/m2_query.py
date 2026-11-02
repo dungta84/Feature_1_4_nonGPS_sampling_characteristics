@@ -17,7 +17,7 @@ from . import m2_io as io
 from .pipeline import peak_rss
 from .m2_reference import support, independent_spot_check
 
-matching = import_module('experiments.algo_1.07_matching.code.weighted_matching')
+matching = import_module('experiments.algo_1.matching')
 
 
 def calibration_record(value):
@@ -110,6 +110,8 @@ def query_arrays(pipeline, cfg, work_rgb):
     keep, rejected = [], []
     for i, center in enumerate(original['centers_px']):
         reason, count, _ = support(center, valid, cfg['radius_px'])
+        if reason is None and io.drop_zero(cfg) and not np.any(original['S'][i]):
+            reason = 'zero_descriptor'
         if reason is None:
             keep.append(i)
         else:

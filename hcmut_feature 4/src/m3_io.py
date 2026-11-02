@@ -2,13 +2,15 @@
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 from uuid import uuid4
 
 from .common import PROJECT, REPOSITORY, contained, read_json, sha, write_json
 from . import m2_io
 
-PROTOCOL = PROJECT/'configs/m3_protocol.json'
+# HCMUT_M3_PROTOCOL selects an ablation protocol; worker processes inherit it.
+PROTOCOL = contained(PROJECT/os.environ.get('HCMUT_M3_PROTOCOL', 'configs/m3_protocol.json'))
 
 
 def fresh(stage):

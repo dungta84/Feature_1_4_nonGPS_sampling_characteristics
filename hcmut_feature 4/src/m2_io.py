@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import csv
+import os
 from pathlib import Path
 import re
 from uuid import uuid4
@@ -9,7 +10,8 @@ from uuid import uuid4
 from .common import DATASET, PROJECT, REPOSITORY, contained, read_json, sha, write_json
 from .reference_filter_paths import NAMES as FILTER_RUN_NAMES, resolve_filter_path
 
-CONFIG = PROJECT/'configs/m2_descriptor.json'
+# HCMUT_M2_CONFIG selects an alternative (R, query tau_s) config; worker processes inherit it.
+CONFIG = contained(PROJECT/os.environ.get('HCMUT_M2_CONFIG', 'configs/m2_descriptor.json'))
 
 
 def source_file(name):
@@ -27,6 +29,11 @@ def source_file(name):
 
 def config():
     return read_json(CONFIG)
+
+
+def drop_zero(cfg):
+    """True when all-zero 128D descriptors are excluded on both reference and query sides."""
+    return cfg.get('zero_descriptor_policy') == 'drop'
 
 
 def fresh(stage):
@@ -49,14 +56,14 @@ def source_hashes():
     paths += sorted((PROJECT/'src/compat').glob('*'))
     paths += [REPOSITORY/p for p in (
         'experiments/algo_1/common.py', 'experiments/algo_1/run_pipeline.py',
-        'experiments/algo_1/05_candidates/code/run_hull_distance_candidates.py',
-        'experiments/algo_1/05_candidates/code/hull_distance_candidates.py',
-        'experiments/algo_1/05_candidates/code/filter_candidates.py',
-        'experiments/algo_1/04_gvd/code/geometry.py',
-        'experiments/algo_1/06_descriptor/code/descriptor.py',
-        'experiments/algo_1/06_descriptor/code/bins.py',
-        'experiments/algo_1/06_descriptor/code/run_integral_descriptor.py',
-        'experiments/algo_1/07_matching/code/weighted_matching.py',
+        'experiments/algo_1/run_candidates.py',
+        'experiments/algo_1/hull_distance.py',
+        'experiments/algo_1/filter.py',
+        'experiments/algo_1/geometry.py',
+        'experiments/algo_1/descriptor.py',
+        'experiments/algo_1/bins.py',
+        'experiments/algo_1/run_descriptor.py',
+        'experiments/algo_1/matching.py',
         'experiments/hcmut_v2_feature4/preprocessing.py',
         'python/gvd_uav/image_io.py', 'python/gvd_uav/canopy_regions.py',
         'python/gvd_uav/uav_localization.py')]
@@ -101,6 +108,19 @@ def verify_manifest(folder, *, check_sources=True, allow_adapter_drift=False):
     return dict(meta, adapter_source_changes=adapter_drift)
 
 
+RELOCATION = PROJECT/'configs/algo_1_relocation.json'
+
+
+def frozen_source_ok(name, digest):
+    """Accept a frozen source unchanged in place, or a reviewed relocation of it."""
+    path = REPOSITORY/name
+    if path.is_file() and sha(path) == digest:
+        return True
+    record = read_json(RELOCATION)['files'].get(name)
+    return bool(record and record['frozen_sha256'] == digest
+                and sha(REPOSITORY/record['current']) == record['current_sha256'])
+
+
 def m1_inputs(cfg):
     ident = cfg['m1_run_id']
     if not re.fullmatch(r'full_[0-9a-f]{10}', ident):
@@ -114,7 +134,7 @@ def m1_inputs(cfg):
         if sha(contained(PROJECT/name)) != digest:
             raise ValueError(f'M1 artifact changed: {name}')
     for name, digest in frozen['source_hashes'].items():
-        if sha(REPOSITORY/name) != digest:
+        if not frozen_source_ok(name, digest):
             raise ValueError(f'M1 source changed: {name}')
     snapshot = read_json(meta/'config_snapshot.json')
     check = read_json(root/'diagnostics'/ident/'verification.json')

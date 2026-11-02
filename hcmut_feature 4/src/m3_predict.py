@@ -28,14 +28,15 @@ def initialize(reuse_run=None):
     if len(images) != protocol['query_count'] or len({task_key(p) for p in images}) != 112:
         raise ValueError('Expected exactly 112 unique query JPEG keys')
     database = contained(PROJECT/protocol['database'])
-    pilot = contained(PROJECT/protocol['reuse_pilot'])
+    # A null reuse_pilot means every query is extracted fresh (e.g. new R/tau_s settings).
+    pilot = contained(PROJECT/protocol['reuse_pilot']) if protocol['reuse_pilot'] else None
     m2_io.verify_manifest(database,allow_adapter_drift=True)
-    m2_io.verify_manifest(pilot,allow_adapter_drift=True)
+    if pilot: m2_io.verify_manifest(pilot,allow_adapter_drift=True)
     if read_json(database/'summary.json')['config'] != cfg:
         raise ValueError('M2 settings changed since database extraction')
     m2_io.m1_inputs(cfg)
     reusable = {r['query_path']:str(pilot/'per_query'/r['query_id'])
-                for r in m3_io.jsonl(pilot/'predictions.jsonl')}
+                for r in m3_io.jsonl(pilot/'predictions.jsonl')} if pilot else {}
     reused_previous=[]
     orchestration_changes={}
     if reuse_run is not None:
@@ -65,7 +66,7 @@ def initialize(reuse_run=None):
     write_json(folder/'inference_plan.json',dict(protocol=protocol,m2_config=cfg,
         protocol_sha256=sha(m3_io.PROTOCOL),m2_config_sha256=sha(m2_io.CONFIG),
         dataset_root=str(root),database=str(database),database_manifest_sha256=sha(database/'manifest.json'),
-        reuse_pilot=str(pilot),reuse_manifest_sha256=sha(pilot/'manifest.json'),
+        reuse_pilot=str(pilot) if pilot else None,reuse_manifest_sha256=sha(pilot/'manifest.json') if pilot else None,
         source_sha256=m3_io.sources(),tasks=tasks,ground_truth_read=False,
         previous_m3_run=str(reuse_run) if reuse_run else None,previous_m3_completed_queries_reused=reused_previous,
         previous_inference_plan_sha256=sha(Path(reuse_run)/'inference_plan.json') if reuse_run else None,

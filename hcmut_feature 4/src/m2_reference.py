@@ -12,8 +12,8 @@ from .common import read_json, sha, write_csv, write_json
 from . import m2_io as io
 from .pipeline import peak_rss
 
-kernel = import_module('experiments.algo_1.06_descriptor.code.descriptor')
-bins = import_module('experiments.algo_1.06_descriptor.code.bins')
+kernel = import_module('experiments.algo_1.descriptor')
+bins = import_module('experiments.algo_1.bins')
 
 
 def support(center, valid, radius):
@@ -79,8 +79,13 @@ def build(cfg):
             blocks = kernel.compute_integral_descriptor(center, phi, appearance, edges)
             if not np.isfinite(blocks[2]).all():
                 raise ValueError('Nonfinite descriptor')
-            item.update(descriptor_row=len(accepted), descriptor_status='included',
-                        zero_descriptor=not bool(np.any(blocks[2])))
+            zero = not bool(np.any(blocks[2]))
+            if zero and io.drop_zero(cfg):
+                # No Phi>0 pixel in the disk: identical to every other zero row, no location information.
+                item.update(descriptor_reason='zero_descriptor', zero_descriptor=True)
+                ledger.append(item)
+                continue
+            item.update(descriptor_row=len(accepted), descriptor_status='included', zero_descriptor=zero)
             if len(checks) < 8:
                 error = independent_spot_check(center, phi, appearance, radius, np.asarray(blocks[:2]))
                 checks.append(dict(vertex_id=row['vertex_id'], max_absolute_error=error))

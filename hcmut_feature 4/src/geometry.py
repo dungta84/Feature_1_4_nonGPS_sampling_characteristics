@@ -16,7 +16,7 @@ from gvd_uav.data_types import GeoRaster
 from gvd_uav.uav_localization import masks_to_regions, separate_touching
 from gvd_uav.canopy_regions import region_geometry
 
-legacy = import_module('experiments.algo_1.05_candidates.code.hull_distance_candidates')
+legacy = import_module('experiments.algo_1.hull_distance')
 
 
 def extract_sites(labels, gsd):

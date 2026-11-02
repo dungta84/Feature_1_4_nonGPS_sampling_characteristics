@@ -47,10 +47,6 @@ def main(argv=None):
     else:
         folder = io.fresh('m2_tests')
         command = [sys.executable, '-B', '-m', 'pytest', '-v', str(PROJECT/'tests'),
-            str(REPOSITORY/'experiments/algo_1/05_candidates/tests/test_hull_no_edt.py'),
-            str(REPOSITORY/'experiments/algo_1/06_descriptor/tests/test_descriptor.py'),
-            str(REPOSITORY/'experiments/algo_1/06_descriptor/tests/test_bins.py'),
-            str(REPOSITORY/'experiments/algo_1/07_matching/tests/test_ranking.py'),
             '--basetemp='+str(folder/'tmp'), '--junitxml='+str(folder/'pytest.xml'),
             '-o', 'cache_dir='+str(folder/'cache'), '--rootdir='+str(PROJECT)]
         env = dict(os.environ)

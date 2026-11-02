@@ -48,7 +48,7 @@ def source_hashes():
     paths = list((PROJECT/'src').glob('*.py'))+list((PROJECT/'scripts').glob('*'))+[PROJECT/'configs/m1_reference.json']
     paths += [REPOSITORY/name for name in ['python/gvd_uav/image_io.py', 'python/gvd_uav/canopy_regions.py',
         'python/gvd_uav/uav_localization.py', 'python/gvd_uav/data_types.py',
-        'experiments/algo_1/04_gvd/code/geometry.py', 'experiments/algo_1/05_candidates/code/hull_distance_candidates.py']]
+        'experiments/algo_1/geometry.py', 'experiments/algo_1/hull_distance.py']]
     return {p.relative_to(REPOSITORY).as_posix(): sha(p) for p in paths if p.is_file()}
 
 

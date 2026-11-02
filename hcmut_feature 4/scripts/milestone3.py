@@ -1,6 +1,7 @@
 """M3 entrypoint: freeze predictions first, evaluate in a separate process later."""
 from __future__ import annotations
 import argparse
+import os
 from pathlib import Path
 from ..src.m3_runtime import configure
 
@@ -20,6 +21,7 @@ def main(argv=None):
     if args.protocol:
         from ..src import m3_io as _m3io
         _m3io.PROTOCOL = args.protocol.resolve()
+        os.environ['HCMUT_M3_PROTOCOL'] = str(_m3io.PROTOCOL)
     if args.stage=='infer':
         from ..src.m3_predict import infer
         infer(args.run,reuse_run=args.reuse_run)
