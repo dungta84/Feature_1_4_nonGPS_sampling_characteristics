@@ -77,6 +77,8 @@ def main(argv=None):
     parser.add_argument('--lambda-g', type=float, default=1.0)
     parser.add_argument('--lambda-a', type=float, default=0.5)
     parser.add_argument('--top-k', type=int, default=5)
+    parser.add_argument('--drop-zero-descriptors', action='store_true',
+                        help='exclude all-zero 128D descriptors (no vegetation in the disk) before matching')
     args = parser.parse_args(argv)
     started = time.perf_counter()
     dataset = args.dataset.resolve()
@@ -94,7 +96,7 @@ def main(argv=None):
         (run/name).mkdir()
     write_json(run/'config.json', dict(dataset=str(dataset), reference=str(reference), databases={
         str(t): DATABASES[t] for t in args.taus}, lambda_g=args.lambda_g, lambda_a=args.lambda_a,
-        top_k=args.top_k, gsd_m_per_px=0.1, gsd_assumed=True, thresholds_px=list(THRESHOLDS_PX),
+        top_k=args.top_k, drop_zero_descriptors=args.drop_zero_descriptors, gsd_m_per_px=0.1, gsd_assumed=True, thresholds_px=list(THRESHOLDS_PX),
         query_count=len(queries), gallery_used=False))
     write_json(run/'logs/command.json', dict(interpreter=sys.executable, argv=sys.argv, cwd=str(ROOT)))
     for q in queries:
@@ -115,7 +117,8 @@ def main(argv=None):
                 with contextlib.redirect_stdout(log):
                     out = run_localization(database=DATABASES[tau], query=dataset/'queries'/q['filename'],
                                            ground_truth=gt, lambda_g=args.lambda_g, lambda_a=args.lambda_a,
-                                           top_k=args.top_k, output=run/f'tau_{tau}_R{tau}'/q['image_id'])
+                                           top_k=args.top_k, drop_zero_descriptors=args.drop_zero_descriptors,
+                                           output=run/f'tau_{tau}_R{tau}'/q['image_id'])
                 s = read_json(out/'summary.json')
                 ev, winner = s['evaluation'], s['winner'] or {}
                 row.update(status=s['status'], query_candidates=s['query_count'],
@@ -157,8 +160,9 @@ def main(argv=None):
                flight_accuracy_established=False, georeferenced=False, seconds=seconds))
     lines = ['# Can_Gio dataset localization', '',
              f'{len(queries)} external query tiles (233x299 JPEG) located in existing reference databases.',
-             'Raw 128D; lambda_g={}, lambda_a={}; image-centre error in pixels (upper-left origin).'.format(
-                 args.lambda_g, args.lambda_a), '',
+             'Raw 128D; lambda_g={}, lambda_a={}; all-zero descriptors dropped: {}; '
+             'image-centre error in pixels (upper-left origin).'.format(
+                 args.lambda_g, args.lambda_a, args.drop_zero_descriptors), '',
              '| tau_s=R (px) | DB entries | predicted | Success@10 | Success@25 | Success@50 | median | mean |',
              '|---|---|---|---|---|---|---|---|']
     fmt = lambda v: '-' if v is None else f'{v:.1f}'
