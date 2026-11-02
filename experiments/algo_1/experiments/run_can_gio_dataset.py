@@ -23,6 +23,7 @@ REFERENCE_NAME = 'rung-ngap-man-can-gio-viviu-14.jpg'
 SWEEP = 'experiments/algo_1/testing/07_matching/runs/trials/run_20261018_121301_743442_parameter_sweep/06_descriptor'
 # Existing databases built from the same reference image; reused without rebuilding.
 DATABASES = {
+    20: f'{SWEEP}/tau_20/R_20/database',
     40: f'{SWEEP}/tau_40/R_40/database',
     60: 'experiments/algo_1/testing/07_matching/runs/run_/tau_60_R60/database',
     80: f'{SWEEP}/tau_80/R_80/database',
