@@ -6,6 +6,8 @@
 The current query pipeline imports the byte-preserved preprocessing helpers
 from `src/compat/`; their original source hashes remain in `src/compat/provenance.json`.
 
+**2026-11-02:** [Feature 4 vs DenseUAV on the 112 queries, R/τs and drop-zero ablation](docs/comparison_denseuav_20261102/README.md).
+
 **Reference candidate filtering:** [method, commands and verified result](docs/reference_filter.md).
 Saved filter outputs are named `tau_010px`, `tau_020px`, `tau_040px` and
 `tau_080px` under `outputs/reference_candidate_filter/`; historical test outputs

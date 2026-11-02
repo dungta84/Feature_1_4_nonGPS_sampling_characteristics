@@ -1,0 +1,25 @@
+{
+  "schema": "hcmut_m2_spec_v1",
+  "m1_run_id": "full_867dd819c5",
+  "radius_px": 80.0,
+  "query_tau_s_px": 80.0,
+  "lambda_g": 1.0,
+  "lambda_a": 0.5,
+  "top_k": 5,
+  "query_grid_steps_px": [
+    2.0,
+    1.0,
+    0.5
+  ],
+  "unknown_geometry_max_side_px": 1024,
+  "unknown_geometry_nominal_pipeline_gsd": 0.2,
+  "reference_selection": "all immutable M1 vertices; no additional spatial clustering",
+  "support_policy": "reject disk outside image or containing any invalid sampled pixel",
+  "zero_descriptor_policy": "drop",
+  "parameters_provenance": "R=80 and query tau=80 from existing approved descriptor configuration; weights 1,0.5 from ref_query example; frozen without query errors; ablation 2026-11-02: all-zero descriptors dropped on reference and query (zero_descriptor_policy=drop)",
+  "development_selection": "first three JPEG relative paths in ordinal order, reserved before decoding pixels",
+  "development_count": 3,
+  "geometry_policy": "unknown unless explicit independent non-GNSS scale and grid-north heading provided; never infer from EXIF GPS or relative altitude",
+  "unknown_geometry_matching": "pixel-frame retrieval diagnostic only; no metric support equivalence or query-center estimate",
+  "milestone_3_authorized": false
+}
