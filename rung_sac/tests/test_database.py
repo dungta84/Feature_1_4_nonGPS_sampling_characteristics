@@ -6,6 +6,7 @@ from PIL import Image, TiffImagePlugin
 import pytest
 
 from rung_sac import build_database as builder
+from rung_sac.audit_query_support import estimate_footprint
 from rung_sac.reference_grid import read_reference
 
 
@@ -72,6 +73,12 @@ def test_config_folder_must_match_pair(tmp_path):
     config.write_text('{"tau_s_px": 40, "radius_px": 80}', encoding='utf-8')
     with pytest.raises(ValueError, match='tau_s_40px_R_80px'):
         builder.load_config(config)
+
+
+def test_estimated_query_dimensions_use_long_side_fov():
+    width, length, size = estimate_footprint(4000, 3000, 70, 73.7398575770812)
+    assert (width, length) == pytest.approx((105, 78.75), abs=0.001)
+    assert size == (525, 394)
 
 
 def test_build_reloads_database_and_separates_pairs_and_runs(tmp_path):

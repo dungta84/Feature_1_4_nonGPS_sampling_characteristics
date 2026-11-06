@@ -10,7 +10,15 @@ Chạy từ gốc repo bằng môi trường Python 3.12 của dự án. Đổi 
 .venv312/Scripts/python.exe -B -m rung_sac.build_database --reference ../Dataset/Rung_Sac/Rung_Sac_demo.png --config rung_sac/tau_s_80px_R_80px/config.json
 ```
 
-Để thử cặp 40 px, tạo `rung_sac/tau_s_40px_R_40px/config.json` với `{"tau_s_px": 40, "radius_px": 40}` rồi đổi đường dẫn `--config`. Hai tham số nhận số nguyên dương và có thể khác nhau. Mỗi lượt chạy ghi vào thư mục mới như `experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac/tau_s_80px_R_80px/run/` hoặc `run_2/`.
+Để giữ `R = 80 px` và thử ngưỡng gom cụm khác, đổi `--config` sang [cấu hình 20 px](tau_s_20px_R_80px/config.json) hoặc [cấu hình 40 px](tau_s_40px_R_80px/config.json). Hai tham số nhận số nguyên dương và có thể khác nhau. Mỗi lượt chạy ghi vào thư mục mới như `experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac/tau_s_80px_R_80px/run/` hoặc `run_2/`. [Báo cáo so sánh ngưỡng gom cụm](COMPARE_TAU_R80.md)
+
+## Kiểm tra kích thước và vùng tính descriptor của query
+
+Lệnh sau cần ExifTool trong PATH. Nó đưa mỗi JPG về lưới ước tính 0,20 m/pixel và ghi số đỉnh đủ bán kính 80 px vào CSV, kèm số descriptor khác 0 ứng với từng ngưỡng gom cụm. Kích thước theo mét dùng góc nhìn dài và cao độ tương đối trong metadata, với giả định camera gần thẳng xuống và cao độ tương đối xấp xỉ độ cao trên bề mặt ảnh.
+
+```powershell
+.venv312/Scripts/python.exe -B -m rung_sac.audit_query_support --queries ../Dataset/Rung_Sac/Rung_Sac_Demo
+```
 
 ## Dữ liệu và kết quả
 
