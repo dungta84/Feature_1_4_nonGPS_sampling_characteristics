@@ -1,0 +1,8 @@
+{
+  "query_preprocessing_seconds": 9.916880700000547,
+  "matching_seconds": 0.028078999999706866,
+  "reference_count": 217,
+  "angle_zero_count": 25,
+  "angle_zero_nonzero": 25,
+  "exact_minimum_tie_count": 1
+}

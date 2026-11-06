@@ -28,7 +28,7 @@ Lệnh giảm mẫu toàn orthomosaic bằng BOX và giữ các pixel làm việ
 - `candidate_coordinates.csv` nối `candidate_id` với tọa độ pixel gốc trên trái và kinh độ, vĩ độ WGS 84. Tọa độ pixel liên tục theo mép pixel, với tâm pixel đầu tiên ở `(0.5, 0.5)`.
 - `summary.json` ghi thông số, số ứng viên theo từng bước và SHA-256. Đây là dấu hiệu hoàn thành toàn bộ lượt build.
 
-Git lưu cấu hình, mã và báo cáo cho từng cặp. Ảnh, database và tệp kết quả trung gian nằm ngoài commit.
+Git lưu mã, cấu hình, báo cáo và bản chụp output Rừng Sác đã xuất. Xem [database và audit](../experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac/) hoặc [matching, đánh giá và hình vùng phủ](../experiments/algo_1/testing/08_localization/runs/trials/rung_sac/).
 
 ## Matching và đánh giá 48 query
 

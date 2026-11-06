@@ -1,0 +1,39 @@
+{
+  "20": {
+    "query_count": 48,
+    "prediction_count": 48,
+    "failure_count": 0,
+    "denominator_includes_failures": true,
+    "failure_error": "inf",
+    "success_at_m": {
+      "10": {
+        "count": 0,
+        "denominator": 48,
+        "fraction": 0.0
+      },
+      "20": {
+        "count": 6,
+        "denominator": 48,
+        "fraction": 0.125
+      },
+      "50": {
+        "count": 9,
+        "denominator": 48,
+        "fraction": 0.1875
+      }
+    },
+    "all_queries": {
+      "mean_m": 242.49236178458943,
+      "median_m": 214.61008470909542,
+      "p90_m": 514.9926743630757,
+      "max_m": 594.2799941537363
+    },
+    "finite_only": {
+      "count": 48,
+      "mean_m": 242.49236178458943,
+      "median_m": 214.61008470909542,
+      "p90_m": 514.9926743630758,
+      "max_m": 594.2799941537363
+    }
+  }
+}

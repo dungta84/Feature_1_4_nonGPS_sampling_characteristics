@@ -1,0 +1,31 @@
+{
+  "image": "DJI_0307.JPG",
+  "source_sha256": "ee76f13f008d516e21d53e5f4e20afba93dbf10368c8ef36bc301a86913ab3a5",
+  "tau_s_px": 20,
+  "radius_px": 60.0,
+  "status": "matched",
+  "best_pair": {
+    "angle_ccw_deg": 270,
+    "query_id": 80,
+    "reference_id": 306,
+    "distance": 168.05591432135978
+  },
+  "exact_minimum_tie_count": 1,
+  "predicted_candidate_position": {
+    "reference_id": 306,
+    "work_ll_px": [
+      552.2868886654641,
+      2286.271749851828
+    ],
+    "orthomosaic_ul_px": [
+      5328.925173378675,
+      14585.510794741866
+    ],
+    "wgs84_lon_lat": [
+      106.87897934939234,
+      10.46135015114447
+    ]
+  },
+  "estimated_query_center": null,
+  "processing_error": null
+}

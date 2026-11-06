@@ -1,0 +1,390 @@
+{
+  "runs": {
+    "20": {
+      "status": "ready",
+      "reference": "Rung_Sac_demo.png",
+      "source_sha256": "214f2c04cdd1427552d2b88688379e6ba7942e3bd93f58b33c73e6b316b571f5",
+      "config": {
+        "tau_s_px": 20.0,
+        "radius_px": 80.0,
+        "ring_edges_px": [
+          0.0,
+          20.0,
+          40.0,
+          60.0,
+          80.0
+        ],
+        "sectors": 16,
+        "pixel_area_px2": 1,
+        "normalized": false,
+        "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+        "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+        "boundary": "disk intersect image; half-open r<R; no snapping",
+        "Phi": "clip((2G-R-B-5)/87,0,1)",
+        "g": "(.299R+.587G+.114B)/255"
+      },
+      "analysis_gsd_nominal_m": 0.2,
+      "grid": {
+        "native_size_wh": [
+          11183,
+          36644
+        ],
+        "analysis_size_wh": [
+          1159,
+          3798
+        ],
+        "northwest_lon_lat": [
+          106.87797031741076,
+          10.464083709235577
+        ],
+        "native_scale_deg": [
+          1.8934999999951088e-07,
+          1.8741600000001682e-07
+        ],
+        "analysis_spacing_m": [
+          0.20002331988253338,
+          0.20001034300210146
+        ]
+      },
+      "crs": "EPSG:4326",
+      "valid_analysis_pixel_count": 1593768,
+      "grid_steps_px": [
+        2,
+        1,
+        0.5
+      ],
+      "passes": [
+        {
+          "step_px": 2,
+          "candidate_count": 548,
+          "new_in_union": 548,
+          "union_count": 548,
+          "seed_count": 594,
+          "rejection_counts": {
+            "failed_exact_hull_distance_validation": 36
+          },
+          "seconds": 7.5274026000006415
+        },
+        {
+          "step_px": 1,
+          "candidate_count": 552,
+          "new_in_union": 7,
+          "union_count": 555,
+          "seed_count": 585,
+          "rejection_counts": {
+            "failed_exact_hull_distance_validation": 23
+          },
+          "seconds": 26.133406099999775
+        },
+        {
+          "step_px": 0.5,
+          "candidate_count": 555,
+          "new_in_union": 0,
+          "union_count": 555,
+          "seed_count": 592,
+          "rejection_counts": {
+            "failed_exact_hull_distance_validation": 24
+          },
+          "seconds": 110.65258050000011
+        }
+      ],
+      "canopy_hull_count": 331,
+      "raw_vertex_count": 555,
+      "supported_vertex_count": 365,
+      "support_rejections": {
+        "image_edge": 22,
+        "nodata": 168
+      },
+      "cluster_count": 217,
+      "chained_cluster_count": 12,
+      "largest_cluster_size": 8,
+      "descriptor_count": 217,
+      "nonzero_descriptor_count": 217,
+      "descriptor_dimension": 128,
+      "max_native_roundtrip_error_px": 3.712193574756384e-08,
+      "kernel_sha256": {
+        "experiments.algo_1.05_candidates.code.hull_distance_candidates": "94eb3e15547550274a9124554fdd73ec74428f0631ad6e25bb00b4521e56b53e",
+        "experiments.algo_1.05_candidates.code.filter_candidates": "b9d5b509e1b224007cdb364da55064f39eb6e0e209abd32f4a027c2c3683c702",
+        "experiments.algo_1.06_descriptor.code.descriptor": "843adb5797f1c01a2b65eaf342ad57828a55d71bf183f33103c31ea69d49acde",
+        "experiments.algo_1.07_matching.code.reference_database": "3adad50c6abf7c49b55d5a67678dbf0d48496195bc1e1fe41dfd2cb069a3c877"
+      },
+      "versions": {
+        "gvd-uav": "0.1.0",
+        "Pillow": "12.3.0",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "scikit-image": "0.26.0",
+        "shapely": "2.1.2"
+      },
+      "artifact_sha256": {
+        "database/metadata.json": "f78d206b76d6c4cf8d6f0044970e759c379da1ec9c0bca671b16de9780ca82bf",
+        "database/reference_candidates.csv": "a3ba9dc51c41ab6e542f41480e27e061aec18a4ce3c8364b755da9eaaf05716b",
+        "database/reference_descriptors.npz": "6e2fa79549792945214944b76383913297bb2545d3344349b32439696069234f",
+        "candidate_coordinates.csv": "1f6cac99573f2b9e246f9541b6295a26de80112770ffcf8844aba82789122cb2"
+      },
+      "elapsed_seconds": 167.84521190000123,
+      "coverage_within_16m_pct": 76.01815320674025,
+      "nearest_representative_p90_m": 21.49927551672007,
+      "run": "experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac/tau_s_20px_R_80px/run"
+    },
+    "40": {
+      "status": "ready",
+      "reference": "Rung_Sac_demo.png",
+      "source_sha256": "214f2c04cdd1427552d2b88688379e6ba7942e3bd93f58b33c73e6b316b571f5",
+      "config": {
+        "tau_s_px": 40.0,
+        "radius_px": 80.0,
+        "ring_edges_px": [
+          0.0,
+          20.0,
+          40.0,
+          60.0,
+          80.0
+        ],
+        "sectors": 16,
+        "pixel_area_px2": 1,
+        "normalized": false,
+        "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+        "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+        "boundary": "disk intersect image; half-open r<R; no snapping",
+        "Phi": "clip((2G-R-B-5)/87,0,1)",
+        "g": "(.299R+.587G+.114B)/255"
+      },
+      "analysis_gsd_nominal_m": 0.2,
+      "grid": {
+        "native_size_wh": [
+          11183,
+          36644
+        ],
+        "analysis_size_wh": [
+          1159,
+          3798
+        ],
+        "northwest_lon_lat": [
+          106.87797031741076,
+          10.464083709235577
+        ],
+        "native_scale_deg": [
+          1.8934999999951088e-07,
+          1.8741600000001682e-07
+        ],
+        "analysis_spacing_m": [
+          0.20002331988253338,
+          0.20001034300210146
+        ]
+      },
+      "crs": "EPSG:4326",
+      "valid_analysis_pixel_count": 1593768,
+      "grid_steps_px": [
+        2,
+        1,
+        0.5
+      ],
+      "passes": [
+        {
+          "step_px": 2,
+          "candidate_count": 548,
+          "new_in_union": 548,
+          "union_count": 548,
+          "seed_count": 594,
+          "rejection_counts": {
+            "failed_exact_hull_distance_validation": 36
+          },
+          "seconds": 7.5258430999992925
+        },
+        {
+          "step_px": 1,
+          "candidate_count": 552,
+          "new_in_union": 7,
+          "union_count": 555,
+          "seed_count": 585,
+          "rejection_counts": {
+            "failed_exact_hull_distance_validation": 23
+          },
+          "seconds": 26.172801400000026
+        },
+        {
+          "step_px": 0.5,
+          "candidate_count": 555,
+          "new_in_union": 0,
+          "union_count": 555,
+          "seed_count": 592,
+          "rejection_counts": {
+            "failed_exact_hull_distance_validation": 24
+          },
+          "seconds": 110.67726099999982
+        }
+      ],
+      "canopy_hull_count": 331,
+      "raw_vertex_count": 555,
+      "supported_vertex_count": 365,
+      "support_rejections": {
+        "image_edge": 22,
+        "nodata": 168
+      },
+      "cluster_count": 124,
+      "chained_cluster_count": 24,
+      "largest_cluster_size": 20,
+      "descriptor_count": 124,
+      "nonzero_descriptor_count": 124,
+      "descriptor_dimension": 128,
+      "max_native_roundtrip_error_px": 3.712193574756384e-08,
+      "kernel_sha256": {
+        "experiments.algo_1.05_candidates.code.hull_distance_candidates": "94eb3e15547550274a9124554fdd73ec74428f0631ad6e25bb00b4521e56b53e",
+        "experiments.algo_1.05_candidates.code.filter_candidates": "b9d5b509e1b224007cdb364da55064f39eb6e0e209abd32f4a027c2c3683c702",
+        "experiments.algo_1.06_descriptor.code.descriptor": "843adb5797f1c01a2b65eaf342ad57828a55d71bf183f33103c31ea69d49acde",
+        "experiments.algo_1.07_matching.code.reference_database": "3adad50c6abf7c49b55d5a67678dbf0d48496195bc1e1fe41dfd2cb069a3c877"
+      },
+      "versions": {
+        "gvd-uav": "0.1.0",
+        "Pillow": "12.3.0",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "scikit-image": "0.26.0",
+        "shapely": "2.1.2"
+      },
+      "artifact_sha256": {
+        "database/metadata.json": "6aeb5d5d8e5a20be3875fd31b4de679f5dce898c6754fd3e461abeae5a29340e",
+        "database/reference_candidates.csv": "2d5fe4bd0cf280db90fc6753911a05c23cd1fe37c1e1d911ea05b0a09e3a71c0",
+        "database/reference_descriptors.npz": "6f1cf73fb8d539b069cff9ef86580ee19d40ac375299f5a4c963ca553f746b46",
+        "candidate_coordinates.csv": "a0ede215f84cb0b47165bf6b05b8b9bda783064f18b85c3819f8fe75d9d89e1e"
+      },
+      "elapsed_seconds": 167.86631340000076,
+      "coverage_within_16m_pct": 72.18108281757445,
+      "nearest_representative_p90_m": 22.796513456490278,
+      "run": "experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac/tau_s_40px_R_80px/run"
+    },
+    "80": {
+      "status": "ready",
+      "reference": "Rung_Sac_demo.png",
+      "source_sha256": "214f2c04cdd1427552d2b88688379e6ba7942e3bd93f58b33c73e6b316b571f5",
+      "config": {
+        "tau_s_px": 80.0,
+        "radius_px": 80.0,
+        "ring_edges_px": [
+          0.0,
+          20.0,
+          40.0,
+          60.0,
+          80.0
+        ],
+        "sectors": 16,
+        "pixel_area_px2": 1,
+        "normalized": false,
+        "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+        "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+        "boundary": "disk intersect image; half-open r<R; no snapping",
+        "Phi": "clip((2G-R-B-5)/87,0,1)",
+        "g": "(.299R+.587G+.114B)/255"
+      },
+      "analysis_gsd_nominal_m": 0.2,
+      "grid": {
+        "native_size_wh": [
+          11183,
+          36644
+        ],
+        "analysis_size_wh": [
+          1159,
+          3798
+        ],
+        "northwest_lon_lat": [
+          106.87797031741076,
+          10.464083709235577
+        ],
+        "native_scale_deg": [
+          1.8934999999951088e-07,
+          1.8741600000001682e-07
+        ],
+        "analysis_spacing_m": [
+          0.20002331988253338,
+          0.20001034300210146
+        ]
+      },
+      "crs": "EPSG:4326",
+      "valid_analysis_pixel_count": 1593768,
+      "grid_steps_px": [
+        2,
+        1,
+        0.5
+      ],
+      "passes": [
+        {
+          "step_px": 2,
+          "candidate_count": 548,
+          "new_in_union": 548,
+          "union_count": 548,
+          "seed_count": 594,
+          "rejection_counts": {
+            "failed_exact_hull_distance_validation": 36
+          },
+          "seconds": 7.873827899999924
+        },
+        {
+          "step_px": 1,
+          "candidate_count": 552,
+          "new_in_union": 7,
+          "union_count": 555,
+          "seed_count": 585,
+          "rejection_counts": {
+            "failed_exact_hull_distance_validation": 23
+          },
+          "seconds": 27.45196129999931
+        },
+        {
+          "step_px": 0.5,
+          "candidate_count": 555,
+          "new_in_union": 0,
+          "union_count": 555,
+          "seed_count": 592,
+          "rejection_counts": {
+            "failed_exact_hull_distance_validation": 24
+          },
+          "seconds": 105.1762506999994
+        }
+      ],
+      "canopy_hull_count": 331,
+      "raw_vertex_count": 555,
+      "supported_vertex_count": 365,
+      "support_rejections": {
+        "image_edge": 22,
+        "nodata": 168
+      },
+      "cluster_count": 9,
+      "chained_cluster_count": 5,
+      "largest_cluster_size": 178,
+      "descriptor_count": 9,
+      "nonzero_descriptor_count": 9,
+      "descriptor_dimension": 128,
+      "max_native_roundtrip_error_px": 3.528657543938607e-08,
+      "kernel_sha256": {
+        "experiments.algo_1.05_candidates.code.hull_distance_candidates": "94eb3e15547550274a9124554fdd73ec74428f0631ad6e25bb00b4521e56b53e",
+        "experiments.algo_1.05_candidates.code.filter_candidates": "b9d5b509e1b224007cdb364da55064f39eb6e0e209abd32f4a027c2c3683c702",
+        "experiments.algo_1.06_descriptor.code.descriptor": "843adb5797f1c01a2b65eaf342ad57828a55d71bf183f33103c31ea69d49acde",
+        "experiments.algo_1.07_matching.code.reference_database": "3adad50c6abf7c49b55d5a67678dbf0d48496195bc1e1fe41dfd2cb069a3c877"
+      },
+      "versions": {
+        "gvd-uav": "0.1.0",
+        "Pillow": "12.3.0",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "scikit-image": "0.26.0",
+        "shapely": "2.1.2"
+      },
+      "artifact_sha256": {
+        "database/metadata.json": "3467234cdd18fbc610b4b691dbb6586537b9bc84cee5859f0d45fea94e919390",
+        "database/reference_candidates.csv": "93b5082d2266ef63c103f3624102d02963cd1e8279c918a8e578c0235641b216",
+        "database/reference_descriptors.npz": "7f970df93e88aa67cf03a0b7d5115c2ae661b79ff653d7dd0037c17ceaae2f6c",
+        "candidate_coordinates.csv": "b772db81399d18c3e5c42e62cad158a8a1c0eea06db2997fe8b8d07dbe2f59a0"
+      },
+      "elapsed_seconds": 159.60481509999954,
+      "coverage_within_16m_pct": 11.354852149120825,
+      "nearest_representative_p90_m": 60.9632295271891,
+      "run": "experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac/tau_s_80px_R_80px/run_2"
+    }
+  },
+  "shared_identical_descriptors": {
+    "20-40": 117,
+    "20-80": 6,
+    "40-80": 5
+  }
+}

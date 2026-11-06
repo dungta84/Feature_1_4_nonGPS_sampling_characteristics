@@ -1,0 +1,49 @@
+{
+  "reference_sha256": "214f2c04cdd1427552d2b88688379e6ba7942e3bd93f58b33c73e6b316b571f5",
+  "angles_ccw_deg": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "weights": [
+    1.0,
+    0.5
+  ],
+  "top_k": 5,
+  "taus_px": [
+    20
+  ],
+  "radius_px": 60.0,
+  "reference_grid": {
+    "native_size_wh": [
+      11183,
+      36644
+    ],
+    "analysis_size_wh": [
+      1159,
+      3798
+    ],
+    "northwest_lon_lat": [
+      106.87797031741076,
+      10.464083709235577
+    ],
+    "native_scale_deg": [
+      1.8934999999951088e-07,
+      1.8741600000001682e-07
+    ],
+    "analysis_spacing_m": [
+      0.20002331988253338,
+      0.20001034300210146
+    ]
+  },
+  "audit_sha256": "fe768e8af5b25b5b453594e6cd3368a12611fde32dacb3fe41684f9946420244",
+  "reference_artifact_sha256": {
+    "20": {
+      "database/metadata.json": "a2d0dc6a2f73fc19b9de387849ef022e7cfd1f262df3658fd8e35b4af112ef55",
+      "database/reference_candidates.csv": "9e58b97446ed3d2ce05baabbafb030e59a28fbdaec01f8987d1d132468168247",
+      "database/reference_descriptors.npz": "d1b21eae25f17c422ece523de88aefd6bf95e32320f7074b1f44fd7ea0c817ab",
+      "candidate_coordinates.csv": "42d7a88aa3e90b4c2d877cf00d114b1e9d29ef3c29abc7616d978a13b0d946b2"
+    }
+  }
+}

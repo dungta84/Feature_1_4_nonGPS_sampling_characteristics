@@ -1,0 +1,3946 @@
+{
+  "config": {
+    "tau_s_px": 20.0,
+    "radius_px": 60.0,
+    "ring_edges_px": [
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0
+    ],
+    "sectors": 16,
+    "pixel_area_px2": 1,
+    "normalized": false,
+    "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+    "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+    "boundary": "disk intersect image; half-open r<R; no snapping",
+    "Phi": "clip((2G-R-B-5)/87,0,1)",
+    "g": "(.299R+.587G+.114B)/255"
+  },
+  "reference_image_id": "Rung_Sac_demo.png",
+  "image_size_wh": [
+    1159,
+    3798
+  ],
+  "source_sha256": "214f2c04cdd1427552d2b88688379e6ba7942e3bd93f58b33c73e6b316b571f5",
+  "schema_version": 1,
+  "complete": true,
+  "count": 244,
+  "dimension": 128,
+  "candidate_order": [
+    9,
+    11,
+    18,
+    19,
+    23,
+    30,
+    35,
+    40,
+    41,
+    44,
+    46,
+    49,
+    51,
+    53,
+    54,
+    56,
+    62,
+    63,
+    64,
+    65,
+    67,
+    69,
+    73,
+    74,
+    77,
+    78,
+    87,
+    89,
+    92,
+    94,
+    95,
+    99,
+    103,
+    104,
+    106,
+    107,
+    108,
+    112,
+    116,
+    117,
+    119,
+    121,
+    125,
+    126,
+    128,
+    130,
+    131,
+    134,
+    135,
+    137,
+    142,
+    147,
+    149,
+    150,
+    151,
+    153,
+    154,
+    156,
+    157,
+    160,
+    167,
+    169,
+    171,
+    172,
+    174,
+    175,
+    181,
+    187,
+    190,
+    193,
+    194,
+    196,
+    197,
+    199,
+    200,
+    202,
+    205,
+    206,
+    209,
+    213,
+    214,
+    216,
+    217,
+    225,
+    227,
+    228,
+    229,
+    234,
+    235,
+    236,
+    237,
+    238,
+    240,
+    243,
+    244,
+    249,
+    252,
+    254,
+    255,
+    256,
+    259,
+    261,
+    262,
+    264,
+    265,
+    267,
+    270,
+    271,
+    272,
+    273,
+    274,
+    276,
+    277,
+    278,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290,
+    291,
+    294,
+    295,
+    297,
+    301,
+    302,
+    303,
+    306,
+    307,
+    308,
+    310,
+    311,
+    312,
+    313,
+    314,
+    320,
+    321,
+    322,
+    324,
+    326,
+    327,
+    329,
+    330,
+    331,
+    332,
+    335,
+    336,
+    338,
+    341,
+    344,
+    350,
+    352,
+    353,
+    355,
+    356,
+    358,
+    359,
+    362,
+    365,
+    368,
+    370,
+    373,
+    374,
+    375,
+    377,
+    384,
+    386,
+    387,
+    392,
+    393,
+    394,
+    397,
+    399,
+    400,
+    401,
+    402,
+    405,
+    406,
+    408,
+    409,
+    413,
+    414,
+    415,
+    416,
+    418,
+    419,
+    420,
+    421,
+    423,
+    427,
+    428,
+    429,
+    432,
+    435,
+    437,
+    439,
+    440,
+    443,
+    444,
+    445,
+    448,
+    450,
+    451,
+    455,
+    456,
+    457,
+    459,
+    463,
+    464,
+    467,
+    468,
+    472,
+    475,
+    477,
+    478,
+    480,
+    482,
+    484,
+    486,
+    487,
+    488,
+    490,
+    492,
+    493,
+    495,
+    497,
+    501,
+    506,
+    508,
+    509,
+    510,
+    512,
+    518,
+    519,
+    520,
+    521,
+    522,
+    523,
+    527,
+    532,
+    536,
+    542,
+    552
+  ],
+  "georeferenced": false,
+  "coordinate_units": "pixels",
+  "crs": null,
+  "candidate_records": [
+    {
+      "candidate_id": 9,
+      "center_px": [
+        72.80547413219988,
+        3645.670634051638
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          111,
+          246,
+          258
+        ]
+      }
+    },
+    {
+      "candidate_id": 11,
+      "center_px": [
+        88.74223359684055,
+        3593.71489120978
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          101,
+          182,
+          302
+        ]
+      }
+    },
+    {
+      "candidate_id": 18,
+      "center_px": [
+        121.87125402842115,
+        3515.5763493466793
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          45,
+          101,
+          146
+        ]
+      }
+    },
+    {
+      "candidate_id": 19,
+      "center_px": [
+        122.01845747727288,
+        3662.9666452471415
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          111,
+          121,
+          230
+        ]
+      }
+    },
+    {
+      "candidate_id": 23,
+      "center_px": [
+        135.00000000000009,
+        3623.175444679663
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          167,
+          182,
+          230
+        ]
+      }
+    },
+    {
+      "candidate_id": 30,
+      "center_px": [
+        140.7910755117998,
+        3556.8411178946058
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          146,
+          182,
+          200
+        ]
+      }
+    },
+    {
+      "candidate_id": 35,
+      "center_px": [
+        150.80763398186434,
+        3495.166885242541
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          45,
+          127,
+          146
+        ]
+      }
+    },
+    {
+      "candidate_id": 40,
+      "center_px": [
+        160.51334391972503,
+        3672.248442904568
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          121,
+          128,
+          230
+        ]
+      }
+    },
+    {
+      "candidate_id": 41,
+      "center_px": [
+        167.47894804104922,
+        3364.068405354809
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          45,
+          83,
+          171
+        ]
+      }
+    },
+    {
+      "candidate_id": 44,
+      "center_px": [
+        171.5521112478261,
+        3256.302218571191
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          83,
+          175,
+          253
+        ]
+      }
+    },
+    {
+      "candidate_id": 46,
+      "center_px": [
+        172.4798628961378,
+        3217.148081148827
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          176,
+          187,
+          213
+        ]
+      }
+    },
+    {
+      "candidate_id": 49,
+      "center_px": [
+        174.0016567087077,
+        3306.8962120838282
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          83,
+          175,
+          178
+        ]
+      }
+    },
+    {
+      "candidate_id": 51,
+      "center_px": [
+        178.4944966613365,
+        3658.084960730658
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          17,
+          128,
+          167
+        ]
+      }
+    },
+    {
+      "candidate_id": 53,
+      "center_px": [
+        184.67212977303822,
+        3457.4929824781707
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          45,
+          127,
+          142
+        ]
+      }
+    },
+    {
+      "candidate_id": 54,
+      "center_px": [
+        186.29292896375887,
+        3403.806004568778
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          45,
+          142,
+          171
+        ]
+      }
+    },
+    {
+      "candidate_id": 56,
+      "center_px": [
+        193.07101747050595,
+        3588.119322571922
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          22,
+          167,
+          189
+        ]
+      }
+    },
+    {
+      "candidate_id": 62,
+      "center_px": [
+        206.1351216161413,
+        3546.1703792563853
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          22,
+          127,
+          200
+        ]
+      }
+    },
+    {
+      "candidate_id": 63,
+      "center_px": [
+        210.52640440411395,
+        3184.044756781283
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          81,
+          176,
+          228
+        ]
+      }
+    },
+    {
+      "candidate_id": 64,
+      "center_px": [
+        210.60970142313872,
+        3623.6904226207052
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          17,
+          22,
+          167
+        ]
+      }
+    },
+    {
+      "candidate_id": 65,
+      "center_px": [
+        211.0879170989701,
+        3210.0930163538055
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          176,
+          187,
+          228
+        ]
+      }
+    },
+    {
+      "candidate_id": 67,
+      "center_px": [
+        213.81734413062475,
+        3382.932655869375
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          118,
+          142,
+          171
+        ]
+      }
+    },
+    {
+      "candidate_id": 69,
+      "center_px": [
+        220.15966791378062,
+        3478.253301957815
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          127,
+          142,
+          155
+        ]
+      }
+    },
+    {
+      "candidate_id": 73,
+      "center_px": [
+        224.0227744249485,
+        3274.0683232748447
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          178,
+          181,
+          187
+        ]
+      }
+    },
+    {
+      "candidate_id": 74,
+      "center_px": [
+        225.89328722247672,
+        3091.4567823285824
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          81,
+          136,
+          152
+        ]
+      }
+    },
+    {
+      "candidate_id": 77,
+      "center_px": [
+        227.45112275103565,
+        3320.391713894194
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          118,
+          178,
+          181
+        ]
+      }
+    },
+    {
+      "candidate_id": 78,
+      "center_px": [
+        230.17654247102257,
+        2897.8738706176728
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          91,
+          259,
+          327
+        ]
+      }
+    },
+    {
+      "candidate_id": 87,
+      "center_px": [
+        242.32581845708722,
+        3050.3258184570873
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          93,
+          136,
+          270
+        ]
+      }
+    },
+    {
+      "candidate_id": 89,
+      "center_px": [
+        242.58274078812468,
+        3113.2702226446377
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          81,
+          147,
+          152
+        ]
+      }
+    },
+    {
+      "candidate_id": 92,
+      "center_px": [
+        252.11179208874387,
+        3176.805184578239
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          81,
+          172,
+          228
+        ]
+      }
+    },
+    {
+      "candidate_id": 94,
+      "center_px": [
+        262.65275388664566,
+        2989.3000594477294
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          93,
+          98,
+          125
+        ]
+      }
+    },
+    {
+      "candidate_id": 95,
+      "center_px": [
+        263.7210001879321,
+        3410.856655837322
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          118,
+          142,
+          145
+        ]
+      }
+    },
+    {
+      "candidate_id": 99,
+      "center_px": [
+        266.10329975907285,
+        3222.4900291335057
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          126,
+          172,
+          226
+        ]
+      }
+    },
+    {
+      "candidate_id": 103,
+      "center_px": [
+        269.8865715230901,
+        3163.279755828458
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          81,
+          147,
+          172
+        ]
+      }
+    },
+    {
+      "candidate_id": 104,
+      "center_px": [
+        271.0004987218366,
+        2971.08192136311
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          93,
+          98,
+          188
+        ]
+      }
+    },
+    {
+      "candidate_id": 106,
+      "center_px": [
+        273.76711876231343,
+        2877.8055969197526
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          75,
+          259,
+          324
+        ]
+      }
+    },
+    {
+      "candidate_id": 107,
+      "center_px": [
+        275.9993462570958,
+        3624.4373901112963
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          8,
+          17,
+          22
+        ]
+      }
+    },
+    {
+      "candidate_id": 108,
+      "center_px": [
+        276.9999999999999,
+        2784.4925315900314
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          75,
+          102,
+          114
+        ]
+      }
+    },
+    {
+      "candidate_id": 112,
+      "center_px": [
+        278.6786915676944,
+        3113.6583367162134
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          68,
+          147,
+          152
+        ]
+      }
+    },
+    {
+      "candidate_id": 116,
+      "center_px": [
+        283.28144433684656,
+        3465.600080135624
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          22,
+          142,
+          145
+        ]
+      }
+    },
+    {
+      "candidate_id": 117,
+      "center_px": [
+        285.6055534192174,
+        2615.6666706723063
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          73,
+          134,
+          209
+        ]
+      }
+    },
+    {
+      "candidate_id": 119,
+      "center_px": [
+        292.0681494543374,
+        2679.197246150066
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          104,
+          170,
+          199
+        ]
+      }
+    },
+    {
+      "candidate_id": 121,
+      "center_px": [
+        294.70184389090633,
+        2773.301229260604
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          75,
+          114,
+          264
+        ]
+      }
+    },
+    {
+      "candidate_id": 125,
+      "center_px": [
+        302.5104076400857,
+        3302.5104076400853
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          126,
+          132,
+          251
+        ]
+      }
+    },
+    {
+      "candidate_id": 126,
+      "center_px": [
+        302.5181839840594,
+        3369.481816015941
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          118,
+          132,
+          269
+        ]
+      }
+    },
+    {
+      "candidate_id": 128,
+      "center_px": [
+        304.27026275451135,
+        3133.29270299809
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          68,
+          147,
+          283
+        ]
+      }
+    },
+    {
+      "candidate_id": 130,
+      "center_px": [
+        305.2971011593273,
+        2753.6425187305476
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          114,
+          264,
+          265
+        ]
+      }
+    },
+    {
+      "candidate_id": 131,
+      "center_px": [
+        306.28054155048767,
+        2721.152998495467
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          104,
+          170,
+          265
+        ]
+      }
+    },
+    {
+      "candidate_id": 134,
+      "center_px": [
+        311.68750000000006,
+        2954.6875
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          93,
+          107,
+          188
+        ]
+      }
+    },
+    {
+      "candidate_id": 135,
+      "center_px": [
+        311.81697509713126,
+        2540.765366541443
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          26,
+          73,
+          185
+        ]
+      }
+    },
+    {
+      "candidate_id": 137,
+      "center_px": [
+        317.72023984943667,
+        3337.47024066197
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          160,
+          251,
+          269
+        ]
+      }
+    },
+    {
+      "candidate_id": 142,
+      "center_px": [
+        323.59510417171094,
+        3459.717409424436
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          22,
+          145,
+          266
+        ]
+      }
+    },
+    {
+      "candidate_id": 147,
+      "center_px": [
+        328.0132221502889,
+        3160.06417501264
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          148,
+          172,
+          283
+        ]
+      }
+    },
+    {
+      "candidate_id": 149,
+      "center_px": [
+        328.40437451417426,
+        3180.901980021898
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          148,
+          172,
+          262
+        ]
+      }
+    },
+    {
+      "candidate_id": 150,
+      "center_px": [
+        330.0716277771852,
+        2781.7301421296793
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          66,
+          75,
+          264
+        ]
+      }
+    },
+    {
+      "candidate_id": 151,
+      "center_px": [
+        332.47366493826587,
+        3426.473711047869
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          28,
+          145,
+          266
+        ]
+      }
+    },
+    {
+      "candidate_id": 153,
+      "center_px": [
+        332.92162245374055,
+        2908.5414620583947
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          107,
+          123,
+          188
+        ]
+      }
+    },
+    {
+      "candidate_id": 154,
+      "center_px": [
+        333.25958757459546,
+        3225.662168273171
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          77,
+          122,
+          168
+        ]
+      }
+    },
+    {
+      "candidate_id": 156,
+      "center_px": [
+        334.5500040413589,
+        3370.757959221618
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          28,
+          145,
+          160
+        ]
+      }
+    },
+    {
+      "candidate_id": 157,
+      "center_px": [
+        338.39244080948777,
+        3130.8473105273906
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          68,
+          148,
+          283
+        ]
+      }
+    },
+    {
+      "candidate_id": 160,
+      "center_px": [
+        339.67858602706286,
+        2825.429764034309
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          75,
+          123,
+          221
+        ]
+      }
+    },
+    {
+      "candidate_id": 167,
+      "center_px": [
+        352.26467855958373,
+        3006.7351266183464
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          68,
+          93,
+          144
+        ]
+      }
+    },
+    {
+      "candidate_id": 169,
+      "center_px": [
+        353.7839297536431,
+        3315.9966823818045
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          77,
+          135,
+          160
+        ]
+      }
+    },
+    {
+      "candidate_id": 171,
+      "center_px": [
+        357.1703633076468,
+        2639.206605761879
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          49,
+          106,
+          134
+        ]
+      }
+    },
+    {
+      "candidate_id": 172,
+      "center_px": [
+        357.3212002188447,
+        3458.535759956231
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          22,
+          266,
+          328
+        ]
+      }
+    },
+    {
+      "candidate_id": 174,
+      "center_px": [
+        358.91371416735285,
+        3195.300681266038
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          77,
+          148,
+          262
+        ]
+      }
+    },
+    {
+      "candidate_id": 175,
+      "center_px": [
+        359.77388185118673,
+        2535.2520371065343
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          26,
+          49,
+          73
+        ]
+      }
+    },
+    {
+      "candidate_id": 181,
+      "center_px": [
+        364.5,
+        2881.5
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          55,
+          107,
+          123
+        ]
+      }
+    },
+    {
+      "candidate_id": 187,
+      "center_px": [
+        366.4748701816335,
+        2366.262707991009
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          74,
+          277,
+          320
+        ]
+      }
+    },
+    {
+      "candidate_id": 190,
+      "center_px": [
+        371.82899238530786,
+        3062.7606995978185
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          52,
+          68,
+          144
+        ]
+      }
+    },
+    {
+      "candidate_id": 193,
+      "center_px": [
+        375.9126101724114,
+        3113.8501238056324
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          52,
+          68,
+          148
+        ]
+      }
+    },
+    {
+      "candidate_id": 194,
+      "center_px": [
+        377.8827249068829,
+        2172.0108873216273
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          169,
+          198,
+          220
+        ]
+      }
+    },
+    {
+      "candidate_id": 196,
+      "center_px": [
+        378.2959551975305,
+        3549.9207871809476
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          22,
+          60,
+          108
+        ]
+      }
+    },
+    {
+      "candidate_id": 197,
+      "center_px": [
+        379.2240479820499,
+        3572.7162909395047
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          8,
+          22,
+          108
+        ]
+      }
+    },
+    {
+      "candidate_id": 199,
+      "center_px": [
+        381.2845087106773,
+        2518.578851827919
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          26,
+          49,
+          164
+        ]
+      }
+    },
+    {
+      "candidate_id": 200,
+      "center_px": [
+        381.7122485871845,
+        2985.8079271191336
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          99,
+          107,
+          154
+        ]
+      }
+    },
+    {
+      "candidate_id": 202,
+      "center_px": [
+        384.6688909553061,
+        2825.8259935202977
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          55,
+          66,
+          221
+        ]
+      }
+    },
+    {
+      "candidate_id": 205,
+      "center_px": [
+        390.4711486787578,
+        2428.488071822434
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          26,
+          196,
+          229
+        ]
+      }
+    },
+    {
+      "candidate_id": 206,
+      "center_px": [
+        391.49700545105844,
+        2699.5029945489414
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          66,
+          69,
+          106
+        ]
+      }
+    },
+    {
+      "candidate_id": 209,
+      "center_px": [
+        402.3849558608385,
+        2463.063983634112
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          26,
+          164,
+          229
+        ]
+      }
+    },
+    {
+      "candidate_id": 213,
+      "center_px": [
+        405.96729625125494,
+        2913.951966756615
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          16,
+          99,
+          107
+        ]
+      }
+    },
+    {
+      "candidate_id": 214,
+      "center_px": [
+        407.18611619429515,
+        3333.8467248201996
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          28,
+          77,
+          192
+        ]
+      }
+    },
+    {
+      "candidate_id": 216,
+      "center_px": [
+        410.8350877607065,
+        3201.045175521413
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          53,
+          77,
+          148
+        ]
+      }
+    },
+    {
+      "candidate_id": 217,
+      "center_px": [
+        413.0005615843359,
+        2208.947290965981
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          32,
+          59,
+          198
+        ]
+      }
+    },
+    {
+      "candidate_id": 225,
+      "center_px": [
+        425.39460177571414,
+        2150.322185360094
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          32,
+          97,
+          220
+        ]
+      }
+    },
+    {
+      "candidate_id": 227,
+      "center_px": [
+        426.629851853331,
+        2099.4812154855076
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          41,
+          85,
+          97
+        ]
+      }
+    },
+    {
+      "candidate_id": 228,
+      "center_px": [
+        426.68935269263073,
+        3032.8315930221024
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          71,
+          141,
+          144
+        ]
+      }
+    },
+    {
+      "candidate_id": 229,
+      "center_px": [
+        427.11797294533636,
+        2535.794197483115
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          157,
+          164,
+          216
+        ]
+      }
+    },
+    {
+      "candidate_id": 234,
+      "center_px": [
+        432.3304367201184,
+        2236.5206500935687
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          32,
+          59,
+          112
+        ]
+      }
+    },
+    {
+      "candidate_id": 235,
+      "center_px": [
+        432.9240896938896,
+        2076.14516343421
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          41,
+          85,
+          110
+        ]
+      }
+    },
+    {
+      "candidate_id": 236,
+      "center_px": [
+        433.5047566450991,
+        2470.221250834142
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          164,
+          177,
+          229
+        ]
+      }
+    },
+    {
+      "candidate_id": 237,
+      "center_px": [
+        434.45335066967124,
+        1997.672445633807
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          42,
+          110,
+          113
+        ]
+      }
+    },
+    {
+      "candidate_id": 238,
+      "center_px": [
+        434.74306090566995,
+        3286.2569390943304
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          53,
+          77,
+          192
+        ]
+      }
+    },
+    {
+      "candidate_id": 240,
+      "center_px": [
+        437.99999999999994,
+        2985.4841602062847
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          99,
+          141,
+          154
+        ]
+      }
+    },
+    {
+      "candidate_id": 243,
+      "center_px": [
+        443.5957552975225,
+        2439.785357056114
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          215,
+          229,
+          235
+        ]
+      }
+    },
+    {
+      "candidate_id": 244,
+      "center_px": [
+        443.708473124741,
+        2397.194216606042
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          21,
+          196,
+          235
+        ]
+      }
+    },
+    {
+      "candidate_id": 249,
+      "center_px": [
+        446.65569415042086,
+        2649.6556941504205
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          69,
+          106,
+          201
+        ]
+      }
+    },
+    {
+      "candidate_id": 252,
+      "center_px": [
+        453.60440908098786,
+        2296.7165953917056
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          59,
+          74,
+          87
+        ]
+      }
+    },
+    {
+      "candidate_id": 254,
+      "center_px": [
+        459.39511849683566,
+        2597.987507664278
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          49,
+          157,
+          201
+        ]
+      }
+    },
+    {
+      "candidate_id": 255,
+      "center_px": [
+        459.44809749829005,
+        2770.4471995417284
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          55,
+          69,
+          179
+        ]
+      }
+    },
+    {
+      "candidate_id": 256,
+      "center_px": [
+        459.7840826562763,
+        1990.2757193338057
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          42,
+          89,
+          110
+        ]
+      }
+    },
+    {
+      "candidate_id": 259,
+      "center_px": [
+        474.98437289477226,
+        2477.0
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          177,
+          263,
+          268
+        ]
+      }
+    },
+    {
+      "candidate_id": 261,
+      "center_px": [
+        478.9994015224688,
+        2502.1023125741617
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          177,
+          206,
+          216
+        ]
+      }
+    },
+    {
+      "candidate_id": 262,
+      "center_px": [
+        479.39286011852516,
+        3164.385717941383
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          52,
+          53,
+          190
+        ]
+      }
+    },
+    {
+      "candidate_id": 264,
+      "center_px": [
+        480.7386834042985,
+        2066.6975530553304
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          41,
+          89,
+          110
+        ]
+      }
+    },
+    {
+      "candidate_id": 265,
+      "center_px": [
+        480.8515123333527,
+        3116.3801989272188
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          52,
+          71,
+          161
+        ]
+      }
+    },
+    {
+      "candidate_id": 267,
+      "center_px": [
+        482.32094977267,
+        2582.5037711188206
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          157,
+          201,
+          223
+        ]
+      }
+    },
+    {
+      "candidate_id": 270,
+      "center_px": [
+        484.85256924263365,
+        2418.8525692426338
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          21,
+          215,
+          235
+        ]
+      }
+    },
+    {
+      "candidate_id": 271,
+      "center_px": [
+        485.48132343245936,
+        1682.8623912626206
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          63,
+          129,
+          156
+        ]
+      }
+    },
+    {
+      "candidate_id": 272,
+      "center_px": [
+        486.78309324018915,
+        1745.3882251938983
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          20,
+          129,
+          153
+        ]
+      }
+    },
+    {
+      "candidate_id": 273,
+      "center_px": [
+        487.36911954611685,
+        2538.94100853392
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          157,
+          206,
+          216
+        ]
+      }
+    },
+    {
+      "candidate_id": 274,
+      "center_px": [
+        488.0516765328341,
+        2815.020603499572
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          16,
+          55,
+          179
+        ]
+      }
+    },
+    {
+      "candidate_id": 276,
+      "center_px": [
+        489.9249460950982,
+        2690.0761919399406
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          54,
+          69,
+          234
+        ]
+      }
+    },
+    {
+      "candidate_id": 277,
+      "center_px": [
+        491.97722557505165,
+        3035.068323274845
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          71,
+          90,
+          141
+        ]
+      }
+    },
+    {
+      "candidate_id": 278,
+      "center_px": [
+        492.03627250890463,
+        2238.834541982194
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          32,
+          87,
+          112
+        ]
+      }
+    },
+    {
+      "candidate_id": 284,
+      "center_px": [
+        498.57698035635457,
+        2741.2279163641924
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          48,
+          54,
+          179
+        ]
+      }
+    },
+    {
+      "candidate_id": 285,
+      "center_px": [
+        499.32505994609625,
+        1648.0137379072212
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          36,
+          63,
+          156
+        ]
+      }
+    },
+    {
+      "candidate_id": 286,
+      "center_px": [
+        500.47490137957607,
+        2648.8366317374475
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          47,
+          201,
+          234
+        ]
+      }
+    },
+    {
+      "candidate_id": 287,
+      "center_px": [
+        502.61245597786126,
+        1975.611741538852
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          42,
+          89,
+          208
+        ]
+      }
+    },
+    {
+      "candidate_id": 288,
+      "center_px": [
+        505.3416534629588,
+        2592.1699079256614
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          47,
+          201,
+          223
+        ]
+      }
+    },
+    {
+      "candidate_id": 289,
+      "center_px": [
+        510.0,
+        2494.684219471187
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          12,
+          206,
+          268
+        ]
+      }
+    },
+    {
+      "candidate_id": 290,
+      "center_px": [
+        512.0013025138553,
+        2065.646985081014
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          41,
+          89,
+          222
+        ]
+      }
+    },
+    {
+      "candidate_id": 291,
+      "center_px": [
+        516.1451134924532,
+        1922.1642519271543
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          20,
+          42,
+          208
+        ]
+      }
+    },
+    {
+      "candidate_id": 294,
+      "center_px": [
+        517.5,
+        2663.5
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          47,
+          54,
+          72
+        ]
+      }
+    },
+    {
+      "candidate_id": 295,
+      "center_px": [
+        518.6955769525088,
+        2802.695576952509
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          48,
+          105,
+          179
+        ]
+      }
+    },
+    {
+      "candidate_id": 297,
+      "center_px": [
+        528.4787653511329,
+        2502.41320111678
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          12,
+          14,
+          206
+        ]
+      }
+    },
+    {
+      "candidate_id": 301,
+      "center_px": [
+        542.4148833049928,
+        2571.5827017444176
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          14,
+          47,
+          223
+        ]
+      }
+    },
+    {
+      "candidate_id": 302,
+      "center_px": [
+        547.2846331165962,
+        1985.3494076200207
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          89,
+          208,
+          218
+        ]
+      }
+    },
+    {
+      "candidate_id": 303,
+      "center_px": [
+        548.3400143365295,
+        1914.145437155164
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          20,
+          64,
+          208
+        ]
+      }
+    },
+    {
+      "candidate_id": 306,
+      "center_px": [
+        552.2868886654641,
+        2286.271749851828
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          21,
+          51,
+          87
+        ]
+      }
+    },
+    {
+      "candidate_id": 307,
+      "center_px": [
+        554.1273788737426,
+        2101.175926680327
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          32,
+          41,
+          306
+        ]
+      }
+    },
+    {
+      "candidate_id": 308,
+      "center_px": [
+        554.2646395293206,
+        1746.3877918752366
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          3,
+          20,
+          63
+        ]
+      }
+    },
+    {
+      "candidate_id": 310,
+      "center_px": [
+        557.178767598617,
+        1565.5
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          34,
+          36,
+          82
+        ]
+      }
+    },
+    {
+      "candidate_id": 311,
+      "center_px": [
+        557.7079797268764,
+        2244.476096906141
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          32,
+          87,
+          133
+        ]
+      }
+    },
+    {
+      "candidate_id": 312,
+      "center_px": [
+        557.8551453169262,
+        2042.1285204983
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          89,
+          218,
+          222
+        ]
+      }
+    },
+    {
+      "candidate_id": 313,
+      "center_px": [
+        558.5065048542981,
+        1642.2467207151662
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          36,
+          63,
+          138
+        ]
+      }
+    },
+    {
+      "candidate_id": 314,
+      "center_px": [
+        559.3722084746922,
+        1482.9076137109012
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          34,
+          56,
+          82
+        ]
+      }
+    },
+    {
+      "candidate_id": 320,
+      "center_px": [
+        574.3349075761389,
+        2073.345742241829
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          191,
+          218,
+          222
+        ]
+      }
+    },
+    {
+      "candidate_id": 321,
+      "center_px": [
+        575.2050433579038,
+        1986.0514382590275
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          208,
+          218,
+          257
+        ]
+      }
+    },
+    {
+      "candidate_id": 322,
+      "center_px": [
+        575.4187658780951,
+        2229.725106738747
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          32,
+          133,
+          194
+        ]
+      }
+    },
+    {
+      "candidate_id": 324,
+      "center_px": [
+        581.5724652633259,
+        1436.872629438101
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          2,
+          56,
+          193
+        ]
+      }
+    },
+    {
+      "candidate_id": 326,
+      "center_px": [
+        584.5143319633445,
+        2174.7623500298737
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          24,
+          32,
+          194
+        ]
+      }
+    },
+    {
+      "candidate_id": 327,
+      "center_px": [
+        584.779530679869,
+        2140.031416117074
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          24,
+          32,
+          191
+        ]
+      }
+    },
+    {
+      "candidate_id": 329,
+      "center_px": [
+        588.8871196798709,
+        1963.800411183728
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          208,
+          219,
+          257
+        ]
+      }
+    },
+    {
+      "candidate_id": 330,
+      "center_px": [
+        589.9996519393094,
+        1932.4350243268914
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          64,
+          208,
+          219
+        ]
+      }
+    },
+    {
+      "candidate_id": 331,
+      "center_px": [
+        591.9123904775458,
+        1612.4007340737548
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          82,
+          138,
+          150
+        ]
+      }
+    },
+    {
+      "candidate_id": 332,
+      "center_px": [
+        593.0283557381309,
+        1404.0283557381308
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          2,
+          6,
+          56
+        ]
+      }
+    },
+    {
+      "candidate_id": 335,
+      "center_px": [
+        598.3586201090413,
+        1858.437183936725
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          3,
+          20,
+          64
+        ]
+      }
+    },
+    {
+      "candidate_id": 336,
+      "center_px": [
+        598.391844452576,
+        2064.3879452450965
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          9,
+          191,
+          218
+        ]
+      }
+    },
+    {
+      "candidate_id": 338,
+      "center_px": [
+        602.2500022992864,
+        1222.229807911157
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          5,
+          6,
+          80
+        ]
+      }
+    },
+    {
+      "candidate_id": 341,
+      "center_px": [
+        609.1035209250862,
+        2008.1559194773677
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          9,
+          218,
+          257
+        ]
+      }
+    },
+    {
+      "candidate_id": 344,
+      "center_px": [
+        610.2800582283317,
+        2372.5511251830712
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          12,
+          40,
+          51
+        ]
+      }
+    },
+    {
+      "candidate_id": 350,
+      "center_px": [
+        612.7819691076461,
+        2079.0
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          9,
+          183,
+          191
+        ]
+      }
+    },
+    {
+      "candidate_id": 352,
+      "center_px": [
+        617.3733567614514,
+        1987.7513261872878
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          9,
+          219,
+          257
+        ]
+      }
+    },
+    {
+      "candidate_id": 353,
+      "center_px": [
+        618.3950162225865,
+        1474.3167333629724
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          2,
+          119,
+          193
+        ]
+      }
+    },
+    {
+      "candidate_id": 355,
+      "center_px": [
+        621.2663110092545,
+        1128.4620551968894
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          15,
+          88,
+          109
+        ]
+      }
+    },
+    {
+      "candidate_id": 356,
+      "center_px": [
+        625.5083749731846,
+        2118.908518660406
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          24,
+          183,
+          191
+        ]
+      }
+    },
+    {
+      "candidate_id": 358,
+      "center_px": [
+        626.786702502858,
+        2281.07832439812
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          40,
+          51,
+          79
+        ]
+      }
+    },
+    {
+      "candidate_id": 359,
+      "center_px": [
+        628.6174387898677,
+        2227.879444708325
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          24,
+          79,
+          133
+        ]
+      }
+    },
+    {
+      "candidate_id": 362,
+      "center_px": [
+        630.3171879804574,
+        1604.679973086615
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          3,
+          149,
+          150
+        ]
+      }
+    },
+    {
+      "candidate_id": 365,
+      "center_px": [
+        635.7027467637078,
+        1940.2972532362924
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          9,
+          64,
+          219
+        ]
+      }
+    },
+    {
+      "candidate_id": 368,
+      "center_px": [
+        636.9410082734456,
+        1549.0589917265545
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          82,
+          149,
+          207
+        ]
+      }
+    },
+    {
+      "candidate_id": 370,
+      "center_px": [
+        639.3477097445808,
+        1197.6282166696642
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          5,
+          80,
+          109
+        ]
+      }
+    },
+    {
+      "candidate_id": 373,
+      "center_px": [
+        644.2640956787651,
+        1363.974598288069
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          1,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "candidate_id": 374,
+      "center_px": [
+        652.1190174887209,
+        2106.1219979036964
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          9,
+          24,
+          183
+        ]
+      }
+    },
+    {
+      "candidate_id": 375,
+      "center_px": [
+        653.1967717885052,
+        885.5183085739734
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          13,
+          248,
+          261
+        ]
+      }
+    },
+    {
+      "candidate_id": 377,
+      "center_px": [
+        665.4961727046698,
+        854.3738528628627
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          84,
+          248,
+          261
+        ]
+      }
+    },
+    {
+      "candidate_id": 384,
+      "center_px": [
+        679.5851056991711,
+        1579.9406818856294
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          149,
+          207,
+          238
+        ]
+      }
+    },
+    {
+      "candidate_id": 386,
+      "center_px": [
+        680.284541007043,
+        1189.387644373333
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          5,
+          109,
+          159
+        ]
+      }
+    },
+    {
+      "candidate_id": 387,
+      "center_px": [
+        681.6082051408739,
+        1100.4131674952916
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          15,
+          65,
+          109
+        ]
+      }
+    },
+    {
+      "candidate_id": 392,
+      "center_px": [
+        687.804159568735,
+        1866.3166072666293
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          3,
+          19,
+          64
+        ]
+      }
+    },
+    {
+      "candidate_id": 393,
+      "center_px": [
+        688.0402192103248,
+        892.8602380006492
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          13,
+          117,
+          248
+        ]
+      }
+    },
+    {
+      "candidate_id": 394,
+      "center_px": [
+        693.2066352864774,
+        744.7646770951426
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          4,
+          84,
+          131
+        ]
+      }
+    },
+    {
+      "candidate_id": 397,
+      "center_px": [
+        694.9589803375031,
+        1038.287137637478
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          13,
+          57,
+          65
+        ]
+      }
+    },
+    {
+      "candidate_id": 399,
+      "center_px": [
+        696.6742037592112,
+        1555.4013228935878
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          2,
+          207,
+          238
+        ]
+      }
+    },
+    {
+      "candidate_id": 400,
+      "center_px": [
+        701.072550492394,
+        853.3089676586585
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          84,
+          117,
+          248
+        ]
+      }
+    },
+    {
+      "candidate_id": 401,
+      "center_px": [
+        703.761309301558,
+        938.0906667974627
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          13,
+          43,
+          117
+        ]
+      }
+    },
+    {
+      "candidate_id": 402,
+      "center_px": [
+        704.1633669226153,
+        974.9402100305364
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          13,
+          43,
+          174
+        ]
+      }
+    },
+    {
+      "candidate_id": 405,
+      "center_px": [
+        716.0358983848622,
+        559.9641016151378
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          4,
+          214,
+          249
+        ]
+      }
+    },
+    {
+      "candidate_id": 406,
+      "center_px": [
+        716.3734447949744,
+        1129.313667917789
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          65,
+          109,
+          159
+        ]
+      }
+    },
+    {
+      "candidate_id": 408,
+      "center_px": [
+        723.2535902151446,
+        522.2607194537778
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          240,
+          249,
+          278
+        ]
+      }
+    },
+    {
+      "candidate_id": 409,
+      "center_px": [
+        727.1617081251732,
+        986.8895664328292
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          43,
+          57,
+          174
+        ]
+      }
+    },
+    {
+      "candidate_id": 413,
+      "center_px": [
+        736.2553091359272,
+        1197.5309900770715
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          94,
+          95,
+          159
+        ]
+      }
+    },
+    {
+      "candidate_id": 414,
+      "center_px": [
+        736.2602348079719,
+        494.00944369422433
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          130,
+          240,
+          278
+        ]
+      }
+    },
+    {
+      "candidate_id": 415,
+      "center_px": [
+        738.8196358977265,
+        837.7134837621154
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          84,
+          117,
+          291
+        ]
+      }
+    },
+    {
+      "candidate_id": 416,
+      "center_px": [
+        739.4023994293784,
+        1572.3858338932148
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          2,
+          3,
+          238
+        ]
+      }
+    },
+    {
+      "candidate_id": 418,
+      "center_px": [
+        739.6476388065805,
+        1140.6096140460672
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          62,
+          65,
+          159
+        ]
+      }
+    },
+    {
+      "candidate_id": 419,
+      "center_px": [
+        741.5789277440467,
+        917.5824914511915
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          43,
+          116,
+          117
+        ]
+      }
+    },
+    {
+      "candidate_id": 420,
+      "center_px": [
+        742.3223731273238,
+        764.6681968163344
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          4,
+          84,
+          186
+        ]
+      }
+    },
+    {
+      "candidate_id": 421,
+      "center_px": [
+        748.5468091083552,
+        1254.0515850874206
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          1,
+          5,
+          94
+        ]
+      }
+    },
+    {
+      "candidate_id": 423,
+      "center_px": [
+        756.8885065876998,
+        829.0602962548861
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          84,
+          204,
+          291
+        ]
+      }
+    },
+    {
+      "candidate_id": 427,
+      "center_px": [
+        759.8722020167228,
+        495.965350627523
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          50,
+          130,
+          278
+        ]
+      }
+    },
+    {
+      "candidate_id": 428,
+      "center_px": [
+        766.0,
+        851.2147158493709
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          116,
+          204,
+          291
+        ]
+      }
+    },
+    {
+      "candidate_id": 429,
+      "center_px": [
+        767.5672680845131,
+        432.43424024721816
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          31,
+          70,
+          130
+        ]
+      }
+    },
+    {
+      "candidate_id": 432,
+      "center_px": [
+        779.6082743775551,
+        475.49430129219854
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          31,
+          50,
+          130
+        ]
+      }
+    },
+    {
+      "candidate_id": 435,
+      "center_px": [
+        785.4725537375211,
+        325.0
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          70,
+          78,
+          180
+        ]
+      }
+    },
+    {
+      "candidate_id": 437,
+      "center_px": [
+        785.926978869759,
+        399.9383967722677
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          31,
+          70,
+          78
+        ]
+      }
+    },
+    {
+      "candidate_id": 439,
+      "center_px": [
+        786.7115555809554,
+        1079.9038518603184
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          57,
+          62,
+          103
+        ]
+      }
+    },
+    {
+      "candidate_id": 440,
+      "center_px": [
+        788.1593582151397,
+        815.2644676181935
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          10,
+          186,
+          204
+        ]
+      }
+    },
+    {
+      "candidate_id": 443,
+      "center_px": [
+        796.6854890215459,
+        907.314510978454
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          43,
+          116,
+          173
+        ]
+      }
+    },
+    {
+      "candidate_id": 444,
+      "center_px": [
+        798.015791682168,
+        752.8791935841131
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          4,
+          10,
+          186
+        ]
+      }
+    },
+    {
+      "candidate_id": 445,
+      "center_px": [
+        798.451417401828,
+        149.60111822733742
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          96,
+          184,
+          290
+        ]
+      }
+    },
+    {
+      "candidate_id": 448,
+      "center_px": [
+        802.7426200985147,
+        1026.0519687455867
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          57,
+          103,
+          231
+        ]
+      }
+    },
+    {
+      "candidate_id": 450,
+      "center_px": [
+        803.3621683523407,
+        280.0466369223796
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          67,
+          139,
+          313
+        ]
+      }
+    },
+    {
+      "candidate_id": 451,
+      "center_px": [
+        803.4872413775824,
+        1161.999979587032
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          58,
+          62,
+          95
+        ]
+      }
+    },
+    {
+      "candidate_id": 455,
+      "center_px": [
+        810.9453040072459,
+        92.28688898849998
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          184,
+          202,
+          217
+        ]
+      }
+    },
+    {
+      "candidate_id": 456,
+      "center_px": [
+        812.571405874563,
+        1234.0007924877552
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          1,
+          94,
+          137
+        ]
+      }
+    },
+    {
+      "candidate_id": 457,
+      "center_px": [
+        812.9092379680131,
+        183.08004625784628
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          67,
+          96,
+          281
+        ]
+      }
+    },
+    {
+      "candidate_id": 459,
+      "center_px": [
+        814.9855862464801,
+        125.9650594218483
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          96,
+          184,
+          202
+        ]
+      }
+    },
+    {
+      "candidate_id": 463,
+      "center_px": [
+        822.1187869608134,
+        217.6296485850398
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          67,
+          225,
+          279
+        ]
+      }
+    },
+    {
+      "candidate_id": 464,
+      "center_px": [
+        822.1213253190195,
+        1182.8499957781771
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          38,
+          94,
+          95
+        ]
+      }
+    },
+    {
+      "candidate_id": 467,
+      "center_px": [
+        826.2639932498425,
+        857.717440354784
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          10,
+          33,
+          173
+        ]
+      }
+    },
+    {
+      "candidate_id": 468,
+      "center_px": [
+        835.0833333333334,
+        335.0
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          31,
+          78,
+          139
+        ]
+      }
+    },
+    {
+      "candidate_id": 472,
+      "center_px": [
+        842.9604776488666,
+        214.1103020445005
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          124,
+          225,
+          279
+        ]
+      }
+    },
+    {
+      "candidate_id": 475,
+      "center_px": [
+        852.4487988708672,
+        557.9648424210046
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          50,
+          61,
+          237
+        ]
+      }
+    },
+    {
+      "candidate_id": 477,
+      "center_px": [
+        855.1843187398688,
+        242.14901459346459
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          124,
+          139,
+          225
+        ]
+      }
+    },
+    {
+      "candidate_id": 478,
+      "center_px": [
+        858.2337733126744,
+        700.2337733126747
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          4,
+          7,
+          10
+        ]
+      }
+    },
+    {
+      "candidate_id": 480,
+      "center_px": [
+        860.2759559935498,
+        1015.0159940920237
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          33,
+          44,
+          231
+        ]
+      }
+    },
+    {
+      "candidate_id": 482,
+      "center_px": [
+        863.6972201530896,
+        1104.3027798469104
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          38,
+          44,
+          58
+        ]
+      }
+    },
+    {
+      "candidate_id": 484,
+      "center_px": [
+        871.1339364279488,
+        532.7943007280719
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          37,
+          50,
+          237
+        ]
+      }
+    },
+    {
+      "candidate_id": 486,
+      "center_px": [
+        877.474023495242,
+        363.0
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          18,
+          27,
+          31
+        ]
+      }
+    },
+    {
+      "candidate_id": 487,
+      "center_px": [
+        878.4746371078554,
+        304.29026583045936
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          18,
+          139,
+          203
+        ]
+      }
+    },
+    {
+      "candidate_id": 488,
+      "center_px": [
+        879.0,
+        476.3989794855664
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          31,
+          37,
+          50
+        ]
+      }
+    },
+    {
+      "candidate_id": 490,
+      "center_px": [
+        887.4688535823863,
+        577.8151774266166
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          4,
+          237,
+          274
+        ]
+      }
+    },
+    {
+      "candidate_id": 492,
+      "center_px": [
+        888.6835400814302,
+        871.5393215620045
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          10,
+          33,
+          86
+        ]
+      }
+    },
+    {
+      "candidate_id": 493,
+      "center_px": [
+        888.7470615268008,
+        653.0633273976118
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          4,
+          7,
+          30
+        ]
+      }
+    },
+    {
+      "candidate_id": 495,
+      "center_px": [
+        890.3274622419991,
+        238.65796635617917
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          100,
+          124,
+          139
+        ]
+      }
+    },
+    {
+      "candidate_id": 497,
+      "center_px": [
+        894.8396853627119,
+        260.13480680706533
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          18,
+          100,
+          139
+        ]
+      }
+    },
+    {
+      "candidate_id": 501,
+      "center_px": [
+        903.3618276951111,
+        157.27752031745203
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          96,
+          124,
+          242
+        ]
+      }
+    },
+    {
+      "candidate_id": 506,
+      "center_px": [
+        916.5684787966769,
+        591.9559979038875
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          25,
+          30,
+          274
+        ]
+      }
+    },
+    {
+      "candidate_id": 508,
+      "center_px": [
+        919.931500151043,
+        832.3129872641562
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          10,
+          86,
+          92
+        ]
+      }
+    },
+    {
+      "candidate_id": 509,
+      "center_px": [
+        921.0712262622754,
+        102.49270229440734
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          211,
+          242,
+          310
+        ]
+      }
+    },
+    {
+      "candidate_id": 510,
+      "center_px": [
+        924.4905247007839,
+        172.49049458313397
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          100,
+          124,
+          242
+        ]
+      }
+    },
+    {
+      "candidate_id": 512,
+      "center_px": [
+        926.4278392853303,
+        898.7410412105036
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          33,
+          86,
+          158
+        ]
+      }
+    },
+    {
+      "candidate_id": 518,
+      "center_px": [
+        953.6460953086944,
+        552.5525676403299
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          25,
+          37,
+          210
+        ]
+      }
+    },
+    {
+      "candidate_id": 519,
+      "center_px": [
+        955.7603304897609,
+        117.80612836605198
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          29,
+          241,
+          242
+        ]
+      }
+    },
+    {
+      "candidate_id": 520,
+      "center_px": [
+        957.6541299168811,
+        149.93905986224516
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          29,
+          242,
+          282
+        ]
+      }
+    },
+    {
+      "candidate_id": 521,
+      "center_px": [
+        958.8190687529108,
+        784.5149566681226
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          7,
+          10,
+          92
+        ]
+      }
+    },
+    {
+      "candidate_id": 522,
+      "center_px": [
+        960.4555871995859,
+        280.13175185603984
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          18,
+          23,
+          120
+        ]
+      }
+    },
+    {
+      "candidate_id": 523,
+      "center_px": [
+        962.3104613996549,
+        177.0534474158483
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          29,
+          100,
+          282
+        ]
+      }
+    },
+    {
+      "candidate_id": 527,
+      "center_px": [
+        969.0166852264522,
+        426.0
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          11,
+          27,
+          39
+        ]
+      }
+    },
+    {
+      "candidate_id": 532,
+      "center_px": [
+        980.8502959360956,
+        199.80073709221745
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          29,
+          100,
+          120
+        ]
+      }
+    },
+    {
+      "candidate_id": 536,
+      "center_px": [
+        996.259830959884,
+        527.6578780392025
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          25,
+          37,
+          271
+        ]
+      }
+    },
+    {
+      "candidate_id": 542,
+      "center_px": [
+        1009.2683216383165,
+        286.2668288942263
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          11,
+          46,
+          120
+        ]
+      }
+    },
+    {
+      "candidate_id": 552,
+      "center_px": [
+        1055.2403853383792,
+        189.64982339904643
+      ],
+      "source_properties": {
+        "candidate_type": "numerically_refined_interior_order_three",
+        "active_region_ids": [
+          29,
+          35,
+          46
+        ]
+      }
+    }
+  ],
+  "artifact_sha256": {
+    "reference_descriptors.npz": "d1b21eae25f17c422ece523de88aefd6bf95e32320f7074b1f44fd7ea0c817ab",
+    "reference_candidates.csv": "9e58b97446ed3d2ce05baabbafb030e59a28fbdaec01f8987d1d132468168247"
+  }
+}

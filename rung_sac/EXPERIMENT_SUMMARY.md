@@ -97,7 +97,7 @@ Các số liệu ở mục 3 được tính lại từ CSV và đối chiếu v�
 | Khung `R = 80 px` | [Báo cáo sai số tâm](FOOTPRINT_R80.md) · [CSV sai số tâm](../experiments/algo_1/testing/08_localization/runs/trials/rung_sac/run/footprints/run_2/center_errors.csv) |
 | Lượt `τ_s = 20 px, R = 60 px` | [Cấu hình](tau_s_20px_R_60px/config.json) · [CSV sai số đỉnh](../experiments/algo_1/testing/08_localization/runs/trials/rung_sac/tau_s_20px_R_60px/run/evaluation/run/per_query.csv) · [CSV sai số tâm](../experiments/algo_1/testing/08_localization/runs/trials/rung_sac/tau_s_20px_R_60px/run/footprints/run/center_errors.csv) |
 
-Các CSV, database và hình trong `experiments/` nằm ở máy đã chạy thí nghiệm. Git theo dõi mã, cấu hình và báo cáo Markdown.
+Git lưu bản chụp [database và audit](../experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac/) cùng [matching, đánh giá và hình vùng phủ](../experiments/algo_1/testing/08_localization/runs/trials/rung_sac/) để đối chiếu với các bảng trong báo cáo.
 
 ## Phụ lục — sai số tâm của từng query
 

@@ -1,0 +1,112 @@
+{
+  "20": {
+    "query_count": 48,
+    "prediction_count": 48,
+    "failure_count": 0,
+    "denominator_includes_failures": true,
+    "failure_error": "inf",
+    "success_at_m": {
+      "10": {
+        "count": 1,
+        "denominator": 48,
+        "fraction": 0.020833333333333332
+      },
+      "20": {
+        "count": 6,
+        "denominator": 48,
+        "fraction": 0.125
+      },
+      "50": {
+        "count": 16,
+        "denominator": 48,
+        "fraction": 0.3333333333333333
+      }
+    },
+    "all_queries": {
+      "mean_m": 155.2921692614324,
+      "median_m": 95.23120550715488,
+      "p90_m": 399.48350646547567,
+      "max_m": 499.05581579758746
+    },
+    "finite_only": {
+      "count": 48,
+      "mean_m": 155.2921692614324,
+      "median_m": 95.23120550715488,
+      "p90_m": 399.48350646547567,
+      "max_m": 499.05581579758746
+    },
+    "status_counts": {
+      "matched": 48
+    },
+    "winning_angle_counts": {
+      "180": 21,
+      "0": 8,
+      "270": 7,
+      "90": 12
+    },
+    "shared_preparation_runtime_seconds": {
+      "median": 10.260960600000544,
+      "p90": 10.650789629999963
+    },
+    "ranking_runtime_seconds": {
+      "median": 0.03661835000002611,
+      "p90": 0.05495040000005247
+    },
+    "paired_inference_wall_seconds": 127.20024830000148
+  },
+  "40": {
+    "query_count": 48,
+    "prediction_count": 48,
+    "failure_count": 0,
+    "denominator_includes_failures": true,
+    "failure_error": "inf",
+    "success_at_m": {
+      "10": {
+        "count": 0,
+        "denominator": 48,
+        "fraction": 0.0
+      },
+      "20": {
+        "count": 2,
+        "denominator": 48,
+        "fraction": 0.041666666666666664
+      },
+      "50": {
+        "count": 7,
+        "denominator": 48,
+        "fraction": 0.14583333333333334
+      }
+    },
+    "all_queries": {
+      "mean_m": 270.4836618866623,
+      "median_m": 234.8309952292303,
+      "p90_m": 561.542352334342,
+      "max_m": 729.6189146389339
+    },
+    "finite_only": {
+      "count": 48,
+      "mean_m": 270.4836618866623,
+      "median_m": 234.8309952292303,
+      "p90_m": 561.5423523343424,
+      "max_m": 729.6189146389339
+    },
+    "status_counts": {
+      "matched": 48
+    },
+    "winning_angle_counts": {
+      "180": 12,
+      "90": 10,
+      "270": 11,
+      "0": 15
+    },
+    "shared_preparation_runtime_seconds": {
+      "median": 10.260960600000544,
+      "p90": 10.650789629999963
+    },
+    "ranking_runtime_seconds": {
+      "median": 0.000833500000226195,
+      "p90": 0.0010635199994794675
+    },
+    "paired_inference_wall_seconds": 127.20024830000148
+  }
+}

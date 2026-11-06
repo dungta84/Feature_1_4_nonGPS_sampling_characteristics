@@ -1,0 +1,10 @@
+candidate_id,reference_image_id,x_ref,y_ref,candidate_type,tau_s,descriptor_radius,georeferenced
+165,Rung_Sac_demo.png,351.6565239397197,3001.5975706808345,numerically_refined_interior_order_three,80.0,80.0,False
+196,Rung_Sac_demo.png,378.2959551975305,3549.9207871809476,numerically_refined_interior_order_three,80.0,80.0,False
+305,Rung_Sac_demo.png,551.9297499084112,2094.1581210405056,numerically_refined_interior_order_three,80.0,80.0,False
+344,Rung_Sac_demo.png,610.2800582283317,2372.5511251830712,numerically_refined_interior_order_three,80.0,80.0,False
+361,Rung_Sac_demo.png,629.9972614857603,1558.3953383692146,numerically_refined_interior_order_three,80.0,80.0,False
+392,Rung_Sac_demo.png,687.804159568735,1866.3166072666293,numerically_refined_interior_order_three,80.0,80.0,False
+443,Rung_Sac_demo.png,796.6854890215459,907.314510978454,numerically_refined_interior_order_three,80.0,80.0,False
+477,Rung_Sac_demo.png,855.1843187398688,242.14901459346459,numerically_refined_interior_order_three,80.0,80.0,False
+527,Rung_Sac_demo.png,969.0166852264522,426.0,numerically_refined_interior_order_three,80.0,80.0,False

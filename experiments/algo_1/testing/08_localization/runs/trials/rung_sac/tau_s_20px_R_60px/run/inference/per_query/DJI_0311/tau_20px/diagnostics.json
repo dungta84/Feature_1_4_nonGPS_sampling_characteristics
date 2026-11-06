@@ -1,0 +1,22 @@
+{
+  "query_preprocessing_seconds": 10.602835499999856,
+  "matching_seconds": 0.0679920000002312,
+  "reference_count": 244,
+  "angle_zero_count": 37,
+  "angle_zero_nonzero": 37,
+  "exact_minimum_tie_count": 1,
+  "query_geometry": {
+    "image": "DJI_0311.JPG",
+    "native_width_px": 4000,
+    "native_length_px": 3000,
+    "relative_altitude_m": 70.0,
+    "composite_fov_deg": 73.7398575770812,
+    "estimated_width_m": 105.00011889999074,
+    "estimated_length_m": 78.75008917499306,
+    "analysis_width_px": 525,
+    "analysis_length_px": 394,
+    "canopy_hulls": 313,
+    "raw_vertices": 556,
+    "full_radius_vertices": 320
+  }
+}
