@@ -45,7 +45,7 @@ def read_metadata(folder):
     return images
 
 
-def count_query(row):
+def prepare_query(row):
     source = Path(row['SourceFile'])
     width, height = row['File:ImageWidth'], row['File:ImageHeight']
     relative_altitude = float(row['XMP-drone-dji:RelativeAltitude'])
@@ -79,13 +79,18 @@ def count_query(row):
         if RADIUS_PX <= x <= w - RADIUS_PX and RADIUS_PX <= y <= h - RADIUS_PX:
             supported.append(item)
 
-    edges = descriptor_config(TAU_VALUES_PX[0], RADIUS_PX)['ring_edges_px']
-    phi, appearance = paper_example_fields(rgb)
     counts = dict(image=source.name, native_width_px=width, native_length_px=height,
                   relative_altitude_m=relative_altitude, composite_fov_deg=fov,
                   estimated_width_m=width_m, estimated_length_m=length_m,
                   analysis_width_px=w, analysis_length_px=h, canopy_hulls=len(hulls),
                   raw_vertices=len(raw), full_radius_vertices=len(supported))
+    return rgb, supported, counts
+
+
+def count_query(row):
+    rgb, supported, counts = prepare_query(row)
+    edges = descriptor_config(TAU_VALUES_PX[0], RADIUS_PX)['ring_edges_px']
+    phi, appearance = paper_example_fields(rgb)
     nonzero_by_id = {}
     for tau in TAU_VALUES_PX:
         clusters, assignments = selection.cluster_candidates(supported, tau, ANALYSIS_GSD_M)

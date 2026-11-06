@@ -1,0 +1,9 @@
+{
+  "taus_px": [20, 40],
+  "radius_px": 80,
+  "angles_ccw_deg": [0, 90, 180, 270],
+  "lambda_geom": 1.0,
+  "lambda_app": 0.5,
+  "top_k": 5,
+  "query_count": 48
+}

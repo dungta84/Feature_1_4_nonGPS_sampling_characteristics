@@ -28,4 +28,23 @@ Lệnh giảm mẫu toàn orthomosaic bằng BOX và giữ các pixel làm việ
 - `candidate_coordinates.csv` nối `candidate_id` với tọa độ pixel gốc trên trái và kinh độ, vĩ độ WGS 84. Tọa độ pixel liên tục theo mép pixel, với tâm pixel đầu tiên ở `(0.5, 0.5)`.
 - `summary.json` ghi thông số, số ứng viên theo từng bước và SHA-256. Đây là dấu hiệu hoàn thành toàn bộ lượt build.
 
-Git lưu cấu hình, mã và báo cáo cho từng cặp. Ảnh, database và tệp kết quả trung gian nằm ngoài commit. Mốc này xây database tham chiếu, trước bước chạy query DJI và đánh giá sai số định vị.
+Git lưu cấu hình, mã và báo cáo cho từng cặp. Ảnh, database và tệp kết quả trung gian nằm ngoài commit.
+
+## Matching và đánh giá 48 query
+
+Giao thức [`localization_R80.json`](localization_R80.json) dùng hai cặp đồng ngưỡng 20 và 40 px, bốn góc xoay và `R = 80 px`. Chạy từ gốc repo sau khi có hai database và CSV audit.
+
+```powershell
+$data = '../Dataset/Rung_Sac'
+$refs = 'experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac'
+.venv312/Scripts/python.exe -B -m rung_sac.localize_queries --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png" --db20 "$refs/tau_s_20px_R_80px/run" --db40 "$refs/tau_s_40px_R_80px/run" --audit "$refs/query_support_R_80px/run/query_support.csv"
+```
+
+Dùng đường dẫn `Frozen predictions` mà lệnh trên in ra. Bước tiếp theo kiểm tra hash dự đoán rồi mới đọc GPS vị trí.
+
+```powershell
+$run = 'experiments/algo_1/testing/08_localization/runs/trials/rung_sac/run'
+.venv312/Scripts/python.exe -B -m rung_sac.evaluate_localization --run $run --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png" --dem "$data/Rung_Sac_demo_DEM.png"
+```
+
+[Báo cáo matching 48 query](LOCALIZATION_R80.md)
