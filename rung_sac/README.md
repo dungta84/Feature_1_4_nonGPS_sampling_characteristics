@@ -48,3 +48,13 @@ $run = 'experiments/algo_1/testing/08_localization/runs/trials/rung_sac/run'
 ```
 
 [Báo cáo matching 48 query](LOCALIZATION_R80.md)
+
+## Phác thảo vùng phủ query trên orthomosaic
+
+Dùng lại cặp top 1, hướng xoay và tỉ lệ query đã lưu để đặt bốn góc ảnh lên orthomosaic. Bước này chấm khoảng cách từ tâm khung dự đoán đến GPS camera. Các khung và bảng sai số nằm trong lượt mới dưới `$run/footprints/`.
+
+```powershell
+.venv312/Scripts/python.exe -B -m rung_sac.plot_query_footprints --run $run --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png"
+```
+
+[Kết quả phác thảo và sai số tâm](FOOTPRINT_R80.md)

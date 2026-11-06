@@ -7,6 +7,7 @@ import pytest
 from experiments.algo_1.common import descriptor_config
 from rung_sac import evaluate_localization as evaluation
 from rung_sac import localize_queries as inference
+from rung_sac.plot_query_footprints import place_footprint
 
 
 @pytest.mark.parametrize('angle, expected', [
@@ -19,6 +20,17 @@ def test_rotated_center_tracks_pixel_on_rectangular_image(angle, expected):
     np.testing.assert_array_equal(xy[0], expected)
     x, y = xy[0]
     assert (rotated[int(rotated.shape[0] - y), int(x)] == 255).all()
+
+
+@pytest.mark.parametrize('angle, span, expected_center', [
+    (0, (12, 8), (-7, 7)), (90, (8, 12), (-9, 9)),
+    (180, (12, 8), (-7, 7)), (270, (8, 12), (-9, 9)),
+])
+def test_footprint_places_rotated_query_anchor_on_reference(angle, span, expected_center):
+    corners, center = place_footprint((12, 8), angle, (3, 2), (-10, 5))
+    np.testing.assert_array_equal(corners[0] + (3, 2), (-10, 5))
+    np.testing.assert_array_equal(corners[2] - corners[0], span)
+    np.testing.assert_array_equal(center, expected_center)
 
 
 def blocks(ids, values):
