@@ -15,7 +15,7 @@ from PIL import Image
 from experiments.algo_1.common import write_json
 from rung_sac.build_database import create_run, sha256
 from rung_sac.evaluate_localization import gps_positions, local_distance_m, prediction_rows, statistics
-from rung_sac.localize_queries import ANGLES, TAUS, read_csv, write_csv
+from rung_sac.localize_queries import ANGLES, read_csv, write_csv
 from rung_sac.reference_grid import read_reference
 
 
@@ -31,7 +31,7 @@ def place_footprint(size_wh, angle, query_anchor, reference_anchor):
 
 
 def project(run, prediction, grid):
-    row = {k: prediction[k] for k in ('image', 'tau_s_px', 'status')}
+    row = {k: prediction[k] for k in ('image', 'tau_s_px', 'radius_px', 'status')}
     if prediction['status'] != 'matched':
         return dict(**row, angle_ccw_deg=None, center_work_ll_px=None, corners_work_ll_px=None,
                     center_lon_lat=None, center_ortho_ul_px=None, corners_ortho_ul_px=None)
@@ -76,7 +76,8 @@ def draw(output, row, reference, grid, gps, error):
     ax.set(xlim=(min_xy[0], max_xy[0]), ylim=(min_xy[1], max_xy[1]), aspect='equal',
            xlabel='x bản đồ làm việc (px)', ylabel='y bản đồ làm việc (px)')
     subtitle = f'Xoay {row["angle_ccw_deg"]}° CCW · Sai số tâm so với GPS {error:.2f} m' if corners is not None else 'Không có khung dự đoán'
-    ax.set_title(f'{row["image"]} · τₛ = {row["tau_s_px"]} px\n{subtitle}', fontweight='bold')
+    ax.set_title(f'{row["image"]} · τₛ = {row["tau_s_px"]} px · R = {row["radius_px"]:g} px\n{subtitle}',
+                 fontweight='bold')
     fig.legend(loc='outside lower center', ncols=3, frameon=False)
     fig.savefig(output, dpi=120)
     plt.close(fig)
@@ -116,7 +117,7 @@ def run_footprints(args):
             print(f'Drew {index}/{len(footprints)} footprints', flush=True)
     write_csv(output / 'center_errors.csv', scores, list(scores[0]))
     metrics = {tau: statistics([float(row['center_gps_error_m']) for row in scores if row['tau_s_px'] == tau])
-               for tau in TAUS}
+            for tau in config['taus_px']}
     write_json(output / 'metrics.json', metrics)
     return output
 

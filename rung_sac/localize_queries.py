@@ -1,4 +1,4 @@
-"""Freeze two Rừng Sác Feature 4 prediction sets without reading query GPS."""
+"""Freeze Rừng Sác Feature 4 predictions without reading query GPS."""
 
 import argparse
 from concurrent.futures import ProcessPoolExecutor
@@ -15,7 +15,7 @@ from PIL import Image
 
 from experiments.algo_1.common import descriptor_config, paper_example_fields, read_json, write_json
 from rung_sac.audit_query_support import RADIUS_PX, prepare_query, read_metadata
-from rung_sac.build_database import KERNEL_ROOT, MODULES, ROOT, create_run, database, sha256
+from rung_sac.build_database import KERNEL_ROOT, MODULES, ROOT, create_run, database, load_config, sha256
 from rung_sac.build_database import descriptor, selection
 from rung_sac.reference_grid import ANALYSIS_GSD_M, ReferenceGrid
 
@@ -76,15 +76,15 @@ def rank_orientations(orientations, reference, config):
 
 def describe_orientations(rgb, supported, refs):
     selected = {}
-    for tau in TAUS:
+    for tau in refs:
         _, assignments = selection.cluster_candidates(supported, tau, ANALYSIS_GSD_M)
         selected[tau] = [row for row in assignments if row['retained']]
     unique = {row['index']: row for rows in selected.values() for row in rows}
     ids = sorted(unique)
     indices = {ident: idx for idx, ident in enumerate(ids)}
     centers = np.array([[unique[i]['x_m'], unique[i]['y_m']] for i in ids]).reshape(-1, 2) / ANALYSIS_GSD_M
-    edges = refs[TAUS[0]][1]['ring_edges_px']
-    results = {tau: {} for tau in TAUS}
+    edges = next(iter(refs.values()))[1]['ring_edges_px']
+    results = {tau: {} for tau in refs}
     for angle in ANGLES:
         rotated, xy = rotate_query(rgb, centers, angle)
         phi, appearance = paper_example_fields(rotated)
@@ -100,7 +100,7 @@ def describe_orientations(rgb, supported, refs):
     return results
 
 
-def save_prediction(folder, base, tau, prep_seconds, oriented, ref, failure):
+def save_prediction(folder, base, tau, prep_seconds, oriented, ref, failure, geometry):
     folder.mkdir(parents=True)
     started = perf_counter()
     reference, config, geo = ref
@@ -110,7 +110,7 @@ def save_prediction(folder, base, tau, prep_seconds, oriented, ref, failure):
         status, top, tied = rank_orientations(oriented, reference, config)
     match_seconds = perf_counter() - started
     matched = top[0] if status == 'matched' else None
-    prediction = dict(**base, tau_s_px=tau, radius_px=RADIUS_PX, status=status,
+    prediction = dict(**base, tau_s_px=tau, radius_px=config['radius_px'], status=status,
                       best_pair=top[0] if top else None, exact_minimum_tie_count=len(tied),
                       predicted_candidate_position=geo[matched['reference_id']] if matched else None,
                       estimated_query_center=None, processing_error=failure)
@@ -131,8 +131,29 @@ def save_prediction(folder, base, tau, prep_seconds, oriented, ref, failure):
         query_preprocessing_seconds=prep_seconds, matching_seconds=match_seconds,
         reference_count=len(reference['candidate_ids']), angle_zero_count=len(oriented.get(0, {}).get('candidate_ids', [])),
         angle_zero_nonzero=sum(row['angle_ccw_deg'] == 0 and not row['all_zero'] for row in candidates),
-        exact_minimum_tie_count=tie_count))
+        exact_minimum_tie_count=tie_count, query_geometry=geometry))
     return prediction
+
+
+def check_query_audit(counts, results, audit, radius):
+    image = counts['image']
+    if any(counts[key] != int(audit[key]) for key in ('canopy_hulls', 'raw_vertices')):
+        raise ValueError(f'Query geometry differs from prior audit: {image}')
+    prior_support = int(audit['full_radius_vertices'])
+    current_support = counts['full_radius_vertices']
+    if radius != RADIUS_PX:
+        if (radius - RADIUS_PX) * (current_support - prior_support) > 0:
+            raise ValueError(f'Query support is inconsistent with the change in radius: {image}')
+        return
+    if current_support != prior_support:
+        raise ValueError(f'Query support differs from prior audit: {image}')
+    for tau, angles in results.items():
+        if f'medoids_tau_{tau}' not in audit:
+            continue
+        blocks = angles[0]['W_geom']
+        if (len(blocks) != int(audit[f'medoids_tau_{tau}'])
+                or np.any(blocks != 0, axis=1).sum() != int(audit[f'nonzero_tau_{tau}'])):
+            raise ValueError(f'Query descriptor counts differ from prior audit: {image}, tau={tau}')
 
 
 def process_query(metadata, refs, folder, audit):
@@ -141,38 +162,35 @@ def process_query(metadata, refs, folder, audit):
     base = dict(image=image.name, source_sha256=sha256(image))
     start = perf_counter()
     failure = None
+    counts = None
+    radius = next(iter(refs.values()))[1]['radius_px']
     try:
-        rgb, supported, counts = prepare_query(metadata)
+        rgb, supported, counts = prepare_query(metadata, radius)
     except (KeyError, OSError, ValueError) as exc:
         failure = str(exc)
-        results = {tau: {} for tau in TAUS}
+        results = {tau: {} for tau in refs}
     else:
         results = describe_orientations(rgb, supported, refs)
-        if any(counts[k] != int(audit[k]) for k in ('canopy_hulls', 'raw_vertices', 'full_radius_vertices')):
-            raise ValueError(f'Query geometry differs from prior audit: {image.name}')
-        for tau, angles in results.items():
-            blocks = angles[0]['W_geom']
-            if (len(blocks) != int(audit[f'medoids_tau_{tau}'])
-                    or np.any(blocks != 0, axis=1).sum() != int(audit[f'nonzero_tau_{tau}'])):
-                raise ValueError(f'Query descriptor counts differ from prior audit: {image.name}, tau={tau}')
+        check_query_audit(counts, results, audit, radius)
         target.mkdir(parents=True)
         Image.fromarray(rgb).save(target / 'prepared_rgb.png')
     if sha256(image) != base['source_sha256']:
         raise ValueError(f'Query changed during inference: {image.name}')
     elapsed = perf_counter() - start
-    return [save_prediction(target / f'tau_{tau}px', base, tau, elapsed, results[tau], refs[tau], failure)
-            for tau in TAUS]
+    return [save_prediction(target / f'tau_{tau}px', base, tau, elapsed, results[tau], refs[tau], failure, counts)
+            for tau in refs]
 
 
-def load_reference(run, tau, source_hash):
+def load_reference(run, tau, source_hash, radius=RADIUS_PX):
     summary = read_json(run / 'summary.json')
-    config = descriptor_config(tau, RADIUS_PX)
-    expected_count = {20: 217, 40: 124}[tau]
+    config = descriptor_config(tau, radius)
     if (summary['status'] != 'ready' or summary['source_sha256'] != source_hash
-            or summary['descriptor_count'] != expected_count or summary['config'] != config
+            or summary['config'] != config
             or any(sha256(run / name) != value for name, value in summary['artifact_sha256'].items())):
         raise ValueError(f'Reference database does not match the verified tau={tau} run')
-    arrays, _ = database.load_database(run / 'database', expected_config=config)
+    arrays, meta = database.load_database(run / 'database', expected_config=config)
+    if meta['count'] != summary['descriptor_count'] or meta['source_sha256'] != source_hash:
+        raise ValueError(f'Reference database metadata disagrees with summary for tau={tau}')
     grid = ReferenceGrid(**summary['grid'])
     native = grid.analysis_to_native(arrays['centers_px'])
     lon_lat = grid.native_to_lon_lat(native)
@@ -201,22 +219,38 @@ def verify_freeze(run):
 
 def infer(args):
     image_hash = sha256(args.reference)
+    if args.profile is not None:
+        if args.database is None or args.db20 is not None or args.db40 is not None:
+            raise ValueError('Use --profile with --database only')
+        profile, name = load_config(args.profile)
+        radius = profile['radius_px']
+        sources = {int(profile['tau_s_px']): args.database}
+        runs_root = RUNS_ROOT / name
+    else:
+        if args.db20 is None or args.db40 is None or args.database is not None:
+            raise ValueError('Use --db20 and --db40 for the original paired protocol')
+        radius = RADIUS_PX
+        sources = dict(zip(TAUS, (args.db20, args.db40)))
+        runs_root = RUNS_ROOT
     refs, summaries = {}, {}
-    for tau, path in zip(TAUS, (args.db20, args.db40)):
-        refs[tau], summaries[tau] = load_reference(path, tau, image_hash)
-    if summaries[20]['grid'] != summaries[40]['grid']:
+    for tau, path in sources.items():
+        refs[tau], summaries[tau] = load_reference(path, tau, image_hash, radius)
+    if args.profile is None and [s['descriptor_count'] for s in summaries.values()] != [217, 124]:
+        raise ValueError('Expected the two original reference databases for the paired protocol')
+    grid = next(iter(summaries.values()))['grid']
+    if any(s['grid'] != grid for s in summaries.values()):
         raise ValueError('Reference grids differ')
     metadata = read_metadata(args.queries)
     audited = {row['image']: row for row in read_csv(args.audit)}
     names = [Path(row['SourceFile']).name for row in metadata]
     if len(names) != QUERY_COUNT or len(set(names)) != QUERY_COUNT or set(names) != audited.keys():
         raise ValueError('Expected the same 48 distinct query images as the prior audit')
-    run = create_run(RUNS_ROOT)
+    run = create_run(runs_root)
     inference = run / 'inference'
     inference.mkdir()
     write_json(inference / 'config.json', dict(reference_sha256=image_hash, angles_ccw_deg=ANGLES,
-        weights=[LAMBDA_G, LAMBDA_A], top_k=TOP_K, taus_px=TAUS, radius_px=RADIUS_PX,
-        reference_grid=summaries[20]['grid'], audit_sha256=sha256(args.audit),
+        weights=[LAMBDA_G, LAMBDA_A], top_k=TOP_K, taus_px=list(sources), radius_px=radius,
+        reference_grid=grid, audit_sha256=sha256(args.audit),
         reference_artifact_sha256={tau: s['artifact_sha256'] for tau, s in summaries.items()}))
     predictions = []
     start = perf_counter()
@@ -226,7 +260,7 @@ def infer(args):
             predictions.extend(pair)
             if index % 8 == 0:
                 print(f'Processed {index}/{QUERY_COUNT} queries', flush=True)
-    if {(r['image'], r['tau_s_px']) for r in predictions} != {(n, t) for n in names for t in TAUS}:
+    if {(r['image'], r['tau_s_px']) for r in predictions} != {(n, t) for n in names for t in sources}:
         raise ValueError('Predictions do not cover the expected query/configuration pairs')
     with (inference / 'predictions.jsonl').open('x', encoding='utf-8') as stream:
         for row in predictions:
@@ -244,8 +278,10 @@ def infer(args):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    for key in ('queries', 'reference', 'db20', 'db40', 'audit'):
+    for key in ('queries', 'reference', 'audit'):
         parser.add_argument(f'--{key}', required=True, type=lambda path: Path(path).resolve())
+    for key in ('db20', 'db40', 'profile', 'database'):
+        parser.add_argument(f'--{key}', type=lambda path: Path(path).resolve())
     try:
         print(f'Frozen predictions: {infer(parser.parse_args())}')
     except (KeyError, OSError, ValueError, subprocess.CalledProcessError) as exc:

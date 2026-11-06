@@ -58,3 +58,15 @@ Dùng lại cặp top 1, hướng xoay và tỉ lệ query đã lưu để đặ
 ```
 
 [Kết quả phác thảo và sai số tâm](FOOTPRINT_R80.md)
+
+## Chạy riêng cấu hình τ_s = 20 px, R = 60 px
+
+Dùng [config riêng](tau_s_20px_R_60px/config.json). Database và dự đoán được ghi vào các thư mục theo đúng cặp tham số. Bảng sai số tâm dùng cùng cách chấm như lượt 80 px.
+
+```powershell
+$profile = 'rung_sac/tau_s_20px_R_60px/config.json'
+.venv312/Scripts/python.exe -B -m rung_sac.build_database --reference "$data/Rung_Sac_demo.png" --config $profile
+.venv312/Scripts/python.exe -B -m rung_sac.localize_queries --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png" --profile $profile --database "$refs/tau_s_20px_R_60px/run" --audit "$refs/query_support_R_80px/run/query_support.csv"
+```
+
+Đặt `$run` theo đường dẫn `Frozen predictions` vừa in ra, rồi dùng hai lệnh đánh giá và phác thảo ở trên. Khi build lại database, dùng đường dẫn lượt mới mà lệnh build in ra cho `--database`. [So sánh 60 px và 80 px](tau_s_20px_R_60px/REPORT.md)

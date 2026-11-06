@@ -14,7 +14,7 @@ from PIL import Image
 from experiments.algo_1.common import read_json, write_json
 from rung_sac.build_database import create_run, sha256
 from rung_sac.localization_figures import comparison_figures, position_maps, query_pair
-from rung_sac.localize_queries import QUERY_COUNT, TAUS, verify_freeze, write_csv
+from rung_sac.localize_queries import QUERY_COUNT, verify_freeze, write_csv
 from rung_sac.reference_grid import ReferenceGrid, read_reference
 
 
@@ -47,10 +47,11 @@ def prediction_rows(run, queries, reference):
     config = read_json(inference / 'config.json')
     rows = [json.loads(line) for line in (inference / 'predictions.jsonl').read_text(encoding='utf-8').splitlines()]
     source_images = {p.name: p for p in queries.iterdir() if p.is_file() and p.suffix.lower() == '.jpg'}
-    expected_pairs = {(name, tau) for name in source_images for tau in TAUS}
+    expected_pairs = {(name, tau) for name in source_images for tau in config['taus_px']}
     if (len(source_images) != QUERY_COUNT or len(rows) != len(expected_pairs)
             or manifest['prediction_count'] != len(rows) or manifest['gps_position_read'] is not False
             or {(row['image'], row['tau_s_px']) for row in rows} != expected_pairs
+            or any(row['radius_px'] != config['radius_px'] for row in rows)
             or sha256(reference) != config['reference_sha256']):
         raise ValueError('Frozen run, reference or query identities differ')
     hashes = {name: sha256(path) for name, path in source_images.items()}
@@ -95,9 +96,9 @@ def timing(values):
     return dict(median=float(np.median(values)), p90=float(np.percentile(values, 90)))
 
 
-def metric_summary(rows, manifest):
+def metric_summary(rows, manifest, taus):
     summary = {}
-    for tau in TAUS:
+    for tau in taus:
         selected = [row for row in rows if row['tau_s_px'] == tau]
         if len(selected) != QUERY_COUNT:
             raise ValueError(f'Expected {QUERY_COUNT} rows for tau={tau}')
@@ -111,14 +112,14 @@ def metric_summary(rows, manifest):
     return summary
 
 
-def format_report(metrics):
+def format_report(metrics, radius):
     def error(value):
         return '∞' if value == 'inf' else '—' if value is None else f'{value:.2f}'
 
     lines = [
-        '# Rừng Sác — matching Feature 4 với R = 80 px',
+        f'# Rừng Sác — matching Feature 4 với R = {radius:g} px',
         '',
-        'Hai cặp đồng ngưỡng dùng cùng 48 ảnh DJI, bốn hướng xoay CCW và khoảng cách Euclidean có trọng số 1 / 0,5. '
+        'Matching trên 48 ảnh DJI dùng bốn hướng xoay CCW và khoảng cách Euclidean có trọng số 1 / 0,5. '
         'Sai số proxy là khoảng cách ngang từ đỉnh tham chiếu được chọn đến GPS camera. '
         'Tỉ lệ query ước tính từ cao độ tương đối và góc nhìn. Tâm ảnh hiệu chỉnh chưa được xác định.',
         '',
@@ -137,7 +138,8 @@ def format_report(metrics):
         runtime = row['ranking_runtime_seconds']
         lines.append(f'| {tau} px | {row["failure_count"]} | {error(finite["median_m"])} / {error(finite["p90_m"])}'
                      f' | {1000 * runtime["median"]:.2f} / {1000 * runtime["p90"]:.2f} |')
-    lines.extend(['', f'Thời gian chạy hai cấu hình chung là {metrics[20]["paired_inference_wall_seconds"]:.1f} giây. '
+    wall_seconds = next(iter(metrics.values()))['paired_inference_wall_seconds']
+    lines.extend(['', f'Thời gian suy luận là {wall_seconds:.1f} giây. '
                   'Các lượt không có vị trí hợp lệ tính sai số ∞ trong bảng mọi ảnh. '
                   'DEM dùng để hiển thị vị trí qua WGS 84.', ''])
     return '\n'.join(lines)
@@ -171,11 +173,11 @@ def evaluate(args):
     fields = list(rows[0])
     write_csv(output / 'per_query.csv', rows, fields)
     write_csv(output / 'failure_cases.csv', [row for row in rows if row['proxy_error_m'] == 'inf'], fields)
-    metrics = metric_summary(rows, manifest)
+    metrics = metric_summary(rows, manifest, config['taus_px'])
     write_json(output / 'metrics.json', metrics)
-    (output / 'report.md').write_text(format_report(metrics), encoding='utf-8')
+    (output / 'report.md').write_text(format_report(metrics, config['radius_px']), encoding='utf-8')
     comparison_figures(figures, rows, metrics)
-    position_maps(figures, rows, reference, grid, dem, dem_grid)
+    position_maps(figures, rows, reference, grid, dem, dem_grid, config['taus_px'])
     verify_freeze(args.run)
     write_json(output / 'verification.json', dict(status='passed', prediction_count=len(predictions),
         prediction_manifest_sha256=sha256(args.run / 'prediction_manifest.json'), dem_sha256=sha256(args.dem),

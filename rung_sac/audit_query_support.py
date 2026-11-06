@@ -45,7 +45,7 @@ def read_metadata(folder):
     return images
 
 
-def prepare_query(row):
+def prepare_query(row, radius_px=RADIUS_PX):
     source = Path(row['SourceFile'])
     width, height = row['File:ImageWidth'], row['File:ImageHeight']
     relative_altitude = float(row['XMP-drone-dji:RelativeAltitude'])
@@ -76,7 +76,7 @@ def prepare_query(row):
     supported = []
     for item in checked:
         x, y = item['x_m'] / ANALYSIS_GSD_M, item['y_m'] / ANALYSIS_GSD_M
-        if RADIUS_PX <= x <= w - RADIUS_PX and RADIUS_PX <= y <= h - RADIUS_PX:
+        if radius_px <= x <= w - radius_px and radius_px <= y <= h - radius_px:
             supported.append(item)
 
     counts = dict(image=source.name, native_width_px=width, native_length_px=height,

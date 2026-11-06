@@ -58,6 +58,29 @@ def test_global_winner_can_come_from_later_rotation():
     assert top[0] == dict(angle_ccw_deg=270, query_id=1, reference_id=7, distance=0.0)
 
 
+def test_single_profile_uses_selected_radius_for_all_orientations():
+    rgb = np.full((144, 160, 3), [0, 255, 0], dtype=np.uint8)
+    config = descriptor_config(20, 60)
+    point = dict(index=12, x_m=16, y_m=14.4, tie_residual_m=0, fourth_site_margin_m=1)
+    results = inference.describe_orientations(rgb, [point], {20: (None, config, None)})
+    assert set(results) == {20}
+    for arrays in results[20].values():
+        assert arrays['candidate_ids'].tolist() == [12]
+        # On all-green pixels Phi is 1, so the block sum is the number of pixel centers in the disk.
+        x, y = np.ogrid[-59.5:60:1, -59.5:60:1]
+        assert arrays['W_geom'].sum() == np.count_nonzero(x**2 + y**2 < 60**2)
+
+
+def test_smaller_radius_may_add_support_without_changing_raw_vertices():
+    audit = dict(canopy_hulls='4', raw_vertices='5', full_radius_vertices='1')
+    counts = dict(image='query.JPG', canopy_hulls=4, raw_vertices=5, full_radius_vertices=3)
+    inference.check_query_audit(counts, {}, audit, 60)
+    with pytest.raises(ValueError, match='Query support differs'):
+        inference.check_query_audit(counts, {}, audit, 80)
+    with pytest.raises(ValueError, match='change in radius'):
+        inference.check_query_audit(counts | {'full_radius_vertices': 0}, {}, audit, 60)
+
+
 def test_tampered_freeze_blocks_gps_read(tmp_path, monkeypatch):
     folder = tmp_path / 'inference'
     folder.mkdir()
