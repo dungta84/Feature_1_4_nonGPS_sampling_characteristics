@@ -1,0 +1,11 @@
+# Large run artifacts stay local; keep the files needed to check results later.
+runs/**
+!runs/**/
+!runs/*/database/*/summary.json
+!runs/*/database/*/pipeline/06_descriptor/*/*/database/*
+!runs/*/localization*/*/config.json
+!runs/*/localization*/*/predictions.csv
+!runs/*/localization*/*/prediction_manifest.json
+!runs/*/evaluation*/*/per_query.csv
+!runs/*/evaluation*/*/metrics.json
+!runs/*/evaluation*/*/figures/overview.png

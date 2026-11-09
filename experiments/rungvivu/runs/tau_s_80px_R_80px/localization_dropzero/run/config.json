@@ -1,0 +1,43 @@
+{
+  "protocol": {
+    "tau_s_px": 80,
+    "radius_px": 80,
+    "angles_ccw_deg": [
+      0
+    ],
+    "lambda_geom": 1.0,
+    "lambda_app": 0.5,
+    "top_k": 5,
+    "query_count": 16,
+    "gsd_m_per_px_assumed": 0.1,
+    "success_thresholds_px": [
+      10,
+      25,
+      50
+    ]
+  },
+  "config": {
+    "tau_s_px": 80.0,
+    "radius_px": 80.0,
+    "ring_edges_px": [
+      0.0,
+      20.0,
+      40.0,
+      60.0,
+      80.0
+    ],
+    "sectors": 16,
+    "pixel_area_px2": 1,
+    "normalized": false,
+    "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+    "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+    "boundary": "disk intersect image; half-open r<R; no snapping",
+    "Phi": "clip((2G-R-B-5)/87,0,1)",
+    "g": "(.299R+.587G+.114B)/255"
+  },
+  "database": "C:\\TuanNghia\\Work\\IVS\\UAVSeg\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\rungvivu\\runs\\tau_s_80px_R_80px\\database\\run\\pipeline\\06_descriptor\\tau_80\\R_80\\database",
+  "database_summary_sha256": "4ba0a6a0a44ee719e2fe799c959f6f8e0ba402aca831d08a13054a6eebf5edf9",
+  "queries": "C:\\TuanNghia\\Work\\IVS\\UAVSeg\\Dataset\\Can_Gio\\queries",
+  "drop_zero_descriptors": true,
+  "ground_truth_read": false
+}
