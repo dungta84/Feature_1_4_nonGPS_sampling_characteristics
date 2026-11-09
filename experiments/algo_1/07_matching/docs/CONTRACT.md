@@ -46,4 +46,4 @@ The dated sections above retain their earlier scope; production is unchanged.
 
 Reference database ???c d?ng t? RGB trong c?ng run, kh?ng historical cache; exhaustive ranking gi? metric v? tie policy hi?n c?.
 
-Xem [pipeline hi?n t?i](../../docs/END_TO_END_PIPELINE.md) v? [audit code/paper](../../docs/PIPELINE_CODE_AUDIT.md). C?c ghi nh?n l?ch s? ? tr?n gi? nguy?n.
+Xem [pipeline hi?n t?i](../../docs/END_TO_END_PIPELINE.md) v? audit code/paper. C?c ghi nh?n l?ch s? ? tr?n gi? nguy?n.

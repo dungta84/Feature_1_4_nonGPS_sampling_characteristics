@@ -60,4 +60,4 @@ radius. This changes experiment preview configuration only; no field integration
 
 Raw two-block descriptor ?? n?i cho reference/query trong c?ng fresh run. Database m?i ghi direct reference_image_sha256; kh?ng normalize.
 
-Xem [pipeline hi?n t?i](../../docs/END_TO_END_PIPELINE.md) v? [audit code/paper](../../docs/PIPELINE_CODE_AUDIT.md). C?c ghi nh?n l?ch s? ? tr?n gi? nguy?n.
+Xem [pipeline hi?n t?i](../../docs/END_TO_END_PIPELINE.md) v? audit code/paper. C?c ghi nh?n l?ch s? ? tr?n gi? nguy?n.

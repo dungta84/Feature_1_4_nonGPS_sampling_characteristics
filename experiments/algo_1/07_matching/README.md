@@ -4,7 +4,7 @@
 [single-crop localization guide](../phase_08_localization/docs/SINGLE_CROP_LOCALIZATION.md)
 for the Phase 08 caller, measured results and pixel-only limitations.
 
-See [phases 01-07 guide](../docs/REUSABLE_PIPELINE.md) for the current entry point,
+See [shared code in core/](../../../core/README.md) for the current entry point,
 configurable crop, tau/R sweeps, output layout, migration and validation.
 
 - `reference_database.py`: raw 64+64 descriptor storage with dynamic tau/R

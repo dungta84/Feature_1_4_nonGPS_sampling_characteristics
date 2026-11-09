@@ -18,7 +18,6 @@ Convex hull có thể mở rộng vùng vào các vùng lân cận. Giữ kết 
 
 ## Tài liệu
 
-- [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md): phạm vi, cấu trúc và tiêu chí nghiệm thu.
 - [ALGORITHMS.md](ALGORITHMS.md): tiền điều kiện, cách xử lý và giới hạn.
 - [EXPERIMENT_PROTOCOL.md](EXPERIMENT_PROTOCOL.md): dữ liệu, cấu hình, lệnh build/chạy và tiêu chí kiểm tra.
 - [RESULTS.md](RESULTS.md): số liệu thực đo, hình minh họa và kiểm tra artifact.

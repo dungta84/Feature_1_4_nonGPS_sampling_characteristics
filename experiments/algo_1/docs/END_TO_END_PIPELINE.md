@@ -3,7 +3,7 @@
 Pipeline numerical theo pixel đã nối từ Phase 01 đến Phase 08. Một lần chạy
 tự dựng database reference từ RGB và phát hiện query candidates độc lập.
 Không cần historical runs/cache. Đây chưa phải hệ thống định vị địa lý hoàn chỉnh
-theo manuscript: xem [audit code và mức đáp ứng paper](PIPELINE_CODE_AUDIT.md).
+theo manuscript: xem audit code và mức đáp ứng paper.
 
 Theo [quy tắc output chuẩn mới](../testing/docs/CURRENT_OUTPUTS.md), run chính
 nằm trực tiếp dưới Phase 08 `runs/`; trials dành cho so sánh/debug/audit.

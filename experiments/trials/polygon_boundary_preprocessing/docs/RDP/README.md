@@ -18,7 +18,6 @@ Kiểm tra polygon suy biến, tự giao và thay đổi quan hệ giữa các v
 
 ## Tài liệu
 
-- [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md): phạm vi, cấu trúc và tiêu chí nghiệm thu.
 - [ALGORITHMS.md](ALGORITHMS.md): epsilon, cách xử lý và giới hạn.
 - [EXPERIMENT_PROTOCOL.md](EXPERIMENT_PROTOCOL.md): dữ liệu, cấu hình, lệnh build/chạy và tiêu chí kiểm tra.
 - [RESULTS.md](RESULTS.md): số liệu thực đo, hình minh họa và kiểm tra artifact.

@@ -23,14 +23,13 @@ không sửa nội dung hoặc SHA-256 của các output đã lưu.
 
 2026-10-19: [Pipeline reference → query chạy từ đầu tới cuối](docs/END_TO_END_PIPELINE.md)
 tự dựng reference database từ RGB, hỗ trợ crop giữa ảnh/crop chỉ định/query riêng.
-Xem [audit từng file và mức đáp ứng paper](docs/PIPELINE_CODE_AUDIT.md).
 Ví dụ crop giữa ảnh retrieval sai 193.398 px; chưa có georeferenced/flight validation.
 
 2026-10-19: [Single-crop pixel localization](phase_08_localization/docs/SINGLE_CROP_LOCALIZATION.md)
 nối raw-128D exhaustive ranking với candidate lookup và centre extension riêng.
 Query phát hiện candidates độc lập; chưa có georeference/flight validation.
 
-2026-10-18: [Reusable phases 01-07, tau/R sweeps and configurable crop](docs/REUSABLE_PIPELINE.md).
+2026-11-09: [shared code in core/](../../core/README.md).
 
 2026-10-14: [Testing](testing/README.md) chứa output so sánh và báo cáo của lượt
 validation và kết quả mọi phase; code giữ ở phase tương ứng, output ghi vào `testing/<phase>/runs/`.
@@ -50,7 +49,7 @@ Sắp xếp ngày **2026-10-11** theo yêu cầu chủ repository. Tám phase d�
 
 Mỗi phase giữ `code/`, `configs/`, `docs/`. Theo yêu cầu ngày 2026-10-14, output tập trung ở `testing/<phase>/runs/`, archive ở `testing/<phase>/results/`; xem [mục lục testing](testing/RUN_INDEX.md). Nội dung archive giữ nguyên. Scripts chạy nhiều phase đặt ở phase 08, không nhân bản sang từng phase.
 
-[FILE_MAP.md](docs/FILE_MAP.md) liệt kê **file → hàm hiện tại → phase**, cùng tên module dự kiến cho triển khai Algorithm 1. [phases.json](phases.json) là registry quản lý và task baseline, không phải cấu hình một pipeline Algorithm 1 đã hoàn thành.
+Code dùng chung nằm ở [core/](../../core/README.md). [phases.json](phases.json) là registry quản lý và task baseline, không phải cấu hình một pipeline Algorithm 1 đã hoàn thành.
 
 ## Chạy task hiện có
 

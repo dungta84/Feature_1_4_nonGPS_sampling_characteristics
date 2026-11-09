@@ -23,4 +23,4 @@ Production functions chỉ được liên kết ở đây, không sao chép ho�
 
 Lu?ng pixel d?ng validated compact polygons v? hulls gi? ID qua runner hi?n c?; audit scripts v?n t?ch ri?ng.
 
-Xem [pipeline hi?n t?i](../../docs/END_TO_END_PIPELINE.md) v? [audit code/paper](../../docs/PIPELINE_CODE_AUDIT.md). C?c ghi nh?n l?ch s? ? tr?n gi? nguy?n.
+Xem [pipeline hi?n t?i](../../docs/END_TO_END_PIPELINE.md) v? audit code/paper. C?c ghi nh?n l?ch s? ? tr?n gi? nguy?n.

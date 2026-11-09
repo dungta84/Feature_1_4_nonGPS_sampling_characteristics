@@ -73,4 +73,4 @@ See [cleanup manifest](../../testing/phase_05_candidates/DEDUPLICATION_20261015.
 
 ## Source consolidation (2026-10-18)
 
-The earlier standalone CGAL no-EDT diagnostic runner is now retained as historical source text. Its unchanged `attempt_candidates()` function lives in `phase_04_gvd/code/geometry.py`. Numerical candidate generation uses the reusable Phase05 runner; see [current guide](../../docs/REUSABLE_PIPELINE.md). Historical run reports remain unchanged.
+The earlier standalone CGAL no-EDT diagnostic runner is now retained as historical source text. Its unchanged `attempt_candidates()` function lives in `phase_04_gvd/code/geometry.py`. Numerical candidate generation uses the reusable Phase05 runner; see [shared code in core/](../../../../core/README.md). Historical run reports remain unchanged.

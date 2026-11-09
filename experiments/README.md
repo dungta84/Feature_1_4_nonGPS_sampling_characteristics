@@ -13,12 +13,12 @@ Quy ước được chủ repository chốt ngày **2026-10-11**: mọi thử ng
 | [convex_partition](convex_partition/README.md) | Classification, Greene/Hertel–Mehlhorn, benchmark, validation và controls |
 | [Phase 08 ? localization/evaluation](algorithm_1/phase_08_localization/README.md) | Script thử pipeline/UAV, các output cũ và báo cáo LaTeX |
 | [build_diagnostics/logs](build_diagnostics/logs/) | Log build/environment cũ |
-| [reorganization](reorganization/README.md) | Bảng đường dẫn trước/sau, hash và kiểm tra lần gom output này |
+| [core/](../core/README.md) | Code dùng chung cho Algorithm 1, chuyển ra khỏi `algo_1/` ngày 2026-11-09 |
 | `regression/runs/` | Log pytest, JUnit XML, cache và file tạm theo từng lượt |
 
 Mỗi lượt thử dùng tên thư mục mới, ví dụ `runs/run_YYYYMMDD_HHMMSS_microseconds/`; không ghi đè kết quả cũ. Với experiment mới, dùng `code/`, `configs/`, `docs/` và `runs/<run_id>/{figures,metrics,geometry,logs}/`. Các archive cũ giữ nguyên bố cục bên trong và thông số đã ghi nhận.
 
-Dữ liệu ảnh đầu vào vẫn ở `examples/`, dataset ở `data/`, fixtures chuẩn ở `tests/fixtures/`; production ở `python/gvd_uav/` và `cpp/`. Tài liệu giám sát vẫn ở `docs/`. Log/JSON lịch sử giữ đường dẫn lúc chạy; dùng [bảng di chuyển](reorganization/README.md) để tìm vị trí hiện tại.
+Dữ liệu ảnh đầu vào vẫn ở `examples/`, dataset ở `data/`, fixtures chuẩn ở `tests/fixtures/`; production ở `python/gvd_uav/` và `cpp/`. Tài liệu giám sát vẫn ở `docs/`. Log/JSON lịch sử giữ đường dẫn lúc chạy; dùng bảng di chuyển để tìm vị trí hiện tại.
 
 ## Chạy test và thử segmentation
 

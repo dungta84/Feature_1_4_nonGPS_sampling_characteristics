@@ -1,6 +1,6 @@
 # Phase 03 — Compact sets C_k
 
-2026-10-18: [Reusable phases 01-07, tau/R sweeps and configurable crop](../docs/REUSABLE_PIPELINE.md).
+2026-11-09: [shared code in core/](../../../core/README.md).
 
 2026-10-14: [Phase 01-03 validation report](../testing/docs/PHASE_01_03_VALIDATION.md) and
 [reproducible line-1 audit](code/validate_phase_01_03.py). Components pass all

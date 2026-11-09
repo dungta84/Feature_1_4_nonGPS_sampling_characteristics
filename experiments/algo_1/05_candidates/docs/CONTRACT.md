@@ -23,4 +23,4 @@ Production functions chỉ được liên kết ở đây, không sao chép ho�
 
 Interior numerical candidates, geometric revalidation v? CC original medoids ?? n?i cho hai ?nh. Prescribed Gamma ch?a tri?n khai.
 
-Xem [pipeline hi?n t?i](../../docs/END_TO_END_PIPELINE.md) v? [audit code/paper](../../docs/PIPELINE_CODE_AUDIT.md). C?c ghi nh?n l?ch s? ? tr?n gi? nguy?n.
+Xem [pipeline hi?n t?i](../../docs/END_TO_END_PIPELINE.md) v? audit code/paper. C?c ghi nh?n l?ch s? ? tr?n gi? nguy?n.

@@ -1,6 +1,6 @@
 # Phase 06 — Radial–angular descriptor
 
-2026-10-18: [Reusable phases 01-07, tau/R sweeps and configurable crop](../docs/REUSABLE_PIPELINE.md).
+2026-11-09: [shared code in core/](../../../core/README.md).
 
 **Flow đã duyệt 2026-10-16:** mặc định hiện tính **R=80 px** duy nhất từ bộ
 Phase 05 chính, tau_s=80 (21 điểm). Bộ chính đã có W_geom/W_app 21×64 và

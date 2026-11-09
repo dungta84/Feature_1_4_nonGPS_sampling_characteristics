@@ -41,4 +41,4 @@ See [commands, outputs and measured results](SINGLE_CROP_LOCALIZATION.md).
 
 run_end_to_end nh?n reference RGB v? crop-size/crop/query ri?ng; d?ng database m?i, g?i independent query localization r?i evaluation. Ch? c? pixel coordinates, ch?a map georeference.
 
-Xem [pipeline hi?n t?i](../../docs/END_TO_END_PIPELINE.md) v? [audit code/paper](../../docs/PIPELINE_CODE_AUDIT.md). C?c ghi nh?n l?ch s? ? tr?n gi? nguy?n.
+Xem [pipeline hi?n t?i](../../docs/END_TO_END_PIPELINE.md) v? audit code/paper. C?c ghi nh?n l?ch s? ? tr?n gi? nguy?n.

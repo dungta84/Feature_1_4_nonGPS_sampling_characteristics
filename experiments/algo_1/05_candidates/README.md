@@ -1,6 +1,6 @@
 # Phase 05 — Candidate extraction
 
-2026-10-18: [Reusable phases 01-07, tau/R sweeps and configurable crop](../docs/REUSABLE_PIPELINE.md).
+2026-11-09: [shared code in core/](../../../core/README.md).
 
 > **Phase 05: Candidate extraction.** Xem [contract](docs/CONTRACT.md), [code](code/), [config](configs/phase.json) và [phase index](../README.md). Algorithm 1 chưa được triển khai; script hiện có là baseline legacy.
 

@@ -22,4 +22,4 @@ Production functions chỉ được liên kết ở đây, không sao chép ho�
 
 Lu?ng pixel g?i segmentation hi?n c? ??c l?p cho hai ?nh, gi? c?ng th?c Phi/g descriptor t??ng minh. Hai canopy-coverage xfail v?n c?n; kh?ng s?a production.
 
-Xem [pipeline hi?n t?i](../../docs/END_TO_END_PIPELINE.md) v? [audit code/paper](../../docs/PIPELINE_CODE_AUDIT.md). C?c ghi nh?n l?ch s? ? tr?n gi? nguy?n.
+Xem [pipeline hi?n t?i](../../docs/END_TO_END_PIPELINE.md) v? audit code/paper. C?c ghi nh?n l?ch s? ? tr?n gi? nguy?n.
