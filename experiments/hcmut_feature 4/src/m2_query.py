@@ -195,7 +195,7 @@ def process_query(image, folder, reference, schema, cfg, db_hash, reference_rgb,
         pipeline = run_pipeline(dict(image=str(work_path), tau_values_px=[cfg['query_tau_s_px']],
             radii_px=[cfg['radius_px']], steps_px=cfg['query_grid_steps_px'],
             gsd_m_per_px=frame['pipeline_gsd'], segmentation=dict(veg_feature='lab', region_mode='crowns'),
-            figures=False, audit=False), output=folder/'existing_pipeline')
+            figures=False, audit=False, near_zero_fraction=None), output=folder/'existing_pipeline')
         pipeline = contained(canonical_path(pipeline))
         reused = False
     arrays, rejected, query_metadata = query_arrays(pipeline, cfg, work)

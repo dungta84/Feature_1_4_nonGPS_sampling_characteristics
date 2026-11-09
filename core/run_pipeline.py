@@ -9,6 +9,7 @@ from core.common import ROOT, long_path, read_json, write_json, sha256, positive
 generate_query = import_module('core.generate_query').generate_query
 run_candidates = import_module('core.run_candidates').run_candidates
 run_sweep = import_module('core.run_descriptor').run_sweep
+NEAR_ZERO_FRACTION = import_module('core.run_descriptor').NEAR_ZERO_FRACTION
 
 
 def run_pipeline(config, output=None):
@@ -34,6 +35,7 @@ def run_pipeline(config, output=None):
                                 gsd=config.get('gsd_m_per_px', .1), segmentation=config.get('segmentation'),
                                 output=run/'05_candidates')
     descriptors = run_sweep(str(candidates), taus, radii, output=run/'06_descriptor',
+                            near_zero_fraction=config.get('near_zero_fraction', NEAR_ZERO_FRACTION),
                             figures=config.get('figures', True), audit=config.get('audit', False), databases=True)
     write_json(run/'summary.json', dict(complete=True, config=config, candidate_bundle=str(candidates),
                descriptor_bundle=str(descriptors), combinations=len(taus)*len(radii),

@@ -82,8 +82,8 @@
         "5a353f9718a62a44ee50364dc1aebf8d5be660d55a1eabcca58aebbc89a9c9a7",
         "944a1e7bc2474b703abe085ed951191235cf6fb075046b48fb8a6a74ef3939ee"
       ],
-      "current_sha256": "4c2103635f6f98ece1e252e1806d2a8a34bb57742e933fea6049454ec80c1de7",
-      "change": "moved to core/; only import lines and root anchors changed (reviewed 2026-11-09)"
+      "current_sha256": "e2be3071f471814a1f3cc14030b8ad6517f206fdd38a6341ac2f8f01b5dd127d",
+      "change": "moved to core/; only import lines and root anchors changed (reviewed 2026-11-09); near-zero descriptor filter added (default on); HCMUT passes near_zero_fraction=None, so its computation is unchanged (2026-11-09)"
     },
     "experiments/algo_1/07_matching/code/reference_database.py": {
       "current": "core/database.py",
@@ -208,8 +208,8 @@
       "frozen_sha256": [
         "f18f9205c8e162b26d3e6caf6bebedcefd6468a525e617ef702950976800c58f"
       ],
-      "current_sha256": "4c2103635f6f98ece1e252e1806d2a8a34bb57742e933fea6049454ec80c1de7",
-      "change": "2026-11-02 flattened working copy, never committed; digests taken from the M2/M3 manifests that recorded it; kernel identical to core/ apart from import lines"
+      "current_sha256": "e2be3071f471814a1f3cc14030b8ad6517f206fdd38a6341ac2f8f01b5dd127d",
+      "change": "2026-11-02 flattened working copy, never committed; digests taken from the M2/M3 manifests that recorded it; kernel identical to core/ apart from import lines; near-zero descriptor filter added (default on); HCMUT passes near_zero_fraction=None, so its computation is unchanged (2026-11-09)"
     },
     "experiments/algo_1/run_pipeline.py": {
       "current": "core/run_pipeline.py",
@@ -217,8 +217,8 @@
         "416e59f24a2f361ea7bb00215782ba64db78d75f2230d5ba786b5809ea12d899",
         "fdd9c5b7385847376f09db3f18250af8b9838b608c5485bb9a26da69010e7535"
       ],
-      "current_sha256": "d78d0fa5f3e4919d62758a9a2542313c511dc434ff5dcdd19c0f7e5e9a3d2643",
-      "change": "2026-11-02 flattened working copy, never committed; digests taken from the M2/M3 manifests that recorded it; kernel identical to core/ apart from import lines"
+      "current_sha256": "6f6ac5073764f935d3168976a12641d25ef3051eccae003f903c9978dc0da918",
+      "change": "2026-11-02 flattened working copy, never committed; digests taken from the M2/M3 manifests that recorded it; kernel identical to core/ apart from import lines; forwards near_zero_fraction to run_sweep; HCMUT passes None, so its computation is unchanged (2026-11-09)"
     },
     "hcmut_feature 4/.gitattributes": {
       "current": "experiments/hcmut_feature 4/.gitattributes",
@@ -905,8 +905,8 @@
         "8eb1d212f06affa2c16d3f4ac0850efc2ff9c9e1f77b4e7ed3eaecc109540ece",
         "c9ee37e6bb289fe65b26439861f77198a7da6dbe3a891fdf35f431b3e698bf9c"
       ],
-      "current_sha256": "8eb1d212f06affa2c16d3f4ac0850efc2ff9c9e1f77b4e7ed3eaecc109540ece",
-      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+      "current_sha256": "0be660b569e5523babdcc25b915dfb25ebfe7b4a498d975683970abd285baf14",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only; passes near_zero_fraction=None to keep the frozen query computation (2026-11-09)"
     },
     "hcmut_feature 4/src/m2_reference.py": {
       "current": "experiments/hcmut_feature 4/src/m2_reference.py",

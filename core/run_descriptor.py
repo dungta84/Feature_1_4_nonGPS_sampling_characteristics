@@ -19,6 +19,14 @@ from core.bins import partition_labels
 from core.descriptor import compute_integral_descriptor
 
 DEFAULT_CONFIG = ROOT/'experiments/algo_1/configs/integral_descriptor.json'
+# Descriptors whose vegetation mass sum(W_geom) is at most this fraction of the disk area pi*R^2
+# (including exactly zero) are dropped; they carry no canopy signal and tie with each other.
+NEAR_ZERO_FRACTION = 0.01
+
+
+def near_zero(w_geom, radius, fraction=NEAR_ZERO_FRACTION):
+    """True where a descriptor is zero or near zero (rows of W_geom)."""
+    return np.asarray(w_geom, dtype=float).reshape(-1, 64).sum(axis=1) <= fraction*np.pi*radius**2
 
 
 def overview(rgb, records, radius, path, tau_s_px=80):
@@ -64,7 +72,8 @@ def candidate_figure(rgb, record, radius, geom, app, path):
     plt.close(fig)
 
 
-def run_sweep(source_run, taus, radii, *, output=None, figures=True, audit=False, databases=False):
+def run_sweep(source_run, taus, radii, *, output=None, figures=True, audit=False, databases=False,
+              near_zero_fraction=NEAR_ZERO_FRACTION):
     """Calculate each original candidate once per radius, then slice tau subsets."""
     taus = positive_values(taus, 'tau values')
     radii = positive_values(radii, 'radii')
@@ -113,6 +122,11 @@ def run_sweep(source_run, taus, radii, *, output=None, figures=True, audit=False
             folder = run/f'tau_{tau:g}'/f'R_{radius:g}'
             folder.mkdir(parents=True)
             config = descriptor_config(tau, radius)
+            dropped = []
+            if near_zero_fraction is not None:
+                drop = near_zero([cache[r['candidate_id'], radius][0] for r in records], radius, near_zero_fraction)
+                dropped = [r['candidate_id'] for r, d in zip(records, drop) if d]
+                records = [r for r, d in zip(records, drop) if not d]
             ids = np.asarray([r['candidate_id'] for r in records], dtype=np.int64)
             centers = np.asarray([r['center_px'] for r in records], dtype=float).reshape(-1, 2)
             arrays = dict(candidate_ids=ids, centers_px=centers)
@@ -131,6 +145,8 @@ def run_sweep(source_run, taus, radii, *, output=None, figures=True, audit=False
                             candidate_source=str(source_run), retained_candidate_count=len(records),
                             raw_candidate_count=source_meta.get('raw_candidate_count', source_meta.get('raw_count')),
                             candidate_records=records, boundary_limited_descriptors=int(clipped),
+                            near_zero_fraction=near_zero_fraction, near_zero_dropped_count=len(dropped),
+                            near_zero_dropped_ids=dropped,
                             input_sha256=hashes, descriptor_dimension=128)
             write_json(folder/'metadata.json', metadata)
             if figures and records:
@@ -142,6 +158,7 @@ def run_sweep(source_run, taus, radii, *, output=None, figures=True, audit=False
                                reference_image_sha256=sha256(image_path),
                                image_size_wh=[rgb.shape[1], rgb.shape[0]], provenance=hashes), records)
             rows.append(dict(tau_s_px=tau, radius_px=radius, retained_count=len(records), clipped_count=int(clipped),
+                             near_zero_dropped_count=len(dropped),
                              path=folder.relative_to(run).as_posix()))
     if any(sha256(p) != digest for p, digest in hashes.items()):
         raise ValueError('Source bytes changed during sweep')
