@@ -42,12 +42,21 @@ def csv_records(path, records, columns):
         writer.writerows(records)
 
 
+def drop_zero_rows(arrays):
+    """Remove all-zero descriptors (no vegetation in the disk); they tie at distance 0."""
+    keep = np.any(np.asarray(arrays['W_geom']) != 0, axis=1) | np.any(np.asarray(arrays['W_app']) != 0, axis=1)
+    return {k: (np.asarray(v)[keep] if np.ndim(v) and len(v) == len(keep) else v) for k, v in arrays.items()}, int((~keep).sum())
+
+
 def run_localization(*, database, query, lambda_g, lambda_a, ground_truth=None,
-                     gsd=.1, tau_s=None, top_k=5, output=None):
+                     gsd=.1, tau_s=None, top_k=5, drop_zero_descriptors=False, output=None):
     started = time.perf_counter()
     timings = {}
     database, query = long_path(ROOT/database), long_path(ROOT/query)
     reference, dbmeta = load_database(database)
+    dropped = dict(reference=0, query=0)
+    if drop_zero_descriptors:
+        reference, dropped['reference'] = drop_zero_rows(reference)
     tau = float(dbmeta['config']['tau_s_px'] if tau_s is None else tau_s)
     positive_values([gsd], 'gsd')
     config = descriptor_config(tau, dbmeta['config']['radius_px'])
@@ -86,7 +95,8 @@ def run_localization(*, database, query, lambda_g, lambda_a, ground_truth=None,
                     weights=dict(lambda_g=float(lambda_g), lambda_a=float(lambda_a)),
                     top_k=int(top_k), gsd_m_per_px=float(gsd), gsd_assumed=True,
                     ground_truth_path=str(ground_truth) if ground_truth is not None else None,
-                    relative_rotation_degrees=0, same_scale_assumed=True)
+                    relative_rotation_degrees=0, same_scale_assumed=True,
+                    drop_zero_descriptors=bool(drop_zero_descriptors))
     write_json(run/'config.json', resolved)
     write_json(run/'logs/command.json', dict(interpreter=sys.executable, argv=sys.argv, cwd=str(ROOT)))
     tick = time.perf_counter()
@@ -101,6 +111,8 @@ def run_localization(*, database, query, lambda_g, lambda_a, ground_truth=None,
     folder = descriptors/f'tau_{tau:g}'/f'R_{config["radius_px"]:g}'
     with np.load(folder/'descriptors.npz', allow_pickle=False) as saved:
         query_arrays = {k: saved[k] for k in ('candidate_ids', 'centers_px', 'W_geom', 'W_app', 'S')}
+    if drop_zero_descriptors:
+        query_arrays, dropped['query'] = drop_zero_rows(query_arrays)
     timings['query_descriptor'] = time.perf_counter()-tick
     tick = time.perf_counter()
     matching = rank_candidates(query_arrays, reference,
@@ -155,6 +167,7 @@ def run_localization(*, database, query, lambda_g, lambda_a, ground_truth=None,
                    minimum_tie_count=matching['minimum_tie_count'], distance_gap=matching['distance_gap'],
                    no_acceptance_threshold=True, georeferenced=False, coordinate_units='pixels',
                    reference_centers_used_for_query_detection=False, ground_truth_used_for_inference=False,
+                   zero_descriptors_dropped=dropped,
                    inputs_unchanged=True, input_sha256=hashes, timings_seconds=timings,
                    limitations=LIMITATIONS)
     write_json(run/'summary.json', summary)
@@ -195,6 +208,8 @@ def main(argv=None):
     parser.add_argument('--gsd', type=float)
     parser.add_argument('--tau-s', type=float)
     parser.add_argument('--top-k', type=int)
+    parser.add_argument('--drop-zero-descriptors', action='store_true',
+                        help='drop all-zero 128D descriptors on reference and query before matching')
     parser.add_argument('--out', type=Path)
     args = parser.parse_args(argv)
     config = read_json(args.config) if args.config else {}
@@ -206,6 +221,8 @@ def main(argv=None):
             config[key] = getattr(args, key)
     if any(key not in config for key in ('database', 'query', 'lambda_g', 'lambda_a')):
         parser.error('database, query, lambda_g and lambda_a are required via arguments or config')
+    if args.drop_zero_descriptors:
+        config['drop_zero_descriptors'] = True
     if args.out is not None:
         config['output'] = args.out
     if config.get('output') is not None:

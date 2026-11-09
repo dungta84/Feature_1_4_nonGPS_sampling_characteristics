@@ -41,6 +41,7 @@ db = 'experiments/algo_1/testing/07_matching/runs/trials/<run>/06_descriptor/tau
 for q in sorted(Path('data/queries').glob('*.png')):
     gt = q.with_suffix('.json')  # tùy chọn: {"x0": 120, "y0": 340, "width": 233, "height": 299}
     out = run_localization(database=db, query=q, lambda_g=1.0, lambda_a=0.5,
+                           drop_zero_descriptors=True,
                            ground_truth=gt if gt.exists() else None)
     s = read_json(out/'summary.json')
     p = s['prediction']
@@ -48,6 +49,11 @@ for q in sorted(Path('data/queries').glob('*.png')):
           p and p['image_center_extension']['reference_px_upper_left'],
           s['evaluation'].get('image_center_error_px'))
 ```
+
+`drop_zero_descriptors=True` (CLI `--drop-zero-descriptors`) bỏ các descriptor toàn 0 — đĩa bán kính R
+không có pixel cây (đường, mái nhà, nước) — ở **cả reference và query** trước khi khớp. Các vector 0 giống hệt
+nhau nên khoảng cách 0 và gây hòa tuyệt đối. Số dòng bị bỏ ghi trong `summary.json` → `zero_descriptors_dropped`.
+Mặc định tắt. Nên bật khi R nhỏ (ví dụ 20 px).
 
 Batch có sẵn cho dataset dạng Can Gio (CSV `metadata/queries.csv`):
 `experiments/algo_1/code/run_can_gio_dataset.py`.
