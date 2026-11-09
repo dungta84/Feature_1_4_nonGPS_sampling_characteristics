@@ -5,11 +5,11 @@ records the frozen 112-query Feature 4 candidate-position proxy benchmark,
 failure diagnosis and validation. See its [reproduction contract](<../hcmut_feature 4/docs/milestone_3_reproduction.md>).
 Corrected query-center localization and DenseUAV comparison remain deferred.
 
-2026-10-19: [Algorithm 1 pixel pipeline](../experiments/algorithm_1/docs/END_TO_END_PIPELINE.md)
+2026-10-19: [Algorithm 1 pixel pipeline](../experiments/algo_1/docs/END_TO_END_PIPELINE.md)
 and Phase 01–08 source/paper audit
 describe the current experiment. Earlier dated Task02 statuses below are preserved.
 
-Experiment/output policy updated **2026-10-11**: see [experiments](../experiments/README.md) for current locations, fresh runs and regression artifacts. Algorithm 1 is organized in [eight experiment phases](../experiments/algorithm_1/README.md). Historical paths in dated reports describe their original execution locations. Production implementation/reorganization follows the owner's explicit finalization.
+Experiment/output policy updated **2026-10-11**: see [experiments](../experiments/README.md) for current locations, fresh runs and regression artifacts. Algorithm 1 is organized in [eight experiment phases](../experiments/algo_1/README.md). Historical paths in dated reports describe their original execution locations. Production implementation/reorganization follows the owner's explicit finalization.
 
 ## Task01 - UAV Feature 4 (previous work)
 

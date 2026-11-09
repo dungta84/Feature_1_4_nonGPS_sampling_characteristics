@@ -46,3 +46,7 @@ All Algorithm 1 runs, including preview/debug runs, must be stored under `experi
 ## Approved flow and trials — 2026-10-16
 
 The owner approved the Lab/Otsu crowns -> 106 convex hulls without EDT -> 171 numerical candidates -> CC medoids tau_s=80 px -> 21 centers -> raw W_geom/W_app and 128D S at R=80 px flow. `experiments/algorithm_1/testing/APPROVED_FLOW.json` identifies selected Phase 03/05/06 output bundles. Keep only those approved bundles directly under phase `runs/`; new experiments, comparisons, validation and previews default to `runs/trials/` in fresh subdirectories. Historical Phase 08 results are under `results/trials/`. Preserve complete historical run bytes and source provenance. Matching remains outside this approved flow. See `testing/docs/APPROVED_FLOW.md` and its relocation manifest. No geometry changes are authorized by this organization.
+
+## Layout - 2026-11-09
+
+The owner moved shared Algorithm 1 code to root-level `core/` (see `core/README.md`) and removed the eight phase folders, `phases.json`, `run_phase.py`, `phase.json` and `CONTRACT.md` files. This supersedes the per-phase folder and contract instructions above. `experiments/algo_1/` now holds `code/`, `configs/`, `tests/`, `docs/`, `tex-examples/`, `river_tree_research/` and `testing/`; run outputs stay under `testing/<phase>/runs/`. Changes to modules that HCMUT uses require updating `hcmut_feature 4/configs/algo_1_relocation.json`.

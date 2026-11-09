@@ -27,6 +27,12 @@
       "frozen_sha256": "94d676cdbb6fd3d569325f7d18a574665a5f2705d08dad1a03ebb5b3d55edee2",
       "current_sha256": "b1dd437042e7cde528408e711ae3cdda044815c9fbec0095e6178231f84e2632",
       "change": "provenance path list repointed to the relocated kernels"
+    },
+    "hcmut_feature 4/scripts/milestone1.py": {
+      "current": "hcmut_feature 4/scripts/milestone1.py",
+      "frozen_sha256": "d8d4bf33a6ec7ad37195d98c15ff1abae5654c57cd7f64a59baac10b3193b769",
+      "current_sha256": "8fedd9862c1bef9ac318706de79a254f87407ac46f5ce8259cc181b0f57d7be6",
+      "change": "test path repointed to experiments/algo_1/tests/test_hull_no_edt.py after algo_1 phase folders were flattened (2026-11-09)"
     }
   }
 }

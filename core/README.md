@@ -1,22 +1,96 @@
-# core
+# core — hướng dẫn sử dụng
 
-Shared Algorithm 1 localization code, moved out of `experiments/algo_1/` on 2026-11-09.
-Import as `core.<module>` from the repository root, e.g. `from core.matching import rank_candidates`.
+Code dùng chung của Algorithm 1 (định vị UAV bằng GVD + descriptor tích phân 128D).
+Chuyển ra khỏi `experiments/algo_1/` ngày 2026-11-09. Mọi lệnh chạy **từ repository root**
+bằng `.venv312/Scripts/python.exe`; không đặt `PYTHONPATH`.
 
-| Module | Role |
+## 1. Pipeline trong một lệnh
+
+Một ảnh reference R và một ảnh query:
+
+```powershell
+.venv312/Scripts/python.exe -B -m core.run_end_to_end --reference examples/R.png --query data/q001.png --tau-s 80 --radius 80
+```
+
+Không có query thật thì cắt query từ R (có sẵn ground truth):
+
+```powershell
+.venv312/Scripts/python.exe -B -m core.run_end_to_end --reference examples/R.png --crop 400 300 512 512
+```
+
+Tham số: `--tau-s` (ngưỡng gộp candidate, px), `--radius` (bán kính descriptor R, px),
+`--lambda-g 1 --lambda-a 0.5` (trọng số khối hình học / màu), `--top-k`, `--gsd` (m/px, chỉ ghi lại).
+Mặc định `tau_s = R = 60`. Output: `experiments/algo_1/testing/08_localization/runs/run_end_to_end*/`.
+
+## 2. Một ảnh R lớn + nhiều query nhỏ
+
+Dựng database của R **một lần**, rồi định vị từng query:
+
+```powershell
+.venv312/Scripts/python.exe -B -m core.run_pipeline --image examples/R.png --tau-s 80 --radii 80
+```
+
+Database nằm ở `<run>/06_descriptor/tau_80/R_80/database/` (in ra cuối lệnh).
+
+```python
+from pathlib import Path
+from core.common import read_json
+from core.run_localization import run_localization
+
+db = 'experiments/algo_1/testing/07_matching/runs/trials/<run>/06_descriptor/tau_80/R_80/database'
+for q in sorted(Path('data/queries').glob('*.png')):
+    gt = q.with_suffix('.json')  # tùy chọn: {"x0": 120, "y0": 340, "width": 233, "height": 299}
+    out = run_localization(database=db, query=q, lambda_g=1.0, lambda_a=0.5,
+                           ground_truth=gt if gt.exists() else None)
+    s = read_json(out/'summary.json')
+    p = s['prediction']
+    print(q.name, s['status'],
+          p and p['image_center_extension']['reference_px_upper_left'],
+          s['evaluation'].get('image_center_error_px'))
+```
+
+Batch có sẵn cho dataset dạng Can Gio (CSV `metadata/queries.csv`):
+`experiments/algo_1/code/run_can_gio_dataset.py`.
+
+## 3. Đọc kết quả (`summary.json`)
+
+| Trường | Ý nghĩa |
 |---|---|
-| `common` | Paths, JSON/hash helpers, descriptor config |
-| `generate_query` | Crop a query from a reference image |
-| `geometry`, `hull_distance`, `filter`, `spatial_nms`, `run_candidates` | GVD candidates and CC-medoid clustering (tau_s) |
-| `bins`, `descriptor`, `run_descriptor` | 4 x 16 radial-angular partition and 128D S = W_geom + W_app |
-| `database`, `matching` | Reference descriptor database and weighted Euclidean argmin |
-| `localization`, `evaluation`, `visualization`, `run_localization` | Pixel prediction, crop-error evaluation, figures |
-| `run_pipeline`, `run_end_to_end` | Reference build sweep and full reference-to-query run |
+| `status` | `matched`, hoặc lỗi như `no_query_candidates` |
+| `prediction.candidate` | Cặp candidate query ↔ reference thắng, `distance` |
+| `prediction.image_center_extension.reference_px_upper_left` | **Vị trí tâm ảnh query trên R** (px, gốc trên-trái) |
+| `evaluation.image_center_error_px` | Sai số tâm ảnh so với ground truth (px); × GSD để ra mét |
+| `evaluation.candidate_error_px` | Sai số riêng của candidate được khớp |
 
-Admission rule: a module belongs here only if at least two projects import it
-(`experiments/algo_1`, `experiments/ref_query`, `rung_sac`, `hcmut_feature 4`) and it has tests.
-Tests are in `core/tests/` and in the phase `tests/` folders of `experiments/algo_1/`.
+Ground truth chỉ được đọc **sau khi** prediction đã lưu; nó không tham gia suy luận.
 
-Dependencies: `gvd_uav` (production) and `experiments.trials.overlap_resolution`
-(`load_geometries`, `family_report`, used by `filter` and `run_candidates`).
-Run outputs still go to `experiments/algo_1/testing/<phase>/runs/`.
+## 4. Gọi từng bước trong Python
+
+| Bước (paper) | Hàm |
+|---|---|
+| Ảnh → crown → GVD candidates → gộp tau_s | `core.run_candidates.run_candidates` |
+| Descriptor S = W_geom ⊕ W_app (4 vòng × 16 sector) | `core.descriptor.compute_integral_descriptor`, `core.run_descriptor.run_sweep` |
+| Lưu / đọc database | `core.database.write_database`, `load_database` |
+| argmin D_W | `core.matching.rank_candidates(query, reference, query_ids=..., reference_ids=..., lambda_g=..., lambda_a=..., query_config=..., reference_config=...)` |
+| Vị trí | `core.localization.localize_match(winner, query_centers, reference_centers, query_size_wh, reference_size_wh)` |
+| Sai số | `core.evaluation.evaluate_crop(prediction, ground_truth, query_size_wh, reference_size_wh)` |
+
+## 5. Giới hạn cần nhớ
+
+- Kết quả là **pixel trên R**, chưa có biến đổi bản đồ T_j (GPS/UTM).
+- Giả định query **cùng scale, không xoay** so với R. Query khác GSD/heading cho sai số lớn.
+- Chỉ có candidate order-3 bên trong; candidate trên biên Γ (bờ sông) chưa nằm trong pipeline.
+- Query cắt từ chính R không chứng minh độ chính xác bay thật.
+
+## 6. Thêm code vào core
+
+Chỉ thêm module được ít nhất 2 project import (`experiments/algo_1`, `experiments/ref_query`,
+`rung_sac`, `hcmut_feature 4`) và có test. Test nằm ở `core/tests/` và `experiments/algo_1/tests/`:
+
+```powershell
+.venv312/Scripts/python.exe -B experiments/run_tests.py core/tests experiments/algo_1/tests
+```
+
+Phụ thuộc: `gvd_uav` (production) và `experiments.trials.overlap_resolution`
+(`load_geometries`, `family_report`, dùng trong `filter`, `run_candidates`).
+Sửa module mà HCMUT dùng thì phải cập nhật `hcmut_feature 4/configs/algo_1_relocation.json`.

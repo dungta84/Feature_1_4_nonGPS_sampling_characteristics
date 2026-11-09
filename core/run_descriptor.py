@@ -18,7 +18,7 @@ from PIL import Image
 from core.bins import partition_labels
 from core.descriptor import compute_integral_descriptor
 
-DEFAULT_CONFIG = ROOT/'experiments/algo_1/06_descriptor/configs/integral_descriptor.json'
+DEFAULT_CONFIG = ROOT/'experiments/algo_1/configs/integral_descriptor.json'
 
 
 def overview(rgb, records, radius, path, tau_s_px=80):

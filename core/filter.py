@@ -96,7 +96,7 @@ def write_csv(path, records, fields):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--config',type=Path,default=ROOT/'experiments/algo_1/05_candidates/configs/candidate_clustering.json')
+    parser.add_argument('--config',type=Path,default=ROOT/'experiments/algo_1/configs/candidate_clustering.json')
     args = parser.parse_args()
     cfg = json.loads(args.config.read_text(encoding='utf-8'))
     source = ROOT/cfg['source_run']

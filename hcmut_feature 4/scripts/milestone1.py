@@ -44,7 +44,7 @@ def main(argv=None):
     else:
         ident, paths = new_run('tests')
         command = [sys.executable, '-B', '-m', 'pytest', '-v', str(PROJECT/'tests'),
-            str(REPOSITORY/'experiments/algo_1/05_candidates/tests/test_hull_no_edt.py'),
+            str(REPOSITORY/'experiments/algo_1/tests/test_hull_no_edt.py'),
             '--basetemp='+str(paths['tmp']/'pytest'),
             '--junitxml='+str(paths['diagnostics']/'pytest.xml'),
             '-o', 'cache_dir='+str(paths['cache']/'pytest'), '--rootdir='+str(PROJECT)]
