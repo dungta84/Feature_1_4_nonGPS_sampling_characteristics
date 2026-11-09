@@ -1,0 +1,1144 @@
+{
+  "schema": "hcmut_algo_1_relocation_v2",
+  "date": "2026-11-09",
+  "reason": "algo_1 kernels moved to core/ and the project moved to experiments/hcmut_feature 4/",
+  "verification": "frozen_sha256 lists the bytes each file had when it moved (git blob, LF/CRLF); current_sha256 is the reviewed file now at current",
+  "files": {
+    "experiments/algo_1/01_input/code/generate_query.py": {
+      "current": "core/generate_query.py",
+      "frozen_sha256": [
+        "6d40de9cd556bb88efe0fb3f1f256c863397392221a2a294c8cc32613abb1249",
+        "bb1dddea3c0a92d5f6a33c080421097d1eeecb609dd6bf1bc00c9b14e9bb8f2f"
+      ],
+      "current_sha256": "bb1dddea3c0a92d5f6a33c080421097d1eeecb609dd6bf1bc00c9b14e9bb8f2f",
+      "change": "moved to core/; only import lines and root anchors changed (reviewed 2026-11-09)"
+    },
+    "experiments/algo_1/04_gvd/code/geometry.py": {
+      "current": "core/geometry.py",
+      "frozen_sha256": [
+        "195859e7ef419f3221a470149c4349b6e630a3acd8d0ef8f6919b9facf588425",
+        "d8d25eabc89575f36727863bd7d0f1d5af24d9024b3fee741a4dde7b9c429550"
+      ],
+      "current_sha256": "d8d25eabc89575f36727863bd7d0f1d5af24d9024b3fee741a4dde7b9c429550",
+      "change": "moved to core/; only import lines and root anchors changed (reviewed 2026-11-09)"
+    },
+    "experiments/algo_1/05_candidates/code/filter_candidates.py": {
+      "current": "core/filter.py",
+      "frozen_sha256": [
+        "b9d5b509e1b224007cdb364da55064f39eb6e0e209abd32f4a027c2c3683c702",
+        "e71f81d234658d685a69eae7df4d0b9781ac34626878ad42cd0dee9917fb334c"
+      ],
+      "current_sha256": "e956347aeafa4b2a9d5d80050b6540d20ad37ac22e85f7c0efe2906f89f6adb0",
+      "change": "moved to core/; only import lines and root anchors changed (reviewed 2026-11-09)"
+    },
+    "experiments/algo_1/05_candidates/code/hull_distance_candidates.py": {
+      "current": "core/hull_distance.py",
+      "frozen_sha256": [
+        "94eb3e15547550274a9124554fdd73ec74428f0631ad6e25bb00b4521e56b53e",
+        "a196d3d2871780ef0df36280a222612d56958f1276b66d553b1e87517451f2fb"
+      ],
+      "current_sha256": "98689ccd89db1bb33469d0eb56ca7db0577434f8dc84b1ab6af7216c5604274a",
+      "change": "moved to core/; only import lines and root anchors changed (reviewed 2026-11-09)"
+    },
+    "experiments/algo_1/05_candidates/code/run_hull_distance_candidates.py": {
+      "current": "core/run_candidates.py",
+      "frozen_sha256": [
+        "08970a43005a1e255e9a41128778963c32208af451e6cafe14fe0c71cab680c9",
+        "6d275b3c9a09d655bcf1d44dba83838bb19473e1f0a552bafa5765a473e19f52"
+      ],
+      "current_sha256": "c1f4baff0bfd38c67a7801b1b1171a28832b402a39e0330d471034c426866715",
+      "change": "moved to core/; only import lines and root anchors changed (reviewed 2026-11-09)"
+    },
+    "experiments/algo_1/05_candidates/code/spatial_nms.py": {
+      "current": "core/spatial_nms.py",
+      "frozen_sha256": [
+        "6ce2ff8c005e708bfdbf3fdc05768dc7c8c2caf7805b6b4a5ca2ce6d938a2f03",
+        "f248b86945e84cf65ce1526e851907b32412c96776973790f203f53f3d302afd"
+      ],
+      "current_sha256": "6ce2ff8c005e708bfdbf3fdc05768dc7c8c2caf7805b6b4a5ca2ce6d938a2f03",
+      "change": "moved to core/; only import lines and root anchors changed (reviewed 2026-11-09)"
+    },
+    "experiments/algo_1/06_descriptor/code/bins.py": {
+      "current": "core/bins.py",
+      "frozen_sha256": [
+        "42acf116c18d5eefc55eb8ddc9db7359976f75f2336151acfb558952f272aa91",
+        "a169f3e4c4abbd0b24aaede4949bcafd387fbc67e6506c798dd8cac3bc7d6939"
+      ],
+      "current_sha256": "42acf116c18d5eefc55eb8ddc9db7359976f75f2336151acfb558952f272aa91",
+      "change": "moved to core/; only import lines and root anchors changed (reviewed 2026-11-09)"
+    },
+    "experiments/algo_1/06_descriptor/code/descriptor.py": {
+      "current": "core/descriptor.py",
+      "frozen_sha256": [
+        "31186dcf50150f5a094a568913af46b457908930a6fadc0b7339864dc3cf9a21",
+        "843adb5797f1c01a2b65eaf342ad57828a55d71bf183f33103c31ea69d49acde"
+      ],
+      "current_sha256": "c6fb7a46f73624620f796a3bdfe70603d1b02a1fcbdf8c8de674d60d7bc6d951",
+      "change": "moved to core/; only import lines and root anchors changed (reviewed 2026-11-09)"
+    },
+    "experiments/algo_1/06_descriptor/code/run_integral_descriptor.py": {
+      "current": "core/run_descriptor.py",
+      "frozen_sha256": [
+        "5a353f9718a62a44ee50364dc1aebf8d5be660d55a1eabcca58aebbc89a9c9a7",
+        "944a1e7bc2474b703abe085ed951191235cf6fb075046b48fb8a6a74ef3939ee"
+      ],
+      "current_sha256": "4c2103635f6f98ece1e252e1806d2a8a34bb57742e933fea6049454ec80c1de7",
+      "change": "moved to core/; only import lines and root anchors changed (reviewed 2026-11-09)"
+    },
+    "experiments/algo_1/07_matching/code/reference_database.py": {
+      "current": "core/database.py",
+      "frozen_sha256": [
+        "1d7432255508503f800a01e3831448396b90a729f4fd421ea2b31faf65836651",
+        "3adad50c6abf7c49b55d5a67678dbf0d48496195bc1e1fe41dfd2cb069a3c877"
+      ],
+      "current_sha256": "a44f131f9251116a6a304704b9587592c258092dcbadcdc0a3e5377e61552bcb",
+      "change": "moved to core/; only import lines and root anchors changed (reviewed 2026-11-09)"
+    },
+    "experiments/algo_1/07_matching/code/weighted_matching.py": {
+      "current": "core/matching.py",
+      "frozen_sha256": [
+        "781c3b41867582cc6aceeff50d2ca5ba7721854a4d5f7c4f8e6441a6dd56db61",
+        "841cc068051791b852073cb2418d216e243dae76fe527fe1476168f1f51ab275"
+      ],
+      "current_sha256": "dc368e88886030b85918fa0cc453c94ee7b8f50e10f83d3deaf6e489cc071d95",
+      "change": "moved to core/; only import lines and root anchors changed (reviewed 2026-11-09)"
+    },
+    "experiments/algo_1/08_localization/code/evaluation.py": {
+      "current": "core/evaluation.py",
+      "frozen_sha256": [
+        "0b05bc18f4d5aa4d45752905fe633e4d99fae3cb5ca9ae8704fd78cc3289c7cd",
+        "a2aa596cdc76a674ee5c007d147b76b2e36c8e39d6e61f0673dc9948397205d8"
+      ],
+      "current_sha256": "e244593e5168c08118dc4332816fe74fb7862e1ab0cdc07cdff6bb67e2e5f843",
+      "change": "moved to core/; only import lines and root anchors changed (reviewed 2026-11-09)"
+    },
+    "experiments/algo_1/08_localization/code/localization.py": {
+      "current": "core/localization.py",
+      "frozen_sha256": [
+        "1ce74083ee7a4546ff17fef1eaa5b12cd5a6562cbf00cde19101ae9989ee5ebc",
+        "5fe438d2ca1a5a1a1cc73362d922e83eb87c41d6267dfe92090d0cc095fcb1d9"
+      ],
+      "current_sha256": "5fe438d2ca1a5a1a1cc73362d922e83eb87c41d6267dfe92090d0cc095fcb1d9",
+      "change": "moved to core/; only import lines and root anchors changed (reviewed 2026-11-09)"
+    },
+    "experiments/algo_1/08_localization/code/run_algorithm_1.py": {
+      "current": "core/run_localization.py",
+      "frozen_sha256": [
+        "90f0f9d58ab47b46ec32b30373b5ef2cc04ec87ec1bcfdb56760618b284f2e4b",
+        "c751be2b0914c25611f9d19acc64311538066705a72913790e4d315c60a4d222"
+      ],
+      "current_sha256": "6f1db5a48cb9bc8aa6bb5172c615d42066ea0a5bb888acf1bf302fa800343b90",
+      "change": "moved to core/; only import lines and root anchors changed (reviewed 2026-11-09)"
+    },
+    "experiments/algo_1/08_localization/code/visualization.py": {
+      "current": "core/visualization.py",
+      "frozen_sha256": [
+        "a7dcc91f4e02953fb87d0a346e660a8b37f1f32152a41b804df42ed555804e3c",
+        "a9f717629d53120566efe434a7fbb701bba35ae1f9d1b88c749530c8b7677d38"
+      ],
+      "current_sha256": "a7dcc91f4e02953fb87d0a346e660a8b37f1f32152a41b804df42ed555804e3c",
+      "change": "moved to core/; only import lines and root anchors changed (reviewed 2026-11-09)"
+    },
+    "experiments/algo_1/bins.py": {
+      "current": "core/bins.py",
+      "frozen_sha256": [
+        "a169f3e4c4abbd0b24aaede4949bcafd387fbc67e6506c798dd8cac3bc7d6939"
+      ],
+      "current_sha256": "42acf116c18d5eefc55eb8ddc9db7359976f75f2336151acfb558952f272aa91",
+      "change": "2026-11-02 flattened working copy, never committed; digests taken from the M2/M3 manifests that recorded it; kernel identical to core/ apart from import lines"
+    },
+    "experiments/algo_1/common.py": {
+      "current": "core/common.py",
+      "frozen_sha256": [
+        "217c7f9ec56c25ef2fad0ba167666c8238f9d801778910099f4540beb8ec099c"
+      ],
+      "current_sha256": "ca16866cee6906f929999f391c03cb4e74e62d61ea3fac3b9c402e5f52dc37e5",
+      "change": "2026-11-02 flattened working copy, never committed; digests taken from the M2/M3 manifests that recorded it; kernel identical to core/ apart from import lines"
+    },
+    "experiments/algo_1/descriptor.py": {
+      "current": "core/descriptor.py",
+      "frozen_sha256": [
+        "3025aa9ebe484080672973857166b19c8f42f985986d24d63ef4fad3d5adb980"
+      ],
+      "current_sha256": "c6fb7a46f73624620f796a3bdfe70603d1b02a1fcbdf8c8de674d60d7bc6d951",
+      "change": "2026-11-02 flattened working copy, never committed; digests taken from the M2/M3 manifests that recorded it; kernel identical to core/ apart from import lines"
+    },
+    "experiments/algo_1/filter.py": {
+      "current": "core/filter.py",
+      "frozen_sha256": [
+        "14d2cfcc4bc3711594052f154565f1fd2711bd2951233291d0e25061187b7aa8"
+      ],
+      "current_sha256": "e956347aeafa4b2a9d5d80050b6540d20ad37ac22e85f7c0efe2906f89f6adb0",
+      "change": "2026-11-02 flattened working copy, never committed; digests taken from the M2/M3 manifests that recorded it; kernel identical to core/ apart from import lines"
+    },
+    "experiments/algo_1/geometry.py": {
+      "current": "core/geometry.py",
+      "frozen_sha256": [
+        "195859e7ef419f3221a470149c4349b6e630a3acd8d0ef8f6919b9facf588425"
+      ],
+      "current_sha256": "d8d25eabc89575f36727863bd7d0f1d5af24d9024b3fee741a4dde7b9c429550",
+      "change": "2026-11-02 flattened working copy, never committed; digests taken from the M2/M3 manifests that recorded it; kernel identical to core/ apart from import lines"
+    },
+    "experiments/algo_1/hull_distance.py": {
+      "current": "core/hull_distance.py",
+      "frozen_sha256": [
+        "3e6dd93c437c8216a10ab7eacfcafc5b7a4ec7629dfe9c2d8da647cb88fa1140"
+      ],
+      "current_sha256": "98689ccd89db1bb33469d0eb56ca7db0577434f8dc84b1ab6af7216c5604274a",
+      "change": "2026-11-02 flattened working copy, never committed; digests taken from the M2/M3 manifests that recorded it; kernel identical to core/ apart from import lines"
+    },
+    "experiments/algo_1/matching.py": {
+      "current": "core/matching.py",
+      "frozen_sha256": [
+        "781c3b41867582cc6aceeff50d2ca5ba7721854a4d5f7c4f8e6441a6dd56db61"
+      ],
+      "current_sha256": "dc368e88886030b85918fa0cc453c94ee7b8f50e10f83d3deaf6e489cc071d95",
+      "change": "2026-11-02 flattened working copy, never committed; digests taken from the M2/M3 manifests that recorded it; kernel identical to core/ apart from import lines"
+    },
+    "experiments/algo_1/run_candidates.py": {
+      "current": "core/run_candidates.py",
+      "frozen_sha256": [
+        "381a5ff4b975c99092dbeb356686a28977a6ca08e419334bdaca9eeb657c45e6"
+      ],
+      "current_sha256": "c1f4baff0bfd38c67a7801b1b1171a28832b402a39e0330d471034c426866715",
+      "change": "2026-11-02 flattened working copy, never committed; digests taken from the M2/M3 manifests that recorded it; kernel identical to core/ apart from import lines"
+    },
+    "experiments/algo_1/run_descriptor.py": {
+      "current": "core/run_descriptor.py",
+      "frozen_sha256": [
+        "f18f9205c8e162b26d3e6caf6bebedcefd6468a525e617ef702950976800c58f"
+      ],
+      "current_sha256": "4c2103635f6f98ece1e252e1806d2a8a34bb57742e933fea6049454ec80c1de7",
+      "change": "2026-11-02 flattened working copy, never committed; digests taken from the M2/M3 manifests that recorded it; kernel identical to core/ apart from import lines"
+    },
+    "experiments/algo_1/run_pipeline.py": {
+      "current": "core/run_pipeline.py",
+      "frozen_sha256": [
+        "416e59f24a2f361ea7bb00215782ba64db78d75f2230d5ba786b5809ea12d899",
+        "fdd9c5b7385847376f09db3f18250af8b9838b608c5485bb9a26da69010e7535"
+      ],
+      "current_sha256": "d78d0fa5f3e4919d62758a9a2542313c511dc434ff5dcdd19c0f7e5e9a3d2643",
+      "change": "2026-11-02 flattened working copy, never committed; digests taken from the M2/M3 manifests that recorded it; kernel identical to core/ apart from import lines"
+    },
+    "hcmut_feature 4/.gitattributes": {
+      "current": "experiments/hcmut_feature 4/.gitattributes",
+      "frozen_sha256": [
+        "4f29e7cb4b0ca2e80ee4f43de36f801eb41bcd5e26d460547d8836d1950c2f19",
+        "70375e4a98e6e70ffba183a933223cc50b32b2f3407f74dcfffa87b59716ae9c"
+      ],
+      "current_sha256": "70375e4a98e6e70ffba183a933223cc50b32b2f3407f74dcfffa87b59716ae9c",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/.gitignore": {
+      "current": "experiments/hcmut_feature 4/.gitignore",
+      "frozen_sha256": [
+        "38ad00d37e022bfb543a3e544c446737241f0e220b48d74f9ee162ab01a6a6b1",
+        "c02579579cf7b30ad3f7aaef1f4f54377ba83f213e4afa4ad7d417ddc3fe4c58"
+      ],
+      "current_sha256": "38ad00d37e022bfb543a3e544c446737241f0e220b48d74f9ee162ab01a6a6b1",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/README.md": {
+      "current": "experiments/hcmut_feature 4/README.md",
+      "frozen_sha256": [
+        "bff04f9e6b20da7d8c9b91fec580af338f919d7beb2e47b16a3e554cc4fcbb47",
+        "cab2827f936b3500811684d29b84b0b4d809d727b060acdaca477ae60cb66be7"
+      ],
+      "current_sha256": "4471e0d59e0b1563cd2ac5cde3ae8d708f56acb1877b984a0dc92311f0537c9f",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/m1_reference.json": {
+      "current": "experiments/hcmut_feature 4/configs/m1_reference.json",
+      "frozen_sha256": [
+        "36904362c919c798913d709ff2b130f81c879900c42fc2cd23b7b610183ae16c",
+        "5bb7abb90447a9129c97a2962498b2a9252985e784d6c9c4af68059787d94b86"
+      ],
+      "current_sha256": "36904362c919c798913d709ff2b130f81c879900c42fc2cd23b7b610183ae16c",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/m2_descriptor.json": {
+      "current": "experiments/hcmut_feature 4/configs/m2_descriptor.json",
+      "frozen_sha256": [
+        "3168a6be5f95726581f87d58eb6ab28e6d11b4dd9592d4d73263959862e66ff9",
+        "bfeb18d464d30589ef141bd7afe82c75e8df9426a343af35fcd99160207c75b5"
+      ],
+      "current_sha256": "bfeb18d464d30589ef141bd7afe82c75e8df9426a343af35fcd99160207c75b5",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/m2_descriptor_R20_tau20.json": {
+      "current": "experiments/hcmut_feature 4/configs/m2_descriptor_R20_tau20.json",
+      "frozen_sha256": [
+        "56f5e6f8b536256ea8f74f3ed103d56728d6cea723cb4d91c4d799afc3ae281a",
+        "f6b0e0896c1b1cff07efe3b47ddc2e28ad4812b82a2495e2401769c8e0207a63"
+      ],
+      "current_sha256": "56f5e6f8b536256ea8f74f3ed103d56728d6cea723cb4d91c4d799afc3ae281a",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/m2_descriptor_R20_tau20_dropzero.json": {
+      "current": "experiments/hcmut_feature 4/configs/m2_descriptor_R20_tau20_dropzero.json",
+      "frozen_sha256": [
+        "0ce6efcbe9f668df68c00222bb446ac2158f43882ab37da7a2d26a283f638229",
+        "677dc8b84e1cf2e27bb97257a4d6b518710969983259039dde4891500c34f825"
+      ],
+      "current_sha256": "0ce6efcbe9f668df68c00222bb446ac2158f43882ab37da7a2d26a283f638229",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/m2_descriptor_R20_tau40.json": {
+      "current": "experiments/hcmut_feature 4/configs/m2_descriptor_R20_tau40.json",
+      "frozen_sha256": [
+        "a07c4977986645b1c9d7a458f8652f8bdbe0db7c88209a985cb356db2ffb8e2c",
+        "e35118c7e8588d1bbc2fcbfa6e0f8204e8eec4656e812579630c012d4e7236bd"
+      ],
+      "current_sha256": "a07c4977986645b1c9d7a458f8652f8bdbe0db7c88209a985cb356db2ffb8e2c",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/m2_descriptor_R40_tau20.json": {
+      "current": "experiments/hcmut_feature 4/configs/m2_descriptor_R40_tau20.json",
+      "frozen_sha256": [
+        "781b8c1e0a0b285402f60337febd13908932d2992957a9447c65eb41ad17199a",
+        "fb7c4e3e6a38f301f4141f3b2f1c4a4930dcb490e032fab983d816e6b371451b"
+      ],
+      "current_sha256": "fb7c4e3e6a38f301f4141f3b2f1c4a4930dcb490e032fab983d816e6b371451b",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/m2_descriptor_R40_tau40.json": {
+      "current": "experiments/hcmut_feature 4/configs/m2_descriptor_R40_tau40.json",
+      "frozen_sha256": [
+        "61a4a52083f853a52a98fcc7cde0c441f9c0684aa7a5035e53e974946e05603a",
+        "637eb3ebc0843ecfc27cfc8ab804aa469b0e69a1c4dcd46cba9ea3ad57a8dee2"
+      ],
+      "current_sha256": "61a4a52083f853a52a98fcc7cde0c441f9c0684aa7a5035e53e974946e05603a",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/m2_descriptor_R80_tau80_dropzero.json": {
+      "current": "experiments/hcmut_feature 4/configs/m2_descriptor_R80_tau80_dropzero.json",
+      "frozen_sha256": [
+        "5a7243e542d0d654e8eca3bc3b5dd79a9538065a5fcdf38cc2edba1bac0717d2",
+        "8d8be89fe218bf29630a31d9f31573e24f6ad9e9b9c5a61f1d6e31bb76de8044"
+      ],
+      "current_sha256": "8d8be89fe218bf29630a31d9f31573e24f6ad9e9b9c5a61f1d6e31bb76de8044",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/m3_protocol.json": {
+      "current": "experiments/hcmut_feature 4/configs/m3_protocol.json",
+      "frozen_sha256": [
+        "82456298f11815e16f904ce82b5c87ab30b75d8e91f6f74ac764c6e7df40727c",
+        "fd7383f5dfc8dfb446bc8b319c9b6ccdc8c363a39db17a166cb721113ca30b72"
+      ],
+      "current_sha256": "fd7383f5dfc8dfb446bc8b319c9b6ccdc8c363a39db17a166cb721113ca30b72",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/m3_protocol_R20_tau20.json": {
+      "current": "experiments/hcmut_feature 4/configs/m3_protocol_R20_tau20.json",
+      "frozen_sha256": [
+        "911b0624cfe0e6e5742079c76e3b0608feee1357d26b5aa3786ded907fe825fe",
+        "cacfa0f097cf6cf0f239dc8289bda483362212fc1c53659b6b192664c99fb8e8"
+      ],
+      "current_sha256": "cacfa0f097cf6cf0f239dc8289bda483362212fc1c53659b6b192664c99fb8e8",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/m3_protocol_R20_tau20_dropzero.json": {
+      "current": "experiments/hcmut_feature 4/configs/m3_protocol_R20_tau20_dropzero.json",
+      "frozen_sha256": [
+        "138a726ca08d0a1a5fb95e2cd657739708d5c943c9911ae7deb823f748b41b71",
+        "fecf7ae7653adb33010f6587d253425f4512f4db31a280ef5825fc4a3b5de65f"
+      ],
+      "current_sha256": "138a726ca08d0a1a5fb95e2cd657739708d5c943c9911ae7deb823f748b41b71",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/m3_protocol_R20_tau40.json": {
+      "current": "experiments/hcmut_feature 4/configs/m3_protocol_R20_tau40.json",
+      "frozen_sha256": [
+        "0b11138e078f2ba3d5bb33173be4425ac0db075324d5d26e53bbb7acca33fc04",
+        "e87a14450674d2753fd68618ddd661c6c257fbba7f0515aa667cd9c4ad876736"
+      ],
+      "current_sha256": "0b11138e078f2ba3d5bb33173be4425ac0db075324d5d26e53bbb7acca33fc04",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/m3_protocol_R40_tau20.json": {
+      "current": "experiments/hcmut_feature 4/configs/m3_protocol_R40_tau20.json",
+      "frozen_sha256": [
+        "0c741a03dbb998d3f134b58b862cf609f0c30527b1f65048281063d79995a4b6",
+        "686cc0fe337abb9b9d4f403dd3d1e01b69ed715a367c95fc831acf1f8bdf3b07"
+      ],
+      "current_sha256": "686cc0fe337abb9b9d4f403dd3d1e01b69ed715a367c95fc831acf1f8bdf3b07",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/m3_protocol_R40_tau40.json": {
+      "current": "experiments/hcmut_feature 4/configs/m3_protocol_R40_tau40.json",
+      "frozen_sha256": [
+        "77a96e778868736d65f5eeaf4ce2a715b726abd2f2732d22e111966e8339e795",
+        "8b2e3a706661510eb00d593520929a6b35af353ad92d3704db7239c63ea038cf"
+      ],
+      "current_sha256": "8b2e3a706661510eb00d593520929a6b35af353ad92d3704db7239c63ea038cf",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/m3_protocol_R80_tau80_dropzero.json": {
+      "current": "experiments/hcmut_feature 4/configs/m3_protocol_R80_tau80_dropzero.json",
+      "frozen_sha256": [
+        "3ac42b22e65f9f734abb541fefb32d4b540ba3817180905c621f6b18629ce1cd",
+        "966fede1a3a624db21c188503aa4d5ed4adb867f23383fc38f1f4f8414f5a849"
+      ],
+      "current_sha256": "3ac42b22e65f9f734abb541fefb32d4b540ba3817180905c621f6b18629ce1cd",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/m3_protocol_tau10.json": {
+      "current": "experiments/hcmut_feature 4/configs/m3_protocol_tau10.json",
+      "frozen_sha256": [
+        "4b27d63dccda82111690b9a368c7786f72e63f68245d819c7151394ca6d2d341",
+        "7c596e00c7a6c743f8e2690c9bf6d7d2606a0b1f3cfb88ce702c067b13dca392"
+      ],
+      "current_sha256": "7c596e00c7a6c743f8e2690c9bf6d7d2606a0b1f3cfb88ce702c067b13dca392",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/m3_protocol_tau20.json": {
+      "current": "experiments/hcmut_feature 4/configs/m3_protocol_tau20.json",
+      "frozen_sha256": [
+        "83c9e8c59fab409ba8728f743f1d6766d6259398c60506b3693e6f6d5bdd372c",
+        "d06f5240f17cc384575dbf8907a3061465b263f5b47f869b872bfbd98d7e1adb"
+      ],
+      "current_sha256": "d06f5240f17cc384575dbf8907a3061465b263f5b47f869b872bfbd98d7e1adb",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/m3_protocol_tau40.json": {
+      "current": "experiments/hcmut_feature 4/configs/m3_protocol_tau40.json",
+      "frozen_sha256": [
+        "717bdcafbb686954ab1a2d62cf1792cb02607442a27594923d39d89bc9260bcb",
+        "b0bc873af518cb9c8ed625491a4a07746b0cbfb5c3851a482934d2f94b9d4228"
+      ],
+      "current_sha256": "b0bc873af518cb9c8ed625491a4a07746b0cbfb5c3851a482934d2f94b9d4228",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/reference_filter.json": {
+      "current": "experiments/hcmut_feature 4/configs/reference_filter.json",
+      "frozen_sha256": [
+        "1ecece42ba361262e05c1515e7384e1fa837fc9b032acaff450582f28b2f053e",
+        "e742a0ae1415ba05167f157f155dc09fd094a7fbb0fc69e6f583d3b07d5e6b42"
+      ],
+      "current_sha256": "1ecece42ba361262e05c1515e7384e1fa837fc9b032acaff450582f28b2f053e",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/reference_filter_run_names.json": {
+      "current": "experiments/hcmut_feature 4/configs/reference_filter_run_names.json",
+      "frozen_sha256": [
+        "5d5d4336c1034d158be0c7a2f187525a60b242a714e7be8444e3df493092d6f6",
+        "d564dcf3dbaaee758f7bb8cc3296037fb4720921755af1e569a96e1a271edd57"
+      ],
+      "current_sha256": "5d5d4336c1034d158be0c7a2f187525a60b242a714e7be8444e3df493092d6f6",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/reference_filter_tau10.json": {
+      "current": "experiments/hcmut_feature 4/configs/reference_filter_tau10.json",
+      "frozen_sha256": [
+        "229b4dc77bfe41d3627ff7a63c54b5705cd03101cbb38f734e81e35120a7d632",
+        "f14c77eb0b1b46876ddbfb947f816833be371a4c05f707cd1148bfe4440fa777"
+      ],
+      "current_sha256": "f14c77eb0b1b46876ddbfb947f816833be371a4c05f707cd1148bfe4440fa777",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/reference_filter_tau20.json": {
+      "current": "experiments/hcmut_feature 4/configs/reference_filter_tau20.json",
+      "frozen_sha256": [
+        "4182830a73fb7e1765a2bd6570095a17b09486a70a7d6166dce77822b653c1ca",
+        "d8de3b2314f9bf96fc28e676f797bfae7f28b3a4cf358fcf3fb068abecc0f0e5"
+      ],
+      "current_sha256": "d8de3b2314f9bf96fc28e676f797bfae7f28b3a4cf358fcf3fb068abecc0f0e5",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/configs/reference_filter_tau40.json": {
+      "current": "experiments/hcmut_feature 4/configs/reference_filter_tau40.json",
+      "frozen_sha256": [
+        "1811130c8e49c959e46e0dd0791f5b00b6a80d7c3f2e12ee0fa6f49685f3437c",
+        "b09c4fbfe5863cf8240adce2839dacbd544834648edbfad92fd0e41488adf912"
+      ],
+      "current_sha256": "b09c4fbfe5863cf8240adce2839dacbd544834648edbfad92fd0e41488adf912",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/comparison_denseuav_20261102/README.md": {
+      "current": "experiments/hcmut_feature 4/docs/comparison_denseuav_20261102/README.md",
+      "frozen_sha256": [
+        "5d0ca6896a9a56720b6a743aa409379f073494094e40946757fc3f41f1ab5c40",
+        "db5d375e6cda807d3d2c3fb66520ded48ad985615d477c260c6c774332826978"
+      ],
+      "current_sha256": "6c4723236998020dc9c184bdcf9f6878c1c2d89906b05468b00a85a9e34314df",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/comparison_denseuav_20261102/compare.py": {
+      "current": "experiments/hcmut_feature 4/docs/comparison_denseuav_20261102/compare.py",
+      "frozen_sha256": [
+        "a5728615eb30dcdabe491eb1dd928ea8ab40f047d368bd53a17c43586c8a54e4",
+        "ae6531ecd6b206504271e5d78ba785bdfe1ded5cf160b149843811c8141dc313"
+      ],
+      "current_sha256": "ae6531ecd6b206504271e5d78ba785bdfe1ded5cf160b149843811c8141dc313",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/comparison_denseuav_20261102/comparison.json": {
+      "current": "experiments/hcmut_feature 4/docs/comparison_denseuav_20261102/comparison.json",
+      "frozen_sha256": [
+        "6d3863a4b05aa21355ad897133fcdf11b7164005ecf1d1af40cc95033f04286c",
+        "acca955b8e28dd7ddfe9d29521dbaad43a8810dcc1645e8763c8ef870805ad0a"
+      ],
+      "current_sha256": "6d3863a4b05aa21355ad897133fcdf11b7164005ecf1d1af40cc95033f04286c",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/comparison_denseuav_20261102/comparison.md": {
+      "current": "experiments/hcmut_feature 4/docs/comparison_denseuav_20261102/comparison.md",
+      "frozen_sha256": [
+        "3cc45d4184a7be51b6bf9b71ae47784c3b553cba942c6a9fb9a90764aea5fa78",
+        "bd7918aa50b42a2707b6f7aa4cad6b6ba5b73499528c5365d0c6b22c0de02a57"
+      ],
+      "current_sha256": "bd7918aa50b42a2707b6f7aa4cad6b6ba5b73499528c5365d0c6b22c0de02a57",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/comparison_denseuav_20261102/figures/error_cdf.png": {
+      "current": "experiments/hcmut_feature 4/docs/comparison_denseuav_20261102/figures/error_cdf.png",
+      "frozen_sha256": [
+        "377b372646bd477368e58611110b3f7ae6395bb3c178d2ddb5f5fde03cb87d64",
+        "507c2b63f7f5a4c2ddfbe84ebc51a7aafbe6a0ed854d0e4ebaf96c84a997b353",
+        "eccbbc44739f75f32ad5088add5b097ae33a0c7019a252f2d18fe67f015d2dd0"
+      ],
+      "current_sha256": "eccbbc44739f75f32ad5088add5b097ae33a0c7019a252f2d18fe67f015d2dd0",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/comparison_denseuav_20261102/figures/error_distribution_R_tau20_drop-zero.png": {
+      "current": "experiments/hcmut_feature 4/docs/comparison_denseuav_20261102/figures/error_distribution_R_tau20_drop-zero.png",
+      "frozen_sha256": [
+        "2d310f9c3a85891413b4fb9e42e11602f08e03f1917711d793c3ef984a3a6cfd",
+        "4985ae5248cd2e0aa3b6cf1abbf964e945728f7b328a624d0bed6b94d0cb5821",
+        "f6e3b85e8a5705b63764b6aa5e8bd5c2dff72648f6d2b0424bb40ca240d30d56"
+      ],
+      "current_sha256": "f6e3b85e8a5705b63764b6aa5e8bd5c2dff72648f6d2b0424bb40ca240d30d56",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/comparison_denseuav_20261102/figures/error_distribution_R_tau80_drop-zero.png": {
+      "current": "experiments/hcmut_feature 4/docs/comparison_denseuav_20261102/figures/error_distribution_R_tau80_drop-zero.png",
+      "frozen_sha256": [
+        "11e6e9c697a6b8ab8bb57f5565650add8b7b1be283da252b1bbcf330de8b84a1",
+        "34502b7c352439947f5b6a0c93cc1373942767eaf256b1e69ba4dee652930bb6",
+        "ec575f40c16403df3f8d75373046d988afd09dbb5f6452760718bc86433f041e"
+      ],
+      "current_sha256": "ec575f40c16403df3f8d75373046d988afd09dbb5f6452760718bc86433f041e",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/comparison_denseuav_20261102/figures/error_distribution_R_tau80_unfiltered.png": {
+      "current": "experiments/hcmut_feature 4/docs/comparison_denseuav_20261102/figures/error_distribution_R_tau80_unfiltered.png",
+      "frozen_sha256": [
+        "2a07ef7b64fed7dfe7c491a10e3317a4f320acf40d4904c4574c77bb46782d5c",
+        "5d44c9083f0525b5880530d7eacf495554762c47147beed5d1f9f4f3df81b354",
+        "f9c0aa13556888f7bba2cf579b4d2a1eae0d58bb46314bdcfd2efdb39dd28f97"
+      ],
+      "current_sha256": "f9c0aa13556888f7bba2cf579b4d2a1eae0d58bb46314bdcfd2efdb39dd28f97",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/comparison_denseuav_20261102/figures/example_R20_dropzero_q_M3_DJI_0698.jpg": {
+      "current": "experiments/hcmut_feature 4/docs/comparison_denseuav_20261102/figures/example_R20_dropzero_q_M3_DJI_0698.jpg",
+      "frozen_sha256": [
+        "5b9ed1ca33605a03cca5229c8e2abb7e02e849bc716352a868ed6d0650b27ca8",
+        "74b61bc21574e07e7a887ae050036888ab09134b3dc98c463600070ab0fb51c8",
+        "7c0e7bdf5b0be79c05ac961ae271b55a044de6f8eb5a20cd18df39ab868faafc"
+      ],
+      "current_sha256": "5b9ed1ca33605a03cca5229c8e2abb7e02e849bc716352a868ed6d0650b27ca8",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/comparison_denseuav_20261102/figures/example_R20_unfiltered_zero_tie_q_M1_DJI_0008.jpg": {
+      "current": "experiments/hcmut_feature 4/docs/comparison_denseuav_20261102/figures/example_R20_unfiltered_zero_tie_q_M1_DJI_0008.jpg",
+      "frozen_sha256": [
+        "2a44f3bdde14294825c809514b6eebf8bcf098a06c347fa2ea547ba068f4fdaa",
+        "55f58fe5e2a2064b4414a7e36af280336c940eb9c742ceffd58971ccb6d5d287"
+      ],
+      "current_sha256": "55f58fe5e2a2064b4414a7e36af280336c940eb9c742ceffd58971ccb6d5d287",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/comparison_denseuav_20261102/figures/example_R80_dropzero_median_q_M1_DJI_0109.jpg": {
+      "current": "experiments/hcmut_feature 4/docs/comparison_denseuav_20261102/figures/example_R80_dropzero_median_q_M1_DJI_0109.jpg",
+      "frozen_sha256": [
+        "5245fa8f26d5b68efbb9c0637db7888372a183e55adbe16ff09d68671835a8c9",
+        "5c36c93ef9c4ac327181fedc69f8f1f0e5e68957d67259dc878ed6cd7d2bc2fe",
+        "d27e94a6570e067f14214d2c99c6d154bc8a4f4e36e8aa55960c364f2aa4ec3a"
+      ],
+      "current_sha256": "5c36c93ef9c4ac327181fedc69f8f1f0e5e68957d67259dc878ed6cd7d2bc2fe",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/comparison_denseuav_20261102/figures/example_R80_dropzero_success_q_M3_DJI_0698.jpg": {
+      "current": "experiments/hcmut_feature 4/docs/comparison_denseuav_20261102/figures/example_R80_dropzero_success_q_M3_DJI_0698.jpg",
+      "frozen_sha256": [
+        "2457ec023aa1ef3498a21ea5a876451fcc9f921d38b1cd8305337a75f6b52737",
+        "89e301739b2783624da98e8525bea7bf2e850bf8c844cf800becf6dea540be9e",
+        "b6337c0b3b3191049f19bd34680aa6872470485ce829526f2f2558a419ccad4d"
+      ],
+      "current_sha256": "2457ec023aa1ef3498a21ea5a876451fcc9f921d38b1cd8305337a75f6b52737",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/comparison_denseuav_20261102/figures/example_R80_dropzero_tie_resolved_q_M2_DJI_0353.jpg": {
+      "current": "experiments/hcmut_feature 4/docs/comparison_denseuav_20261102/figures/example_R80_dropzero_tie_resolved_q_M2_DJI_0353.jpg",
+      "frozen_sha256": [
+        "9bb6517714cbb791c84dd201efee2803c1f90e7f932d6f078c169933bd6f8c84",
+        "d86c353d4802c03e085fe0afb46b9626fbbe1c4e6b85730313143d79d83bdf9e",
+        "ef239c3408884d943284c569c41b762083a7fd788866b19b07d60f15de30752e"
+      ],
+      "current_sha256": "ef239c3408884d943284c569c41b762083a7fd788866b19b07d60f15de30752e",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/comparison_denseuav_20261102/figures/success_rates.png": {
+      "current": "experiments/hcmut_feature 4/docs/comparison_denseuav_20261102/figures/success_rates.png",
+      "frozen_sha256": [
+        "099be95fe292a9f36f66b31134fdd40479b70e4c803eda4a0e5fe83ca63f1a5e",
+        "3704d840933da31392a331bc912dc81441d22634500362b1756181c3245f8406",
+        "cd33378de163838fc6b4bad0e1d6881af0032384e3b3eb4b93b676ea6f870f41"
+      ],
+      "current_sha256": "099be95fe292a9f36f66b31134fdd40479b70e4c803eda4a0e5fe83ca63f1a5e",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/comparison_denseuav_20261102/make_figures.py": {
+      "current": "experiments/hcmut_feature 4/docs/comparison_denseuav_20261102/make_figures.py",
+      "frozen_sha256": [
+        "0f1fb65d350ffa1bc19d94fbdb68c560cd4886ce6482dd8f5c7b47fadf787837",
+        "66d0ab9b0fadcbbd5857ab4cd48a9b32948cbe046fb3230a28aa088d1f8ee2cd"
+      ],
+      "current_sha256": "66d0ab9b0fadcbbd5857ab4cd48a9b32948cbe046fb3230a28aa088d1f8ee2cd",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/milestone_2_completion.md": {
+      "current": "experiments/hcmut_feature 4/docs/milestone_2_completion.md",
+      "frozen_sha256": [
+        "2ea5fd0b38e4d959d2d6b6f8358f26bbad7fe3e6cde670728beb76eb1ac44aa2",
+        "892cde7f0b6fa39c564385798cf55d325609e202e63ab683c52ac196d9316d2f"
+      ],
+      "current_sha256": "2cd013f7a517af77dd4739c33e49da402b1e640fe1de457659ba32d7e6a2b614",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/milestone_2_proxy_contract.md": {
+      "current": "experiments/hcmut_feature 4/docs/milestone_2_proxy_contract.md",
+      "frozen_sha256": [
+        "008511d4875f70fe343b792fda179b7925677abc03e80b1c9ceffaf3c4e01651",
+        "b45806a1984208c144e15b78296398e9bdb20367d6ec28a582156fe1b1fe1b5c"
+      ],
+      "current_sha256": "0f86fcbe8091496bbe45bc273b7d62207f8f468e67d4ed329201ddd44ba5ad3b",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/milestone_2_specification.md": {
+      "current": "experiments/hcmut_feature 4/docs/milestone_2_specification.md",
+      "frozen_sha256": [
+        "053755fd0d9cfbfa54686ca9df7078c637ae7d7a23731c0c54d1536d21d2a15c",
+        "4e16be2f8fba30f1b66d770f305531961d2e0ec377cb145edf291eedb96f42e8"
+      ],
+      "current_sha256": "c7f2d3aec59a472fba35fd32f155f3510164954952a500fe73f98187b608ca70",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/milestone_3_completion.md": {
+      "current": "experiments/hcmut_feature 4/docs/milestone_3_completion.md",
+      "frozen_sha256": [
+        "644c0d9943823d42dd9b820a8350c6a4df3b475b035a1061b141b9b0c9cf05a5",
+        "cbb2004b0826d4244d43b4a0b0d06a1078a535b0cfaa9d48e6661e41e1748974"
+      ],
+      "current_sha256": "ffbfb4de1535b1ba05d4ff78ef4a495ea30157c4ca40eb8d3517bf2e15892433",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/milestone_3_reproduction.md": {
+      "current": "experiments/hcmut_feature 4/docs/milestone_3_reproduction.md",
+      "frozen_sha256": [
+        "d14d5408f49b75df2046afc19221e5889fd4c0bf9348bdc81c4983d1bbef12c2",
+        "f87340dcf208e4760194fd17ab18084dd2b11b68b5a8bf58e4a3fe6bced2ba93"
+      ],
+      "current_sha256": "90ea1a80de31302199154ea15bd7057c94da04dc186395159bf4955d10647ac6",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/reference_filter.md": {
+      "current": "experiments/hcmut_feature 4/docs/reference_filter.md",
+      "frozen_sha256": [
+        "41c4e29a2d0e0eb2f6a7e67c9190b7b4a5f3de3ec41d2dc8c0524f45413c382b",
+        "95d4311b6b5773bf868c3bf4276583d7dc7c24bb3bf435a0c3c0b29632311922"
+      ],
+      "current_sha256": "7828fc8f68729d0f9a480b6be8291e559cdc876f1515946d7d8e5eb1e99642a3",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/docs/source_audit.md": {
+      "current": "experiments/hcmut_feature 4/docs/source_audit.md",
+      "frozen_sha256": [
+        "09750a50cc91656dca0416ec22df1c845cd6c3ed37cb9e5f5f3792748bd27c6f",
+        "62cd87ddf8f58c533c1d3e9846c6dccbbb6aedac14a127ce3e9bc0ec597c2d16"
+      ],
+      "current_sha256": "041f71c152a3dbbd91b4b849d866cb11826ed99298a954a96aadfabf5897a99d",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/scripts/__init__.py": {
+      "current": "experiments/hcmut_feature 4/scripts/__init__.py",
+      "frozen_sha256": [
+        "bb1c59fbca123f78029621fafd45530ea0b20c06e662f7434aab20313de87475",
+        "e0395c7689ed0386f47e505d04bd13814ba3b1a27e37c16facf7c9624b58e14f"
+      ],
+      "current_sha256": "bb1c59fbca123f78029621fafd45530ea0b20c06e662f7434aab20313de87475",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/scripts/inspect_completed.ps1": {
+      "current": "experiments/hcmut_feature 4/scripts/inspect_completed.ps1",
+      "frozen_sha256": [
+        "352e99d880342ad2606e1389f0ea563b1a86691c2943917b2c1e430a69ccbfe6",
+        "f1147c79937f84c6859fb7562e29185f955113a8ef3943f0d3943d36f14c4732"
+      ],
+      "current_sha256": "1b7325352fd8bcc69690713841639d1bb44e759e8bb081f2de8da549e4dde9b2",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); repository root, legacy-path mapping and relocation-aware source checks updated for the move"
+    },
+    "hcmut_feature 4/scripts/milestone1.py": {
+      "current": "experiments/hcmut_feature 4/scripts/milestone1.py",
+      "frozen_sha256": [
+        "27c2e31ed6a34f4604fa5cadc870d43164e28c3e4a062b53e5ad3b8774dd7cd0",
+        "2bb5b17f5b16e50c02d4001b9c29af1c0b37c09bd859870019313f6a4a7f96c2",
+        "8fedd9862c1bef9ac318706de79a254f87407ac46f5ce8259cc181b0f57d7be6",
+        "d8d4bf33a6ec7ad37195d98c15ff1abae5654c57cd7f64a59baac10b3193b769"
+      ],
+      "current_sha256": "8fedd9862c1bef9ac318706de79a254f87407ac46f5ce8259cc181b0f57d7be6",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/scripts/milestone2.py": {
+      "current": "experiments/hcmut_feature 4/scripts/milestone2.py",
+      "frozen_sha256": [
+        "c5a7758803492d73c28320e8c289e8ee7a82b6de88ebf2e64597f308fe55c9f0",
+        "e6d6db1c19d1721f68371e8c39ede31ff72825d5b0d0ff9125248978f3f9c874"
+      ],
+      "current_sha256": "e6d6db1c19d1721f68371e8c39ede31ff72825d5b0d0ff9125248978f3f9c874",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/scripts/milestone3.py": {
+      "current": "experiments/hcmut_feature 4/scripts/milestone3.py",
+      "frozen_sha256": [
+        "6a14a30022f79c8a63cd5086cacb62b575de9eb03ab6c492f1eec5407bb90b4f",
+        "b0f0c7a80540482d89239bc758bb2044a14d4aa24297db079f2b0a736009b4e8"
+      ],
+      "current_sha256": "b0f0c7a80540482d89239bc758bb2044a14d4aa24297db079f2b0a736009b4e8",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/scripts/milestone_benchmark.py": {
+      "current": "experiments/hcmut_feature 4/scripts/milestone_benchmark.py",
+      "frozen_sha256": [
+        "4e56c59ea19b4b26f6127dc489040a3a189beb37b4fdf569544e7f53dca6b78c",
+        "c63bb78a135bd3d0be36a62a45e46d73155dc91d496e924c962c0d7e644fe4f5"
+      ],
+      "current_sha256": "c63bb78a135bd3d0be36a62a45e46d73155dc91d496e924c962c0d7e644fe4f5",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/scripts/reference_filter.py": {
+      "current": "experiments/hcmut_feature 4/scripts/reference_filter.py",
+      "frozen_sha256": [
+        "2867507dd78ad1e8e4ebf6c594bfb1f4a9220845ba7498ce215a6966e6db423e",
+        "cbd461908084d83eda2fc4a311531477181c2ee74b26a78d0bc234c494850f06"
+      ],
+      "current_sha256": "cbd461908084d83eda2fc4a311531477181c2ee74b26a78d0bc234c494850f06",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/scripts/run.ps1": {
+      "current": "experiments/hcmut_feature 4/scripts/run.ps1",
+      "frozen_sha256": [
+        "3d047c57a5f8ee1f739c0470cace26d99d41597abc1882a3de89a75979e311d3",
+        "67d12fe01a0e4de5bd3e86f96f94ee94bcdbf2d9646dd8968b360d003f04ba48"
+      ],
+      "current_sha256": "1cf56a8a7e1675a67da1f56a426a088bc82f93ad38e617d4b6010361ef33f394",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); repository root, legacy-path mapping and relocation-aware source checks updated for the move"
+    },
+    "hcmut_feature 4/scripts/run_benchmark.ps1": {
+      "current": "experiments/hcmut_feature 4/scripts/run_benchmark.ps1",
+      "frozen_sha256": [
+        "467dc01237efa1bcfdf5f295edb40d5beaaa8a874bd13899f524d6160b3aafe2",
+        "d282138be6915aab7f677f145c6f988970c00ef3fe141d16dcd819ace601a026"
+      ],
+      "current_sha256": "c4c2a11234b62989927f89c35d6c3f67d0385619f8a9c113640e19bc00b1df81",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); repository root, legacy-path mapping and relocation-aware source checks updated for the move"
+    },
+    "hcmut_feature 4/scripts/run_m2.ps1": {
+      "current": "experiments/hcmut_feature 4/scripts/run_m2.ps1",
+      "frozen_sha256": [
+        "908137f3c5c1fdc8d438280961801758715981994d488fce8ce71a136feae676",
+        "ddff56c3c22d2d6fbbcae01151f7b23d3753db71f747e1b16387548200cd5257"
+      ],
+      "current_sha256": "eb5cb9a38fc15cb19df8fba18a0c3cedffe8b4f88515a8135459b30324939869",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); repository root, legacy-path mapping and relocation-aware source checks updated for the move"
+    },
+    "hcmut_feature 4/scripts/run_m3.ps1": {
+      "current": "experiments/hcmut_feature 4/scripts/run_m3.ps1",
+      "frozen_sha256": [
+        "18b2e1602d292e158d7bac89c296837568c2d4bebd033a6a68db1bf942909bc8",
+        "b39c0c7dae51f7a0aab78b7acdd5e6ce60841c838c58077416d9d71c5f6c48a2"
+      ],
+      "current_sha256": "fb1402cb38a2e603c6d775071ce68cf0e12f8c33e777bf7e252d0732bdcec4c1",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); repository root, legacy-path mapping and relocation-aware source checks updated for the move"
+    },
+    "hcmut_feature 4/scripts/run_reference_filter.ps1": {
+      "current": "experiments/hcmut_feature 4/scripts/run_reference_filter.ps1",
+      "frozen_sha256": [
+        "a9786d431a6cb0bae59289410d2651ef1f8864d7cfe294d0509fc334c009f13a",
+        "ae5c62334602f4d00ab57fb92d6a10d93ebd182583748ea23855bca0b71c2ccb"
+      ],
+      "current_sha256": "5c3e294d0ce02269ee65bd08d0c666a6fa92dcfe9c905c67e57eff2ba7f01fdb",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); repository root, legacy-path mapping and relocation-aware source checks updated for the move"
+    },
+    "hcmut_feature 4/src/__init__.py": {
+      "current": "experiments/hcmut_feature 4/src/__init__.py",
+      "frozen_sha256": [
+        "108eb3bccf9c914da6cc5f74b6f0a2046fba5c3d24a598ddc11e75f3596e5f8b",
+        "1a9f22664cf5f0539e907edf2bddca2ed2162af256dcc926055da09bcd499eea"
+      ],
+      "current_sha256": "1a9f22664cf5f0539e907edf2bddca2ed2162af256dcc926055da09bcd499eea",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/benchmark_export.py": {
+      "current": "experiments/hcmut_feature 4/src/benchmark_export.py",
+      "frozen_sha256": [
+        "25d06e87004a5b669545b460e22f9f154584710dc2d2d3e9a939b881870cb062",
+        "adf934cb98dece658fd7dd3df3722330d0aa796e04f9f6755f3fdd7a1a3ef550"
+      ],
+      "current_sha256": "25d06e87004a5b669545b460e22f9f154584710dc2d2d3e9a939b881870cb062",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/common.py": {
+      "current": "experiments/hcmut_feature 4/src/common.py",
+      "frozen_sha256": [
+        "44e6f609d7a501ee8918e781c9d584a873d699684db6387c1431ffedd14ed226",
+        "797b23ce59087fca41ed170648f1d5105bd6467364f32c82246083d5e1ac2c00"
+      ],
+      "current_sha256": "d605e2c06696356da8519c07bd59e745e4118c548f4132141633ddf24191e466",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); repository root, legacy-path mapping and relocation-aware source checks updated for the move"
+    },
+    "hcmut_feature 4/src/compat/__init__.py": {
+      "current": "experiments/hcmut_feature 4/src/compat/__init__.py",
+      "frozen_sha256": [
+        "96690e3da271ebb773f1b1858a697c5c6688988252313d83b64d35c9e42140a0",
+        "9b77dbfd3e6cd98c655d8bc3b25f4824be6ef32a614e4a0671cc1a599594c59d"
+      ],
+      "current_sha256": "96690e3da271ebb773f1b1858a697c5c6688988252313d83b64d35c9e42140a0",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/compat/georeference.py": {
+      "current": "experiments/hcmut_feature 4/src/compat/georeference.py",
+      "frozen_sha256": [
+        "7d1ca8783c0e6153f87eb57564962e238158231bf9670ecf975ca17fdb2bba05",
+        "e04b115159fa6bc949fef9356ea64e71304cc9271c7f31ccb985dbb5d85a8691"
+      ],
+      "current_sha256": "7d1ca8783c0e6153f87eb57564962e238158231bf9670ecf975ca17fdb2bba05",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/compat/preprocessing.py": {
+      "current": "experiments/hcmut_feature 4/src/compat/preprocessing.py",
+      "frozen_sha256": [
+        "054f5271a76c07f452bf464b78cbd2d1f1393eef395bfd5c760753913be5f90a",
+        "e6d7c0fdd46e8eb20af5c474de83291a88fbcbfde992fe6a29a7fadba34cf763"
+      ],
+      "current_sha256": "054f5271a76c07f452bf464b78cbd2d1f1393eef395bfd5c760753913be5f90a",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/compat/provenance.json": {
+      "current": "experiments/hcmut_feature 4/src/compat/provenance.json",
+      "frozen_sha256": [
+        "26efdb7a933b1793450ad8be8edb618cb3fa02ff12e160e178b6d7f5520c4fa9",
+        "2a37ed44640508d67527b122c35ac7ddc863abbc58625b25cbe39ea97b22a624"
+      ],
+      "current_sha256": "26efdb7a933b1793450ad8be8edb618cb3fa02ff12e160e178b6d7f5520c4fa9",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/completion.py": {
+      "current": "experiments/hcmut_feature 4/src/completion.py",
+      "frozen_sha256": [
+        "1dd9eb95fd3204669033c78114af43667deca4f8a7fe27aadf8c6edf3df6e971",
+        "647fb065512659fc0f7c624416494454c4efd713b879037a9cb49542f4fc4e58",
+        "9c5aa11c73fa67b4cf127cea35bdb421f385213e60573ec4eec70b31ca633af7",
+        "ea6aa20742313b8405155818a0356ff52334d70b7a703efa6aab98c18f61b57f"
+      ],
+      "current_sha256": "f2e9a4d89288e9cbc86e207f07eab815538c74abc3e63e6be397f1c46f198f02",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); repository root, legacy-path mapping and relocation-aware source checks updated for the move"
+    },
+    "hcmut_feature 4/src/geo.py": {
+      "current": "experiments/hcmut_feature 4/src/geo.py",
+      "frozen_sha256": [
+        "4ef7b8ff3238dccd48d8e94171659ea77a6bcc006b93f97767ee21fb1674348e",
+        "af412447336d6f937ef42c53a051feb5793383c83580ad261be0258df3b45e63"
+      ],
+      "current_sha256": "2b62320f3a6c07dc93018f3ab3bb2aa57cdd49e6f11bfa0750631678d58588bf",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/geo_backend.py": {
+      "current": "experiments/hcmut_feature 4/src/geo_backend.py",
+      "frozen_sha256": [
+        "3b3a3d6d8790c7e67e19205f73f832d540b90d3d75a015ba427fc282d6d455b6",
+        "75092688c18c9dd45a89a12e6e3dd9add61277eb78b5fbb68f1febb4ffa7fd24"
+      ],
+      "current_sha256": "3b3a3d6d8790c7e67e19205f73f832d540b90d3d75a015ba427fc282d6d455b6",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/geometry.py": {
+      "current": "experiments/hcmut_feature 4/src/geometry.py",
+      "frozen_sha256": [
+        "4ee83f942f14c62b198f7f32c832529c581fc05fae2b7dbdd23e8544de0fc195",
+        "84920a9cb0f09a1bd237cbd27c9ac0954aa5ab53be869484318d222c215af8d4",
+        "c7dc4e3c94b61e8f5a07e3a7016cbdeb4838e9ae25a21b5371f1e4cd276247da",
+        "ce58f7acc0df56d2ab690d887fb15102d0f0c6cda7dc2f1cc7d1edcd412a4ad5",
+        "e92a99a10f7c6984494faef77166e5a6306a9cb48caa7438140f8811ae77954a"
+      ],
+      "current_sha256": "84920a9cb0f09a1bd237cbd27c9ac0954aa5ab53be869484318d222c215af8d4",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/m2_filtered.py": {
+      "current": "experiments/hcmut_feature 4/src/m2_filtered.py",
+      "frozen_sha256": [
+        "0129f6514be551d9fd9ce934592508c1aec3ad5d802fe704db4e4a969553b3f3",
+        "42988cef75fa73ffcb2e5354156cd59b2da36ead6d4d87b4604facba0e3261d7",
+        "ae218ce40aace4d76be31943b8aeb18f0493d1c3ffd92b0975dbc1f68eff6d2f",
+        "cff6232114d5ab050a4641e25c31ba2d8323b2e28597eb95a5f4c0289d75ed08"
+      ],
+      "current_sha256": "ae218ce40aace4d76be31943b8aeb18f0493d1c3ffd92b0975dbc1f68eff6d2f",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/m2_io.py": {
+      "current": "experiments/hcmut_feature 4/src/m2_io.py",
+      "frozen_sha256": [
+        "1c11860e09134822b4bcd9d052dd84b3eb65d00493c786563ccc5861f2a9dd71",
+        "7a5b961d2f9af12b476ff1b15a9344c2df2efe70eb5730b14a8b378d84f20371",
+        "d5e51018ac9205c39ca6ff67e94a1f2a921df48c030e2b2fd18bf40d26ff13e3",
+        "e4be9abe83ce5ac4f4825e2a6c8df983dfbcabc57a951c0618e0e907d92e7c9d"
+      ],
+      "current_sha256": "ce1828a8feedb94f724b6609663c488e8112b01ee5fb7418fa0d152ff0daa221",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); repository root, legacy-path mapping and relocation-aware source checks updated for the move"
+    },
+    "hcmut_feature 4/src/m2_query.py": {
+      "current": "experiments/hcmut_feature 4/src/m2_query.py",
+      "frozen_sha256": [
+        "1db8623cf840da53209ab673d9c1e5346cac5e1dca1812ae33eb732f91287bc5",
+        "4af64f4cc54d0bfb79fa4d91a184d3a0d58456170353aa5d6a035dce2e248ec9",
+        "8eb1d212f06affa2c16d3f4ac0850efc2ff9c9e1f77b4e7ed3eaecc109540ece",
+        "c9ee37e6bb289fe65b26439861f77198a7da6dbe3a891fdf35f431b3e698bf9c"
+      ],
+      "current_sha256": "8eb1d212f06affa2c16d3f4ac0850efc2ff9c9e1f77b4e7ed3eaecc109540ece",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/m2_reference.py": {
+      "current": "experiments/hcmut_feature 4/src/m2_reference.py",
+      "frozen_sha256": [
+        "23e069ce3d3e451e3aded6228bf85382fdd17a869c1670ff356c072d18e1fdd0",
+        "5fdd67ca00542608c9cfb966a6e35d1ea7f5ffe1b780dcba513eb035fb5012ec",
+        "93bec6adae10549fc81d0f1b95ec1d01858971646966d3ca8eb3b606db93bfd0",
+        "ed8ad6e17c8e5f72423f606ec6d674c3fe7c08a9b9cedd6cb402f58083922102"
+      ],
+      "current_sha256": "5fdd67ca00542608c9cfb966a6e35d1ea7f5ffe1b780dcba513eb035fb5012ec",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/m2_verification.py": {
+      "current": "experiments/hcmut_feature 4/src/m2_verification.py",
+      "frozen_sha256": [
+        "52d23469a6be62f610539caf7ebe001b8fdf986a58d28c27b01cc6dad2991001",
+        "b50e3400572e3e3ccecb82e797672996fa7e68484024a7de07922da340404b32"
+      ],
+      "current_sha256": "52d23469a6be62f610539caf7ebe001b8fdf986a58d28c27b01cc6dad2991001",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/m3_baseline.py": {
+      "current": "experiments/hcmut_feature 4/src/m3_baseline.py",
+      "frozen_sha256": [
+        "28d6c6c39cc221cf6706ee2f5d98af7c3ccafcb3787cef56c560f73936de9154",
+        "9877a6ca664d27abaaca6413106a39057295555362ad95982ce8609af2a00510"
+      ],
+      "current_sha256": "28d6c6c39cc221cf6706ee2f5d98af7c3ccafcb3787cef56c560f73936de9154",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/m3_coordinates.py": {
+      "current": "experiments/hcmut_feature 4/src/m3_coordinates.py",
+      "frozen_sha256": [
+        "16522e1463fff488a6219a2156f460ca8282a7df43b218e2e53c99d947f2e1a3",
+        "9f53e03f64aa0bc5a04ce9dc53cbce553c7a799a98e759772a80f4ab304f18b9"
+      ],
+      "current_sha256": "9f53e03f64aa0bc5a04ce9dc53cbce553c7a799a98e759772a80f4ab304f18b9",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/m3_diagnostics.py": {
+      "current": "experiments/hcmut_feature 4/src/m3_diagnostics.py",
+      "frozen_sha256": [
+        "4e22f7aa50da9a4d0bace289af223a971a4980c64e5e35f82d022ffbfd91d8ef",
+        "b72d041b6105d595926f0fc02cb45e38575d14039a6266aefa05cb38fafa6270"
+      ],
+      "current_sha256": "52edca6c2376ff309ebd4034a43d9e7c0c58bca92df4cc020485fe042d3ee215",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); repository root, legacy-path mapping and relocation-aware source checks updated for the move"
+    },
+    "hcmut_feature 4/src/m3_evaluate.py": {
+      "current": "experiments/hcmut_feature 4/src/m3_evaluate.py",
+      "frozen_sha256": [
+        "438de8b7bb68cb6795529754bcb2d2a0eb1f5ff747c13c0cb588fbc610dffbe6",
+        "6c13c3165f35b027f820283c5a1dac8c7886aa08c3d486b55c973ccc89e1ec99"
+      ],
+      "current_sha256": "7e3d76be4f1625cb92998549abb4a21ee92319863726be250d71a2fcab17fcc8",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/m3_io.py": {
+      "current": "experiments/hcmut_feature 4/src/m3_io.py",
+      "frozen_sha256": [
+        "407ab107b39094c92ce389cdf472ce02879e821b41736dd69a813d495c63aae9",
+        "c8b5f777c7612956a04e20a75b240b235153a7e34325e198f26e24ad4f8cebfa"
+      ],
+      "current_sha256": "c8b5f777c7612956a04e20a75b240b235153a7e34325e198f26e24ad4f8cebfa",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/m3_metrics.py": {
+      "current": "experiments/hcmut_feature 4/src/m3_metrics.py",
+      "frozen_sha256": [
+        "7d91cc511ca7c69d6eb554e1e852e9e19621636fc572b83a906c9a503b0fdc88",
+        "f4fdaec8eb75cc25967dfe02be332f07f68bbdee037d1485f07709cab6db72c2"
+      ],
+      "current_sha256": "f4fdaec8eb75cc25967dfe02be332f07f68bbdee037d1485f07709cab6db72c2",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/m3_predict.py": {
+      "current": "experiments/hcmut_feature 4/src/m3_predict.py",
+      "frozen_sha256": [
+        "82405cfebc2105010215654d5fa49fc95f9abafd28fdd827a6f7b95a5f180425",
+        "d7b7c04f62ce382824d8938ffe4492a5028345b9bfc1c55f35a878e8d89dab9a"
+      ],
+      "current_sha256": "35fd79793211c3d871e84e37e67f3bbdd865db3a98e830636fa80b3ee8358db3",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); repository root, legacy-path mapping and relocation-aware source checks updated for the move"
+    },
+    "hcmut_feature 4/src/m3_runtime.py": {
+      "current": "experiments/hcmut_feature 4/src/m3_runtime.py",
+      "frozen_sha256": [
+        "0cdc2bf1632da9a8460937b00d9625ea053d0fd13ae0f59fa55a1228be243950",
+        "b4ad5156d18417e775defb20920177033d387224f07c5ed4dc94afb1dea29925"
+      ],
+      "current_sha256": "0cdc2bf1632da9a8460937b00d9625ea053d0fd13ae0f59fa55a1228be243950",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/m3_tests.py": {
+      "current": "experiments/hcmut_feature 4/src/m3_tests.py",
+      "frozen_sha256": [
+        "a7362b83ca97194a7a0a6a0971f57c6a78b48fe5ffb7fc95151a50d4a390983f",
+        "d4790e1f2b48d83bfc691c30f3228c8afa88a74e0b86ccdd47876c0eff890eba"
+      ],
+      "current_sha256": "d4790e1f2b48d83bfc691c30f3228c8afa88a74e0b86ccdd47876c0eff890eba",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/pipeline.py": {
+      "current": "experiments/hcmut_feature 4/src/pipeline.py",
+      "frozen_sha256": [
+        "2f63259b7a620c0caf811e6330d1b785b380d83cd5235fc5a3b11a76e22deec1",
+        "85c4701c1e8ebdbe946b28d78ae5435b65c275702205fb884ebb0a3193d608ce",
+        "94d676cdbb6fd3d569325f7d18a574665a5f2705d08dad1a03ebb5b3d55edee2",
+        "b1dd437042e7cde528408e711ae3cdda044815c9fbec0095e6178231f84e2632",
+        "e3f5e585f0392affce5fca01916a95cb7cb92cf97d01e0ce37b02c1dd735379f"
+      ],
+      "current_sha256": "b1dd437042e7cde528408e711ae3cdda044815c9fbec0095e6178231f84e2632",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/reference_filter.py": {
+      "current": "experiments/hcmut_feature 4/src/reference_filter.py",
+      "frozen_sha256": [
+        "59447ed515587dab995a981cf5a47504abd896cb30c033d1f71ff19519bb97cb",
+        "905919effc5897162e8f2fa1244a939b35a9bdcd9a544f1c5aaf199b1192bb19",
+        "e3a718a583943eb618058f5a60e799fca91446b202a49fced6afd7b8057ba7c3",
+        "ff657a8711b797d16f4aed5020fbfd264394e79f699ce4de489564404ce68c7c"
+      ],
+      "current_sha256": "e3a718a583943eb618058f5a60e799fca91446b202a49fced6afd7b8057ba7c3",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/reference_filter_figures.py": {
+      "current": "experiments/hcmut_feature 4/src/reference_filter_figures.py",
+      "frozen_sha256": [
+        "6366c36e52d87e4d4863a13ef86a8dceadc013d0c86516b879e91aef28dabf36",
+        "999f16002f75547a3c49617f6dcd64fadc7229fa4da83d63ec2d2460e6a28ad2"
+      ],
+      "current_sha256": "6366c36e52d87e4d4863a13ef86a8dceadc013d0c86516b879e91aef28dabf36",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/src/reference_filter_paths.py": {
+      "current": "experiments/hcmut_feature 4/src/reference_filter_paths.py",
+      "frozen_sha256": [
+        "569944b818109af51e8933442967a77aa637f25404dcbbcf7c57511ac1e1134b",
+        "bc64b7bb21c395b966f42df5194ea256165812ed8d6e30a96c64fd3bd3995775"
+      ],
+      "current_sha256": "1e4e04cc37e4763cc9c33417757f5328da758c221d63dc79f8275f676b8e3cb8",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); repository root, legacy-path mapping and relocation-aware source checks updated for the move"
+    },
+    "hcmut_feature 4/src/visualize.py": {
+      "current": "experiments/hcmut_feature 4/src/visualize.py",
+      "frozen_sha256": [
+        "d284442181d2936cffff718e9b2ea4a979471ef2ac70ad1ed542c24dd9ac49b6",
+        "f7aeb6c3da7a2f8feaccd935a7571d1f6cb9783b7fdff7865c6507e0407b9095"
+      ],
+      "current_sha256": "d284442181d2936cffff718e9b2ea4a979471ef2ac70ad1ed542c24dd9ac49b6",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/tests/test_compat_helpers.py": {
+      "current": "experiments/hcmut_feature 4/tests/test_compat_helpers.py",
+      "frozen_sha256": [
+        "31d86b97de7ec1cfaca262fa264e3f92d16061b6850c288de6f5f838fe8a6f82",
+        "55d9b589389da7ded4024978351f64f7804bd5efda1dfa923b7317569deefc6c"
+      ],
+      "current_sha256": "2dabbbfce79627869ab7f65811bf4b43471a04f2aef08368adf15916f216b37c",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/tests/test_completion_report.py": {
+      "current": "experiments/hcmut_feature 4/tests/test_completion_report.py",
+      "frozen_sha256": [
+        "13ca5f7db39387875ec1f03d2948702f723244182638876b930aa1f527718144",
+        "bd86dd3a9c0fd0362691d7c396c57945d06c20c2c6ff0ba6e36de484e3b0e316"
+      ],
+      "current_sha256": "536d5e3f38f3c1a7e4b89f47b518776d978363e8288422c5e59df663ea01886e",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/tests/test_m2.py": {
+      "current": "experiments/hcmut_feature 4/tests/test_m2.py",
+      "frozen_sha256": [
+        "18b0fe89f6370bed5e0e2c138dd8854b45f972414c02c6e11b7066dbe52530b4",
+        "5889d05fea8b4ecd3eb0b340f627ff457b6888e3eee687844752895b616459b2"
+      ],
+      "current_sha256": "c12443c22f3e9d843ca004b0cd3644e8b84fde679166bfcae0fa6379d6549499",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/tests/test_m2_filtered.py": {
+      "current": "experiments/hcmut_feature 4/tests/test_m2_filtered.py",
+      "frozen_sha256": [
+        "0fc0a96ae82bc64d3285e1c7a2d4b4f1ac1e4f4824907e37e9969f5661ddfa76",
+        "626172db32a02e7e9396ac9d0ecad2787b886e5c6d8f6bf4c57b2f0a2e03bb7d"
+      ],
+      "current_sha256": "cefc0ae559d82788d5b73ceeb64fe1dd44364bed7f66cecaab2cba6bd403af09",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/tests/test_m3.py": {
+      "current": "experiments/hcmut_feature 4/tests/test_m3.py",
+      "frozen_sha256": [
+        "1224f200925ec7c8812da4177cb8e62dfa179665ca87ca3fe42d053f1a3dc15d",
+        "7baa8d88de70ef561a9b976519a01ae53bfd99b232c1e1e25763633c1bba990d"
+      ],
+      "current_sha256": "226aab1a153b3aebb6c6d27818bfd6a4dceb370d3be848764096746b038bf4bc",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); repository root, legacy-path mapping and relocation-aware source checks updated for the move"
+    },
+    "hcmut_feature 4/tests/test_milestone1.py": {
+      "current": "experiments/hcmut_feature 4/tests/test_milestone1.py",
+      "frozen_sha256": [
+        "52afa39c856c5985e098f10b3f3e7c9ee33d4bd89a2927f8696d38d6cb2b62ab",
+        "7ee30d3a512e41a1d76fb51706ccc0ae376ec57e8a55677309216464f3ba393d"
+      ],
+      "current_sha256": "0c30a4ccc1c1a9c97a02ad4250014d298cf8aed2445be7edbf4ed5ffa752d829",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/tests/test_real_artifacts.py": {
+      "current": "experiments/hcmut_feature 4/tests/test_real_artifacts.py",
+      "frozen_sha256": [
+        "a8ba279d550fb081b2a53ce382b685c73795d62483e9d8b55cf7c78970a634f8",
+        "bab837fc3cbb9e8abc945eff6e5186a6623dd650ceb8c8f52cc0ace045a7eb27"
+      ],
+      "current_sha256": "0003b32b74a7b2edfbf4aea54beeb90f5711d300ef719be394ece5e8c030a339",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/tests/test_reference_filter.py": {
+      "current": "experiments/hcmut_feature 4/tests/test_reference_filter.py",
+      "frozen_sha256": [
+        "1eb86794ae9a55559b219c38e6c1a595f81942ade5618287b0c2ad3515f8095d",
+        "3fe4dc849c4a7cb727fb36681082233e8f66f06debbdbe9bf336488485e1aa70"
+      ],
+      "current_sha256": "4aa1d794ca2d9902206542b0daa42a71a10e23bfdda24d10ae88cd5c92446d42",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    },
+    "hcmut_feature 4/tests/test_reference_filter_paths.py": {
+      "current": "experiments/hcmut_feature 4/tests/test_reference_filter_paths.py",
+      "frozen_sha256": [
+        "99c13f16e3f68363465bae835305105e8543ef70eda86ab5a8cc06766ddf382f",
+        "ac6da843d8e19defe8a3b33a9dcd4954365194025513691510e36ae5cbcfd89e"
+      ],
+      "current_sha256": "bcb0bdc9a093331f238461fa5d5c1c74ab1e2ff237a82f596731f4a8c676dcc7",
+      "change": "moved to experiments/hcmut_feature 4/ (2026-11-09); path strings only"
+    }
+  }
+}

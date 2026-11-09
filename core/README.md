@@ -91,7 +91,7 @@ Ground truth chỉ được đọc **sau khi** prediction đã lưu; nó không 
 ## 6. Thêm code vào core
 
 Chỉ thêm module được ít nhất 2 project import (`experiments/algo_1`, `experiments/ref_query`,
-`rung_sac`, `hcmut_feature 4`) và có test. Test nằm ở `core/tests/` và `experiments/algo_1/tests/`:
+`experiments/rung_sac`, `experiments/hcmut_feature 4`) và có test. Test nằm ở `core/tests/` và `experiments/algo_1/tests/`:
 
 ```powershell
 .venv312/Scripts/python.exe -B experiments/run_tests.py core/tests experiments/algo_1/tests
@@ -99,4 +99,4 @@ Chỉ thêm module được ít nhất 2 project import (`experiments/algo_1`, `
 
 Phụ thuộc: `gvd_uav` (production) và `experiments.trials.overlap_resolution`
 (`load_geometries`, `family_report`, dùng trong `filter`, `run_candidates`).
-Sửa module mà HCMUT dùng thì phải cập nhật `hcmut_feature 4/configs/algo_1_relocation.json`.
+Sửa module mà HCMUT dùng thì phải cập nhật `experiments/hcmut_feature 4/configs/algo_1_relocation.json`.

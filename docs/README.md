@@ -1,8 +1,8 @@
 # Documentation index
 
-2026-10-23: [HCMUT full-reference M3 completion](<../hcmut_feature 4/docs/milestone_3_completion.md>)
+2026-10-23: [HCMUT full-reference M3 completion](<../experiments/hcmut_feature 4/docs/milestone_3_completion.md>)
 records the frozen 112-query Feature 4 candidate-position proxy benchmark,
-failure diagnosis and validation. See its [reproduction contract](<../hcmut_feature 4/docs/milestone_3_reproduction.md>).
+failure diagnosis and validation. See its [reproduction contract](<../experiments/hcmut_feature 4/docs/milestone_3_reproduction.md>).
 Corrected query-center localization and DenseUAV comparison remain deferred.
 
 2026-10-19: [Algorithm 1 pixel pipeline](../experiments/algo_1/docs/END_TO_END_PIPELINE.md)
