@@ -1,4 +1,4 @@
-"""Independent RGB query adapter around experiments.algo_1.run_pipeline."""
+"""Independent RGB query adapter around core.run_pipeline."""
 from __future__ import annotations
 
 from importlib import import_module
@@ -8,8 +8,8 @@ import time
 import numpy as np
 from PIL import Image
 
-from experiments.algo_1.run_pipeline import run_pipeline
-from experiments.algo_1.common import canonical_path
+from core.run_pipeline import run_pipeline
+from core.common import canonical_path
 from .compat.preprocessing import QueryFrame, prepare_rgb
 
 from .common import PROJECT, contained, read_json, sha, write_csv, write_json
@@ -17,7 +17,7 @@ from . import m2_io as io
 from .pipeline import peak_rss
 from .m2_reference import support, independent_spot_check
 
-matching = import_module('experiments.algo_1.matching')
+matching = import_module('core.matching')
 
 
 def calibration_record(value):
@@ -209,7 +209,7 @@ def process_query(image, folder, reference, schema, cfg, db_hash, reference_rgb,
     # Direct kernel spot-check on actual independent query pixels.
     spot = []
     if len(arrays['candidate_ids']):
-        from experiments.algo_1.common import paper_example_fields
+        from core.common import paper_example_fields
         phi, app = paper_example_fields(work)
         for i in range(min(3, len(arrays['candidate_ids']))):
             error = independent_spot_check(arrays['centers_px'][i], phi, app, cfg['radius_px'],

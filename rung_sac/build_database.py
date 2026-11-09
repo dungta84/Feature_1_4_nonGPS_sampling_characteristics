@@ -7,13 +7,12 @@ from dataclasses import asdict
 from hashlib import file_digest
 from importlib import import_module
 from importlib.metadata import version
-from importlib.util import find_spec
 from pathlib import Path
 from time import perf_counter
 
 import numpy as np
 
-from experiments.algo_1.common import descriptor_config, new_run_path, paper_example_fields, read_json, write_json
+from core.common import descriptor_config, new_run_path, paper_example_fields, read_json, write_json
 from gvd_uav.canopy_regions import find_canopy_regions
 from gvd_uav.image_io import SegmentationParams, segment_rgb
 from rung_sac.reference_grid import ANALYSIS_GSD_M, read_reference
@@ -22,14 +21,8 @@ from rung_sac.reference_grid import ANALYSIS_GSD_M, read_reference
 ROOT = Path(__file__).resolve().parents[1]
 RUNS_ROOT = ROOT / 'experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac'
 GRID_STEPS_PX = (2, 1, 0.5)
-KERNEL_ROOT = 'experiments.algo_1'
-# Prefer the published phase layout. The existing flattened workspace has
-# equivalent kernels under shorter names and can run the same entry point.
-if find_spec(f'{KERNEL_ROOT}.05_candidates') is not None:
-    MODULES = ('05_candidates.code.hull_distance_candidates', '05_candidates.code.filter_candidates',
-               '06_descriptor.code.descriptor', '07_matching.code.reference_database')
-else:
-    MODULES = ('hull_distance', 'filter', 'descriptor', 'database')
+KERNEL_ROOT = 'core'
+MODULES = ('hull_distance', 'filter', 'descriptor', 'database')
 gvd, selection, descriptor, database = (import_module(f'{KERNEL_ROOT}.{name}') for name in MODULES)
 
 

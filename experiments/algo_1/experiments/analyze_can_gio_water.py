@@ -3,7 +3,7 @@
 Reads a finished run_can_gio_dataset batch and an existing river/tree water mask (read-only);
 no localization, segmentation or water-mask algorithm is rerun.
 """
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 import argparse
 import csv
 from pathlib import Path
@@ -15,8 +15,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 from PIL import Image
 
-from experiments.algo_1.common import ROOT, long_path, read_json, sha256, write_json
-from experiments.algo_1.run_localization import OUTPUT_ROOT
+from core.common import ROOT, long_path, read_json, sha256, write_json
+from core.run_localization import OUTPUT_ROOT
 
 DEFAULT_BATCH = 'experiments/algo_1/testing/08_localization/runs/trials/can_gio_dataset'
 DEFAULT_MASK = 'experiments/algo_1/river_tree_research/outputs/run_4/arrays.npz'

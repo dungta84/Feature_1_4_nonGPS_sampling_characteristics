@@ -1,5 +1,5 @@
 """Run HSV + watershed using existing segmentation and line-1 audit helpers."""
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 import hashlib
 import importlib.metadata
 import json

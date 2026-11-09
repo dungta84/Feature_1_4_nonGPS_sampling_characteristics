@@ -4,12 +4,12 @@ import json
 
 import pytest
 
-cluster_candidates = import_module('experiments.algo_1.05_candidates.code.filter_candidates').cluster_candidates
+cluster_candidates = import_module('core.filter').cluster_candidates
 DEFAULT_CONFIG = import_module('experiments.algo_1.05_candidates.code.run_cc_medoid_convex_hull').DEFAULT_CONFIG
 ROOT = import_module('experiments.algo_1.05_candidates.code.run_cc_medoid_convex_hull').ROOT
 load_inputs = import_module('experiments.algo_1.05_candidates.code.run_cc_medoid_convex_hull').load_inputs
 validate_selection = import_module('experiments.algo_1.05_candidates.code.run_cc_medoid_convex_hull').validate_selection
-snapshot = import_module('experiments.algo_1.05_candidates.code.run_hull_distance_candidates').snapshot
+snapshot = import_module('core.run_candidates').snapshot
 
 
 def point(i,x,residual=0,margin=1):

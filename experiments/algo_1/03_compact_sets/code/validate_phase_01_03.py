@@ -1,6 +1,6 @@
 """Reproducible Algorithm 1 line-1 audit only; no downstream pipeline calls."""
 from __future__ import annotations
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 
 import argparse
 from dataclasses import asdict

@@ -6,11 +6,11 @@ import numpy as np
 import pytest
 from PIL import Image
 
-from experiments.algo_1.common import ROOT, long_path, read_json, sha256, write_json
-localize_match = import_module('experiments.algo_1.08_localization.code.localization').localize_match
-upper_left = import_module('experiments.algo_1.08_localization.code.localization').upper_left
-evaluate_crop = import_module('experiments.algo_1.08_localization.code.evaluation').evaluate_crop
-runner = import_module('experiments.algo_1.08_localization.code.run_algorithm_1')
+from core.common import ROOT, long_path, read_json, sha256, write_json
+localize_match = import_module('core.localization').localize_match
+upper_left = import_module('core.localization').upper_left
+evaluate_crop = import_module('core.evaluation').evaluate_crop
+runner = import_module('core.run_localization')
 
 BUNDLE = ('experiments/algo_1/testing/07_matching/runs/trials/'
           'run_/tau_60_R60')

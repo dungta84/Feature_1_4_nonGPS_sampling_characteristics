@@ -2,9 +2,9 @@
 from importlib import import_module
 import numpy as np
 import pytest
-from experiments.algo_1.common import descriptor_config
-rank_candidates = import_module('experiments.algo_1.07_matching.code.weighted_matching').rank_candidates
-weighted_distances = import_module('experiments.algo_1.07_matching.code.weighted_matching').weighted_distances
+from core.common import descriptor_config
+rank_candidates = import_module('core.matching').rank_candidates
+weighted_distances = import_module('core.matching').weighted_distances
 
 
 def blocks(values):

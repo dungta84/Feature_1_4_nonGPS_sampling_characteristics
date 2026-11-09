@@ -3,10 +3,10 @@ import csv
 
 import numpy as np
 
-from experiments.algo_1.common import (
+from core.common import (
     ROOT, load_source, long_path, read_json, sha256, write_json,
 )
-from experiments.algo_1.common import CANDIDATE_SOURCE as SOURCE, descriptor_config, validate_config
+from core.common import CANDIDATE_SOURCE as SOURCE, descriptor_config, validate_config
 
 CONFIG = descriptor_config()
 DEFAULT_CACHE = ('experiments/algo_1/testing/06_descriptor/runs/trials/'

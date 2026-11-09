@@ -4,7 +4,7 @@ from types import SimpleNamespace
 import numpy as np
 import pytest
 
-from experiments.algo_1.common import descriptor_config
+from core.common import descriptor_config
 from rung_sac import evaluate_localization as evaluation
 from rung_sac import localize_queries as inference
 from rung_sac.plot_query_footprints import place_footprint

@@ -3,11 +3,11 @@ from importlib import import_module
 import pytest
 from gvd_uav.image_io import load_rgb, segment_rgb, SegmentationParams
 from gvd_uav.canopy_regions import find_canopy_regions
-from experiments.algo_1.common import ROOT, long_path, read_json
-union_candidates = import_module('experiments.algo_1.05_candidates.code.hull_distance_candidates').union_candidates
+from core.common import ROOT, long_path, read_json
+union_candidates = import_module('core.hull_distance').union_candidates
 SOURCE = "experiments/algo_1/testing/07_matching/runs/trials/run_/tau_60_R60/query_crop_001"
-cluster_candidates = import_module('experiments.algo_1.05_candidates.code.filter_candidates').cluster_candidates
-revalidate = import_module('experiments.algo_1.05_candidates.code.filter_candidates').revalidate
+cluster_candidates = import_module('core.filter').cluster_candidates
+revalidate = import_module('core.filter').revalidate
 
 
 @pytest.fixture(scope='module')

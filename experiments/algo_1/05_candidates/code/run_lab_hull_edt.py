@@ -2,10 +2,10 @@
 
 Run as a module from the repository root; production algorithms are unchanged.
 """
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 from importlib import import_module
-to_regions = import_module('experiments.algo_1.04_gvd.code.geometry').to_regions
-validate_vertices = import_module('experiments.algo_1.04_gvd.code.geometry').validate_vertices
+to_regions = import_module('core.geometry').to_regions
+validate_vertices = import_module('core.geometry').validate_vertices
 import argparse
 from dataclasses import asdict
 import hashlib

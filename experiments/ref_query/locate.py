@@ -5,7 +5,7 @@ import shutil
 
 from PIL import Image
 
-from experiments.algo_1.common import new_run_path, long_path, read_json, write_json, sha256, descriptor_config
+from core.common import new_run_path, long_path, read_json, write_json, sha256, descriptor_config
 from experiments.ref_query.common import (
     HERE, safe_name, contained, load_case, localization, without_reference, manifest,
 )

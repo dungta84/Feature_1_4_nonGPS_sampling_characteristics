@@ -11,7 +11,7 @@ import subprocess
 import numpy as np
 from PIL import Image
 
-from experiments.algo_1.common import read_json, write_json
+from core.common import read_json, write_json
 from rung_sac.build_database import create_run, sha256
 from rung_sac.localization_figures import comparison_figures, position_maps, query_pair
 from rung_sac.localize_queries import QUERY_COUNT, verify_freeze, write_csv

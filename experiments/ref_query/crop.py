@@ -3,8 +3,8 @@ import argparse
 from pathlib import Path
 from PIL import Image
 
-from experiments.algo_1.common import new_run_path, long_path, sha256, write_json
-from experiments.algo_1.run_end_to_end import crop_rectangle
+from core.common import new_run_path, long_path, sha256, write_json
+from core.run_end_to_end import crop_rectangle
 from experiments.ref_query.common import (
     HERE, safe_name, contained, load_case, draw_locations, manifest,
 )

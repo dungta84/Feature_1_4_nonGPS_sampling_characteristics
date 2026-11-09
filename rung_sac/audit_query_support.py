@@ -11,7 +11,7 @@ import subprocess
 import numpy as np
 from PIL import Image
 
-from experiments.algo_1.common import descriptor_config, paper_example_fields
+from core.common import descriptor_config, paper_example_fields
 from gvd_uav.canopy_regions import find_canopy_regions
 from gvd_uav.image_io import SegmentationParams, segment_rgb
 from rung_sac.build_database import GRID_STEPS_PX, RUNS_ROOT, create_run, descriptor, gvd, selection

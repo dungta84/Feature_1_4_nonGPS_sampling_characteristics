@@ -1,5 +1,5 @@
 """Show sampled nearest-set cells, CGAL bisectors and existing candidates clearly."""
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 from importlib import import_module
 import argparse
 import hashlib
@@ -15,7 +15,7 @@ import numpy as np
 import shapely
 
 from experiments.trials.overlap_resolution.common import load_geometries
-to_regions = import_module('experiments.algo_1.04_gvd.code.geometry').to_regions
+to_regions = import_module('core.geometry').to_regions
 from gvd_uav.image_io import load_rgb
 from gvd_uav.voronoi_wrapper import region_voronoi_vertices
 

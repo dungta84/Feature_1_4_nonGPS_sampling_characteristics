@@ -55,15 +55,15 @@ def source_hashes():
              PROJECT/'src/reference_filter_paths.py', FILTER_RUN_NAMES]
     paths += sorted((PROJECT/'src/compat').glob('*'))
     paths += [REPOSITORY/p for p in (
-        'experiments/algo_1/common.py', 'experiments/algo_1/run_pipeline.py',
-        'experiments/algo_1/run_candidates.py',
-        'experiments/algo_1/hull_distance.py',
-        'experiments/algo_1/filter.py',
-        'experiments/algo_1/geometry.py',
-        'experiments/algo_1/descriptor.py',
-        'experiments/algo_1/bins.py',
-        'experiments/algo_1/run_descriptor.py',
-        'experiments/algo_1/matching.py',
+        'core/common.py', 'core/run_pipeline.py',
+        'core/run_candidates.py',
+        'core/hull_distance.py',
+        'core/filter.py',
+        'core/geometry.py',
+        'core/descriptor.py',
+        'core/bins.py',
+        'core/run_descriptor.py',
+        'core/matching.py',
         'experiments/hcmut_v2_feature4/preprocessing.py',
         'python/gvd_uav/image_io.py', 'python/gvd_uav/canopy_regions.py',
         'python/gvd_uav/uav_localization.py')]

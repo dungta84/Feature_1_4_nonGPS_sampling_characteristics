@@ -2,10 +2,10 @@ import numpy as np
 from importlib import import_module
 import pytest
 
-assign_bins = import_module('experiments.algo_1.06_descriptor.code.bins').assign_bins
-local_polar = import_module('experiments.algo_1.06_descriptor.code.bins').local_polar
-partition_labels = import_module('experiments.algo_1.06_descriptor.code.bins').partition_labels
-validate_partition = import_module('experiments.algo_1.06_descriptor.code.bins').validate_partition
+assign_bins = import_module('core.bins').assign_bins
+local_polar = import_module('core.bins').local_polar
+partition_labels = import_module('core.bins').partition_labels
+validate_partition = import_module('core.bins').validate_partition
 choose_candidates = import_module('experiments.algo_1.06_descriptor.code.run_partition_preview').choose_candidates
 
 

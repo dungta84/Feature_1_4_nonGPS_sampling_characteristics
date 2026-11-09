@@ -4,7 +4,7 @@ Run from the repository root with the verified .venv312 interpreter.
 All outputs go into a fresh, explicitly selected run directory.
 """
 from __future__ import annotations
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 import argparse
 from dataclasses import asdict
 import hashlib

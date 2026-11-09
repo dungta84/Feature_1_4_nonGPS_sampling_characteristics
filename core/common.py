@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 import numpy as np
 from PIL import Image
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 CANDIDATE_SOURCE = ('experiments/algo_1/testing/05_candidates/runs/trials/'
                     'run_cc_medoid_convex_hull_no_edt')
 

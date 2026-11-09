@@ -5,7 +5,7 @@ import numpy as np
 from PIL import Image
 import pytest
 
-from experiments.algo_1.common import read_json, write_json
+from core.common import read_json, write_json
 from experiments.ref_query import common as workspace
 
 

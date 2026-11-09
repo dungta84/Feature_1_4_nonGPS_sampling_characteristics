@@ -24,7 +24,7 @@ Configurations: "paper" (all candidates) and "entropy0.3" (extension: drop x*
                 all mass in a few cells -- such descriptors fit many headings).
 """
 from __future__ import annotations
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 
 import csv
 import io as _io

@@ -24,7 +24,7 @@ from .common import OUTPUT, PROJECT, REPOSITORY, contained, read_json, sha, writ
 
 CONFIG = PROJECT/'configs/reference_filter.json'
 RUNS = PROJECT/'outputs/reference_candidate_filter'
-KERNEL = 'experiments.algo_1.filter'
+KERNEL = 'core.filter'
 CATEGORIES = ('metadata', 'candidates', 'metrics', 'figures', 'logs', 'cache')
 
 
@@ -205,7 +205,7 @@ def execute(config_path: Path, folder: Path) -> dict:
         cfg, frame, rgb, valid, records, hashes = load_inputs(config_path)
         sources = [Path(__file__), PROJECT/'src/reference_filter_figures.py', PROJECT/'src/common.py',
                    PROJECT/'scripts/reference_filter.py', PROJECT/'scripts/run_reference_filter.ps1',
-                   REPOSITORY/'experiments/algo_1/filter.py']
+                   REPOSITORY/'core/filter.py']
         source_hashes = {str(p): sha(p) for p in sources}
         write_json(folder/'metadata/config_snapshot.json', dict(config=cfg, frame=frame,
             selection_stage='after M1 geometry; before descriptor-support eligibility',

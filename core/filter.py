@@ -1,5 +1,5 @@
 """Compare strict-distance connected clusters; retain one original medoid each."""
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 from importlib import import_module
 import argparse
 import csv
@@ -17,11 +17,11 @@ import numpy as np
 from scipy.sparse.csgraph import connected_components
 
 from experiments.trials.overlap_resolution.common import load_geometries
-to_regions = import_module('experiments.algo_1.04_gvd.code.geometry').to_regions
-validate_vertices = import_module('experiments.algo_1.04_gvd.code.geometry').validate_vertices
+to_regions = import_module('core.geometry').to_regions
+validate_vertices = import_module('core.geometry').validate_vertices
 from gvd_uav.image_io import load_rgb
 
-ROOT = Path(__file__).resolve().parents[4]
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def revalidate(records, geometries, extent, tolerance):
@@ -96,7 +96,7 @@ def write_csv(path, records, fields):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--config',type=Path,default=Path(__file__).parents[1]/'configs/candidate_clustering.json')
+    parser.add_argument('--config',type=Path,default=ROOT/'experiments/algo_1/05_candidates/configs/candidate_clustering.json')
     args = parser.parse_args()
     cfg = json.loads(args.config.read_text(encoding='utf-8'))
     source = ROOT/cfg['source_run']

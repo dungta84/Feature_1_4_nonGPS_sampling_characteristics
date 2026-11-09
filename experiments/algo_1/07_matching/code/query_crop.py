@@ -3,7 +3,7 @@ from importlib import import_module
 from itertools import combinations
 import numpy as np
 
-compute_integral_descriptor = import_module('experiments.algo_1.06_descriptor.code.descriptor').compute_integral_descriptor
+compute_integral_descriptor = import_module('core.descriptor').compute_integral_descriptor
 
 
 def inside_crop(centers, image_height, rect):
@@ -67,7 +67,7 @@ def select_crop(centers, ids, image_shape, radius=60):
 def compute_query(centers, phi, appearance, config):
     if phi is None or appearance is None:
         raise ValueError('Missing occupancy or appearance field')
-    from experiments.algo_1.common import validate_config
+    from core.common import validate_config
     validate_config(config)
     blocks = [compute_integral_descriptor(c, phi, appearance, config['ring_edges_px'],
                                          config['sectors'], config['pixel_area_px2']) for c in centers]

@@ -1,5 +1,5 @@
 """Fresh reference RGB + independent query RGB -> raw 128D pixel localization."""
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 from importlib import import_module
 import argparse
 from dataclasses import asdict
@@ -11,14 +11,14 @@ import time
 import numpy as np
 from PIL import Image
 
-from experiments.algo_1.common import ROOT, long_path, positive_values, read_json, sha256, write_json
-from experiments.algo_1.run_pipeline import run_pipeline
-generate_query = import_module('experiments.algo_1.01_input.code.generate_query').generate_query
-LIMITATIONS = import_module('experiments.algo_1.08_localization.code.run_algorithm_1').LIMITATIONS
-OUTPUT_ROOT = import_module('experiments.algo_1.08_localization.code.run_algorithm_1').OUTPUT_ROOT
-run_localization = import_module('experiments.algo_1.08_localization.code.run_algorithm_1').run_localization
-evaluate_crop = import_module('experiments.algo_1.08_localization.code.evaluation').evaluate_crop
-plot_localization = import_module('experiments.algo_1.08_localization.code.visualization').plot_localization
+from core.common import ROOT, long_path, positive_values, read_json, sha256, write_json
+from core.run_pipeline import run_pipeline
+generate_query = import_module('core.generate_query').generate_query
+LIMITATIONS = import_module('core.run_localization').LIMITATIONS
+OUTPUT_ROOT = import_module('core.run_localization').OUTPUT_ROOT
+run_localization = import_module('core.run_localization').run_localization
+evaluate_crop = import_module('core.evaluation').evaluate_crop
+plot_localization = import_module('core.visualization').plot_localization
 from gvd_uav.image_io import SegmentationParams
 
 DEFAULTS = dict(gsd=.1, tau_s=60, radius=60, lambda_g=1., lambda_a=.5, top_k=5)

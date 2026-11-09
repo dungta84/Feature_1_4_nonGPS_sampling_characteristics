@@ -6,14 +6,14 @@ from importlib import import_module
 import time
 
 import numpy as np
-from experiments.algo_1.common import descriptor_config, paper_example_fields
+from core.common import descriptor_config, paper_example_fields
 
 from .common import read_json, sha, write_csv, write_json
 from . import m2_io as io
 from .pipeline import peak_rss
 
-kernel = import_module('experiments.algo_1.descriptor')
-bins = import_module('experiments.algo_1.bins')
+kernel = import_module('core.descriptor')
+bins = import_module('core.bins')
 
 
 def support(center, valid, radius):

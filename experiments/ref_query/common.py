@@ -7,14 +7,14 @@ import re
 import numpy as np
 from PIL import Image, ImageDraw
 
-from experiments.algo_1.common import long_path, read_json, sha256, write_json
-from experiments.algo_1.run_end_to_end import DEFAULTS, crop_rectangle, resolved_config
-from experiments.algo_1.run_pipeline import run_pipeline
+from core.common import long_path, read_json, sha256, write_json
+from core.run_end_to_end import DEFAULTS, crop_rectangle, resolved_config
+from core.run_pipeline import run_pipeline
 from gvd_uav.image_io import SegmentationParams
 
-localization = import_module('experiments.algo_1.08_localization.code.run_algorithm_1')
-evaluate_crop = import_module('experiments.algo_1.08_localization.code.evaluation').evaluate_crop
-plot_localization = import_module('experiments.algo_1.08_localization.code.visualization').plot_localization
+localization = import_module('core.run_localization')
+evaluate_crop = import_module('core.evaluation').evaluate_crop
+plot_localization = import_module('core.visualization').plot_localization
 HERE = Path(__file__).resolve().parent
 
 

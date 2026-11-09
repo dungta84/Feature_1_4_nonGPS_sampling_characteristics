@@ -23,7 +23,7 @@ R = 6 m, N_r x N_theta = 4 x 16.
 Usage:  python experiments/algo_1/08_localization/code/run_real_image.py [path/to/image.jpg] [--gsd 0.10]
 """
 from __future__ import annotations
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 
 import argparse
 import csv

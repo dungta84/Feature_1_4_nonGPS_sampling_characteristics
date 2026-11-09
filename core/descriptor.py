@@ -5,7 +5,7 @@ has center (col+.5, H-row-.5). This is NOT a row/column index API.
 """
 import numpy as np
 
-from .bins import N_THETA, R_EDGES, assign_bins, validate_parameters
+from core.bins import N_THETA, R_EDGES, assign_bins, validate_parameters
 
 
 def descriptor_samples(candidate_xy, occupancy, appearance,

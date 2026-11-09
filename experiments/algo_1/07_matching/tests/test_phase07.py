@@ -4,17 +4,17 @@ from importlib import import_module
 import numpy as np
 import pytest
 
-from experiments.algo_1.common import paper_example_fields
-CONFIG = import_module('experiments.algo_1.07_matching.code.reference_database').CONFIG
-load_cached = import_module('experiments.algo_1.07_matching.code.reference_database').load_cached
-load_database = import_module('experiments.algo_1.07_matching.code.reference_database').load_database
-validate_arrays = import_module('experiments.algo_1.07_matching.code.reference_database').validate_arrays
-write_database = import_module('experiments.algo_1.07_matching.code.reference_database').write_database
+from core.common import paper_example_fields
+CONFIG = import_module('core.database').CONFIG
+load_cached = import_module('core.database').load_cached
+load_database = import_module('core.database').load_database
+validate_arrays = import_module('core.database').validate_arrays
+write_database = import_module('core.database').write_database
 compute_query = import_module('experiments.algo_1.07_matching.code.query_crop').compute_query
 crop_coordinates = import_module('experiments.algo_1.07_matching.code.query_crop').crop_coordinates
 inside_crop = import_module('experiments.algo_1.07_matching.code.query_crop').inside_crop
 select_crop = import_module('experiments.algo_1.07_matching.code.query_crop').select_crop
-weighted_distances = import_module('experiments.algo_1.07_matching.code.weighted_matching').weighted_distances
+weighted_distances = import_module('core.matching').weighted_distances
 
 
 @pytest.fixture(scope='module')
@@ -40,7 +40,7 @@ def test_missing_cache(tmp_path):
 
 
 def test_missing_candidate_file(cached, tmp_path):
-    from experiments.algo_1.common import load_source
+    from core.common import load_source
     (tmp_path/'metrics').mkdir()
     (tmp_path/'metrics/summary.json').write_text(json.dumps(dict(
         method='Connected Components + Original Medoid', geometry='unchanged convex hulls, no EDT')))

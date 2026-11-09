@@ -5,7 +5,7 @@ import numpy as np
 from PIL import Image
 import pytest
 
-from experiments.algo_1.common import ROOT, long_path, read_json, sha256, write_json
+from core.common import ROOT, long_path, read_json, sha256, write_json
 from experiments.ref_query import crop, database, locate
 from experiments.ref_query import common as workspace
 

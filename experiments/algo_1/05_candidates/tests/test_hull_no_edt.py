@@ -3,11 +3,11 @@ from importlib import import_module
 import pytest
 from shapely.geometry import box
 
-nearest_hull_labels = import_module('experiments.algo_1.05_candidates.code.hull_distance_candidates').nearest_hull_labels
-refine_seeds = import_module('experiments.algo_1.05_candidates.code.hull_distance_candidates').refine_seeds
-search_candidates = import_module('experiments.algo_1.05_candidates.code.hull_distance_candidates').search_candidates
-attempt_candidates = import_module('experiments.algo_1.04_gvd.code.geometry').attempt_candidates
-to_regions = import_module('experiments.algo_1.04_gvd.code.geometry').to_regions
+nearest_hull_labels = import_module('core.hull_distance').nearest_hull_labels
+refine_seeds = import_module('core.hull_distance').refine_seeds
+search_candidates = import_module('core.hull_distance').search_candidates
+attempt_candidates = import_module('core.geometry').attempt_candidates
+to_regions = import_module('core.geometry').to_regions
 from gvd_uav.voronoi_wrapper import region_voronoi_vertices
 
 
@@ -77,8 +77,8 @@ def test_raw_only_cli(tmp_path, monkeypatch):
     import sys
     from PIL import Image
     from experiments.trials.overlap_resolution.common import geojson
-    runner = import_module('experiments.algo_1.05_candidates.code.run_hull_distance_candidates')
-    nms_module = import_module('experiments.algo_1.05_candidates.code.spatial_nms')
+    runner = import_module('core.run_candidates')
+    nms_module = import_module('core.spatial_nms')
 
     monkeypatch.setattr(runner, 'ROOT', tmp_path)
     monkeypatch.setattr(runner, 'OUTPUT_ROOT', tmp_path/'out')

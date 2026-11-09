@@ -16,7 +16,7 @@
         "code/prepare_input.py"
       ],
       "tasks": {
-        "generate_query": "01_input/code/generate_query.py"
+        "generate_query": "../../core/generate_query.py"
       },
       "algorithm_1_status": "pixel_RGB_and_independent_crop_input_implemented",
       "production_sources": [
@@ -136,7 +136,7 @@
         "code/candidate_validation.py"
       ],
       "tasks": {
-        "generate_candidates": "05_candidates/code/run_hull_distance_candidates.py"
+        "generate_candidates": "../../core/run_candidates.py"
       },
       "algorithm_1_status": "numerical_interior_candidates_and_CC_medoids_integrated; prescribed_Gamma_not_implemented",
       "production_sources": [
@@ -170,7 +170,7 @@
         "code/run_integral_descriptor.py"
       ],
       "tasks": {
-        "descriptor_sweep": "06_descriptor/code/run_integral_descriptor.py"
+        "descriptor_sweep": "../../core/run_descriptor.py"
       },
       "algorithm_1_status": "raw_two_block_pixel_quadrature_integrated",
       "production_sources": [
@@ -200,7 +200,7 @@
         "code/weighted_matching.py"
       ],
       "tasks": {
-        "parameter_sweep": "run_pipeline.py",
+        "parameter_sweep": "../../core/run_pipeline.py",
         "single_crop": "07_matching/code/run_single_crop.py"
       },
       "algorithm_1_status": "raw_two_block_pixel_database_and_exhaustive_ranking_integrated",
@@ -239,8 +239,8 @@
         "crop_rotate_scale": "08_localization/code/run_crop_rotate_scale.py",
         "synthetic_localization": "08_localization/code/run_uav_localization.py",
         "voronoi_consistency": "08_localization/code/run_voronoi_consistency.py",
-        "single_crop_algorithm_1": "08_localization/code/run_algorithm_1.py",
-        "end_to_end": "run_end_to_end.py"
+        "single_crop_algorithm_1": "../../core/run_localization.py",
+        "end_to_end": "../../core/run_end_to_end.py"
       },
       "algorithm_1_status": "fresh_reference_query_pixel_pipeline_integrated; no_georeferenced_flight_validation",
       "production_sources": [

@@ -22,7 +22,7 @@ image that are rotated, resized, perturbed and segmented again.
 Outputs: experiments/algo_1/testing/08_localization/results/trials/output_consistency/.
 """
 from __future__ import annotations
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 
 import csv
 import json

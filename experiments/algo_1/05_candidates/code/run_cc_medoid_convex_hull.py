@@ -3,10 +3,10 @@
 No candidate regeneration, NMS, geometry edits or production changes.
 Run as a module from the repository root.
 """
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 from importlib import import_module
 import argparse
-from experiments.algo_1.common import resolve_history, long_path, canonical_path
+from core.common import resolve_history, long_path, canonical_path
 import json
 import os
 from pathlib import Path
@@ -20,13 +20,13 @@ from matplotlib.collections import LineCollection
 import numpy as np
 from PIL import Image
 
-cluster_candidates = import_module('experiments.algo_1.05_candidates.code.filter_candidates').cluster_candidates
-revalidate = import_module('experiments.algo_1.05_candidates.code.filter_candidates').revalidate
-write_csv = import_module('experiments.algo_1.05_candidates.code.filter_candidates').write_csv
-snapshot = import_module('experiments.algo_1.05_candidates.code.run_hull_distance_candidates').snapshot
-write_json = import_module('experiments.algo_1.05_candidates.code.run_hull_distance_candidates').write_json
-geojson = import_module('experiments.algo_1.05_candidates.code.run_hull_distance_candidates').geojson
-to_regions = import_module('experiments.algo_1.04_gvd.code.geometry').to_regions
+cluster_candidates = import_module('core.filter').cluster_candidates
+revalidate = import_module('core.filter').revalidate
+write_csv = import_module('core.filter').write_csv
+snapshot = import_module('core.run_candidates').snapshot
+write_json = import_module('core.run_candidates').write_json
+geojson = import_module('core.run_candidates').geojson
+to_regions = import_module('core.geometry').to_regions
 from experiments.trials.overlap_resolution.common import load_geometries
 
 ROOT = Path(__file__).resolve().parents[4]

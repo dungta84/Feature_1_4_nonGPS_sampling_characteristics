@@ -1,5 +1,5 @@
 """Batch localization of the external Can_Gio query tiles against existing reference databases."""
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 import argparse
 import contextlib
 import csv
@@ -15,8 +15,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 from PIL import Image
 
-from experiments.algo_1.common import ROOT, long_path, read_json, sha256, write_json
-from experiments.algo_1.run_localization import OUTPUT_ROOT, run_localization
+from core.common import ROOT, long_path, read_json, sha256, write_json
+from core.run_localization import OUTPUT_ROOT, run_localization
 
 DEFAULT_DATASET = Path(r'C:\TuanNghia\Work\IVS\UAVSeg\Dataset\Can_Gio')
 REFERENCE_NAME = 'rung-ngap-man-can-gio-viviu-14.jpg'

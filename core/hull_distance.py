@@ -14,7 +14,7 @@ import numpy as np
 import shapely
 from scipy.optimize import least_squares
 
-validate_vertices = import_module('experiments.algo_1.04_gvd.code.geometry').validate_vertices
+validate_vertices = import_module('core.geometry').validate_vertices
 
 
 def nearest_hull_labels(hulls, extent, gsd, step_px, progress=None):

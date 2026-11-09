@@ -1,9 +1,9 @@
 """Compute raw descriptors for one or many tau selections and support radii."""
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 from importlib import import_module
 import argparse
 import csv
-from experiments.algo_1.common import (ROOT, long_path, read_json, write_json, sha256, resolve_history, paper_example_fields, descriptor_config, positive_values, load_source)
+from core.common import (ROOT, long_path, read_json, write_json, sha256, resolve_history, paper_example_fields, descriptor_config, positive_values, load_source)
 from pathlib import Path
 import sys
 import time
@@ -15,10 +15,10 @@ from matplotlib.patches import Circle
 import numpy as np
 from PIL import Image
 
-from .bins import partition_labels
-from .descriptor import compute_integral_descriptor
+from core.bins import partition_labels
+from core.descriptor import compute_integral_descriptor
 
-DEFAULT_CONFIG = Path(__file__).resolve().parents[1]/'configs/integral_descriptor.json'
+DEFAULT_CONFIG = ROOT/'experiments/algo_1/06_descriptor/configs/integral_descriptor.json'
 
 
 def overview(rgb, records, radius, path, tau_s_px=80):
@@ -137,7 +137,7 @@ def run_sweep(source_run, taus, radii, *, output=None, figures=True, audit=False
                 overview(rgb, records, radius, folder/'candidate_visualization.png', tau_s_px=tau)
                 candidate_figure(rgb, records[0], radius, arrays['W_geom'][0], arrays['W_app'][0], folder/'descriptor_visualization.png')
             if databases and records:
-                write_database = import_module('experiments.algo_1.07_matching.code.reference_database').write_database
+                write_database = import_module('core.database').write_database
                 write_database(folder/'database', arrays, dict(config=config, reference_image_id=reference_image,
                                reference_image_sha256=sha256(image_path),
                                image_size_wh=[rgb.shape[1], rgb.shape[0]], provenance=hashes), records)

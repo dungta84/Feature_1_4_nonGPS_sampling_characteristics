@@ -1,5 +1,5 @@
 """Independent RGB query -> raw 128D retrieval -> reference-pixel localization trial."""
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 from importlib import import_module
 import argparse
 import csv
@@ -12,17 +12,17 @@ import time
 import numpy as np
 from PIL import Image
 
-from experiments.algo_1.common import (
+from core.common import (
     ROOT, descriptor_config, long_path, positive_values, read_json, sha256, write_json,
 )
-run_candidates = import_module('experiments.algo_1.05_candidates.code.run_hull_distance_candidates').run_candidates
-run_sweep = import_module('experiments.algo_1.06_descriptor.code.run_integral_descriptor').run_sweep
-load_database = import_module('experiments.algo_1.07_matching.code.reference_database').load_database
-rank_candidates = import_module('experiments.algo_1.07_matching.code.weighted_matching').rank_candidates
+run_candidates = import_module('core.run_candidates').run_candidates
+run_sweep = import_module('core.run_descriptor').run_sweep
+load_database = import_module('core.database').load_database
+rank_candidates = import_module('core.matching').rank_candidates
 from gvd_uav.image_io import SegmentationParams
-from .evaluation import evaluate_crop
-from .localization import localize_match
-from .visualization import plot_localization
+from core.evaluation import evaluate_crop
+from core.localization import localize_match
+from core.visualization import plot_localization
 
 OUTPUT_ROOT = ROOT/'experiments/algo_1/testing/08_localization/runs'
 LIMITATIONS = [

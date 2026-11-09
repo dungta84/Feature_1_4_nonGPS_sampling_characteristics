@@ -30,7 +30,7 @@ def main(argv=None):
         available = ", ".join(phase["tasks"]) or "none; see this phase's docs/CONTRACT.md"
         parser.error(f"choose an available legacy --task: {available}")
     script = (HERE / phase["tasks"][args.task]).resolve(strict=True)
-    if not script.is_relative_to(HERE):
+    if not (script.is_relative_to(HERE) or script.is_relative_to(ROOT / "core")):
         raise ValueError("experiment script is outside Algorithm 1 phase folders")
     interpreter = ROOT / ".venv312/Scripts/python.exe"
     if not interpreter.is_file():

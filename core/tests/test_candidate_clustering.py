@@ -2,8 +2,8 @@ import pytest
 from importlib import import_module
 from shapely.geometry import box
 
-cluster_candidates = import_module('experiments.algo_1.05_candidates.code.filter_candidates').cluster_candidates
-revalidate = import_module('experiments.algo_1.05_candidates.code.filter_candidates').revalidate
+cluster_candidates = import_module('core.filter').cluster_candidates
+revalidate = import_module('core.filter').revalidate
 
 
 def point(index,x,y=0,residual=0,margin=1):

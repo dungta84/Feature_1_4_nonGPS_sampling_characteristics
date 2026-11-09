@@ -10,7 +10,7 @@ from __future__ import annotations
 import argparse
 from dataclasses import asdict
 import json
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 from pathlib import Path
 
 import matplotlib

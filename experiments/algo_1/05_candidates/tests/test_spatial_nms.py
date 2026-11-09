@@ -6,15 +6,15 @@ from pathlib import Path
 import numpy as np
 import pytest
 
-priority_order = import_module('experiments.algo_1.05_candidates.code.spatial_nms').priority_order
-spatial_nms = import_module('experiments.algo_1.05_candidates.code.spatial_nms').spatial_nms
+priority_order = import_module('core.spatial_nms').priority_order
+spatial_nms = import_module('core.spatial_nms').spatial_nms
 DEFAULT_CONFIG = import_module('experiments.algo_1.05_candidates.code.run_spatial_nms').DEFAULT_CONFIG
 ROOT = import_module('experiments.algo_1.05_candidates.code.run_spatial_nms').ROOT
 load_inputs = import_module('experiments.algo_1.05_candidates.code.run_spatial_nms').load_inputs
 snapshot = import_module('experiments.algo_1.05_candidates.code.run_spatial_nms').snapshot
 spatial_metrics = import_module('experiments.algo_1.05_candidates.code.run_spatial_nms').spatial_metrics
 validate_nms = import_module('experiments.algo_1.05_candidates.code.run_spatial_nms').validate_nms
-cluster_candidates = import_module('experiments.algo_1.05_candidates.code.filter_candidates').cluster_candidates
+cluster_candidates = import_module('core.filter').cluster_candidates
 
 
 def point(index, x, y=0, residual=0, margin=1):

@@ -1,14 +1,14 @@
 """Reusable phases 01-07: RGB/crop or cached geometry -> tau/R sweep -> databases."""
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 from importlib import import_module
 import argparse
 from pathlib import Path
 import sys
 
-from experiments.algo_1.common import ROOT, long_path, read_json, write_json, sha256, positive_values
-generate_query = import_module('experiments.algo_1.01_input.code.generate_query').generate_query
-run_candidates = import_module('experiments.algo_1.05_candidates.code.run_hull_distance_candidates').run_candidates
-run_sweep = import_module('experiments.algo_1.06_descriptor.code.run_integral_descriptor').run_sweep
+from core.common import ROOT, long_path, read_json, write_json, sha256, positive_values
+generate_query = import_module('core.generate_query').generate_query
+run_candidates = import_module('core.run_candidates').run_candidates
+run_sweep = import_module('core.run_descriptor').run_sweep
 
 
 def run_pipeline(config, output=None):

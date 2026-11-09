@@ -3,7 +3,7 @@
 Reads saved localization outputs only; nothing is recomputed. All coordinates are drawn in the
 upper-left image convention (x right, y down), the same as metadata/queries.csv.
 """
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 import argparse
 import csv
 import sys
@@ -16,8 +16,8 @@ from matplotlib.patches import Rectangle
 import numpy as np
 from PIL import Image
 
-from experiments.algo_1.common import ROOT, long_path, read_json, sha256, write_json
-from experiments.algo_1.run_localization import OUTPUT_ROOT
+from core.common import ROOT, long_path, read_json, sha256, write_json
+from core.run_localization import OUTPUT_ROOT
 
 DEFAULT_BATCH = 'experiments/algo_1/testing/08_localization/runs/trials/can_gio_dataset'
 VERTEX_TOLERANCE_PX = 10

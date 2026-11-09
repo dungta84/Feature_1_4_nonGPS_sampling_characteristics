@@ -12,7 +12,7 @@ Outputs (experiments/algo_1/testing/08_localization/results/trials/output_steps/
 figure_steps.png.
 """
 from __future__ import annotations
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 
 import json
 from pathlib import Path

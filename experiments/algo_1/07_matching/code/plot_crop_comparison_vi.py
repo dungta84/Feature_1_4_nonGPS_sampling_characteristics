@@ -7,7 +7,7 @@ from matplotlib.lines import Line2D
 import numpy as np
 from PIL import Image
 
-from experiments.algo_1.common import (
+from core.common import (
     ROOT, long_path, read_json, sha256, write_json,
 )
 

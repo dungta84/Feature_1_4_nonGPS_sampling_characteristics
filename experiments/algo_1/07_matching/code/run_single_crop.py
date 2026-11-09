@@ -1,5 +1,5 @@
 """Build a configured reference database and one same-source query crop."""
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 import argparse
 import csv
 import sys
@@ -13,11 +13,11 @@ import numpy as np
 from PIL import Image
 
 from gvd_uav.image_io import generate_query
-from experiments.algo_1.common import (
+from core.common import (
     ROOT, long_path, paper_example_fields, sha256, write_json,
 )
-from .reference_database import DEFAULT_CACHE, load_cached, load_database, write_database
-from experiments.algo_1.common import descriptor_config
+from core.database import DEFAULT_CACHE, load_cached, load_database, write_database
+from core.common import descriptor_config
 from .query_crop import compute_query, crop_coordinates, inside_crop, select_crop
 
 

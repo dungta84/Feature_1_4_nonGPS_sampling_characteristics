@@ -2,7 +2,7 @@
 
 Run as a module from the repository root. Only new Phase 05 output is written.
 """
-from experiments.algo_1.common import new_run_path, canonical_path
+from core.common import new_run_path, canonical_path
 from importlib import import_module
 import argparse
 import hashlib
@@ -17,10 +17,10 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
 
-cluster_candidates = import_module('experiments.algo_1.05_candidates.code.filter_candidates').cluster_candidates
-revalidate = import_module('experiments.algo_1.05_candidates.code.filter_candidates').revalidate
-write_csv = import_module('experiments.algo_1.05_candidates.code.filter_candidates').write_csv
-spatial_nms = import_module('experiments.algo_1.05_candidates.code.spatial_nms').spatial_nms
+cluster_candidates = import_module('core.filter').cluster_candidates
+revalidate = import_module('core.filter').revalidate
+write_csv = import_module('core.filter').write_csv
+spatial_nms = import_module('core.spatial_nms').spatial_nms
 from experiments.trials.overlap_resolution.common import load_geometries
 from gvd_uav.image_io import load_rgb
 

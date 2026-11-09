@@ -1,7 +1,7 @@
 """Preview A_i only from a Phase 05 tau_60px GeoJSON; no field integration."""
-from experiments.algo_1.common import new_run_path
+from core.common import new_run_path
 import argparse
-from experiments.algo_1.common import load_source as shared_source, resolve_history, CANDIDATE_SOURCE, long_path
+from core.common import load_source as shared_source, resolve_history, CANDIDATE_SOURCE, long_path
 import hashlib
 import json
 from pathlib import Path
@@ -16,7 +16,7 @@ import numpy as np
 from PIL import Image
 
 if __package__:
-    from .bins import N_THETA, partition_labels, validate_partition
+    from core.bins import N_THETA, partition_labels, validate_partition
 else:
     from bins import N_THETA, partition_labels, validate_partition
 

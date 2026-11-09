@@ -12,7 +12,7 @@ from matplotlib import pyplot as plt
 import numpy as np
 from PIL import Image
 
-from experiments.algo_1.common import write_json
+from core.common import write_json
 from rung_sac.build_database import create_run, sha256
 from rung_sac.evaluate_localization import gps_positions, local_distance_m, prediction_rows, statistics
 from rung_sac.localize_queries import ANGLES, read_csv, write_csv

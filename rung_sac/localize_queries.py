@@ -13,7 +13,7 @@ from time import perf_counter
 import numpy as np
 from PIL import Image
 
-from experiments.algo_1.common import descriptor_config, paper_example_fields, read_json, write_json
+from core.common import descriptor_config, paper_example_fields, read_json, write_json
 from rung_sac.audit_query_support import RADIUS_PX, prepare_query, read_metadata
 from rung_sac.build_database import KERNEL_ROOT, MODULES, ROOT, create_run, database, load_config, sha256
 from rung_sac.build_database import descriptor, selection
@@ -28,8 +28,7 @@ QUERY_COUNT = PROTOCOL['query_count']
 if PROTOCOL['radius_px'] != RADIUS_PX:
     raise ValueError('Localization protocol radius differs from the query support radius')
 RUNS_ROOT = ROOT / 'experiments/algo_1/testing/08_localization/runs/trials/rung_sac'
-matching = import_module(f'{KERNEL_ROOT}.' + (
-    '07_matching.code.weighted_matching' if '.' in MODULES[0] else 'matching'))
+matching = import_module(f'{KERNEL_ROOT}.matching')
 MATCH_FIELDS = ('rank', 'angle_ccw_deg', 'query_id', 'reference_id', 'distance', 'minimum_tie')
 CANDIDATE_FIELDS = ('angle_ccw_deg', 'candidate_id', 'x_work_ll_px', 'y_work_ll_px', 'all_zero')
 

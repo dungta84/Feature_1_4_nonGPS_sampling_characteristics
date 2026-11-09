@@ -1,6 +1,6 @@
 """Evaluation-only crop offsets. Call after the prediction has been saved."""
 import numpy as np
-from .localization import image_size
+from core.localization import image_size
 
 
 def evaluate_crop(prediction, ground_truth, query_size_wh, reference_size_wh):
