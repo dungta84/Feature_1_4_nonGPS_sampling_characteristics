@@ -1,0 +1,74 @@
+# Báo cáo kết quả Feature 4 trên Rừng Sác
+
+Ngày lập: 2026-11-10. Số liệu lấy từ các lượt chạy ngày 2026-11-06 và đã được tính lại từ `center_errors.csv`. Chi tiết đầy đủ nằm trong [EXPERIMENT_SUMMARY.md](EXPERIMENT_SUMMARY.md).
+
+## 1. Tóm tắt
+
+- Thử định vị **48 ảnh UAV** (`DJI_0282`–`DJI_0329`) trên orthomosaic Rừng Sác, không dùng GPS khi dự đoán.
+- Cấu hình tốt nhất là **`τ_s = 20 px`, `R = 80 px`** (~4 m / ~16 m). Có **11/48 ảnh (22,9%)** với tâm dự đoán cách GPS camera không quá 20 m. Sai số trung vị là **102 m**.
+- Hệ thống trả về dự đoán cho cả 48 ảnh, nhưng phần lớn dự đoán hạng 1 sai vùng. Vấn đề chính nằm ở **khả năng phân biệt của descriptor**. Độ phủ của database không phải nguyên nhân chính.
+
+## 2. Thiết lập
+
+| Mục | Giá trị |
+|---|---|
+| Bản đồ tham chiếu | `Rung_Sac_demo.png`, 11183 × 36644 px, ~2 cm/px, đưa về lưới 0,20 m/px |
+| Query | 48 ảnh DJI 4000 × 3000 px, cao ~70 m, camera gần thẳng xuống, vùng phủ ước tính ~105 × 79 m |
+| Pipeline | Lab/Otsu tách tán → convex hull → đỉnh GVD → CC medoid (`τ_s`) → descriptor 128D bán kính `R` |
+| Matching | Euclidean có trọng số (hình học 1, diện mạo 0,5), thử 4 góc xoay 0/90/180/270° |
+| Chấm điểm | Khoảng cách từ tâm khung dự đoán đến GPS camera. Ngưỡng chính là **20 m**, kèm hai ngưỡng 10 và 50 m |
+
+## 3. Database tham chiếu
+
+Cả bốn cấu hình có cùng 331 convex hull và 555 đỉnh GVD thô.
+
+| `τ_s` / `R` (px) | Descriptor tham chiếu | Descriptor/query (trung vị) | Độ phủ bản đồ ≤ 16 m |
+|---|---:|---:|---:|
+| 80 / 80 | 9 | 1 | 11,4% |
+| 40 / 80 | 124 | 1 | 72,2% |
+| **20 / 80** | **217** | **29,5** | **76,0%** |
+| 20 / 60 | 244 | 36,5 | — |
+
+`τ_s = 80 px` gom 365 đỉnh còn 9 điểm, nên không đủ để matching. Với `τ_s = 40 px`, 44/48 query chỉ còn 1 descriptor.
+
+## 4. Kết quả định vị (sai số tâm khung đến GPS)
+
+| `τ_s` / `R` (px) | ≤ 10 m | **≤ 20 m** | ≤ 50 m | Trung bình | Trung vị | P90 |
+|---|---:|---:|---:|---:|---:|---:|
+| **20 / 80** | 4/48 (8,3%) | **11/48 (22,9%)** | 14/48 (29,2%) | 154,1 m | 102,2 m | 415,3 m |
+| 40 / 80 | 1/48 (2,1%) | 2/48 (4,2%) | 7/48 (14,6%) | 271,5 m | 245,8 m | 562,8 m |
+| 20 / 60 | 0/48 (0%) | 6/48 (12,5%) | 9/48 (18,8%) | 242,5 m | 214,6 m | 515,0 m |
+
+- Ảnh tốt nhất là `DJI_0303` với sai số 3,94 m. Ảnh tệ nhất là `DJI_0288` với sai số 485,68 m. Cả hai đều ở cấu hình 20/80.
+- Khi giảm `R` từ 80 xuống 60 px, sai số tăng ở 33/48 ảnh. Vì vậy chọn **R = 80 px**.
+- Thời gian xếp hạng 4 hướng có trung vị 36,6 ms/query với `τ_s = 20 px`. Phần xử lý query dùng chung cho cả hai cấu hình mất 127 s cho 48 ảnh với 4 worker.
+
+## 5. Chẩn đoán
+
+| `τ_s` / `R` (px) | Database có điểm ≤ 20 m quanh GPS | Top-5 có cặp ≤ 20 m | Top-1 ≤ 20 m |
+|---|---:|---:|---:|
+| 20 / 80 | 48/48 | 16/48 | 6/48 |
+| 40 / 80 | 47/48 | 12/48 | 2/48 |
+| 20 / 60 | 48/48 | 11/48 | 2/48 |
+
+- **Database đã phủ đủ.** Ảnh nào cũng có điểm tham chiếu gần GPS, nhưng điểm đó hiếm khi được xếp hạng 1.
+- **Descriptor khó phân biệt các vùng.** Ở cấu hình 20/80, khoảng cách hạng 1 và hạng 2 chênh không quá 5% trên 43/48 ảnh. Ví dụ `DJI_0293` có hạng 1 cách GPS 409 m, trong khi một cặp trong top 5 chỉ cách 9,8 m. Tán rừng ngập mặn đồng dạng nên nhiều vùng có descriptor gần nhau.
+
+## 6. Giới hạn
+
+- GPS camera chỉ là mốc gần đúng cho tâm ảnh. Tỉ lệ query được ước tính từ cao độ và FOV. Chưa có bốn góc vùng phủ thực hoặc điểm khảo sát độc lập.
+- 48 ảnh thuộc cùng một tuyến bay và có vùng phủ chồng lấn. Chưa xác minh orthomosaic có được dựng từ chính các ảnh này hay không, nên kết quả chưa chứng minh khả năng tổng quát hóa sang chuyến bay độc lập.
+- Khi đổi `τ_s`, tập ứng viên thay đổi đồng thời ở cả query và database. Chưa tách riêng tác động của từng phía.
+
+## 7. Đề xuất bước tiếp theo
+
+1. Dùng thêm **kiểm tra nhất quán hình học trên top-k**, chẳng hạn RANSAC hoặc bỏ phiếu theo nhiều cặp, thay vì chỉ lấy hạng 1. Top-5 đã chứa cặp đúng ở 16/48 ảnh.
+2. Thử các trọng số hình học/diện mạo khác và các `τ_s` trung gian (10–30 px) với `R = 80 px`.
+3. Đánh giá trên một chuyến bay độc lập với orthomosaic, có điểm kiểm tra thực địa.
+
+## Tệp tham chiếu
+
+- Tổng hợp chi tiết và sai số từng ảnh: [EXPERIMENT_SUMMARY.md](EXPERIMENT_SUMMARY.md)
+- So sánh `τ_s`: [COMPARE_TAU_R80.md](COMPARE_TAU_R80.md). So sánh `R`: [tau_s_20px_R_60px/REPORT.md](tau_s_20px_R_60px/REPORT.md)
+- Matching: [LOCALIZATION_R80.md](LOCALIZATION_R80.md). Khung và sai số tâm: [FOOTPRINT_R80.md](FOOTPRINT_R80.md)
+- Hình minh họa: [DJI_0303 (3,94 m)](../algo_1/testing/08_localization/runs/trials/rung_sac/run/footprints/run_2/figures/DJI_0303_tau_20px.png), [DJI_0288 (485,68 m)](../algo_1/testing/08_localization/runs/trials/rung_sac/run/footprints/run_2/figures/DJI_0288_tau_20px.png), [so sánh R](../algo_1/testing/08_localization/runs/trials/rung_sac/tau_s_20px_R_60px/run/footprints/run/radius_comparison.png)
