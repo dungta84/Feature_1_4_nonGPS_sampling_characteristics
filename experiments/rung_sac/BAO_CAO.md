@@ -26,6 +26,12 @@ Ngày lập: 2026-11-10. Số liệu lấy từ các lượt chạy ngày 2026-1
 
 Hình được vẽ bằng [query_partition_figure.py](query_partition_figure.py), chạy lại đúng bước tiền xử lý query của lượt định vị.
 
+**Phân hoạch trên bản đồ tham chiếu (`τ_s = 20 px`, `R = 80 px`).** Bản đồ đã được phân hoạch và tìm đỉnh khi xây database. Hình dưới vẽ lại hình học đó từ cùng các bước, và số lượng khớp chính xác với database: 331 hull, 555 đỉnh GVD thô, 365 đỉnh đủ đĩa `R` không chạm NoData, 217 CC medoid. (1) Toàn bản đồ; các đỉnh xám nằm ngoài dải ảnh là đỉnh thô bị loại vì đĩa chạm NoData. (2) Phóng to 600 × 600 px quanh `r*` (ID 341) của DJI_0303, kèm ô Voronoi của hull (biên đỏ).
+
+![Phân hoạch bản đồ tham chiếu](../algo_1/testing/06_descriptor/runs/trials/rung_sac/reference_partition/run/reference_tau_20px_partition.png)
+
+**Nhận xét:** cùng lưới 0,20 m/px, một ảnh query 105 × 79 m có 310 hull, trong khi cả bản đồ khoảng 230 × 760 m chỉ có 331 hull. Trên bản đồ, Lab/Otsu gộp nhiều tán thành vùng lớn, nên ô Voronoi và đỉnh GVD ở hai phía có mật độ rất khác nhau. Đây có thể là một nguyên nhân khiến descriptor query và tham chiếu khó khớp, nhưng chưa được kiểm chứng bằng thí nghiệm riêng. Hình được vẽ bằng [reference_partition_figure.py](reference_partition_figure.py).
+
 ## 3. Database tham chiếu
 
 Cả bốn cấu hình có cùng 331 convex hull và 555 đỉnh GVD thô.
