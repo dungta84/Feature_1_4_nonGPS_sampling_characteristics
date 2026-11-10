@@ -4,15 +4,17 @@ import argparse
 from collections import Counter
 import csv
 from dataclasses import asdict
-from hashlib import file_digest
+from hashlib import file_digest, sha256 as hash_bytes
 from importlib import import_module
 from importlib.metadata import version
+import json
 from pathlib import Path
 from time import perf_counter
 
 import numpy as np
 
 from core.common import descriptor_config, new_run_path, paper_example_fields, read_json, write_json
+from gvd_uav import _gvd_engine, canopy_regions, image_io
 from gvd_uav.canopy_regions import find_canopy_regions
 from gvd_uav.image_io import SegmentationParams, segment_rgb
 from experiments.rung_sac.reference_grid import ANALYSIS_GSD_M, read_reference
@@ -23,6 +25,7 @@ RUNS_ROOT = ROOT / 'experiments/algo_1/testing/06_descriptor/runs/trials/rung_sa
 GRID_STEPS_PX = (2, 1, 0.5)
 KERNEL_ROOT = 'core'
 MODULES = ('hull_distance', 'filter', 'descriptor', 'database')
+PACKAGES = ('gvd-uav', 'Pillow', 'numpy', 'scipy', 'scikit-image', 'shapely')
 gvd, selection, descriptor, database = (import_module(f'{KERNEL_ROOT}.{name}') for name in MODULES)
 
 
@@ -82,14 +85,24 @@ def write_locations(path, grid, arrays):
     return float(delta)
 
 
-def build(reference, config_path, runs_root=RUNS_ROOT):
-    started = perf_counter()
-    config, name = load_config(config_path)
-    image_hash = sha256(reference)
-    grid, rgb, valid = read_reference(reference)
-    if not valid.any():
-        raise ValueError('No opaque pixels in the reference analysis grid')
-    print(f'Analysis grid: {grid.analysis_size_wh}; {valid.sum():,} valid pixels', flush=True)
+def raw_vertices(image_hash, rgb, valid, cache_root):
+    """Canopy hulls and validated raw GVD vertices: the stage that tau_s and R do not affect.
+
+    The result is saved under `cache_root` and reused by later builds of the same
+    reference. The key covers the image bytes, grid settings and every code file and
+    package version this stage runs, so a change in any of them recomputes.
+    """
+    sources = (gvd, selection, image_io, canopy_regions, _gvd_engine)
+    key = json.loads(json.dumps(dict(
+        source_sha256=image_hash, analysis_gsd_m=ANALYSIS_GSD_M, grid_steps_px=GRID_STEPS_PX,
+        code_sha256={m.__name__: sha256(Path(m.__file__)) for m in sources},
+        versions={p: version(p) for p in PACKAGES})))
+    path = cache_root / (hash_bytes(json.dumps(key, sort_keys=True).encode()).hexdigest()[:16] + '.json')
+    if path.is_file():
+        saved = read_json(path)
+        if saved['key'] == key:
+            print(f'Reusing {len(saved["checked"]):,} raw vertices from {path.name}', flush=True)
+            return saved['checked'], saved['passes'], saved['hull_count'], True
 
     segmentation = segment_rgb(rgb.astype(float) / 255, ANALYSIS_GSD_M,
                                SegmentationParams(veg_feature='lab', region_mode='crowns'))
@@ -107,7 +120,23 @@ def build(reference, config_path, runs_root=RUNS_ROOT):
     checked = selection.revalidate(raw, hulls, extent, 0.001 * ANALYSIS_GSD_M)
     if any(not row['valid'] for row in checked):
         raise ValueError('A raw vertex failed the Algorithm 1 geometric checks')
-    print(f'Found {len(raw):,} raw vertices; checking descriptor support', flush=True)
+    cache_root.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(dict(key=key, hull_count=len(hulls), passes=passes, checked=checked),
+                               allow_nan=False, default=lambda value: value.item()), encoding='utf-8')
+    return checked, passes, len(hulls), False
+
+
+def build(reference, config_path, runs_root=RUNS_ROOT):
+    started = perf_counter()
+    config, name = load_config(config_path)
+    image_hash = sha256(reference)
+    grid, rgb, valid = read_reference(reference)
+    if not valid.any():
+        raise ValueError('No opaque pixels in the reference analysis grid')
+    print(f'Analysis grid: {grid.analysis_size_wh}; {valid.sum():,} valid pixels', flush=True)
+
+    checked, passes, hull_count, reused = raw_vertices(image_hash, rgb, valid, runs_root / 'raw_vertices')
+    print(f'Found {len(checked):,} raw vertices; checking descriptor support', flush=True)
 
     edges = config['ring_edges_px']
     supported, rejected = [], Counter()
@@ -121,7 +150,7 @@ def build(reference, config_path, runs_root=RUNS_ROOT):
     clusters, assignments = selection.cluster_candidates(supported, config['tau_s_px'], ANALYSIS_GSD_M)
     retained = [row for row in assignments if row['retained']]
     if not retained:
-        raise ValueError(f'No candidates with valid descriptor support ({len(raw)} raw, {dict(rejected)})')
+        raise ValueError(f'No candidates with valid descriptor support ({len(checked)} raw, {dict(rejected)})')
 
     centers = np.array([[row['x_m'], row['y_m']] for row in retained]) / ANALYSIS_GSD_M
     records = [
@@ -155,14 +184,14 @@ def build(reference, config_path, runs_root=RUNS_ROOT):
     report = dict(status='ready', reference=reference.name, source_sha256=image_hash,
                   config=config, analysis_gsd_nominal_m=ANALYSIS_GSD_M, grid=asdict(grid), crs='EPSG:4326',
                   valid_analysis_pixel_count=int(valid.sum()), grid_steps_px=GRID_STEPS_PX, passes=passes,
-                  canopy_hull_count=len(hulls), raw_vertex_count=len(raw),
+                  canopy_hull_count=hull_count, raw_vertex_count=len(checked), raw_vertices_reused=reused,
                   supported_vertex_count=len(supported), support_rejections=dict(rejected),
                   cluster_count=len(clusters), chained_cluster_count=sum(c['chained_beyond_threshold'] for c in clusters),
                   largest_cluster_size=max(c['size'] for c in clusters),
                   descriptor_count=metadata['count'], nonzero_descriptor_count=nonzero,
                   descriptor_dimension=metadata['dimension'], max_native_roundtrip_error_px=roundtrip,
                   kernel_sha256={m.__name__: sha256(Path(m.__file__)) for m in (gvd, selection, descriptor, database)},
-                  versions={p: version(p) for p in ('gvd-uav', 'Pillow', 'numpy', 'scipy', 'scikit-image', 'shapely')},
+                  versions={p: version(p) for p in PACKAGES},
                   artifact_sha256=artifact_hashes, elapsed_seconds=perf_counter() - started)
     write_json(run / 'summary.json', report)
     print(f'Database ready: {run} ({metadata["count"]:,} descriptors, {nonzero:,} nonzero)', flush=True)

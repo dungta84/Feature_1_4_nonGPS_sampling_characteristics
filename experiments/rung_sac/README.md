@@ -12,6 +12,8 @@ Chạy từ gốc repo bằng môi trường Python 3.12 của dự án. Đổi 
 
 Để giữ `R = 80 px` và thử ngưỡng gom cụm khác, đổi `--config` sang [cấu hình 20 px](tau_s_20px_R_80px/config.json) hoặc [cấu hình 40 px](tau_s_40px_R_80px/config.json). Hai tham số nhận số nguyên dương và có thể khác nhau. Mỗi lượt chạy ghi vào thư mục mới như `experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac/tau_s_80px_R_80px/run/` hoặc `run_2/`. [Báo cáo so sánh ngưỡng gom cụm](COMPARE_TAU_R80.md)
 
+Bước tìm hull và đỉnh GVD thô không phụ thuộc `τ_s` hay `R`. Lần build đầu lưu kết quả bước này vào `raw_vertices/` cạnh các thư mục database; các lần build sau trên cùng ảnh tham chiếu dùng lại nó và ghi `raw_vertices_reused: true` trong `summary.json`. Khoá lưu gồm hash ảnh, bước lưới và hash của mọi file code chạy trong bước này, nên đổi một trong số đó sẽ tính lại. Xoá file trong `raw_vertices/` để ép tính lại.
+
 ## Kiểm tra kích thước và vùng tính descriptor của query
 
 Lệnh sau cần ExifTool trong PATH. Nó đưa mỗi JPG về lưới ước tính 0,20 m/pixel và ghi số đỉnh đủ bán kính 80 px vào CSV, kèm số descriptor khác 0 ứng với từng ngưỡng gom cụm. Kích thước theo mét dùng góc nhìn dài và cao độ tương đối trong metadata, với giả định camera gần thẳng xuống và cao độ tương đối xấp xỉ độ cao trên bề mặt ảnh.

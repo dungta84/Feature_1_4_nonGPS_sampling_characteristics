@@ -78,6 +78,9 @@ Ground truth chỉ được đọc **sau khi** prediction đã lưu; nó không 
 | Descriptor S = W_geom ⊕ W_app (4 vòng × 16 sector) | `core.descriptor.compute_integral_descriptor`, `core.run_descriptor.run_sweep` |
 | Lưu / đọc database | `core.database.write_database`, `load_database` |
 | argmin D_W | `core.matching.rank_candidates(query, reference, query_ids=..., reference_ids=..., lambda_g=..., lambda_a=..., query_config=..., reference_config=...)` |
+| Top-K cho database lớn | `core.recall.top_matches(query, reference, lambda_g=..., lambda_a=..., query_config=..., reference_config=..., top_k=5)` trả `(reference_rows, distances)`; khoảng cách trùng với `weighted_distances`, không dựng bảng mọi cặp |
+| K vị trí khác nhau của một ảnh | `core.recall.distinct_ranked(positions, distances, min_separation, limit)` |
+| Recall@K mức ảnh | `core.recall.recall_at_k(errors, ks=(1, 5, 10), thresholds=(10, 20, 50))`; `errors` là sai số của các dự đoán đã xếp hạng cho từng ảnh |
 | Vị trí | `core.localization.localize_match(winner, query_centers, reference_centers, query_size_wh, reference_size_wh)` |
 | Sai số | `core.evaluation.evaluate_crop(prediction, ground_truth, query_size_wh, reference_size_wh)` |
 
