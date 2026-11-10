@@ -26,7 +26,7 @@ $$
 T_{\mathrm{simple}}(n)=O(n\log n).
 $$
 
-Nguồn: [CGAL — is_simple_2, mục Implementation](https://doc.cgal.org/latest/Polygon/group__PkgPolygon2Functions.html). Trong mã dự án, phép gọi nằm ở [classify_polygon() C++](../../cpp/polygon_convexity.cpp).
+Nguồn: [CGAL — is_simple_2, mục Implementation](https://doc.cgal.org/latest/Polygon/group__PkgPolygon2Functions.html). Trong mã dự án, phép gọi nằm ở [classify_polygon() C++](../../../cpp/polygon_convexity.cpp).
 
 Nếu kiểm tra không đạt, flow dừng và trả trạng thái đầu vào không hợp lệ.
 
@@ -59,7 +59,7 @@ T_{\mathrm{Greene}}(n)
 =O(n\log n).
 $$
 
-Đây là **Greene xấp xỉ**, không phải hàm tìm phân hoạch có số mảnh tối ưu. Nguồn: [CGAL — Monotone Partitioning và Convex Partitioning](https://doc.cgal.org/latest/Partition_2/index.html). Phép gọi thực tế nằm trong [generate() C++](../../cpp/polygon_partition.cpp).
+Đây là **Greene xấp xỉ**, không phải hàm tìm phân hoạch có số mảnh tối ưu. Nguồn: [CGAL — Monotone Partitioning và Convex Partitioning](https://doc.cgal.org/latest/Partition_2/index.html). Phép gọi thực tế nằm trong [generate() C++](../../../cpp/polygon_partition.cpp).
 
 ### 1.5. Cộng ba bước để có cận tổng
 
@@ -118,7 +118,7 @@ Vì $n_i \le N$ nên $\log_2 n_i \le \log_2 N$. Suy ra $T_{\mathrm{flow}}(N)=O(N
 
 `n` là số đỉnh của một vùng, bỏ tọa độ đóng vòng lặp lại đỉnh đầu; `N = sum(n_i)` là tổng đỉnh toàn tập. Hai tập chứa đa giác đơn không có lỗ. Số vùng, số đỉnh và số mảnh là ba đại lượng khác nhau.
 
-- Tập rừng: [C_k_crowns.geojson](../algorithm_1/testing/phase_08_localization/results/output_steps/C_k_crowns.geojson).
+- Tập rừng: [C_k_crowns.geojson](../../algo_1/testing/08_localization/results/trials/output_steps/C_k_crowns.geojson).
 - Tập lồi dùng chung cho các lượt: [synthetic_convex_polygons.geojson](check_convex/check_convex_convex/run_2026_10_09_01/geometry/synthetic_convex_polygons.geojson).
 - Python 3.12.13; Windows-11-10.0.26200-SP0.
 - Bộ xử lý ghi trong kết quả: `Intel64 Family 6 Model 183 Stepping 1, GenuineIntel`; 28 CPU logic.

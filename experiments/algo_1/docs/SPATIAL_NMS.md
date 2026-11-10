@@ -7,7 +7,7 @@ no averaging, new Voronoi points, descriptor information or normalization is use
 
 ## Files and execution
 
-- [spatial_nms.py](../code/spatial_nms.py): deterministic ranking and greedy suppression.
+- [spatial_nms.py](../../../core/spatial_nms.py): deterministic ranking and greedy suppression.
 - [run_spatial_nms.py](../code/run_spatial_nms.py): input audits, baseline comparison,
   repeated timing, export validation, figures and reports.
 - [spatial_nms.json](../configs/spatial_nms.json): input paths, thresholds, tolerances,

@@ -1,5 +1,7 @@
 # Documentation index
 
+2026-11-10: layout note. Shared Algorithm 1 code is in [core/](../core/README.md); the eight phase folders were removed on 2026-11-09 and their outputs stay under `experiments/algo_1/testing/`. Convex-partition, overlap and boundary-preprocessing experiments are under `experiments/trials/`. Link targets in the documents below were repaired to these locations; links to result folders the owner deleted on 2026-10-09 (`results/convex_partition/.../documentation_audit_2026_10_09`, `step_b_2026_10_09`, `preparation`) are left as written. Dated entries below keep their original wording.
+
 2026-10-23: [HCMUT full-reference M3 completion](<../experiments/hcmut_feature 4/docs/milestone_3_completion.md>)
 records the frozen 112-query Feature 4 candidate-position proxy benchmark,
 failure diagnosis and validation. See its [reproduction contract](<../experiments/hcmut_feature 4/docs/milestone_3_reproduction.md>).

@@ -2,7 +2,7 @@
 
 Lượt đã kiểm tra: **run_2026_10_09_01**. Tập: 106 vùng rừng không lồi.
 
-[Nguồn GeoJSON](../../../algorithm_1/testing/phase_08_localization/results/output_steps/C_k_crowns.geojson) · [Chỉ mục chung](../../README.md)
+[Nguồn GeoJSON](../../../../algo_1/testing/08_localization/results/trials/output_steps/C_k_crowns.geojson) · [Chỉ mục chung](../../README.md)
 
 Kết quả: 106/106 đa giác hợp lệ, không lồi, 0 lỗi.
 

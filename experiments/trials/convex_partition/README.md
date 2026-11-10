@@ -1,8 +1,8 @@
 # Kết quả kiểm tra mới — 2026-10-09
 
 Lượt đã xác minh: **run_2026_10_09_01**. Hướng dẫn dùng để chạy:
-[check_convex](../../docs/Task01_Convex_and_Algo1/convex/check_convex/CLI_DEMO.md)
-và [partition](../../docs/Task01_Convex_and_Algo1/convex/partition/CLI_DEMO.md).
+[check_convex](../../../docs/Task01_Convex_and_Algo1/convex/check_convex/CLI_DEMO.md)
+và [partition](../../../docs/Task01_Convex_and_Algo1/convex/partition/CLI_DEMO.md).
 
 Đã xóa **28 file log cũ** trong hai nhánh check_convex và partition.
 [Danh sách đã xóa](cleanup_old_logs_2026_10_09.json) ghi đường dẫn và SHA-256.
@@ -37,12 +37,12 @@ results/convex_partition/
         └── logs/
 ```
 
-Tập rừng là [C_k_crowns.geojson](../algorithm_1/testing/phase_08_localization/results/output_steps/C_k_crowns.geojson),
+Tập rừng là [C_k_crowns.geojson](../../algo_1/testing/08_localization/results/trials/output_steps/C_k_crowns.geojson),
 106 đa giác, ID 1–106, 8.205 đỉnh; nền ảnh là
-[rừng Cần Giờ](../../examples/rung-ngap-man-can-gio-viviu-14.jpg).
+[rừng Cần Giờ](../../../examples/rung-ngap-man-can-gio-viviu-14.jpg).
 Tập lồi có 20 đa giác, ID 1–20, 420 đỉnh, gồm CW, CCW và đỉnh thẳng hàng.
 Đã sinh lại GeoJSON/canvas bằng generator và xác nhận khớp byte với
-[mẫu được chứng nhận độc lập](../../tests/fixtures/convexity/README.md).
+[mẫu được chứng nhận độc lập](../../../tests/fixtures/convexity/README.md).
 Hai phép kiểm tra đọc cùng tập tự sinh mới trong geometry/ của check_convex_convex.
 Dữ liệu nguồn giữ nguyên; không chạy lại segmentation.
 
@@ -77,12 +77,12 @@ Script chạy lại từ chối output đã tồn tại và không tự xóa log
 # Convex processing output index
 
 Reorganized **2026-10-09**. These two stage directories mirror
-[the Task02 documentation](../../docs/Task01_Convex_and_Algo1/README.md).
+[the Task02 documentation](../../../docs/Task01_Convex_and_Algo1/README.md).
 
 | Stage | Output directory | Guides |
 |---|---|---|
-| Step A: validate/classify convex or nonconvex | [check_convex](check_convex/) | [CLI](../../docs/Task01_Convex_and_Algo1/convex/check_convex/CLI_DEMO.md), [data](../../docs/Task01_Convex_and_Algo1/convex/check_convex/DATA_PIPELINE.md), [report](../../docs/Task01_Convex_and_Algo1/convex/check_convex/TECHNICAL_REPORT.md) |
-| Step B: convex partition, piece validation and benchmarking | [partition](partition/) | [CLI](../../docs/Task01_Convex_and_Algo1/convex/partition/CLI_DEMO.md), [data](../../docs/Task01_Convex_and_Algo1/convex/partition/DATA_PIPELINE.md), [report](../../docs/Task01_Convex_and_Algo1/convex/partition/TECHNICAL_REPORT.md) |
+| Step A: validate/classify convex or nonconvex | [check_convex](check_convex/) | [CLI](../../../docs/Task01_Convex_and_Algo1/convex/check_convex/CLI_DEMO.md), [data](../../../docs/Task01_Convex_and_Algo1/convex/check_convex/DATA_PIPELINE.md), [report](../../../docs/Task01_Convex_and_Algo1/convex/check_convex/TECHNICAL_REPORT.md) |
+| Step B: convex partition, piece validation and benchmarking | [partition](partition/) | [CLI](../../../docs/Task01_Convex_and_Algo1/convex/partition/CLI_DEMO.md), [data](../../../docs/Task01_Convex_and_Algo1/convex/partition/DATA_PIPELINE.md), [report](../../../docs/Task01_Convex_and_Algo1/convex/partition/TECHNICAL_REPORT.md) |
 
 Within check_convex:
 

@@ -115,7 +115,7 @@ Sai số báo bằng px; distance descriptor không phải spatial error.
 
 ## Ví dụ crop giữa ảnh đã chạy
 
-[Run mới từ RGB](../testing/phase_08_localization/runs/run_20261019_094527_842778_end_to_end/)
+[Run mới từ RGB](../testing/08_localization/runs/run_end_to_end/)
 dùng reference 876×1095 và crop `[321,398,233,299]`, đúng cấu hình mặc định.
 Reference mới có 41 candidates; query có 3 candidates (123 cặp so sánh).
 

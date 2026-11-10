@@ -21,7 +21,7 @@ Pipeline hiện tại được đọc qua `examples/run_pipeline_steps.py`: segm
 
 ## Build trên Windows
 
-Môi trường chuẩn là `.venv312` và bộ MSVC x64 hiện có. Interpreter này hoạt động khi được khởi chạy ngoài sandbox hạn chế mới; lỗi sandbox truy cập executable không phải bằng chứng môi trường bị hỏng. Giữ cả `.venv312` và `.venv` hiện có. Chi tiết nền tảng ở [Windows setup](../../../../docs/WINDOWS_SETUP_NGHIA.md).
+Môi trường chuẩn là `.venv312` và bộ MSVC x64 hiện có. Interpreter này hoạt động khi được khởi chạy ngoài sandbox hạn chế mới; lỗi sandbox truy cập executable không phải bằng chứng môi trường bị hỏng. Giữ cả `.venv312` và `.venv` hiện có. Chi tiết nền tảng ở [Windows setup](../../../../../docs/WINDOWS_SETUP_NGHIA.md).
 
 Chạy trong PowerShell từ repository:
 

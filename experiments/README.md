@@ -6,10 +6,10 @@ Quy ước được chủ repository chốt ngày **2026-10-11**: mọi thử ng
 |---|---|
 | [Reference / crop workspace](ref_query/README.md) | Mỗi ảnh lớn có nhiều crop theo tọa độ; dùng chung database và lưu output riêng cho từng crop |
 | [Algorithm 1](algo_1/README.md) | Script thử nghiệm, config, test và output (`testing/`) của Algorithm 1 |
-| [polygon_boundary_preprocessing](polygon_boundary_preprocessing/docs/README.md) | Thử Convex Hull và RDP độc lập |
-| [overlap_resolution](overlap_resolution/) | Các thử nghiệm xử lý overlap đã có |
-| [convex_partition](convex_partition/README.md) | Classification, Greene/Hertel–Mehlhorn, benchmark, validation và controls |
-| [build_diagnostics/logs](build_diagnostics/logs/) | Log build/environment cũ |
+| [polygon_boundary_preprocessing](trials/polygon_boundary_preprocessing/docs/README.md) | Thử Convex Hull và RDP độc lập |
+| [overlap_resolution](trials/overlap_resolution/) | Các thử nghiệm xử lý overlap đã có |
+| [convex_partition](trials/convex_partition/README.md) | Classification, Greene/Hertel–Mehlhorn, benchmark, validation và controls |
+| [rung_sac](rung_sac/README.md), [rungvivu](rungvivu/README.md), [hcmut_feature 4](<hcmut_feature 4/README.md>) | Thử nghiệm định vị trên từng bộ dữ liệu UAV |
 | [core/](../core/README.md) | Code dùng chung cho Algorithm 1, chuyển ra khỏi `algo_1/` ngày 2026-11-09 |
 | `regression/runs/` | Log pytest, JUnit XML, cache và file tạm theo từng lượt |
 
@@ -29,7 +29,7 @@ Chạy từ repository root bằng môi trường đã kiểm chứng:
 
 `run_tests.py` tạo lượt mới với ID ngắn `run_<id>` để các đường dẫn lồng sâu không vượt giới hạn Windows, rồi truyền `--basetemp`, `--junitxml`, `cache_dir` cho pytest. Mọi output do bộ test sinh qua pytest nằm trong lượt đó; không thay `TEMP`/`TMP`, `PYTHONPATH` hoặc import path. Với CLI yêu cầu `--out`, luôn truyền đường dẫn mới dưới `experiments/`.
 
-Lượt so sánh segmentation hiện có: [ảnh segmentation trên ảnh gốc](algo_1/testing/02_segmentation/runs/run_20261011_120015_004940/comparison/segmentation_comparison.png) và [compact sets trên ảnh gốc](algo_1/testing/02_segmentation/runs/run_20261011_120015_004940/comparison/compact_set_comparison.png).
+Lượt so sánh segmentation hiện có: [ảnh segmentation trên ảnh gốc](algo_1/testing/02_segmentation/runs/trials/run/comparison/segmentation_comparison.png) và [compact sets trên ảnh gốc](algo_1/testing/02_segmentation/runs/trials/run/comparison/compact_set_comparison.png).
 
 
-Algorithm 1 (2026-10-14): all phase outputs are centralized in [testing](algo_1/testing/README.md), under `testing/<phase>/runs/` and `testing/<phase>/results/`. Open the [run index](algo_1/testing/RUN_INDEX.md). Code/config/contracts remain in their phase folders.
+Algorithm 1 (2026-10-14): all phase outputs are centralized in [testing](algo_1/testing/README.md), under `testing/<phase>/runs/` and `testing/<phase>/results/`. Open the [run index](algo_1/testing/RUN_INDEX.md). Code and configs are in `algo_1/code/`, `algo_1/configs/` and `core/`; the phase folders were removed on 2026-11-09.

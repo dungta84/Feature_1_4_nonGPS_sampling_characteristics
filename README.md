@@ -2,7 +2,9 @@
 
 > Experiment workflow (2026-10-11): all experiment scripts and outputs are under [experiments](experiments/README.md). New runs use fresh directories; existing `results/` subfolders there are archives. Compare changes inside experiments first, and change/reorganize production only after the owner finalizes the approach. Use `experiments/run_tests.py` for regression artifacts.
 
-> Current priorities (2026-10-08): [Task02: convex processing](docs/Task01_Convex_and_Algo1/IMPLEMENTATION_PLAN.md#step-b-contract-and-acceptance) first; [Task02: Algorithm 1](docs/Task01_Convex_and_Algo1/IMPLEMENTATION_PLAN.md#algorithm-1-decisions-and-validation) later. The owner intentionally deleted the historical UAV Feature 4 documentation (`Task01_UAV_Feature4`); its historical references remain as plain text; see the [documentation index](docs/README.md). See [paper authority and discrepancies](docs/PAPER_NOTES.md) and [verified Windows setup](docs/WINDOWS_SETUP_NGHIA.md). The implementation described below is the legacy normalized SABD prototype; it does not yet implement the latest manuscript's two-block Algorithm 1.
+> Current code (2026-11-10): the two-block 128D Algorithm 1 pipeline is in [core/](core/README.md); dataset experiments are under [experiments/](experiments/README.md) (`algo_1`, `rung_sac`, `rungvivu`, `ref_query`, `hcmut_feature 4`). Everything from "Pipeline order" down describes the legacy single-block SABD prototype in `python/gvd_uav/`. Agent and contributor rules are in [AGENTS.md](AGENTS.md).
+
+> Priorities recorded 2026-10-08: [Task02: convex processing](docs/Task01_Convex_and_Algo1/IMPLEMENTATION_PLAN.md#step-b-contract-and-acceptance) first; [Task02: Algorithm 1](docs/Task01_Convex_and_Algo1/IMPLEMENTATION_PLAN.md#algorithm-1-decisions-and-validation) later. The owner intentionally deleted the historical UAV Feature 4 documentation (`Task01_UAV_Feature4`); its historical references remain as plain text; see the [documentation index](docs/README.md). See [paper authority and discrepancies](docs/PAPER_NOTES.md) and [verified Windows setup](docs/WINDOWS_SETUP_NGHIA.md). The implementation described below is the legacy normalized SABD prototype; it does not yet implement the latest manuscript's two-block Algorithm 1.
 
 [Task02 Step A](docs/Task01_Convex_and_Algo1/convex/check_convex/TECHNICAL_REPORT.md#initial-step-a-record-2026-10-08) provides CGAL convexity detection for the historical 106 crowns. [Step B convex partition](docs/Task01_Convex_and_Algo1/convex/partition/README.md), executed 2026-10-09, verifies all 106 crowns: Greene primary produces 4,115 convex pieces; HM comparison produces 4,417. The full suite has 306 passing tests. See the [Step B CLI demo](docs/Task01_Convex_and_Algo1/convex/partition/CLI_DEMO.md) and [measured complexity/fragmentation report](docs/Task01_Convex_and_Algo1/convex/partition/TECHNICAL_REPORT.md). Pieces retain original parent IDs and do not enter the Voronoi engine.
 
@@ -11,7 +13,7 @@ The [convexity detection technical handoff](docs/Task01_Convex_and_Algo1/README.
 Implements the reference-point construction (Sec. 5.4, Def. 9.1, Thm 9.6, Cor. 9.9),
 the SABD descriptor (eqs. 4.2, 5.1, 8.8) and the localization pipeline (Sec. 12) of
 *Soft Area–Brightness Descriptors for Forest Canopy Characterization and GNSS-Denied UAV
-Localization* (`Feature4_leaf_tree_non_GPS202609010_1.pdf`).
+Localization* (`Feature4_leaf_tree_non_GPS202609010_1.pdf`, the earlier manuscript; the current primary manuscript is `Feature4_leaf_tree_non_GPS-2026100615h.pdf`, see [paper notes](docs/PAPER_NOTES.md)).
 
 The generalized Voronoi diagram (Euclidean distance to closed regions C_k) is computed **only**
 in C++ with `CGAL::Segment_Delaunay_graph_2` over the region boundary segments (each tagged
@@ -27,9 +29,9 @@ STEP 2  region_voronoi.generalized_voronoi_of_regions
 STEP 3  uav_localization.extract_candidates      -> stability filter, SABD, ranking (uses STEP 1+2)
 ```
 
-`python experiments\algorithm_1\phase_08_localization\code\run_pipeline_steps.py` runs the three steps on the Can Gio image for two
+`python experiments\algo_1\code\run_pipeline_steps.py` runs the three steps on the Can Gio image for two
 delineations of C_k (`region_mode="crowns"` or `"components"`) and writes step reports,
-GeoJSON of C_k and V_k, and `figure_steps.png` to a fresh `experiments/algorithm_1/phase_08_localization/runs/pipeline_steps/<run_id>/`.
+GeoJSON of C_k and V_k, and `figure_steps.png` to a fresh `experiments/algo_1/testing/08_localization/runs/trials/pipeline_steps/<run_id>/`.
 Boundary coordinates are snapped to a 2^-24 m grid and checked for crossings before the call
 (CGAL `..._without_intersections` traits); Voronoi vertices built in double precision are verified (equidistance within 1e-6 x diam(Omega))
 and recomputed exactly with CORE::Expr when the check fails.
@@ -40,7 +42,7 @@ Input: reference map (orthophoto, known GSD) + aerial image (+ drone parameters)
 Output: image-centre position on the map (m and px), rotation, GSD used, distinctiveness ratio.
 
 ```powershell
-$mapRun = 'experiments/algorithm_1/phase_08_localization/runs/map_' + (Get-Date -Format 'yyyyMMdd_HHmmss_ffffff')
+$mapRun = 'experiments/algo_1/testing/08_localization/runs/trials/map_' + (Get-Date -Format 'yyyyMMdd_HHmmss_ffffff')
 gvd-uav build-map --image examples\rung-ngap-man-can-gio-viviu-14.jpg --gsd 0.10 --out "$mapRun/map"
 gvd-uav localize --map "$mapRun/map" --image aerial.jpg --altitude 85 --focal-mm 4.386 --sensor-width-mm 6.17 --out "$mapRun/aerial.json" --overlay "$mapRun/aerial.png"
 gvd-uav localize --map "$mapRun/map" --image DJI_0001.JPG --dji --canopy-height 14 --sensor-width-mm 6.17 --out "$mapRun/dji.json"
@@ -60,8 +62,8 @@ Run from the Feature directory using the configured Python environment and a
 fresh output directory:
 
 ```powershell
-$fixedRun = 'experiments/algorithm_1/phase_08_localization/runs/fixed_heading/' + (Get-Date -Format 'yyyyMMdd_HHmmss_ffffff')
-.\.venv312\Scripts\python.exe -B experiments/algorithm_1/phase_08_localization/code/evaluate_fixed_heading.py --out $fixedRun
+$fixedRun = 'experiments/algo_1/testing/08_localization/runs/trials/fixed_heading/' + (Get-Date -Format 'yyyyMMdd_HHmmss_ffffff')
+.\.venv312\Scripts\python.exe -B experiments/algo_1/code/evaluate_fixed_heading.py --out $fixedRun
 ```
 
 This builds a Lab/Otsu + watershed reference map, generates four lossless RGB
@@ -98,7 +100,7 @@ To use the opt-in mode with an existing saved map:
 Python callers use `DroneParams(gsd_m=0.10, fixed_heading_zero=True)` or
 `match_pose(..., fixed_heading_zero=True)`. The flag overrides heading priors
 and skips coarse search and fine refinement. Heading search remains the default;
-provide GSD to avoid scale search. See `docs/Task01_UAV_Feature4/REPORT_4_OCTOBER.md` for
+provide GSD to avoid scale search. The 4 October report (`REPORT_4_OCTOBER.md`, intentionally deleted by the owner) recorded the
 measured results and remaining work against the 10-day plan.
 
 ## Does a test image carry the Voronoi diagram of the map? (window lemma)
@@ -107,9 +109,9 @@ A map vertex x* whose empty disk B(x*, rho*) lies inside the test-image window i
 the test-image diagram with the same rho*, kappa and a margin that does not decrease; new
 vertices appear only near the window border. The query side therefore keeps only x* with
 dist(x*, border) >= rho* + `core_disk_margin_m` (1 m in the prototype).
-`python experiments\algorithm_1\phase_08_localization\code\run_voronoi_consistency.py` checks it: exact windows 1219/1219 vertices
+`python experiments\algo_1\code\run_voronoi_consistency.py` checks it: exact windows 1219/1219 vertices
 recovered; re-segmented rotated/resized test images 83.6 % of core vertices within 1 m
-(`experiments/algorithm_1/phase_08_localization/results/output_consistency/`). Proof in `experiments/algorithm_1/phase_08_localization/tex-examples/sections/numerical_experiments.tex`.
+(`experiments/algo_1/testing/08_localization/results/trials/output_consistency/`). Proof in `experiments/algo_1/tex-examples/sections/numerical_experiments.tex`.
 
 ## Layout
 
@@ -123,17 +125,19 @@ python/gvd_uav/synthetic.py              deterministic synthetic canopy scenes
 python/gvd_uav/image_io.py               RGB -> (G=ExG, Phi, instance labels, river R)
 python/gvd_uav/canopy_regions.py         STEP 1: validated closed regions C_k (+ GeoJSON)
 python/gvd_uav/region_voronoi.py         STEP 2: Vor{C_k} -- edges, vertices, cells V_k, checks
-experiments/algorithm_1/phase_08_localization/code/run_uav_localization.py         end-to-end demo (writes experiments/algorithm_1/phase_08_localization/results/output/)
-experiments/algorithm_1/phase_08_localization/code/run_real_image.py               real-image self-localization study (experiments/algorithm_1/phase_08_localization/results/output_real/)
-experiments/algorithm_1/phase_08_localization/code/run_crop_rotate_scale.py        crops -> rotate/resize -> segment -> position+heading (experiments/algorithm_1/phase_08_localization/results/output_crops/)
+experiments/algo_1/code/run_uav_localization.py         end-to-end demo (writes experiments/algo_1/testing/08_localization/results/trials/output/)
+experiments/algo_1/code/run_real_image.py               real-image self-localization study (experiments/algo_1/testing/08_localization/results/trials/output_real/)
+experiments/algo_1/code/run_crop_rotate_scale.py        crops -> rotate/resize -> segment -> position+heading (experiments/algo_1/testing/08_localization/results/trials/output_crops/)
 python/gvd_uav/pose.py                   rotated-partition SABD, pose matching, unknown-scale search
 python/gvd_uav/reference_map.py          prototype: two-layer map build/save/load/localize/overlay
 python/gvd_uav/cli.py                    `gvd-uav build-map | localize`
 python/gvd_uav/drone_meta.py             DJI XMP/EXIF reader (altitude, yaw, focal length)
-experiments/algorithm_1/phase_08_localization/code/run_pipeline_steps.py           STEP 1-3 on the Can Gio image (experiments/algorithm_1/phase_08_localization/results/output_steps/)
-experiments/algorithm_1/phase_08_localization/code/run_voronoi_consistency.py      window-lemma experiment (experiments/algorithm_1/phase_08_localization/results/output_consistency/)
+experiments/algo_1/code/run_pipeline_steps.py           STEP 1-3 on the Can Gio image (experiments/algo_1/testing/08_localization/results/trials/output_steps/)
+experiments/algo_1/code/run_voronoi_consistency.py      window-lemma experiment (experiments/algo_1/testing/08_localization/results/trials/output_consistency/)
 tests/test_prototype.py                  map layers, save/load, localize with drone params, CLI
 docs/README.md                          documentation index (Task01, Task02, shared notes)
+core/                                   shared Algorithm 1 code: candidates, 128D descriptor, database, matching (core/README.md)
+experiments/                            experiment scripts, dataset projects, trials and run outputs (experiments/README.md)
 tests/test_voronoi_wrapper.py            C++/Python boundary tests
 tests/test_uav_localization.py           descriptor + localization tests
 tests/test_real_image_components.py      rotation (Prop 9.5), interface (Def 9.2), segmentation
@@ -143,8 +147,8 @@ tests/test_regions_then_voronoi.py       STEP 1 / STEP 2 checks incl. independen
 ## Real-image test (Can Gio mangrove, `examples/rung-ngap-man-can-gio-viviu-14.jpg`)
 
 ```bat
-python experiments\algorithm_1\phase_08_localization\code\run_real_image.py                      :: default GSD 0.10 m/px (assumed)
-python experiments\algorithm_1\phase_08_localization\code\run_real_image.py path\to\img.jpg --gsd 0.08
+python experiments\algo_1\code\run_real_image.py                      :: default GSD 0.10 m/px (assumed)
+python experiments\algo_1\code\run_real_image.py path\to\img.jpg --gsd 0.08
 ```
 
 One un-georeferenced image -> self-localization protocol: the image is the reference map
@@ -152,12 +156,12 @@ One un-georeferenced image -> self-localization protocol: the image is the refer
 JPEG) that are **re-segmented independently**. E0 = paper protocol (query footprint = tile
 shifted <= 2 m, 72 queries); E1-E3 = 100 random 30 m crops; E3 rotates queries by 90 deg and
 uses heading search (Prop. 9.5). "x*-refined" = x*_ref - Rot(x*_q - c_q) is an extension,
-not part of the paper (open question 9). Results: `experiments/algorithm_1/phase_08_localization/results/output_real/run_log.txt`.
+not part of the paper (open question 9). Results: `experiments/algo_1/testing/08_localization/results/trials/output_real/run_log.txt`.
 
 ## Crop / rotate / resize test
 
 ```bat
-python experiments\algorithm_1\phase_08_localization\code\run_crop_rotate_scale.py
+python experiments\algo_1\code\run_crop_rotate_scale.py
 ```
 
 12 crops (30 m x 30 m) x 9 variants (rotation 0-310 deg, scale 0.6-1.5, photometric noise),
@@ -167,9 +171,11 @@ Mode A: GSD known (altitude); mode B: GSD unknown, 13 hypotheses (extension). Tw
 configurations: `paper`, `entropy0.3` (extension: drop x* whose normalised SABD entropy
 < 0.3) and `entropy0.3+core1m` (also drop query x* whose empty disk is within 1 m of the image
 border). `--veg hsv --regions components` selects the prototype segmentation.
-Results: `experiments/algorithm_1/phase_08_localization/results/output_crops/` (Lab + crowns), `experiments/algorithm_1/phase_08_localization/results/output_crops_hsv_components/`.
+Results: `experiments/algo_1/testing/08_localization/results/trials/output_crops/` (Lab + crowns), `experiments/algo_1/testing/08_localization/results/trials/output_crops_hsv_components/`.
 
 ## Windows build & run (MSVC 2022, Python >= 3.9, CMake >= 3.24, Git)
+
+The verified setup for this checkout is [docs/WINDOWS_SETUP_NGHIA.md](docs/WINDOWS_SETUP_NGHIA.md): Python 3.12 in `.venv312`, tests through `.venv312/Scripts/python.exe -B experiments/run_tests.py`. The recipe below is the original generic one; its paths and Python version are examples.
 
 Open **"x64 Native Tools Command Prompt for VS 2022"**:
 
@@ -192,15 +198,15 @@ pip install -e .[test,plot] -v ^
 
 :: 4) Check, run, test
 python -c "import gvd_uav; print('CGAL', gvd_uav.CGAL_VERSION)"
-python experiments\algorithm_1\phase_08_localization\code\run_uav_localization.py
+python experiments\algo_1\code\run_uav_localization.py
 pytest -v
 ```
 
 Expected: `CGAL 6.x` (vcpkg) / `5.6` (Ubuntu), the example prints Part A
 (`D1 = 0.01178  D2 = 0.18493  p_hat = (100.0, 200.0) m`) and Part B
-(`Tile-level accuracy 100.0% | MedErr 1.38 m | P90Err 1.95 m`), and all tests passing (see `experiments/algorithm_1/phase_08_localization/results/output/pytest_log.txt`).
-Reference logs from the Linux build are in `experiments/algorithm_1/phase_08_localization/results/output/run_log.txt` and
-`experiments/algorithm_1/phase_08_localization/results/output/pytest_log.txt`.
+(`Tile-level accuracy 100.0% | MedErr 1.38 m | P90Err 1.95 m`), and all tests passing (see `experiments/algo_1/testing/08_localization/results/trials/output/pytest_log.txt`).
+Reference logs from the Linux build are in `experiments/algo_1/testing/08_localization/results/trials/output/run_log.txt` and
+`experiments/algo_1/testing/08_localization/results/trials/output/pytest_log.txt`.
 
 Linux: `sudo apt install libcgal-dev && pip install -e .[test,plot]`.
 

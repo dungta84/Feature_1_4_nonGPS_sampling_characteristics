@@ -95,7 +95,7 @@ Native invalid statuses are `invalid_nonfinite_coordinates`, `invalid_insufficie
 
 `convexity_backend_info()` returns `cgal_version`, `kernel`, `compiler`, `compiler_version`, `cpp_standard`, `build_type` and `clock`. Build type reflects the compiled `NDEBUG` macro; it is not a runtime compiler probe.
 
-The CLI flags are `--geojson`, `--image`, `--out`, `--repetitions` and `--warmups` (plus help). Defaults select the historical crown GeoJSON, original aerial JPEG, `results/convex_partition/check_convex`, 100 repetitions and five warmups. **There is no no-image or force-overwrite mode.** Image dimensions must be 876 × 1095. The synthetic CLI uses the white coordinate canvas; a separate [overview utility](../../../../experiments/convex_partition/code/plot_convexity_fixture.py) supplies correctly titled synthetic presentation.
+The CLI flags are `--geojson`, `--image`, `--out`, `--repetitions` and `--warmups` (plus help). Defaults select the historical crown GeoJSON, original aerial JPEG, `results/convex_partition/check_convex`, 100 repetitions and five warmups. **There is no no-image or force-overwrite mode.** Image dimensions must be 876 × 1095. The synthetic CLI uses the white coordinate canvas; a separate [overview utility](../../../../experiments/trials/convex_partition/code/plot_convexity_fixture.py) supplies correctly titled synthetic presentation.
 
 Before processing, the CLI refuses an existing target CSV, JSON or PNG. CSV/JSON use exclusive creation. The figure is saved after the existence guard. Output is not a transactional three-file bundle: a later failure can leave partial new artifacts. Use a fresh destination rather than deleting prior evidence. CLI exits are **0** for no failures, **1** for recorded invalid/unsupported features, and **2** for parsing, file, configuration or execution errors.
 
@@ -207,7 +207,7 @@ scikit-image/NumPy deprecation warnings, in 13.49 s**. `pip check` and
 and CSV counts/IDs/vertices were checked against the summary and source hashes.
 
 The available historical classification outputs were migrated byte-for-byte to
-[results/convex_partition/check_convex/](../../../../experiments/convex_partition/check_convex):
+[results/convex_partition/check_convex/](../../../../experiments/trials/convex_partition/check_convex):
 `metrics/convexity_classification.csv`, `metrics/convexity_summary.json`
 and `figures/02_regions_classified.png`. Replaying into this existing
 destination is deliberately refused; use the fresh-directory commands in

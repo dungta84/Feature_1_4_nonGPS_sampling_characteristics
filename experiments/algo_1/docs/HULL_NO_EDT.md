@@ -44,9 +44,9 @@ Run: `testing/phase_05_candidates/runs/run_20261015_094735_784843_hull_distance_
 - Source/history hashes and original hull file bytes unchanged.
 - Reloaded GeoJSON/JSON identity and all 171 continuous-geometry checks passed.
 
-[Raw candidate image](../../testing/phase_05_candidates/runs/trials/run_20261015_094735_784843_hull_distance_no_edt/figures/candidates_no_edt.png) ·
-[Candidate GeoJSON](../../testing/phase_05_candidates/runs/trials/run_20261015_094735_784843_hull_distance_no_edt/geometry/candidates.geojson) ·
-[Run summary](../../testing/phase_05_candidates/runs/trials/run_20261015_094735_784843_hull_distance_no_edt/summary.md).
+[Raw candidate image](../testing/05_candidates/runs/trials/run_hull_distance_no_edt/figures/candidates_no_edt.png) ·
+[Candidate GeoJSON](../testing/05_candidates/runs/trials/run_hull_distance_no_edt/geometry/candidates.geojson) ·
+[Run summary](../testing/05_candidates/runs/trials/run_hull_distance_no_edt/summary.md).
 
 ```powershell
 .venv312/Scripts/python.exe -B -m experiments.algorithm_1.phase_05_candidates.code.run_hull_distance_candidates

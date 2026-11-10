@@ -68,7 +68,7 @@ Results now mirror the two stages:
 `experiments/convex_partition/check_convex/` for classification, and
 `experiments/convex_partition/partition/` for partition pieces, benchmarks,
 before/after figures and preparation evidence. Partition convex controls stay
-in the partition stage. See [the output index](../../experiments/convex_partition/README.md).
+in the partition stage. See [the output index](../../experiments/trials/convex_partition/README.md).
 
 Classification reads `experiments/algorithm_1/testing/phase_08_localization/results/output_steps/C_k_crowns.geojson` and the
 unchanged `examples/rung-ngap-man-can-gio-viviu-14.jpg` for its overlay.

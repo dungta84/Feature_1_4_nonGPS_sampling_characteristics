@@ -89,7 +89,7 @@ W_app là grayscale chuẩn hóa nhân px²; không gọi score matching là pix
 
 ## Output và kết quả đã chạy
 
-[Run 2026-10-19](../../testing/phase_08_localization/runs/run_20261019_092237_463424_single_crop/)
+[Run 2026-10-19](../testing/08_localization/runs/run_single_crop/)
 có `summary.json/.md`, `prediction.json`, config, input PNG,
 query candidates/geometry/labels, descriptors/fields, all-pairs CSV,
 Top-5 CSV, winner/runner-up CSV, distance NPZ + ID mapping,

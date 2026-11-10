@@ -23,7 +23,7 @@ Pixel epsilon nhân GSD để ra mét; `perimeter_ratio=0.01` nghĩa là 1% chu 
 
 ## Build trên Windows
 
-Sử dụng `.venv312`, MSVC x64 và vcpkg hiện có. Interpreter hoạt động khi khởi chạy ngoài sandbox hạn chế mới; không tái tạo/xóa môi trường để xử lý lỗi truy cập sandbox. Xem [Windows setup](../../../../docs/WINDOWS_SETUP_NGHIA.md).
+Sử dụng `.venv312`, MSVC x64 và vcpkg hiện có. Interpreter hoạt động khi khởi chạy ngoài sandbox hạn chế mới; không tái tạo/xóa môi trường để xử lý lỗi truy cập sandbox. Xem [Windows setup](../../../../../docs/WINDOWS_SETUP_NGHIA.md).
 
 Chạy trong PowerShell từ repository:
 

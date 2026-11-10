@@ -65,7 +65,7 @@ The generator uses only Python's standard library, no RNG and no geometry
 classifier. Existing destinations are refused unless `--check` is requested;
 check mode reads and compares artifact bytes without writing.
 
-See the [tested CLI demonstration](../../../docs/Task02_Convex_and_Algo1/convex/check_convex/CLI_DEMO.md)
+See the [tested CLI demonstration](../../../docs/Task01_Convex_and_Algo1/convex/check_convex/CLI_DEMO.md)
 for synthetic/real runs, classification outputs, visualizations and the supervisor
 script. Regeneration supports `--output` and `--canvas` pointing to fresh paths;
 automated tests verify reproduction without replacing these fixture artifacts.
