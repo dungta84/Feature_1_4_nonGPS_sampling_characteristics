@@ -49,6 +49,18 @@ Báo cáo hai loại sai số. Cả hai dùng **cặp đỉnh hạng 1**, tức 
 
 Hai sai số dùng chung một cặp hạng 1 nên luôn cùng đúng hoặc cùng sai vùng. Chúng chỉ khác nhau ở độ lệch của đỉnh khớp so với tâm ảnh.
 
+**Ví dụ trên dữ liệu thật (`τ_s = 20 px`, `R = 80 px`).** Bên trái là ảnh query đã xoay θ\* với `q*`, đĩa `R` và vector `v` từ `q*` đến tâm ảnh. Bên phải là orthomosaic với `r*`, khung query đã đặt lên, tâm khung `ĉ` và GPS camera.
+
+- `DJI_0303.JPG` khớp đúng vùng. `q*` cách tâm ảnh khoảng 20 m, nên **`e_đỉnh` = 21,66 m** nhưng **`e_tâm` = 3,94 m**. Ảnh này đạt ngưỡng 20 m theo sai số tâm, nhưng không đạt nếu chấm bằng sai số đỉnh.
+
+  ![DJI_0303: e_đỉnh 21,66 m, e_tâm 3,94 m](../algo_1/testing/08_localization/runs/trials/rung_sac/error_illustration/run/DJI_0303_tau_20px_error_definitions.png)
+
+- `DJI_0288.JPG` khớp sai vùng. Khung bị đặt cách GPS gần 500 m, và cả hai sai số đều lớn: **`e_đỉnh` = 499,06 m**, **`e_tâm` = 485,68 m**.
+
+  ![DJI_0288: e_đỉnh 499,06 m, e_tâm 485,68 m](../algo_1/testing/08_localization/runs/trials/rung_sac/error_illustration/run_2/DJI_0288_tau_20px_error_definitions.png)
+
+Hình được vẽ bằng [error_illustration.py](error_illustration.py) từ các cặp hạng 1 đã lưu. Script tính lại hai sai số từ tọa độ và kiểm tra rằng chúng khớp với `per_query.csv` và `center_errors.csv`. Script cũng kiểm tra `ĉ = r* + (c − q*)` khớp với `footprints.jsonl`.
+
 ### 4.1. Sai số từ đỉnh tham chiếu hạng 1 đến GPS camera
 
 | `τ_s` / `R` (px) | ≤ 10 m | **≤ 20 m** | ≤ 50 m | Trung bình | Trung vị | P90 |
