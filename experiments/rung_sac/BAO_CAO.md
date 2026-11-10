@@ -20,6 +20,12 @@ Ngày lập: 2026-11-10. Số liệu lấy từ các lượt chạy ngày 2026-1
 | Ground truth | GPS camera ghi trong EXIF của mỗi ảnh DJI lúc chụp (không dùng khi dự đoán) |
 | Chấm điểm | Khoảng cách từ tâm khung dự đoán đến GPS ground truth. Ngưỡng chính là **20 m**, kèm hai ngưỡng 10 và 50 m |
 
+**Ví dụ phân hoạch trên một ảnh query (`DJI_0303.JPG`, `τ_s = 20 px`, `R = 80 px`, góc 0°).** (1) Tách tán Lab/Otsu cho 310 convex hull. (2) Ô Voronoi của các hull (biên đỏ, lấy mẫu 1 px) và 546 đỉnh GVD thô; 233 đỉnh có đĩa `R` nằm trọn trong ảnh (chấm xanh lá). (3) CC medoid `τ_s = 20 px` giữ 40 đỉnh để tính descriptor 128D; khung chấm trắng là vùng tâm đĩa hợp lệ, chấm đỏ là `q*` hạng 1 (ID 183).
+
+![Phân hoạch Voronoi trên DJI_0303](../algo_1/testing/08_localization/runs/trials/rung_sac/query_partition/run/DJI_0303_tau_20px_partition.png)
+
+Hình được vẽ bằng [query_partition_figure.py](query_partition_figure.py), chạy lại đúng bước tiền xử lý query của lượt định vị.
+
 ## 3. Database tham chiếu
 
 Cả bốn cấu hình có cùng 331 convex hull và 555 đỉnh GVD thô.
