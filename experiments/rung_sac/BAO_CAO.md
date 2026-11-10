@@ -35,6 +35,20 @@ Cả bốn cấu hình có cùng 331 convex hull và 555 đỉnh GVD thô.
 
 Báo cáo hai loại sai số. Cả hai dùng **cặp đỉnh hạng 1**, tức cặp có khoảng cách descriptor nhỏ nhất qua 4 góc xoay. Không chọn đỉnh gần GPS nhất, vì cách đó cần biết GPS trước.
 
+### Cách chọn hạng 1 và cách tính hai sai số
+
+![Định nghĩa đỉnh hạng 1, khung dự đoán, e_đỉnh và e_tâm](figures/error_definitions.svg)
+
+1. **Chọn cặp hạng 1.** Xoay ảnh query theo từng góc θ ∈ {0°, 90°, 180°, 270°}, rồi tính descriptor 128D cho mỗi đỉnh query `q` trên đĩa bán kính `R`. So từng đỉnh query với mọi đỉnh tham chiếu `r` trong database bằng khoảng cách
+
+   `d(q, r) = √( 1·‖W_geom(q) − W_geom(r)‖² + 0,5·‖W_app(q) − W_app(r)‖² )`.
+
+   Cặp hạng 1 `(θ*, q*, r*)` là cặp có `d` nhỏ nhất trên toàn bộ góc, đỉnh query và đỉnh tham chiếu. Nếu hai cặp bằng nhau, chọn theo ID query rồi đến ID tham chiếu. Bước này không dùng GPS. GPS chỉ được đọc khi chấm điểm, sau khi đã xác minh hash của dự đoán.
+2. **Sai số đỉnh** `e_đỉnh = ‖r* − GPS‖` là khoảng cách ngang (m) từ vị trí WGS 84 của đỉnh tham chiếu hạng 1 đến GPS camera. Đỉnh `q*` thường không nằm ở tâm ảnh query, nên sai số này còn gồm khoảng cách từ `q*` đến tâm ảnh (tối đa ~65 m với khung 105 × 79 m). Vì vậy `e_đỉnh` vẫn khác 0 kể cả khi match đúng.
+3. **Sai số tâm khung** `e_tâm = ‖ĉ − GPS‖`. Đặt hình chữ nhật query đã xoay θ\*, ở tỉ lệ ước tính 0,20 m/px, lên bản đồ sao cho `q*` trùng `r*`. Đây chỉ là một phép tịnh tiến. Tâm khung dự đoán là `ĉ = r* + v`, trong đó `v` là vector từ `q*` đến tâm ảnh query. Camera gần thẳng xuống nên GPS camera xấp xỉ tâm ảnh. Do đó `e_tâm` bù được độ lệch của `q*` so với tâm ảnh và được dùng làm **tiêu chí chính**.
+
+Hai sai số dùng chung một cặp hạng 1 nên luôn cùng đúng hoặc cùng sai vùng. Chúng chỉ khác nhau ở độ lệch của đỉnh khớp so với tâm ảnh.
+
 ### 4.1. Sai số từ đỉnh tham chiếu hạng 1 đến GPS camera
 
 | `τ_s` / `R` (px) | ≤ 10 m | **≤ 20 m** | ≤ 50 m | Trung bình | Trung vị | P90 |
