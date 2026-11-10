@@ -1,7 +1,7 @@
 """One photo-backed figure: original segmentation -> overlapping hulls -> EDT.
 
 Run from the project root with:
-  .venv312/Scripts/python.exe -B -m experiments.overlap_resolution.photo_pipeline
+  .venv312/Scripts/python.exe -B -m experiments.trials.overlap_resolution.photo_pipeline
 """
 import argparse
 import hashlib

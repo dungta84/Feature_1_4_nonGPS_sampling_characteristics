@@ -3,9 +3,9 @@ import json
 
 import pytest
 
-from experiments.overlap_resolution.benchmarking import run_benchmark, parser, validate_args
-from experiments.overlap_resolution.multi_source_bfs import resolve as bfs
-from experiments.overlap_resolution.exact_edt import resolve as edt
+from experiments.trials.overlap_resolution.benchmarking import run_benchmark, parser, validate_args
+from experiments.trials.overlap_resolution.multi_source_bfs import resolve as bfs
+from experiments.trials.overlap_resolution.exact_edt import resolve as edt
 
 
 @pytest.mark.parametrize("algorithm,resolver",[("multi_source_bfs",bfs),("exact_edt",edt)])

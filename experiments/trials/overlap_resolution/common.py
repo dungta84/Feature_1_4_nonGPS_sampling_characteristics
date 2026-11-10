@@ -272,7 +272,7 @@ def geojson(geometries, *, algorithm="", policy=""):
 def safe_output(path, *, create=False):
     target = Path(path).resolve()
     if target == HERE or HERE not in target.parents:
-        raise ValueError("all generated output must be below experiments/overlap_resolution/")
+        raise ValueError("all generated output must be below experiments/trials/overlap_resolution/")
     if create:
         target.mkdir(parents=True, exist_ok=False)
     return target

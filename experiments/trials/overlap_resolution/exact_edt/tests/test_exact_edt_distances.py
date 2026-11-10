@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from experiments.overlap_resolution.exact_edt.implementation import distance_map
+from experiments.trials.overlap_resolution.exact_edt.implementation import distance_map
 
 
 @pytest.mark.parametrize("seed",range(10))

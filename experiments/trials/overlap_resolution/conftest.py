@@ -2,7 +2,7 @@
 from pathlib import Path
 from time import time_ns
 
-from experiments.overlap_resolution.common import HERE, safe_output
+from experiments.trials.overlap_resolution.common import HERE, safe_output
 
 
 def pytest_configure(config):

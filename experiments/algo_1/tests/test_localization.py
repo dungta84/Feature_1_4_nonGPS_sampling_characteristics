@@ -98,7 +98,7 @@ def test_real_query_is_detected_independently_and_distance_ids_are_traceable(rea
     assert summary['evaluation']['ground_truth_center_px_upper_left'] == [574.5, 570.5]
     assert summary['evaluation']['candidate_error_px'] == pytest.approx(summary['evaluation']['image_center_error_px'])
     meta = read_json(run/'query_candidates/metrics/summary.json')
-    assert not meta['raw_cache_reused'] and meta['config']['image'].endswith('/input/query.png')
+    assert not meta['raw_cache_reused'] and meta['config']['image'].replace('\\', '/').endswith('/input/query.png')
     assert read_json(run/'query_descriptor/metrics/summary.json')['full_image_audit'] is True
 
 

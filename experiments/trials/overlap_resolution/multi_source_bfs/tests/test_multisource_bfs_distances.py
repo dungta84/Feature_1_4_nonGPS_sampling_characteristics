@@ -3,7 +3,7 @@ import heapq
 import numpy as np
 import pytest
 
-from experiments.overlap_resolution.multi_source_bfs.implementation import distance_map
+from experiments.trials.overlap_resolution.multi_source_bfs.implementation import distance_map
 
 
 def oracle(seeds):

@@ -2,8 +2,8 @@ import numpy as np
 import pytest
 from shapely.geometry import box
 
-from experiments.overlap_resolution.common import Grid, prepare
-from experiments.overlap_resolution.junctions import local_junctions, match_junctions, exterior_ties
+from experiments.trials.overlap_resolution.common import Grid, prepare
+from experiments.trials.overlap_resolution.junctions import local_junctions, match_junctions, exterior_ties
 
 
 def test_three_region_junction_cluster_and_sparse_identity():

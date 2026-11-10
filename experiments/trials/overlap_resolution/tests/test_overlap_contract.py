@@ -5,12 +5,12 @@ import pytest
 import shapely
 from shapely.geometry import Polygon, MultiPolygon, box
 
-from experiments.overlap_resolution.common import (Grid, prepare, export_geometries, load_geometries,
+from experiments.trials.overlap_resolution.common import (Grid, prepare, export_geometries, load_geometries,
     labels_for_policy, pixel_cells, safe_output, HERE)
-from experiments.overlap_resolution.metrics import evaluate, family_report
-from experiments.overlap_resolution.multi_source_bfs import resolve as bfs
-from experiments.overlap_resolution.exact_edt import resolve as edt
-from experiments.overlap_resolution.synthetic import scene, benchmark_cases
+from experiments.trials.overlap_resolution.metrics import evaluate, family_report
+from experiments.trials.overlap_resolution.multi_source_bfs import resolve as bfs
+from experiments.trials.overlap_resolution.exact_edt import resolve as edt
+from experiments.trials.overlap_resolution.synthetic import scene, benchmark_cases
 
 
 @pytest.fixture(params=[bfs, edt], ids=["bfs", "edt"])
