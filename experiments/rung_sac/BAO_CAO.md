@@ -87,7 +87,33 @@ Khung query được dựng bằng cách đặt đỉnh query hạng 1 (Top-K, K
 
 - Ảnh tốt nhất là `DJI_0303` với sai số 3,94 m. Ảnh tệ nhất là `DJI_0288` với sai số 485,68 m. Cả hai đều ở cấu hình 20/80.
 - Khi giảm `R` từ 80 xuống 60 px, sai số tăng ở 33/48 ảnh. Vì vậy chọn **R = 80 px**.
-- Thời gian xếp hạng 4 hướng có trung vị 36,6 ms/query với `τ_s = 20 px`. Phần xử lý query dùng chung cho cả hai cấu hình mất 127 s cho 48 ảnh với 4 worker.
+### 4.3. Tốc độ tính toán
+
+Số liệu lấy từ cột thời gian trong `per_query.csv` và từ `summary.json` của mỗi lượt build database. Máy chạy là Windows, Python 3.12, CPU, không dùng GPU.
+
+**Xây database (offline, chạy một lần cho mỗi cấu hình)**
+
+| `τ_s` / `R` (px) | Tổng thời gian build |
+|---|---:|
+| 20 / 80 | 167,8 s |
+| 40 / 80 | 167,9 s |
+| 80 / 80 | 159,6 s |
+| 20 / 60 | 162,0 s |
+
+Phần lớn thời gian nằm ở ba lượt lấy mẫu GVD trên ba lưới: khoảng 7,5 s, 26 s và 105–111 s.
+
+**Định vị một ảnh query (online)**
+
+| Bước | `τ_s` / `R` (px) | Trung vị / ảnh | P90 / ảnh |
+|---|---|---:|---:|
+| Tiền xử lý query: tách tán, tìm đỉnh GVD, tính descriptor cho 4 góc | 20 / 80 | 10,26 s | 10,65 s |
+| Matching và xếp hạng Top-K, K = 1, qua 4 góc | 20 / 80 | **36,6 ms** | 55,0 ms |
+| Matching | 40 / 80 | 0,8 ms | 1,1 ms |
+| Matching | 20 / 60 | 50,9 ms | 71,7 ms |
+
+- Khoảng **10,3 s/ảnh** là thời gian xử lý tuần tự của một worker. Chạy 4 worker song song thì cả 48 ảnh xong trong **127,2 s**, tương đương khoảng 2,7 s/ảnh trên toàn lượt.
+- Gần như toàn bộ thời gian nằm ở tiền xử lý query. Matching chỉ chiếm dưới 0,5%, nên tăng số đỉnh hoặc kích thước database không phải nút thắt hiện tại.
+- Matching ở `τ_s = 40 px` nhanh hơn vì mỗi query chỉ còn 1–2 descriptor, nhưng độ chính xác thấp hơn nhiều (mục 4.2).
 
 ## 5. Chẩn đoán
 
