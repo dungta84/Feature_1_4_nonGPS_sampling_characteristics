@@ -16,7 +16,9 @@ Ngày lập: 2026-11-10. Số liệu lấy từ các lượt chạy ngày 2026-1
 | Query | 48 ảnh DJI 4000 × 3000 px, cao ~70 m, camera gần thẳng xuống, vùng phủ ước tính ~105 × 79 m |
 | Pipeline | Lab/Otsu tách tán → convex hull → đỉnh GVD → CC medoid (`τ_s`) → descriptor 128D bán kính `R` |
 | Matching | Euclidean có trọng số (hình học 1, diện mạo 0,5), thử 4 góc xoay 0/90/180/270° |
-| Chấm điểm | Khoảng cách từ tâm khung dự đoán đến GPS camera. Ngưỡng chính là **20 m**, kèm hai ngưỡng 10 và 50 m |
+| Phương pháp chọn | **Top-K với K = 1**: lấy cặp đỉnh có khoảng cách descriptor nhỏ nhất |
+| Ground truth | GPS camera ghi trong EXIF của mỗi ảnh DJI lúc chụp (không dùng khi dự đoán) |
+| Chấm điểm | Khoảng cách từ tâm khung dự đoán đến GPS ground truth. Ngưỡng chính là **20 m**, kèm hai ngưỡng 10 và 50 m |
 
 ## 3. Database tham chiếu
 
@@ -33,7 +35,7 @@ Cả bốn cấu hình có cùng 331 convex hull và 555 đỉnh GVD thô.
 
 ## 4. Kết quả định vị
 
-Báo cáo hai loại sai số. Cả hai dùng **cặp đỉnh hạng 1**, tức cặp có khoảng cách descriptor nhỏ nhất qua 4 góc xoay. Không chọn đỉnh gần GPS nhất, vì cách đó cần biết GPS trước.
+Phương pháp định vị dùng **Top-K với K = 1**: mỗi ảnh chỉ lấy **cặp đỉnh hạng 1**, tức cặp có khoảng cách descriptor nhỏ nhất qua 4 góc xoay. Không chọn đỉnh gần GPS nhất, vì cách đó cần biết GPS trước. Ground truth là **GPS camera**: mỗi ảnh DJI đã có sẵn tọa độ GPS (kinh độ, vĩ độ) ghi trong EXIF ngay lúc chụp, nên dùng làm vị trí đối chứng. GPS không tham gia dự đoán và chỉ được đọc khi chấm điểm. Báo cáo hai loại sai số so với GPS ground truth.
 
 ### Cách chọn hạng 1 và cách tính hai sai số
 
@@ -63,6 +65,8 @@ Hình được vẽ bằng [error_illustration.py](error_illustration.py) từ c
 
 ### 4.1. Sai số từ đỉnh tham chiếu hạng 1 đến GPS camera
 
+GPS đối chứng là tọa độ GPS camera được ghi vào EXIF ngay lúc chụp từng ảnh. Sai số là khoảng cách ngang (m) từ đỉnh tham chiếu hạng 1 (Top-K, K = 1) đến tọa độ này.
+
 | `τ_s` / `R` (px) | ≤ 10 m | **≤ 20 m** | ≤ 50 m | Trung bình | Trung vị | P90 |
 |---|---:|---:|---:|---:|---:|---:|
 | **20 / 80** | 1/48 (2,1%) | **6/48 (12,5%)** | 16/48 (33,3%) | 155,3 m | 95,2 m | 399,5 m |
@@ -73,7 +77,7 @@ Hình được vẽ bằng [error_illustration.py](error_illustration.py) từ c
 
 ### 4.2. Sai số từ tâm khung dự đoán đến GPS camera (tiêu chí chính)
 
-Khung query được dựng bằng cách đặt đỉnh query hạng 1 trùng với đỉnh tham chiếu, giữ góc xoay và tỉ lệ đã dùng khi matching.
+Khung query được dựng bằng cách đặt đỉnh query hạng 1 (Top-K, K = 1) trùng với đỉnh tham chiếu, giữ góc xoay và tỉ lệ đã dùng khi matching. GPS đối chứng vẫn là tọa độ GPS camera ghi trong EXIF lúc chụp. Camera chụp gần thẳng xuống, nên tọa độ này xấp xỉ tâm ảnh, và tâm khung dự đoán được so trực tiếp với nó.
 
 | `τ_s` / `R` (px) | ≤ 10 m | **≤ 20 m** | ≤ 50 m | Trung bình | Trung vị | P90 |
 |---|---:|---:|---:|---:|---:|---:|
