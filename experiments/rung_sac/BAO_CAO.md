@@ -31,7 +31,23 @@ Cả bốn cấu hình có cùng 331 convex hull và 555 đỉnh GVD thô.
 
 `τ_s = 80 px` gom 365 đỉnh còn 9 điểm, nên không đủ để matching. Với `τ_s = 40 px`, 44/48 query chỉ còn 1 descriptor.
 
-## 4. Kết quả định vị (sai số tâm khung đến GPS)
+## 4. Kết quả định vị
+
+Báo cáo hai loại sai số. Cả hai dùng **cặp đỉnh hạng 1**, tức cặp có khoảng cách descriptor nhỏ nhất qua 4 góc xoay. Không chọn đỉnh gần GPS nhất, vì cách đó cần biết GPS trước.
+
+### 4.1. Sai số từ đỉnh tham chiếu hạng 1 đến GPS camera
+
+| `τ_s` / `R` (px) | ≤ 10 m | **≤ 20 m** | ≤ 50 m | Trung bình | Trung vị | P90 |
+|---|---:|---:|---:|---:|---:|---:|
+| **20 / 80** | 1/48 (2,1%) | **6/48 (12,5%)** | 16/48 (33,3%) | 155,3 m | 95,2 m | 399,5 m |
+| 40 / 80 | 0/48 (0%) | 2/48 (4,2%) | 7/48 (14,6%) | 270,5 m | 234,8 m | 561,5 m |
+| 20 / 60 | 0/48 (0%) | 2/48 (4,2%) | 7/48 (14,6%) | 242,6 m | 200,8 m | 511,3 m |
+
+Đỉnh khớp có thể nằm bất kỳ đâu trong ảnh query, không nhất thiết ở tâm ảnh. Vì vậy sai số này vẫn khác 0 ngay cả khi match đúng.
+
+### 4.2. Sai số từ tâm khung dự đoán đến GPS camera (tiêu chí chính)
+
+Khung query được dựng bằng cách đặt đỉnh query hạng 1 trùng với đỉnh tham chiếu, giữ góc xoay và tỉ lệ đã dùng khi matching.
 
 | `τ_s` / `R` (px) | ≤ 10 m | **≤ 20 m** | ≤ 50 m | Trung bình | Trung vị | P90 |
 |---|---:|---:|---:|---:|---:|---:|
