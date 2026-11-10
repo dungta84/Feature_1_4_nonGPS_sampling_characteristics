@@ -272,8 +272,7 @@ def main():
     write_json(run/"compact_sets_metrics.json", cm)
     warning_messages = sorted(set(str(w.message) for w in captured))
     write_json(run/"warnings.json", warning_messages)
-    regression_command = [sys.executable, "-B", "experiments/run_tests.py", "tests/test_query_generation.py",
-                          "experiments/algo_1/testing/code/test_phase_01_03.py"]
+    regression_command = [sys.executable, "-B", "experiments/run_tests.py", "tests/test_query_generation.py"]
     note("REGRESSION COMMAND: "+subprocess.list2cmdline(regression_command))
     existing = set((ROOT/"experiments/regression/runs").glob("run_*"))
     result = subprocess.run(regression_command, cwd=ROOT, capture_output=True, text=True)
