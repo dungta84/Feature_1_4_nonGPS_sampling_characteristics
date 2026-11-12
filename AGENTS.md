@@ -24,6 +24,7 @@ Rewritten 2026-11-10 to describe the current layout. Earlier dated sections (202
 - The manuscript uses a two-block 128D descriptor with weighted Euclidean matching (`core/`). The single-block normalized SABD prototype in `python/gvd_uav/` is legacy, not Algorithm 1 compliance.
 - Approved flow (2026-10-16): Lab/Otsu crowns -> 106 convex hulls without EDT -> 171 candidates -> CC medoids tau_s=80 px -> 21 centers -> raw W_geom/W_app, 128D, R=80 px. Matching is outside this approved flow. See `experiments/algo_1/testing/APPROVED_FLOW.json`.
 - Report units, tolerances, failures and limitations. Same-image crops do not establish flight accuracy.
+- Rung Sac testing (owner rule, 2026-11-12): every Rung Sac test or experiment uses tau_s = 20 px and R = 80 px (reference database `06_descriptor/runs/trials/rung_sac/tau_s_20px_R_80px/run`) with lambda_g = 1, lambda_a = 0.5. Use other values only when the owner asks for them in that request.
 
 ## Layout
 
