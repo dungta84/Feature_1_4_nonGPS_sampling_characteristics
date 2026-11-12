@@ -53,6 +53,8 @@ $run = 'experiments/algo_1/testing/08_localization/runs/trials/rung_sac/run'
 
 Quét tỉ lệ λa / λg với cùng tham số (`--db20`, `--db40`, `--queries`, `--reference`; thêm `--baseline $run/evaluation/run/per_query.csv` để kiểm r = 0,5) bằng `-m experiments.rung_sac.lambda_sweep`. [Kết quả quét trọng số](LAMBDA_SWEEP.md)
 
+Vẽ cặp query–tham chiếu của một số query dưới sáu cặp (λg, λa) của bảng so sánh bằng `-m experiments.rung_sac.lambda_query_figures` (`--queries`, `--reference`, `--db20`, `--run $run`, tùy chọn `--images DJI_0287 ...`). Hình và `summary.csv` nằm trong lượt mới dưới `lambda_query_figures/`. Script đọc GPS để ghi sai số lên tiêu đề hình.
+
 ## Phác thảo vùng phủ query trên orthomosaic
 
 Dùng lại cặp top 1, hướng xoay và tỉ lệ query đã lưu để đặt bốn góc ảnh lên orthomosaic. Bước này chấm khoảng cách từ tâm khung dự đoán đến GPS camera. Các khung và bảng sai số nằm trong lượt mới dưới `$run/footprints/`.
