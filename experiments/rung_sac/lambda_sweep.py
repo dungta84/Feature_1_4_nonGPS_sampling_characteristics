@@ -23,7 +23,8 @@ from experiments.rung_sac.localize_queries import (ANGLES, LAMBDA_A, LAMBDA_G, Q
 from experiments.rung_sac.reference_grid import read_reference
 
 BASELINE_RATIO = LAMBDA_A / LAMBDA_G
-RATIOS = sorted({0.0, np.inf, BASELINE_RATIO, *np.logspace(-4, 4, 33).tolist()})
+SWAPPED_RATIO = LAMBDA_G / LAMBDA_A  # lambda_g and lambda_a exchanged
+RATIOS = sorted({0.0, np.inf, BASELINE_RATIO, SWAPPED_RATIO, *np.logspace(-4, 4, 33).tolist()})
 THRESHOLDS = (10, 20, 50)
 
 
@@ -88,12 +89,14 @@ def leave_one_out(table):
     return np.array(held), chosen
 
 
-def summary_row(label, tau, ratio, errors):
+def summary_row(label, tau, ratio, errors, names):
     stats = statistics(errors)
+    low, high = int(np.argmin(errors)), int(np.argmax(errors))
     return dict(tau_s_px=tau, label=label, ratio_lambda_a_over_g=ratio,
                 **{f'success_{t}m': stats['success_at_m'][str(t)]['count'] for t in THRESHOLDS},
-                failures=stats['failure_count'], median_m=stats['all_queries']['median_m'],
-                p90_m=stats['all_queries']['p90_m'])
+                failures=stats['failure_count'], mean_m=stats['all_queries']['mean_m'],
+                median_m=stats['all_queries']['median_m'], p90_m=stats['all_queries']['p90_m'],
+                min_m=float(errors[low]), min_image=names[low], max_m=float(errors[high]), max_image=names[high])
 
 
 def write_csv(path, rows):
@@ -152,11 +155,14 @@ def run(args):
         bal_errors = errors_for(blocks, balanced, refs[tau], gps, grid)
         loo_errors, chosen = leave_one_out(table)
         best = max(range(len(RATIOS)), key=lambda k: score(table[k]))
-        rows += [summary_row('sweep', tau, r, e) for r, e in zip(RATIOS, table)]
-        rows += [summary_row('balanced_gps_free', tau, balanced, bal_errors),
-                 summary_row('leave_one_out', tau, float(np.median(chosen)), loo_errors)]
-        per_query += [dict(tau_s_px=tau, image=n, baseline_m=b, balanced_m=c, best_in_sample_m=d, loo_m=e, loo_ratio=r)
-                      for n, b, c, d, e, r in zip(names, baseline, bal_errors, table[best], loo_errors, chosen)]
+        swapped = table[RATIOS.index(SWAPPED_RATIO)]
+        rows += [summary_row('sweep', tau, r, e, names) for r, e in zip(RATIOS, table)]
+        rows += [summary_row('balanced_gps_free', tau, balanced, bal_errors, names),
+                 summary_row('leave_one_out', tau, float(np.median(chosen)), loo_errors, names)]
+        per_query += [dict(tau_s_px=tau, image=n, baseline_m=b, swapped_m=s, balanced_m=c, best_in_sample_m=d,
+                           loo_m=e, loo_ratio=r)
+                      for n, b, s, c, d, e, r in zip(names, baseline, swapped, bal_errors, table[best],
+                                                     loo_errors, chosen)]
         report[tau] = dict(baseline_ratio=BASELINE_RATIO, balanced_ratio=balanced,
                            median_sq_block_distance=dict(geom=float(np.median(geom)), app=float(np.median(app))),
                            best_in_sample_ratio=RATIOS[best], loo_chosen_ratios=sorted(set(chosen)))
