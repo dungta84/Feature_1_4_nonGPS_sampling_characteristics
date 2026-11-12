@@ -10,7 +10,7 @@ Chạy từ gốc repo bằng môi trường Python 3.12 của dự án. Đổi 
 .venv312/Scripts/python.exe -B -m experiments.rung_sac.build_database --reference ../Dataset/Rung_Sac/Rung_Sac_demo.png --config experiments/rung_sac/tau_s_80px_R_80px/config.json
 ```
 
-Để giữ `R = 80 px` và thử ngưỡng gom cụm khác, đổi `--config` sang [cấu hình 20 px](tau_s_20px_R_80px/config.json) hoặc [cấu hình 40 px](tau_s_40px_R_80px/config.json). Hai tham số nhận số nguyên dương và có thể khác nhau. Mỗi lượt chạy ghi vào thư mục mới như `experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac/tau_s_80px_R_80px/run/` hoặc `run_2/`. [Báo cáo so sánh ngưỡng gom cụm](COMPARE_TAU_R80.md)
+Để giữ `R = 80 px` và thử ngưỡng gom cụm khác, đổi `--config` sang [cấu hình 20 px](tau_s_20px_R_80px/config.json) hoặc [cấu hình 40 px](tau_s_40px_R_80px/config.json). Hai tham số nhận số nguyên dương và có thể khác nhau. Mỗi lượt chạy ghi vào thư mục mới như `experiments/rung_sac/runs/database/tau_s_80px_R_80px/run/` hoặc `run_2/`. [Báo cáo so sánh ngưỡng gom cụm](COMPARE_TAU_R80.md)
 
 Bước tìm hull và đỉnh GVD thô không phụ thuộc `τ_s` hay `R`. Lần build đầu lưu kết quả bước này vào `raw_vertices/` cạnh các thư mục database; các lần build sau trên cùng ảnh tham chiếu dùng lại nó và ghi `raw_vertices_reused: true` trong `summary.json`. Khoá lưu gồm hash ảnh, bước lưới và hash của mọi file code chạy trong bước này, nên đổi một trong số đó sẽ tính lại. Xoá file trong `raw_vertices/` để ép tính lại.
 
@@ -30,7 +30,7 @@ Lệnh giảm mẫu toàn orthomosaic bằng BOX và giữ các pixel làm việ
 - `candidate_coordinates.csv` nối `candidate_id` với tọa độ pixel gốc trên trái và kinh độ, vĩ độ WGS 84. Tọa độ pixel liên tục theo mép pixel, với tâm pixel đầu tiên ở `(0.5, 0.5)`.
 - `summary.json` ghi thông số, số ứng viên theo từng bước và SHA-256. Đây là dấu hiệu hoàn thành toàn bộ lượt build.
 
-Git lưu mã, cấu hình, báo cáo và bản chụp output Rừng Sác đã xuất. Xem [database và audit](../algo_1/testing/06_descriptor/runs/trials/rung_sac/) hoặc [matching, đánh giá và hình vùng phủ](../algo_1/testing/08_localization/runs/trials/rung_sac/).
+Git lưu mã, cấu hình, báo cáo và bản chụp output Rừng Sác đã xuất. Xem [database và audit](../algo_1/testing/06_descriptor/runs/trials/rung_sac/) hoặc [matching, đánh giá và hình vùng phủ](../algo_1/testing/08_localization/runs/trials/rung_sac/). Từ 2026-11-12, lượt chạy mới ghi vào `experiments/rung_sac/runs/` (`database/` và `localization/`, Git bỏ qua); các lượt cũ ở hai đường dẫn trên được giữ nguyên.
 
 ## Matching và đánh giá 48 query
 

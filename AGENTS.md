@@ -24,7 +24,7 @@ Rewritten 2026-11-10 to describe the current layout. Earlier dated sections (202
 - The manuscript uses a two-block 128D descriptor with weighted Euclidean matching (`core/`). The single-block normalized SABD prototype in `python/gvd_uav/` is legacy, not Algorithm 1 compliance.
 - Approved flow (2026-10-16): Lab/Otsu crowns -> 106 convex hulls without EDT -> 171 candidates -> CC medoids tau_s=80 px -> 21 centers -> raw W_geom/W_app, 128D, R=80 px. Matching is outside this approved flow. See `experiments/algo_1/testing/APPROVED_FLOW.json`.
 - Report units, tolerances, failures and limitations. Same-image crops do not establish flight accuracy.
-- Rung Sac default (owner rule, 2026-11-12): every Rung Sac test uses tau_s = 20 px, R = 80 px, lambda_g = 1, lambda_a = 0.5 (reference database `06_descriptor/runs/trials/rung_sac/tau_s_20px_R_80px/run`), unless the owner asks for different values.
+- Rung Sac default (owner rule, 2026-11-12): every Rung Sac test uses tau_s = 20 px, R = 80 px, lambda_g = 1, lambda_a = 0.5 (reference database `experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac/tau_s_20px_R_80px/run`), unless the owner asks for different values.
 
 ## Layout
 
@@ -38,9 +38,8 @@ Rewritten 2026-11-10 to describe the current layout. Earlier dated sections (202
 ## Outputs
 
 - All new experiment scripts, configs, figures, metrics and logs go under `experiments/`, in a fresh per-run subdirectory. Never overwrite an earlier run.
-- Algorithm 1 runs, including previews, go under `experiments/algo_1/testing/<phase>/runs/`, where `<phase>` is `01_input` ... `08_localization`. Only approved bundles sit directly under `runs/`; everything new goes to `runs/trials/`. Historical archives are under `results/`.
-- After new Algorithm 1 runs, refresh `testing/RUN_INDEX.md` with `testing/code/index_results.py`.
-- `experiments/algo_1/testing/**` is Git-ignored. The tracked Rung Sac bundles there were added deliberately; add others only when asked.
+- Dataset outputs go inside that dataset's own project folder (owner rule, 2026-11-12). Rung Sac runs go under `experiments/rung_sac/runs/`, never under `experiments/algo_1/`.
+- Runs made before 2026-11-12 stay where they are under `experiments/algo_1/testing/` (Git-ignored; the tracked Rung Sac bundles there were added deliberately). Do not move them or add new runs there.
 - HCMUT frozen manifests keep old source names, resolved through `experiments/hcmut_feature 4/configs/algo_1_relocation.json`. Update that file when changing a module HCMUT uses.
 
 ## Environment and tests

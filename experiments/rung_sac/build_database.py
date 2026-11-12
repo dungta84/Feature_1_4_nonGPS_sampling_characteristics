@@ -21,7 +21,7 @@ from experiments.rung_sac.reference_grid import ANALYSIS_GSD_M, read_reference
 
 
 ROOT = Path(__file__).resolve().parents[2]
-RUNS_ROOT = ROOT / 'experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac'
+RUNS_ROOT = ROOT / 'experiments/rung_sac/runs/database'
 GRID_STEPS_PX = (2, 1, 0.5)
 KERNEL_ROOT = 'core'
 MODULES = ('hull_distance', 'filter', 'descriptor', 'database')

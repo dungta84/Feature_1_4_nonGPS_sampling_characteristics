@@ -27,7 +27,7 @@ LAMBDA_G, LAMBDA_A, TOP_K = PROTOCOL['lambda_geom'], PROTOCOL['lambda_app'], PRO
 QUERY_COUNT = PROTOCOL['query_count']
 if PROTOCOL['radius_px'] != RADIUS_PX:
     raise ValueError('Localization protocol radius differs from the query support radius')
-RUNS_ROOT = ROOT / 'experiments/algo_1/testing/08_localization/runs/trials/rung_sac'
+RUNS_ROOT = ROOT / 'experiments/rung_sac/runs/localization'
 matching = import_module(f'{KERNEL_ROOT}.matching')
 MATCH_FIELDS = ('rank', 'angle_ccw_deg', 'query_id', 'reference_id', 'distance', 'minimum_tie')
 CANDIDATE_FIELDS = ('angle_ccw_deg', 'candidate_id', 'x_work_ll_px', 'y_work_ll_px', 'all_zero')

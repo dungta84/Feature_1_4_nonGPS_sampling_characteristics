@@ -62,3 +62,6 @@ CMakeCache.txt
 !/experiments/ref_query/cases/can_gio_2/crops/**
 !/experiments/ref_query/cases/can_gio_2/database/
 !/experiments/ref_query/cases/can_gio_2/database/**
+
+# Rung Sac run outputs (owner rule 2026-11-12: outputs live in the dataset folder)
+/experiments/rung_sac/runs/
