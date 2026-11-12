@@ -26,6 +26,8 @@ Chỉ tỉ lệ r = λa / λg ảnh hưởng tới argmin D_W. Nhân cả hai tr
 | 40 px | leave-one-out | 1–1,78 | 0 | 1 | 9 | 224,9 | 529,5 |
 | 40 px | chỉ bề ngoài | ∞ | 0 | 0 | 4 | 240,5 | 525,5 |
 
+**Quyết định (2026-11-12):** giữ λg = 1, λa = 0,5 trong `localization_R80.json`. Các tỉ lệ khác không vượt rõ cấu hình này khi chọn bằng leave-one-out.
+
 ## So sánh đầy đủ ở τ_s = 20 px, R = 80 px
 
 Bảng kết quả của lượt `08_localization/runs/trials/rung_sac/run` (ghi `weights = [1.0, 0.5]` theo thứ tự `[λg, λa]`) trùng với dòng r = 0,5. Dòng r = 2 là trọng số đảo ngược λg = 0,5, λa = 1. Sai số tính bằng mét.
