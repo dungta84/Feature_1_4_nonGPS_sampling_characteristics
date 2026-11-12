@@ -51,6 +51,8 @@ $run = 'experiments/algo_1/testing/08_localization/runs/trials/rung_sac/run'
 
 [Báo cáo matching 48 query](LOCALIZATION_R80.md)
 
+Quét tỉ lệ λa / λg với cùng tham số (`--db20`, `--db40`, `--queries`, `--reference`; thêm `--baseline $run/evaluation/run/per_query.csv` để kiểm r = 0,5) bằng `-m experiments.rung_sac.lambda_sweep`. [Kết quả quét trọng số](LAMBDA_SWEEP.md)
+
 ## Phác thảo vùng phủ query trên orthomosaic
 
 Dùng lại cặp top 1, hướng xoay và tỉ lệ query đã lưu để đặt bốn góc ảnh lên orthomosaic. Bước này chấm khoảng cách từ tâm khung dự đoán đến GPS camera. Các khung và bảng sai số nằm trong lượt mới dưới `$run/footprints/`.
