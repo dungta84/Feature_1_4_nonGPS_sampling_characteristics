@@ -3,7 +3,7 @@ import pytest
 
 from core.common import descriptor_config
 from core.matching import rank_candidates, weighted_distances
-from core.recall import distinct_ranked, recall_at_k, top_matches
+from core.recall import distinct_ranked, recall_at_k, sdm_at_k, top_matches
 
 CONFIG = descriptor_config(20, 80)
 WEIGHTS = dict(lambda_g=1., lambda_a=.5, query_config=CONFIG, reference_config=CONFIG)
@@ -65,3 +65,14 @@ def test_recall_at_k_counts_first_k_predictions_and_missing_queries():
     assert np.isnan(recall_at_k([], ks=(1,), thresholds=(10,))['recall'][10.0][1])
     with pytest.raises(ValueError):
         recall_at_k([[float('nan')]])
+
+
+def test_sdm_at_k_matches_the_hand_computed_example():
+    # Top-3 distances 0, 0.0002 and 0.001 degrees with s = 5000: (3 + 2/e + 1/e^5) / 6.
+    result = sdm_at_k([[0, 0.0002, 0.001]], ks=(1, 3), scale=1/5000)
+    assert result[1] == 1.0
+    assert result[3] == pytest.approx((3 + 2*np.exp(-1) + np.exp(-5)) / 6) == pytest.approx(0.624, abs=5e-4)
+    assert sdm_at_k([[0, np.inf], [22, 22]], ks=(2,), scale=22)[2] == pytest.approx((2/3 + np.exp(-1)) / 2)
+    for bad in ([[1.0]], [[-1.0, 2.0]], []):
+        with pytest.raises(ValueError):
+            sdm_at_k(bad, ks=(2,))

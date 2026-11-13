@@ -78,3 +78,25 @@ $profile = 'experiments/rung_sac/tau_s_20px_R_60px/config.json'
 Đặt `$run` theo đường dẫn `Frozen predictions` vừa in ra, rồi dùng hai lệnh đánh giá và phác thảo ở trên. Khi build lại database, dùng đường dẫn lượt mới mà lệnh build in ra cho `--database`. [So sánh 60 px và 80 px](tau_s_20px_R_60px/REPORT.md)
 
 Cặp τ_s = R = 20 px chạy cùng cách với [config 20 px](tau_s_20px_R_20px/config.json) (2026-11-13): 296 descriptor tham chiếu; trên 48 query đạt 0 / 4 / 12 ảnh trong 10 / 20 / 50 m, trung vị 149,42 m, P90 471,53 m, so với 1 / 6 / 16, 95,23 m và 399,48 m ở R = 80 px. Kết quả nằm trong `experiments/rung_sac/runs/localization/tau_s_20px_R_20px/run/`.
+
+## Truy xuất ảnh nhỏ tâm đỉnh Voronoi, chấm bằng R(K) và SDM(K)
+
+Bốn bước, chạy từ gốc repo, dùng `τ_s = 20 px`, `R = 80 px`, trọng số 1 / 0,5. Các tham số còn lại cố định trong [`crop_retrieval.json`](crop_retrieval.json). Bước 1 và 3 cần ExifTool trong PATH. Chỉ bước 1 đọc GPS, để khoanh vùng so khớp.
+
+```powershell
+$data = '../Dataset/Rung_Sac'
+$db = 'experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac/tau_s_20px_R_80px/run'
+# 1. So khớp từng query với orthomosaic: hiệu chỉnh tỉ lệ và góc cho cả chuyến bay, vùng thật của từng query
+.venv312/Scripts/python.exe -B -m experiments.rung_sac.register_queries --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png"
+$reg = 'experiments/rung_sac/runs/localization/query_registration/run'
+# 2. Gallery: mỗi đỉnh của database thành một ảnh nhỏ cùng kích thước query, xử lý như query; kèm trường descriptor dày
+.venv312/Scripts/python.exe -B -m experiments.rung_sac.crop_gallery --reference "$data/Rung_Sac_demo.png" --database $db --calibration "$reg/calibration.json"
+$gallery = 'experiments/rung_sac/runs/database/crop_gallery_tau_s_20px_R_80px/run'
+# 3. Matching, không đọc GPS; ma trận tương đồng được đóng băng bằng SHA-256
+.venv312/Scripts/python.exe -B -m experiments.rung_sac.crop_retrieval --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png" --database $db --gallery $gallery --calibration "$reg/calibration.json"
+$run = 'experiments/rung_sac/runs/localization/crop_retrieval/run'
+# 4. Kiểm hash rồi mới đọc vùng thật; chấm R(K), SDM(K) theo độ chồng lấn
+.venv312/Scripts/python.exe -B -m experiments.rung_sac.evaluate_retrieval --run $run --gallery $gallery --registration "$reg/registration.csv"
+```
+
+Mỗi lệnh in ra thư mục lượt chạy của nó; dùng đường dẫn đó cho bước sau nếu khác `run`. Thêm `--baseline <lượt cũ>/inference/predictions.jsonl` ở bước 3 để kiểm rằng hàng `cu` lặp lại đúng đỉnh hạng 1 của lượt matching đầu tiên. [Kết quả, cách chấm và giới hạn](CROP_RETRIEVAL.md)

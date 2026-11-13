@@ -101,3 +101,19 @@ def recall_at_k(errors, ks=(1, 5, 10), thresholds=(10, 20, 50)):
     return dict(query_count=total, hits=hits,
                 recall={t: {k: (n/total if total else float('nan')) for k, n in row.items()}
                         for t, row in hits.items()})
+
+
+def sdm_at_k(distances, ks=(1, 3, 5, 10), scale=22.0):
+    """Mean SDM@K (DenseUAV): rank-weighted exp(-d/scale) over each query's first K results.
+
+    `distances` is (Q, >= max K): the distance from the query to each ranked result,
+    best first, in the unit of `scale`. Rank i weighs K-i+1 and inf scores 0.
+    The original degree-based form is scale = 1/5000.
+    """
+    d = np.asarray(distances, dtype=float)
+    ks = [int(k) for k in ks]
+    if (d.ndim != 2 or not len(d) or not ks or min(ks) < 1 or max(ks) > d.shape[1]
+            or not scale > 0 or np.isnan(d).any() or (d < 0).any()):
+        raise ValueError('Need (Q, >= max K) nonnegative distances, ks >= 1 and a positive scale')
+    score = np.exp(-d/scale)
+    return {k: float((score[:, :k] @ np.arange(k, 0, -1)).mean() / (k*(k+1)/2)) for k in ks}

@@ -37,7 +37,7 @@ def read_metadata(folder):
     result = subprocess.run(
         ['exiftool', '-j', '-n', '-G1', '-ext', 'JPG', '-File:ImageWidth', '-File:ImageHeight',
          '-IFD0:Orientation', '-Composite:FOV', '-XMP-drone-dji:RelativeAltitude',
-         '-XMP-drone-dji:GimbalPitchDegree', str(folder)],
+         '-XMP-drone-dji:GimbalPitchDegree', '-XMP-drone-dji:GimbalYawDegree', str(folder)],
         check=True, capture_output=True, encoding='utf-8')
     images = sorted(json.loads(result.stdout), key=lambda row: row['SourceFile'])
     if not images:
@@ -45,19 +45,55 @@ def read_metadata(folder):
     return images
 
 
+def rotated(image, angle_ccw_deg, factor, resample):
+    """Rotate about the centre on an expanded canvas, then BOX-resample by `factor`."""
+    image = image.rotate(angle_ccw_deg, resample=resample, expand=True)
+    return image.resize(tuple(max(1, round(v * factor)) for v in image.size), Image.Resampling.BOX)
+
+
+def footprint_mask(native_size, angle_ccw_deg, factor):
+    """Canvas pixels fully covered by a `native_size` photograph after `rotated`."""
+    mask = rotated(Image.new('L', tuple(native_size), 255), angle_ccw_deg, factor, Image.Resampling.NEAREST)
+    return np.asarray(mask) == 255
+
+
+def load_query(row, calibration=None):
+    """Validate one near-nadir JPEG and put it on the analysis grid.
+
+    Without `calibration` the EXIF footprint estimate sets the size: the audited
+    geometry of the first Rung Sac runs. With it, the image is rotated north-up and
+    scaled by the flight calibration; canvas pixels outside the photograph are white
+    and False in `valid`. Returns rgb, valid (None without calibration), width_m, length_m.
+    """
+    source = Path(row['SourceFile'])
+    width, height = row['File:ImageWidth'], row['File:ImageHeight']
+    pitch = float(row['XMP-drone-dji:GimbalPitchDegree'])
+    if row['IFD0:Orientation'] != 1 or not -90 <= pitch <= -89:
+        raise ValueError(f'Expected a landscape, near-nadir query in {source.name}')
+    width_m, length_m, size = estimate_footprint(
+        width, height, float(row['XMP-drone-dji:RelativeAltitude']), float(row['Composite:FOV']))
+    with Image.open(source) as image:
+        if image.size != (width, height):
+            raise ValueError(f'JPEG size disagrees with metadata in {source.name}')
+        image = image.convert('RGB')
+        if calibration is None:
+            return np.array(image.resize(size, Image.Resampling.BOX)), None, width_m, length_m
+        if [width, height] != list(calibration['native_size_wh']):
+            raise ValueError(f'Calibration was made for another image size than {source.name}')
+        angle, factor = calibration['angle_ccw_deg'], calibration['px_per_native_px']
+        rgb = np.array(rotated(image, angle, factor, Image.Resampling.BICUBIC))
+    valid = footprint_mask((width, height), angle, factor)
+    rgb[~valid] = 255
+    return rgb, valid, width_m, length_m
+
+
 def prepare_query(row, radius_px=RADIUS_PX):
     source = Path(row['SourceFile'])
     width, height = row['File:ImageWidth'], row['File:ImageHeight']
     relative_altitude = float(row['XMP-drone-dji:RelativeAltitude'])
     fov = float(row['Composite:FOV'])
-    pitch = float(row['XMP-drone-dji:GimbalPitchDegree'])
-    if row['IFD0:Orientation'] != 1 or not -90 <= pitch <= -89:
-        raise ValueError(f'Expected a landscape, near-nadir query in {source.name}')
-    width_m, length_m, size = estimate_footprint(width, height, relative_altitude, fov)
-    with Image.open(source) as image:
-        if image.size != (width, height):
-            raise ValueError(f'JPEG size disagrees with metadata in {source.name}')
-        rgb = np.array(image.convert('RGB').resize(size, Image.Resampling.BOX))
+    rgb, _, width_m, length_m = load_query(row)
+    size = rgb.shape[1], rgb.shape[0]
 
     segmented = segment_rgb(rgb.astype(float) / 255, ANALYSIS_GSD_M,
                             SegmentationParams(veg_feature='lab', region_mode='crowns'))

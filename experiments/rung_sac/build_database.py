@@ -85,18 +85,21 @@ def write_locations(path, grid, arrays):
     return float(delta)
 
 
-def raw_vertices(image_hash, rgb, valid, cache_root):
+def raw_vertices(image_hash, rgb, valid, cache_root, veg_threshold=None):
     """Canopy hulls and validated raw GVD vertices: the stage that tau_s and R do not affect.
 
     The result is saved under `cache_root` and reused by later builds of the same
     reference. The key covers the image bytes, grid settings and every code file and
     package version this stage runs, so a change in any of them recomputes.
+    `veg_threshold` replaces the whole-image Otsu threshold on the Lab feature.
     """
     sources = (gvd, selection, image_io, canopy_regions, _gvd_engine)
     key = json.loads(json.dumps(dict(
         source_sha256=image_hash, analysis_gsd_m=ANALYSIS_GSD_M, grid_steps_px=GRID_STEPS_PX,
         code_sha256={m.__name__: sha256(Path(m.__file__)) for m in sources},
         versions={p: version(p) for p in PACKAGES})))
+    if veg_threshold is not None:  # absent for whole-image Otsu, so earlier caches stay valid
+        key['veg_threshold'] = float(veg_threshold)
     path = cache_root / (hash_bytes(json.dumps(key, sort_keys=True).encode()).hexdigest()[:16] + '.json')
     if path.is_file():
         saved = read_json(path)
@@ -104,8 +107,8 @@ def raw_vertices(image_hash, rgb, valid, cache_root):
             print(f'Reusing {len(saved["checked"]):,} raw vertices from {path.name}', flush=True)
             return saved['checked'], saved['passes'], saved['hull_count'], True
 
-    segmentation = segment_rgb(rgb.astype(float) / 255, ANALYSIS_GSD_M,
-                               SegmentationParams(veg_feature='lab', region_mode='crowns'))
+    segmentation = segment_rgb(rgb.astype(float) / 255, ANALYSIS_GSD_M, SegmentationParams(
+        veg_feature='lab', region_mode='crowns', veg_threshold=veg_threshold))
     segmentation.raster.labels[~valid] = 0
     canopy = find_canopy_regions(segmentation.raster)
     hulls = {ident: geom.convex_hull for ident, geom in canopy.geoms.items()}
@@ -126,6 +129,20 @@ def raw_vertices(image_hash, rgb, valid, cache_root):
     return checked, passes, len(hulls), False
 
 
+def select(checked, valid, config):
+    """Vertices whose descriptor disk is fully valid, and their CC-medoid assignments."""
+    supported, rejected = [], Counter()
+    for row in checked:
+        center = (row['x_m'] / ANALYSIS_GSD_M, row['y_m'] / ANALYSIS_GSD_M)
+        reason = support_rejection(center, valid, config['ring_edges_px'])
+        if reason is None:
+            supported.append(row)
+        else:
+            rejected[reason] += 1
+    clusters, assignments = selection.cluster_candidates(supported, config['tau_s_px'], ANALYSIS_GSD_M)
+    return supported, rejected, clusters, assignments
+
+
 def build(reference, config_path, runs_root=RUNS_ROOT):
     started = perf_counter()
     config, name = load_config(config_path)
@@ -139,15 +156,7 @@ def build(reference, config_path, runs_root=RUNS_ROOT):
     print(f'Found {len(checked):,} raw vertices; checking descriptor support', flush=True)
 
     edges = config['ring_edges_px']
-    supported, rejected = [], Counter()
-    for row in checked:
-        center = (row['x_m'] / ANALYSIS_GSD_M, row['y_m'] / ANALYSIS_GSD_M)
-        reason = support_rejection(center, valid, edges)
-        if reason is None:
-            supported.append(row)
-        else:
-            rejected[reason] += 1
-    clusters, assignments = selection.cluster_candidates(supported, config['tau_s_px'], ANALYSIS_GSD_M)
+    supported, rejected, clusters, assignments = select(checked, valid, config)
     retained = [row for row in assignments if row['retained']]
     if not retained:
         raise ValueError(f'No candidates with valid descriptor support ({len(checked)} raw, {dict(rejected)})')
