@@ -76,3 +76,5 @@ $profile = 'experiments/rung_sac/tau_s_20px_R_60px/config.json'
 ```
 
 Đặt `$run` theo đường dẫn `Frozen predictions` vừa in ra, rồi dùng hai lệnh đánh giá và phác thảo ở trên. Khi build lại database, dùng đường dẫn lượt mới mà lệnh build in ra cho `--database`. [So sánh 60 px và 80 px](tau_s_20px_R_60px/REPORT.md)
+
+Cặp τ_s = R = 20 px chạy cùng cách với [config 20 px](tau_s_20px_R_20px/config.json) (2026-11-13): 296 descriptor tham chiếu; trên 48 query đạt 0 / 4 / 12 ảnh trong 10 / 20 / 50 m, trung vị 149,42 m, P90 471,53 m, so với 1 / 6 / 16, 95,23 m và 399,48 m ở R = 80 px. Kết quả nằm trong `experiments/rung_sac/runs/localization/tau_s_20px_R_20px/run/`.
