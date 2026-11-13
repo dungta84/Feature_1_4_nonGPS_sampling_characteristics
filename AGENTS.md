@@ -39,6 +39,7 @@ Rewritten 2026-11-10 to describe the current layout. Earlier dated sections (202
 
 - All new experiment scripts, configs, figures, metrics and logs go under `experiments/`, in a fresh per-run subdirectory. Never overwrite an earlier run.
 - Dataset outputs go inside that dataset's own project folder (owner rule, 2026-11-12). Rung Sac runs go under `experiments/rung_sac/runs/`, never under `experiments/algo_1/`.
+- Every exported figure and table uses English for titles, axis labels, legends, column headers and notes (owner rule, 2026-11-13). Chat replies to the owner stay in Vietnamese. Earlier outputs keep their Vietnamese labels unless the owner asks for a re-export.
 - Runs made before 2026-11-12 stay where they are under `experiments/algo_1/testing/` (Git-ignored; the tracked Rung Sac bundles there were added deliberately). Do not move them or add new runs there.
 - HCMUT frozen manifests keep old source names, resolved through `experiments/hcmut_feature 4/configs/algo_1_relocation.json`. Update that file when changing a module HCMUT uses.
 
