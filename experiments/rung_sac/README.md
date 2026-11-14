@@ -99,4 +99,4 @@ $run = 'experiments/rung_sac/runs/localization/crop_retrieval/run'
 .venv312/Scripts/python.exe -B -m experiments.rung_sac.evaluate_retrieval --run $run --gallery $gallery --registration "$reg/registration.csv"
 ```
 
-Mỗi lệnh in ra thư mục lượt chạy của nó; dùng đường dẫn đó cho bước sau nếu khác `run`. Thêm `--baseline <lượt cũ>/inference/predictions.jsonl` ở bước 3 để kiểm rằng hàng `cu` lặp lại đúng đỉnh hạng 1 của lượt matching đầu tiên. [Kết quả, cách chấm và giới hạn](CROP_RETRIEVAL.md)
+Mỗi lệnh in ra thư mục lượt chạy của nó; dùng đường dẫn đó cho bước sau nếu khác `run`. Thêm `--baseline <lượt cũ>/inference/predictions.jsonl` ở bước 3 để kiểm rằng hàng `legacy` lặp lại đúng đỉnh hạng 1 của lượt matching đầu tiên. [Kết quả, cách chấm và giới hạn](CROP_RETRIEVAL.md)

@@ -1,12 +1,12 @@
 """Rank the crop gallery for every Rung Sac query; freeze the scores before any GPS read.
 
 Each method gives a query x crop similarity matrix, larger is better:
-  cu                the first Rung Sac pipeline: EXIF scale, four rotations, one database vertex per crop
-  cap_tot_nhat      Algorithm 1: minus the smallest D_W over all vertex pairs
-  tb5               minus the mean of the five smallest nearest-neighbour distances of the query vertices
-  bo_phieu          query vertices whose nearest crop vertices agree on one translation
-  *_tho             the same three scores against the crop's raw vertices, without CC medoids
-  luoi_day          query vertices slid over the dense map field and compared at the same place
+  legacy       the first Rung Sac pipeline: EXIF scale, four rotations, one database vertex per crop
+  best_pair    Algorithm 1: minus the smallest D_W over all vertex pairs
+  top5_mean    minus the mean of the five smallest nearest-neighbour distances of the query vertices
+  vote         query vertices whose nearest crop vertices agree on one translation
+  *_raw        the same three scores against the crop's raw vertices, without CC medoids
+  dense        query vertices slid over the dense map field and compared at the same place
 The query side always uses its CC medoids.
 """
 
@@ -31,7 +31,7 @@ from experiments.rung_sac.localize_queries import (LAMBDA_A, LAMBDA_G, QUERY_COU
 from experiments.rung_sac.register_queries import PROTOCOL
 
 TAU = PROTOCOL['tau_s_px']
-METHODS = ('cu', 'cap_tot_nhat', 'tb5', 'bo_phieu', 'cap_tot_nhat_tho', 'tb5_tho', 'bo_phieu_tho', 'luoi_day')
+METHODS = ('legacy', 'best_pair', 'top5_mean', 'vote', 'best_pair_raw', 'top5_mean_raw', 'vote_raw', 'dense')
 BLOCKS = ('W_geom', 'W_app')
 
 
@@ -148,7 +148,7 @@ def query_sets(row, calibration, config, reference, cache_root):
 
 
 def check_baseline(path, names, crop_ids, scores):
-    """The `cu` row must retrieve the reference vertex that the frozen first run matched."""
+    """The `legacy` row must retrieve the reference vertex that the frozen first run matched."""
     frozen = {}
     for line in path.read_text(encoding='utf-8').splitlines():
         row = json.loads(line)
@@ -156,7 +156,7 @@ def check_baseline(path, names, crop_ids, scores):
             frozen[row['image']] = row['best_pair']['reference_id']
     found = dict(zip(names, crop_ids[scores.argmax(axis=1)].tolist()))
     if found != frozen:
-        raise ValueError('The cu row does not reproduce the frozen top-1 reference vertices')
+        raise ValueError('The legacy row does not reproduce the frozen top-1 reference vertices')
 
 
 def run(args):
@@ -181,16 +181,16 @@ def run(args):
     scores = {method: np.empty((len(names), len(gallery['crop_ids']))) for method in METHODS}
     rows = []
     for number, (name, (query, legacy)) in enumerate(zip(names, prepared)):
-        scores['cu'][number] = legacy
+        scores['legacy'][number] = legacy
         for method, values in zip(METHODS[1:7], vertex_scores(query, gallery, config)):
             scores[method][number] = values
-        scores['luoi_day'][number], best = dense_scores(query, gallery, index, config)
+        scores['dense'][number], best = dense_scores(query, gallery, index, config)
         x, y, cost = best or (None, None, None)
         rows.append(dict(image=name, otsu_threshold=query['threshold'], canopy_hulls=query['hulls'],
                          supported_vertices=len(query['xy']), medoids=int(query['medoid'].sum()),
                          failure=query['failure'], dense_x_work_px=x, dense_y_work_px=y, dense_cost=cost))
     if args.baseline is not None:
-        check_baseline(args.baseline, names, gallery['crop_ids'], scores['cu'])
+        check_baseline(args.baseline, names, gallery['crop_ids'], scores['legacy'])
 
     run_folder = create_run(root)
     inference = run_folder / 'inference'
@@ -219,7 +219,7 @@ def main():
     for key in ('queries', 'reference', 'database', 'gallery', 'calibration'):
         parser.add_argument(f'--{key}', required=True, type=lambda path: Path(path).resolve())
     parser.add_argument('--baseline', type=lambda path: Path(path).resolve(),
-                        help='predictions.jsonl of the first run, to check that the cu row reproduces it')
+                        help='predictions.jsonl of the first run, to check that the legacy row reproduces it')
     try:
         print(f'Frozen crop rankings: {run(parser.parse_args())}')
     except (KeyError, OSError, ValueError, subprocess.CalledProcessError) as exc:
