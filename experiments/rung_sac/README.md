@@ -102,3 +102,5 @@ $run = 'experiments/rung_sac/runs/localization/crop_retrieval/run'
 Mỗi lệnh in ra thư mục lượt chạy của nó; dùng đường dẫn đó cho bước sau nếu khác `run`. Thêm `--baseline <lượt cũ>/inference/predictions.jsonl` ở bước 3 để kiểm rằng hàng `legacy` lặp lại đúng đỉnh hạng 1 của lượt matching đầu tiên. [Kết quả, cách chấm và giới hạn](CROP_RETRIEVAL.md)
 
 Vẽ 217 ảnh nhỏ cùng tâm của chúng (bản đồ tổng quan và 6 trang ảnh, mỗi trang 42 ảnh) bằng `-m experiments.rung_sac.crop_gallery_figures --gallery $gallery --reference "$data/Rung_Sac_demo.png"`. Hình nằm trong lượt mới dưới `experiments/rung_sac/runs/database/crop_gallery_figures/`.
+
+Vẽ mọi query sai ở R(1) (hạng 1 có IoU < 0,5) cho từng cách matching bằng `-m experiments.rung_sac.r1_failure_figures --run $run --gallery $gallery --registration "$reg/registration.csv" --reference "$data/Rung_Sac_demo.png" --queries "$data/Rung_Sac_Demo"`. Kết quả nằm trong `$run/r1_failures/run*/`: mỗi cách một thư mục con, kèm `failures.csv` và `index.md`.
