@@ -25,6 +25,7 @@ Rewritten 2026-11-10 to describe the current layout. Earlier dated sections (202
 - Approved flow (2026-10-16): Lab/Otsu crowns -> 106 convex hulls without EDT -> 171 candidates -> CC medoids tau_s=80 px -> 21 centers -> raw W_geom/W_app, 128D, R=80 px. Matching is outside this approved flow. See `experiments/algo_1/testing/APPROVED_FLOW.json`.
 - Report units, tolerances, failures and limitations. Same-image crops do not establish flight accuracy.
 - Rung Sac default (owner rule, 2026-11-12): every Rung Sac test uses tau_s = 20 px, R = 80 px, lambda_g = 1, lambda_a = 0.5 (reference database `experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac/tau_s_20px_R_80px/run`), unless the owner asks for different values.
+- Rung Sac terms (owner rule, 2026-11-15): "query images" (ảnh query) are the 48 DJI images to localize; "image R" (ảnh R) is the large reference orthomosaic; "crop images" (ảnh crop) are the query-sized windows cut from image R around its Voronoi vertices. Use these names in reports and replies.
 
 ## Layout
 
