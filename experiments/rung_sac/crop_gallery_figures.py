@@ -51,7 +51,7 @@ def run(args):
     length = calibration['px_per_native_px'] * calibration['native_size_wh'][1]
     for center in centers[::20]:  # a few footprints show the crop size without hiding the map
         ax.plot(*rectangle(center, width, length, calibration['angle_ccw_deg']).exterior.xy, color='white', lw=.6)
-    ax.scatter(*centers.T, s=14, c='black', edgecolors='white', linewidths=.7, label=f'Crop centres ({len(centers)} Voronoi vertices)')
+    ax.scatter(*centers.T, s=8, c='red', label=f'Crop centres ({len(centers)} Voronoi vertices)')
     ax.set(title='Crop gallery on the orthomosaic\n(white: every 20th crop footprint)',
            xlabel='x (px, 0.20 m)', ylabel='y (px, 0.20 m)')
     ax.legend(loc='lower left', fontsize=8)
