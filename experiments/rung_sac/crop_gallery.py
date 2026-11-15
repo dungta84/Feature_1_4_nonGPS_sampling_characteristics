@@ -14,26 +14,13 @@ from time import perf_counter
 
 import numpy as np
 from scipy import ndimage as ndi
-from skimage import color, filters
 
 from core.common import paper_example_fields, read_json, write_json
-from gvd_uav.image_io import SegmentationParams
 from experiments.rung_sac.audit_query_support import RADIUS_PX, footprint_mask
-from experiments.rung_sac.build_database import RUNS_ROOT, create_run, descriptor, raw_vertices, select, sha256
+from experiments.rung_sac.build_database import RUNS_ROOT, create_run, descriptor, raw_vertices, select, sha256, valid_otsu
 from experiments.rung_sac.localize_queries import load_reference, write_csv
 from experiments.rung_sac.reference_grid import ANALYSIS_GSD_M, read_reference
 from experiments.rung_sac.register_queries import PROTOCOL
-
-
-def valid_otsu(rgb, valid):
-    """Otsu threshold of segment_rgb's Lab feature, taken from valid pixels only.
-
-    White NoData inside the histogram pulls the threshold down until nearly every
-    valid pixel counts as canopy and the crowns merge into a few large regions.
-    """
-    feature = ndi.gaussian_filter(-color.rgb2lab(rgb.astype(float) / 255)[..., 1],
-                                  SegmentationParams().feature_sigma_m / ANALYSIS_GSD_M)
-    return float(filters.threshold_otsu(feature[valid]))
 
 
 def blocks(points, phi, appearance, edges):

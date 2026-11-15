@@ -12,6 +12,8 @@ from pathlib import Path
 from time import perf_counter
 
 import numpy as np
+from scipy import ndimage as ndi
+from skimage import color, filters
 
 from core.common import descriptor_config, new_run_path, paper_example_fields, read_json, write_json
 from gvd_uav import _gvd_engine, canopy_regions, image_io
@@ -85,6 +87,17 @@ def write_locations(path, grid, arrays):
     return float(delta)
 
 
+def valid_otsu(rgb, valid):
+    """Otsu threshold of segment_rgb's Lab feature, taken from valid pixels only.
+
+    White NoData inside the histogram pulls the threshold down until nearly every
+    valid pixel counts as canopy and the crowns merge into a few large regions.
+    """
+    feature = ndi.gaussian_filter(-color.rgb2lab(rgb.astype(float) / 255)[..., 1],
+                                  SegmentationParams().feature_sigma_m / ANALYSIS_GSD_M)
+    return float(filters.threshold_otsu(feature[valid]))
+
+
 def raw_vertices(image_hash, rgb, valid, cache_root, veg_threshold=None):
     """Canopy hulls and validated raw GVD vertices: the stage that tau_s and R do not affect.
 
@@ -143,7 +156,7 @@ def select(checked, valid, config):
     return supported, rejected, clusters, assignments
 
 
-def build(reference, config_path, runs_root=RUNS_ROOT):
+def build(reference, config_path, runs_root=RUNS_ROOT, use_valid_otsu=False):
     started = perf_counter()
     config, name = load_config(config_path)
     image_hash = sha256(reference)
@@ -152,7 +165,8 @@ def build(reference, config_path, runs_root=RUNS_ROOT):
         raise ValueError('No opaque pixels in the reference analysis grid')
     print(f'Analysis grid: {grid.analysis_size_wh}; {valid.sum():,} valid pixels', flush=True)
 
-    checked, passes, hull_count, reused = raw_vertices(image_hash, rgb, valid, runs_root / 'raw_vertices')
+    threshold = valid_otsu(rgb, valid) if use_valid_otsu else None
+    checked, passes, hull_count, reused = raw_vertices(image_hash, rgb, valid, runs_root / 'raw_vertices', threshold)
     print(f'Found {len(checked):,} raw vertices; checking descriptor support', flush=True)
 
     edges = config['ring_edges_px']
@@ -176,7 +190,7 @@ def build(reference, config_path, runs_root=RUNS_ROOT):
     if image_hash != sha256(reference):
         raise ValueError('Reference changed while building the database')
 
-    run = create_run(runs_root / name)
+    run = create_run(runs_root / (name + ('_valid_otsu' if use_valid_otsu else '')))
     folder = run / 'database'
     arrays, metadata = database.write_database(
         folder, dict(candidate_ids=np.array([row['index'] for row in retained]),
@@ -193,7 +207,7 @@ def build(reference, config_path, runs_root=RUNS_ROOT):
     report = dict(status='ready', reference=reference.name, source_sha256=image_hash,
                   config=config, analysis_gsd_nominal_m=ANALYSIS_GSD_M, grid=asdict(grid), crs='EPSG:4326',
                   valid_analysis_pixel_count=int(valid.sum()), grid_steps_px=GRID_STEPS_PX, passes=passes,
-                  canopy_hull_count=hull_count, raw_vertex_count=len(checked), raw_vertices_reused=reused,
+                  veg_threshold=threshold, canopy_hull_count=hull_count, raw_vertex_count=len(checked), raw_vertices_reused=reused,
                   supported_vertex_count=len(supported), support_rejections=dict(rejected),
                   cluster_count=len(clusters), chained_cluster_count=sum(c['chained_beyond_threshold'] for c in clusters),
                   largest_cluster_size=max(c['size'] for c in clusters),
@@ -211,9 +225,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--reference', required=True, type=Path)
     parser.add_argument('--config', required=True, type=Path)
+    parser.add_argument('--valid-otsu', action='store_true',
+                        help='take the Otsu threshold from valid pixels only, as for the queries and crops')
     args = parser.parse_args()
     try:
-        build(args.reference.resolve(), args.config.resolve())
+        build(args.reference.resolve(), args.config.resolve(), use_valid_otsu=args.valid_otsu)
     except (OSError, ValueError) as exc:
         parser.exit(2, f'Build failed: {exc}\n')
 

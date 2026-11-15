@@ -104,3 +104,14 @@ Mỗi lệnh in ra thư mục lượt chạy của nó; dùng đường dẫn đ
 Vẽ 217 ảnh nhỏ cùng tâm của chúng (bản đồ tổng quan và 6 trang ảnh, mỗi trang 42 ảnh) bằng `-m experiments.rung_sac.crop_gallery_figures --gallery $gallery --reference "$data/Rung_Sac_demo.png"`. Hình nằm trong lượt mới dưới `experiments/rung_sac/runs/database/crop_gallery_figures/`.
 
 Vẽ mọi query sai ở R(1) (hạng 1 có IoU < 0,5) cho từng cách matching bằng `-m experiments.rung_sac.r1_failure_figures --run $run --gallery $gallery --registration "$reg/registration.csv" --reference "$data/Rung_Sac_demo.png" --queries "$data/Rung_Sac_Demo"`. Kết quả nằm trong `$run/r1_failures/run*/`: mỗi cách một thư mục con, kèm `failures.csv` và `index.md`.
+
+## Algorithm 1: ảnh query so với database ảnh R
+
+Build database ảnh R với Otsu trên pixel hợp lệ (`--valid-otsu`, ghi vào `runs/database/tau_s_20px_R_80px_valid_otsu/`), rồi so đỉnh ảnh query với toàn bộ database và chấm theo IoU:
+
+```powershell
+.venv312/Scripts/python.exe -B -m experiments.rung_sac.build_database --reference "$data/Rung_Sac_demo.png" --config experiments/rung_sac/tau_s_20px_R_80px/config.json --valid-otsu
+.venv312/Scripts/python.exe -B -m experiments.rung_sac.algo1_retrieval --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png" --database experiments/rung_sac/runs/database/tau_s_20px_R_80px_valid_otsu/run --calibration "$reg/calibration.json" --registration "$reg/registration.csv"
+```
+
+[Kết quả và giới hạn](ALGO1_RETRIEVAL.md)
