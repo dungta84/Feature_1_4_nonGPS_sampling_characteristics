@@ -168,11 +168,11 @@ Các lượt chạy nằm dưới `experiments/rung_sac/runs/` (Git bỏ qua):
 | Step | Folder | Main files |
 |---|---|---|
 | Registration | `localization/query_registration/run/` | `registration.csv`, `calibration.json` |
-| Gallery | `database/crop_gallery_tau_s_20px_R_80px/run/` | `gallery.npz`, `gallery.csv`, `summary.json` |
-| Matching | `localization/crop_retrieval/run_2/` | `inference/similarity.npz`, `inference/queries.csv`, `prediction_manifest.json` |
-| Scoring | `localization/crop_retrieval/run_2/evaluation/run/` | `metrics.json`, `per_query.csv`, `report.md`, `curves.png` |
+| Gallery | `old_otsu/database/crop_gallery_tau_s_20px_R_80px/run/` | `gallery.npz`, `gallery.csv`, `summary.json` |
+| Matching | `old_otsu/localization/crop_retrieval/run_2/` | `inference/similarity.npz`, `inference/queries.csv`, `prediction_manifest.json` |
+| Scoring | `old_otsu/localization/crop_retrieval/run_2/evaluation/run/` | `metrics.json`, `per_query.csv`, `report.md`, `curves.png` |
 
-Lượt `localization/crop_retrieval/run/` là lượt matching đầu tiên, cùng số liệu nhưng dùng tên cách matching và nhãn tiếng Việt; nó được giữ nguyên.
+Lượt `old_otsu/localization/crop_retrieval/run/` là lượt matching đầu tiên, cùng số liệu nhưng dùng tên cách matching và nhãn tiếng Việt; nó được giữ nguyên.
 
 ## 8. Việc để sau
 

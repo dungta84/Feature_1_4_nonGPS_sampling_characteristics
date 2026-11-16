@@ -17,4 +17,4 @@ Nhận xét: cặp đỉnh top-1 gần như luôn đúng chỗ (47/48 trong 5 m)
 
 Giới hạn: database dựng từ chính orthomosaic mà 48 ảnh query nhiều khả năng đã tạo ra; hiệu chỉnh và vùng thật dùng so khớp NCC có GPS khoanh vùng; chưa có chuyến bay độc lập.
 
-Lượt chạy: `runs/localization/algo1_retrieval/run_3` (database mới) và `run_4` (database cũ). `run` và `run_2` là cùng phép chạy trước khi thêm chỉ số khung suy ra.
+Lượt chạy: `runs/localization/algo1_retrieval/run_3` (database mới) và `runs/old_otsu/localization/algo1_retrieval/run_4` (database cũ). `run` và `runs/old_otsu/localization/algo1_retrieval/run_2` là cùng phép chạy trước khi thêm chỉ số khung suy ra.
