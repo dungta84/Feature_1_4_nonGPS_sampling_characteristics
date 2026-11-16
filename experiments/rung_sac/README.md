@@ -137,3 +137,5 @@ Cắt ảnh R thành 24 ảnh nhỏ cỡ ảnh query, một ảnh mỗi hàng, b
 Chạy lại 48 ảnh query trên database Otsu mới theo cách tính sai số mét của pipeline đầu tiên, thêm hai cách đặt vị trí sau hiệu chỉnh (đỉnh database, tâm ảnh ước lượng): [VERTEX_LOCALIZATION.md](VERTEX_LOCALIZATION.md).
 
 Thay góc và tỉ lệ hiệu chỉnh có GPS bằng flight yaw, gimbal yaw và vùng phủ từ EXIF (`exif_calibration`): [EXIF_CALIBRATION.md](EXIF_CALIBRATION.md).
+
+Định vị không dùng GPS: góc từ la bàn (flight yaw) và dò 15 tỉ lệ khi matching (`scale_search`): [SCALE_SEARCH.md](SCALE_SEARCH.md).
