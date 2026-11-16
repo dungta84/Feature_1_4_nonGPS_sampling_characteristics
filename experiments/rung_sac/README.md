@@ -129,3 +129,7 @@ Ngày 2026-11-16 database mặc định đổi sang `runs/database/tau_s_20px_R_
 Cũng ngày 2026-11-16, các script của pipeline định vị đầu tiên (bốn góc, vùng phủ theo EXIF) được chuyển vào [old_pipeline/](old_pipeline/README.md); chạy chúng bằng `-m experiments.rung_sac.old_pipeline.<module>`. Hàm dùng chung nằm trong `common.py`.
 
 Gallery 275 ảnh nhỏ trên database Otsu mới đã cắt nhưng chưa chạy matching; hướng này tạm dừng ngày 2026-11-16: [CROP_GALLERY_VALID_OTSU.md](CROP_GALLERY_VALID_OTSU.md).
+
+## Lưới ảnh nhỏ hướng Bắc (2026-11-16)
+
+Cắt ảnh R thành 24 ảnh nhỏ cỡ ảnh query, một ảnh mỗi hàng, bước 152 px, rồi matching 48 ảnh query với chúng (`tile_gallery`, `tile_retrieval`). Kết quả, lệnh chạy và output: [TILE_RETRIEVAL.md](TILE_RETRIEVAL.md).

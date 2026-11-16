@@ -20,15 +20,15 @@ from experiments.rung_sac.reference_grid import read_reference
 PER_SHEET = (6, 7)  # rows, columns of crops on one contact sheet
 
 
-def draw_crop(ax, rgb, mask, ident, xy, medoid):
+def draw_crop(ax, rgb, mask, ident, xy, medoid, size=1):
     h, w = rgb.shape[:2]
     ax.imshow(rgb)
     # White inside the frame is outside the orthomosaic strip, not part of the crop.
     ax.contour(mask, levels=[.5], colors='black', linewidths=.6)
     # Vertex positions are pixels from the crop centre, x east and y north.
     cols, rows = w / 2 + xy[:, 0], h / 2 - xy[:, 1]
-    ax.scatter(cols[~medoid], rows[~medoid], s=3, c='#7fdbff', lw=0)
-    ax.scatter(cols[medoid], rows[medoid], s=10, c='#ffdc00', edgecolors='black', linewidths=.3)
+    ax.scatter(cols[~medoid], rows[~medoid], s=3 * size, c='#7fdbff', edgecolors='black', linewidths=.3 * (size > 1))
+    ax.scatter(cols[medoid], rows[medoid], s=10 * size, c='#ffdc00', edgecolors='black', linewidths=.3 * size ** .5)
     ax.plot(w / 2, h / 2, marker='+', ms=12, mew=2, color='red')
     ax.set_title(f'crop {ident}', fontsize=8)
     ax.axis('off')
