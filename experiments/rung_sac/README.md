@@ -135,3 +135,5 @@ Gallery 275 ảnh nhỏ trên database Otsu mới đã cắt nhưng chưa chạy
 Cắt ảnh R thành 24 ảnh nhỏ cỡ ảnh query, một ảnh mỗi hàng, bước 152 px, rồi matching 48 ảnh query với chúng (`tile_gallery`, `tile_retrieval`). Kết quả, lệnh chạy và output: [TILE_RETRIEVAL.md](TILE_RETRIEVAL.md).
 
 Chạy lại 48 ảnh query trên database Otsu mới theo cách tính sai số mét của pipeline đầu tiên, thêm hai cách đặt vị trí sau hiệu chỉnh (đỉnh database, tâm ảnh ước lượng): [VERTEX_LOCALIZATION.md](VERTEX_LOCALIZATION.md).
+
+Thay góc và tỉ lệ hiệu chỉnh có GPS bằng flight yaw, gimbal yaw và vùng phủ từ EXIF (`exif_calibration`): [EXIF_CALIBRATION.md](EXIF_CALIBRATION.md).
