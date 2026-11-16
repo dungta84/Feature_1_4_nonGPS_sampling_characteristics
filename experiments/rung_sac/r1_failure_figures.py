@@ -21,7 +21,7 @@ from experiments.rung_sac.crop_gallery import crop_windows, load_gallery
 from experiments.rung_sac.crop_gallery_figures import draw_crop
 from experiments.rung_sac.crop_retrieval import BLOCKS, METHODS, distances
 from experiments.rung_sac.evaluate_retrieval import LABELS, THRESHOLDS, iou, rectangle
-from experiments.rung_sac.localize_queries import read_csv, write_csv
+from experiments.rung_sac.common import read_csv, write_csv
 from experiments.rung_sac.reference_grid import ANALYSIS_GSD_M, read_reference
 
 VERTEX_METHODS = {'best_pair', 'top5_mean', 'vote', 'best_pair_raw', 'top5_mean_raw', 'vote_raw'}

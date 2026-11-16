@@ -18,8 +18,7 @@ from skimage.transform import rescale, rotate
 from core.common import read_json, write_json
 from experiments.rung_sac.audit_query_support import load_query, read_metadata
 from experiments.rung_sac.build_database import create_run, sha256
-from experiments.rung_sac.evaluate_localization import gps_positions
-from experiments.rung_sac.localize_queries import QUERY_COUNT, RUNS_ROOT, write_csv
+from experiments.rung_sac.common import QUERY_COUNT, RUNS_ROOT, gps_positions, write_csv
 from experiments.rung_sac.reference_grid import ANALYSIS_GSD_M, read_reference
 
 PROTOCOL = read_json(Path(__file__).with_name('crop_retrieval.json'))

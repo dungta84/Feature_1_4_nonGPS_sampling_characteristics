@@ -14,8 +14,8 @@ from PIL import Image
 
 from core.common import write_json
 from experiments.rung_sac.build_database import create_run, sha256
-from experiments.rung_sac.evaluate_localization import gps_positions, local_distance_m, prediction_rows, statistics
-from experiments.rung_sac.localize_queries import ANGLES, read_csv, write_csv
+from experiments.rung_sac.old_pipeline.evaluate_localization import gps_positions, local_distance_m, prediction_rows, statistics
+from experiments.rung_sac.old_pipeline.localize_queries import ANGLES, read_csv, write_csv
 from experiments.rung_sac.reference_grid import read_reference
 
 

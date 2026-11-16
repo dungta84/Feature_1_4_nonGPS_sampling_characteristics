@@ -5,9 +5,9 @@ import numpy as np
 import pytest
 
 from core.common import descriptor_config
-from experiments.rung_sac import evaluate_localization as evaluation
-from experiments.rung_sac import localize_queries as inference
-from experiments.rung_sac.plot_query_footprints import place_footprint
+from experiments.rung_sac.old_pipeline import evaluate_localization as evaluation
+from experiments.rung_sac.old_pipeline import localize_queries as inference
+from experiments.rung_sac.old_pipeline.plot_query_footprints import place_footprint
 
 
 @pytest.mark.parametrize('angle, expected', [

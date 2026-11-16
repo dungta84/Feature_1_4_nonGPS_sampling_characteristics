@@ -34,33 +34,33 @@ Git lưu mã, cấu hình, báo cáo và bản chụp output Rừng Sác đã xu
 
 ## Matching và đánh giá 48 query
 
-Giao thức [`localization_R80.json`](localization_R80.json) dùng hai cặp đồng ngưỡng 20 và 40 px, bốn góc xoay và `R = 80 px`. Chạy từ gốc repo sau khi có hai database và CSV audit.
+Giao thức [`localization_R80.json`](old_pipeline/localization_R80.json) dùng hai cặp đồng ngưỡng 20 và 40 px, bốn góc xoay và `R = 80 px`. Chạy từ gốc repo sau khi có hai database và CSV audit.
 
 ```powershell
 $data = '../Dataset/Rung_Sac'
 $refs = 'experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac'
-.venv312/Scripts/python.exe -B -m experiments.rung_sac.localize_queries --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png" --db20 "$refs/tau_s_20px_R_80px/run" --db40 "$refs/tau_s_40px_R_80px/run" --audit "$refs/query_support_R_80px/run/query_support.csv"
+.venv312/Scripts/python.exe -B -m experiments.rung_sac.old_pipeline.localize_queries --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png" --db20 "$refs/tau_s_20px_R_80px/run" --db40 "$refs/tau_s_40px_R_80px/run" --audit "$refs/query_support_R_80px/run/query_support.csv"
 ```
 
 Dùng đường dẫn `Frozen predictions` mà lệnh trên in ra. Bước tiếp theo kiểm tra hash dự đoán rồi mới đọc GPS vị trí.
 
 ```powershell
 $run = 'experiments/algo_1/testing/08_localization/runs/trials/rung_sac/run'
-.venv312/Scripts/python.exe -B -m experiments.rung_sac.evaluate_localization --run $run --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png" --dem "$data/Rung_Sac_demo_DEM.png"
+.venv312/Scripts/python.exe -B -m experiments.rung_sac.old_pipeline.evaluate_localization --run $run --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png" --dem "$data/Rung_Sac_demo_DEM.png"
 ```
 
 [Báo cáo matching 48 query](old_otsu/LOCALIZATION_R80.md)
 
-Quét tỉ lệ λa / λg với cùng tham số (`--db20`, `--db40`, `--queries`, `--reference`; thêm `--baseline $run/evaluation/run/per_query.csv` để kiểm r = 0,5) bằng `-m experiments.rung_sac.lambda_sweep`. [Kết quả quét trọng số](old_otsu/LAMBDA_SWEEP.md)
+Quét tỉ lệ λa / λg với cùng tham số (`--db20`, `--db40`, `--queries`, `--reference`; thêm `--baseline $run/evaluation/run/per_query.csv` để kiểm r = 0,5) bằng `-m experiments.rung_sac.old_pipeline.lambda_sweep`. [Kết quả quét trọng số](old_otsu/LAMBDA_SWEEP.md)
 
-Vẽ cặp query–tham chiếu của một số query dưới sáu cặp (λg, λa) của bảng so sánh bằng `-m experiments.rung_sac.lambda_query_figures` (`--queries`, `--reference`, `--db20`, `--run $run`, tùy chọn `--images DJI_0287 ...`). Hình và `summary.csv` nằm trong lượt mới dưới `lambda_query_figures/`. Script đọc GPS để ghi sai số lên tiêu đề hình.
+Vẽ cặp query–tham chiếu của một số query dưới sáu cặp (λg, λa) của bảng so sánh bằng `-m experiments.rung_sac.old_pipeline.lambda_query_figures` (`--queries`, `--reference`, `--db20`, `--run $run`, tùy chọn `--images DJI_0287 ...`). Hình và `summary.csv` nằm trong lượt mới dưới `lambda_query_figures/`. Script đọc GPS để ghi sai số lên tiêu đề hình.
 
 ## Phác thảo vùng phủ query trên orthomosaic
 
 Dùng lại cặp top 1, hướng xoay và tỉ lệ query đã lưu để đặt bốn góc ảnh lên orthomosaic. Bước này chấm khoảng cách từ tâm khung dự đoán đến GPS camera. Các khung và bảng sai số nằm trong lượt mới dưới `$run/footprints/`.
 
 ```powershell
-.venv312/Scripts/python.exe -B -m experiments.rung_sac.plot_query_footprints --run $run --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png"
+.venv312/Scripts/python.exe -B -m experiments.rung_sac.old_pipeline.plot_query_footprints --run $run --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png"
 ```
 
 [Kết quả phác thảo và sai số tâm](old_otsu/FOOTPRINT_R80.md)
@@ -72,7 +72,7 @@ Dùng [config riêng](tau_s_20px_R_60px/config.json). Database và dự đoán �
 ```powershell
 $profile = 'experiments/rung_sac/tau_s_20px_R_60px/config.json'
 .venv312/Scripts/python.exe -B -m experiments.rung_sac.build_database --reference "$data/Rung_Sac_demo.png" --config $profile
-.venv312/Scripts/python.exe -B -m experiments.rung_sac.localize_queries --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png" --profile $profile --database "$refs/tau_s_20px_R_60px/run" --audit "$refs/query_support_R_80px/run/query_support.csv"
+.venv312/Scripts/python.exe -B -m experiments.rung_sac.old_pipeline.localize_queries --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png" --profile $profile --database "$refs/tau_s_20px_R_60px/run" --audit "$refs/query_support_R_80px/run/query_support.csv"
 ```
 
 Đặt `$run` theo đường dẫn `Frozen predictions` vừa in ra, rồi dùng hai lệnh đánh giá và phác thảo ở trên. Khi build lại database, dùng đường dẫn lượt mới mà lệnh build in ra cho `--database`. [So sánh 60 px và 80 px](old_otsu/tau_s_20px_R_60px/REPORT.md)
@@ -125,3 +125,5 @@ Vẽ đĩa descriptor (bán kính R) quanh mọi đỉnh của một database tr
 ## Output dùng ngưỡng Otsu cũ
 
 Ngày 2026-11-16 database mặc định đổi sang `runs/database/tau_s_20px_R_80px_valid_otsu/run`. Các báo cáo dựng trên Otsu cũ được chuyển vào [old_otsu/](old_otsu/README.md), và mọi lượt chạy dưới `runs/` phụ thuộc ngưỡng Otsu tính trên cả ảnh R (gồm pixel NoData, ngưỡng 6,94) được chuyển vào `runs/old_otsu/`, giữ nguyên cấu trúc thư mục: database `tau_s_20px_R_20px` và `tau_s_20px_R_80px`, gallery 217 ảnh nhỏ và hình của nó, `crop_retrieval`, `lambda_sweep`, `lambda_query_figures`, `localization/tau_s_20px_R_20px`, `algo1_retrieval/run_2` và `run_4`, các hình `reference_descriptor_regions` trừ `run_4`. Ở lại `runs/`: database `tau_s_20px_R_80px_valid_otsu`, `algo1_retrieval/run` và `run_3`, `query_registration`, `otsu_comparison`, cache `database/raw_vertices`. Các lượt cũ dưới `experiments/algo_1/testing/` không chuyển. Lệnh ở trên tạo lượt mới tại chỗ cũ.
+
+Cũng ngày 2026-11-16, các script của pipeline định vị đầu tiên (bốn góc, vùng phủ theo EXIF) được chuyển vào [old_pipeline/](old_pipeline/README.md); chạy chúng bằng `-m experiments.rung_sac.old_pipeline.<module>`. Hàm dùng chung nằm trong `common.py`.

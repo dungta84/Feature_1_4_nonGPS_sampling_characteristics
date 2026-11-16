@@ -13,7 +13,7 @@ import numpy as np
 from PIL import Image
 
 from experiments.rung_sac.build_database import create_run
-from experiments.rung_sac.evaluate_localization import local_distance_m
+from experiments.rung_sac.old_pipeline.evaluate_localization import local_distance_m
 from experiments.rung_sac.reference_grid import read_reference
 
 

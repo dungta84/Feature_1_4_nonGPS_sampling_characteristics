@@ -18,7 +18,7 @@ from scipy import ndimage as ndi
 from core.common import paper_example_fields, read_json, write_json
 from experiments.rung_sac.audit_query_support import RADIUS_PX, footprint_mask
 from experiments.rung_sac.build_database import RUNS_ROOT, create_run, descriptor, raw_vertices, select, sha256, valid_otsu
-from experiments.rung_sac.localize_queries import load_reference, write_csv
+from experiments.rung_sac.common import load_reference, write_csv
 from experiments.rung_sac.reference_grid import ANALYSIS_GSD_M, read_reference
 from experiments.rung_sac.register_queries import PROTOCOL
 

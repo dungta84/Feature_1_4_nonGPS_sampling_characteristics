@@ -26,8 +26,9 @@ from core.matching import weighted_distances
 from experiments.rung_sac.audit_query_support import load_query, prepare_query, read_metadata
 from experiments.rung_sac.build_database import create_run, sha256
 from experiments.rung_sac.crop_gallery import describe_image, load_gallery
-from experiments.rung_sac.localize_queries import (LAMBDA_A, LAMBDA_G, QUERY_COUNT, RUNS_ROOT,
-                                                   describe_orientations, load_reference, verify_freeze, write_csv)
+from experiments.rung_sac.common import LAMBDA_A, LAMBDA_G, QUERY_COUNT, RUNS_ROOT, load_reference, verify_freeze, write_csv
+# The `legacy` row reproduces the first pipeline, so it reuses that pipeline's query description.
+from experiments.rung_sac.old_pipeline.localize_queries import describe_orientations
 from experiments.rung_sac.register_queries import PROTOCOL
 
 TAU = PROTOCOL['tau_s_px']

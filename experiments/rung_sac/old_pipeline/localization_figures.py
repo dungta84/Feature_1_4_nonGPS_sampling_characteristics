@@ -7,7 +7,7 @@ from matplotlib.patches import Circle
 import numpy as np
 from PIL import Image
 
-from experiments.rung_sac.localize_queries import read_csv
+from experiments.rung_sac.old_pipeline.localize_queries import read_csv
 
 
 COLORS = {20: '#087d79', 40: '#b84d27'}

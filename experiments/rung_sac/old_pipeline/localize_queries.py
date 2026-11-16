@@ -17,6 +17,7 @@ from core.common import descriptor_config, paper_example_fields, read_json, writ
 from experiments.rung_sac.audit_query_support import RADIUS_PX, prepare_query, read_metadata
 from experiments.rung_sac.build_database import KERNEL_ROOT, MODULES, ROOT, create_run, database, load_config, sha256
 from experiments.rung_sac.build_database import descriptor, selection
+from experiments.rung_sac.common import RUNS_ROOT, load_reference, read_csv, verify_freeze, write_csv
 from experiments.rung_sac.reference_grid import ANALYSIS_GSD_M, ReferenceGrid
 
 
@@ -27,22 +28,9 @@ LAMBDA_G, LAMBDA_A, TOP_K = PROTOCOL['lambda_geom'], PROTOCOL['lambda_app'], PRO
 QUERY_COUNT = PROTOCOL['query_count']
 if PROTOCOL['radius_px'] != RADIUS_PX:
     raise ValueError('Localization protocol radius differs from the query support radius')
-RUNS_ROOT = ROOT / 'experiments/rung_sac/runs/localization'
 matching = import_module(f'{KERNEL_ROOT}.matching')
 MATCH_FIELDS = ('rank', 'angle_ccw_deg', 'query_id', 'reference_id', 'distance', 'minimum_tie')
 CANDIDATE_FIELDS = ('angle_ccw_deg', 'candidate_id', 'x_work_ll_px', 'y_work_ll_px', 'all_zero')
-
-
-def write_csv(path, rows, fields):
-    with path.open('x', newline='', encoding='utf-8') as stream:
-        writer = csv.DictWriter(stream, fieldnames=fields)
-        writer.writeheader()
-        writer.writerows(rows)
-
-
-def read_csv(path):
-    with path.open(newline='', encoding='utf-8') as stream:
-        return list(csv.DictReader(stream))
 
 
 def rotate_query(rgb, centers, angle):
@@ -178,42 +166,6 @@ def process_query(metadata, refs, folder, audit):
     elapsed = perf_counter() - start
     return [save_prediction(target / f'tau_{tau}px', base, tau, elapsed, results[tau], refs[tau], failure, counts)
             for tau in refs]
-
-
-def load_reference(run, tau, source_hash, radius=RADIUS_PX):
-    summary = read_json(run / 'summary.json')
-    config = descriptor_config(tau, radius)
-    if (summary['status'] != 'ready' or summary['source_sha256'] != source_hash
-            or summary['config'] != config
-            or any(sha256(run / name) != value for name, value in summary['artifact_sha256'].items())):
-        raise ValueError(f'Reference database does not match the verified tau={tau} run')
-    arrays, meta = database.load_database(run / 'database', expected_config=config)
-    if meta['count'] != summary['descriptor_count'] or meta['source_sha256'] != source_hash:
-        raise ValueError(f'Reference database metadata disagrees with summary for tau={tau}')
-    grid = ReferenceGrid(**summary['grid'])
-    native = grid.analysis_to_native(arrays['centers_px'])
-    lon_lat = grid.native_to_lon_lat(native)
-    rows = read_csv(run / 'candidate_coordinates.csv')
-    if ([int(row['candidate_id']) for row in rows] != arrays['candidate_ids'].tolist()
-            or not np.array_equal(native, [[float(row[k]) for k in ('native_col_px', 'native_row_px')] for row in rows])
-            or not np.array_equal(lon_lat, [[float(row[k]) for k in ('longitude_deg', 'latitude_deg')] for row in rows])):
-        raise ValueError(f'Reference coordinate table disagrees with tau={tau} database')
-    geo = {
-        int(ident): dict(reference_id=int(ident), work_ll_px=center.tolist(),
-                         orthomosaic_ul_px=xy.tolist(), wgs84_lon_lat=coord.tolist())
-        for ident, center, xy, coord in zip(arrays['candidate_ids'], arrays['centers_px'], native, lon_lat)
-    }
-    return (arrays, config, geo), summary
-
-
-def verify_freeze(run):
-    manifest = read_json(run / 'prediction_manifest.json')
-    inference = run / 'inference'
-    artifacts = {path.relative_to(inference).as_posix(): sha256(path)
-                 for path in inference.rglob('*') if path.is_file()}
-    if manifest['artifacts'] != artifacts or manifest['query_count'] != QUERY_COUNT:
-        raise ValueError('Frozen inference files or query count disagree with the manifest')
-    return manifest
 
 
 def infer(args):

@@ -11,7 +11,7 @@ from skimage.transform import rescale, rotate
 from core.common import descriptor_config
 from gvd_uav.image_io import SegmentationParams, segment_rgb
 from experiments.rung_sac import crop_gallery, crop_retrieval, evaluate_retrieval
-from experiments.rung_sac import localize_queries as inference
+from experiments.rung_sac import common as inference
 from experiments.rung_sac.audit_query_support import footprint_mask, load_query
 from experiments.rung_sac.build_database import ROOT
 from experiments.rung_sac.reference_grid import ANALYSIS_GSD_M

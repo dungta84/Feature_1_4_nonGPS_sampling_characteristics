@@ -13,25 +13,12 @@ from PIL import Image
 
 from core.common import read_json, write_json
 from experiments.rung_sac.build_database import create_run, sha256
-from experiments.rung_sac.localization_figures import comparison_figures, position_maps, query_pair
-from experiments.rung_sac.localize_queries import QUERY_COUNT, verify_freeze, write_csv
+from experiments.rung_sac.old_pipeline.localization_figures import comparison_figures, position_maps, query_pair
+from experiments.rung_sac.common import QUERY_COUNT, gps_positions, verify_freeze, write_csv
 from experiments.rung_sac.reference_grid import ReferenceGrid, read_reference
 
 
 statistics = import_module('experiments.hcmut_feature 4.src.m3_metrics').statistics
-
-
-def gps_positions(folder, expected_names):
-    result = subprocess.run(
-        ['exiftool', '-j', '-n', '-G1', '-ext', 'JPG', '-Composite:GPSLongitude',
-         '-Composite:GPSLatitude', str(folder)], check=True, capture_output=True, encoding='utf-8')
-    rows = json.loads(result.stdout)
-    positions = {Path(row['SourceFile']).name: np.array(
-        [row['Composite:GPSLongitude'], row['Composite:GPSLatitude']], dtype=float) for row in rows}
-    if (len(rows) != len(expected_names) or set(positions) != expected_names
-            or any(not np.isfinite(p).all() or (np.abs(p) > [180, 90]).any() for p in positions.values())):
-        raise ValueError('Expected one valid WGS 84 camera GPS position for every frozen query')
-    return positions
 
 
 def local_distance_m(first, second, grid):

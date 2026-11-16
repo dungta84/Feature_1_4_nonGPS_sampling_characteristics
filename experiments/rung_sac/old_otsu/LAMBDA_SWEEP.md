@@ -1,6 +1,6 @@
 # Rừng Sác — quét tỉ lệ trọng số λa / λg của D_W
 
-Chạy ngày 2026-11-12 trên 48 ảnh DJI, R = 80 px, hai database τ_s = 20 px (217 điểm) và 40 px (124 điểm), bốn hướng xoay. Script: [lambda_sweep.py](../lambda_sweep.py).
+Chạy ngày 2026-11-12 trên 48 ảnh DJI, R = 80 px, hai database τ_s = 20 px (217 điểm) và 40 px (124 điểm), bốn hướng xoay. Script: [lambda_sweep.py](../old_pipeline/lambda_sweep.py).
 
 Chỉ tỉ lệ r = λa / λg ảnh hưởng tới argmin D_W. Nhân cả hai trọng số với cùng một hằng số không đổi kết quả, nên giữ λg = 1 và quét r trên 33 giá trị log từ 10⁻⁴ đến 10⁴, thêm r = 0 (chỉ hình học), r = ∞ (chỉ bề ngoài) và r = 0,5 (hiện tại). Descriptor query được tính một lần. Ở r = 0,5 script tái tạo đúng sai số từng ảnh của lượt `08_localization/runs/trials/rung_sac/run` (sai lệch ≤ 1e-6 m).
 

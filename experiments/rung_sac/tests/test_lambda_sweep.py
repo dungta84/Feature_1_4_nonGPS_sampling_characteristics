@@ -1,6 +1,6 @@
 import numpy as np
 
-from experiments.rung_sac import lambda_sweep as sweep
+from experiments.rung_sac.old_pipeline import lambda_sweep as sweep
 
 
 def test_ratio_moves_winner_between_blocks():

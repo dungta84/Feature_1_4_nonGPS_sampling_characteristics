@@ -21,7 +21,7 @@ from core.recall import recall_at_k, sdm_at_k
 from experiments.rung_sac.build_database import create_run, sha256
 from experiments.rung_sac.crop_gallery import load_gallery
 from experiments.rung_sac.crop_retrieval import BLOCKS, METHODS, distances
-from experiments.rung_sac.localize_queries import read_csv, verify_freeze, write_csv
+from experiments.rung_sac.common import read_csv, verify_freeze, write_csv
 from experiments.rung_sac.reference_grid import ANALYSIS_GSD_M
 from experiments.rung_sac.register_queries import PROTOCOL
 

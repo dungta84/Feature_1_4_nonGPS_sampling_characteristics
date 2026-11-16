@@ -23,8 +23,8 @@ from experiments.rung_sac.build_database import create_run, sha256
 from experiments.rung_sac.crop_gallery import describe_image
 from experiments.rung_sac.crop_retrieval import BLOCKS, TAU, distances
 from experiments.rung_sac.evaluate_retrieval import KS, THRESHOLDS, chance_metrics, iou, ranking_metrics, rectangle
-from experiments.rung_sac.localize_queries import (LAMBDA_A, LAMBDA_G, QUERY_COUNT, RUNS_ROOT, load_reference,
-                                                   read_csv, verify_freeze, write_csv)
+from experiments.rung_sac.common import (LAMBDA_A, LAMBDA_G, QUERY_COUNT, RUNS_ROOT, load_reference,
+                                        read_csv, verify_freeze, write_csv)
 from experiments.rung_sac.reference_grid import ANALYSIS_GSD_M
 
 DISTINCT_PX = 100  # 20 m: a new rank must be a different place, not a neighbour of a higher one
