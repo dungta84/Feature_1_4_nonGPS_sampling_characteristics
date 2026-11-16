@@ -1,6 +1,6 @@
 # Rừng Sác — truy xuất ảnh nhỏ tâm đỉnh Voronoi, chấm bằng R(K) và SDM(K)
 
-Chạy ngày 2026-11-12 và 2026-11-13 trên 48 ảnh DJI và orthomosaic Rừng Sác, với `τ_s = 20 px`, `R = 80 px`, trọng số hình học 1 và diện mạo 0,5. Lệnh chạy nằm ở cuối [README](README.md). Theo quy định ngày 2026-11-13, hình và bảng dùng tiếng Anh.
+Chạy ngày 2026-11-12 và 2026-11-13 trên 48 ảnh DJI và orthomosaic Rừng Sác, với `τ_s = 20 px`, `R = 80 px`, trọng số hình học 1 và diện mạo 0,5. Lệnh chạy nằm ở cuối [README](../README.md). Theo quy định ngày 2026-11-13, hình và bảng dùng tiếng Anh.
 
 ## 1. Tóm tắt
 
@@ -26,7 +26,7 @@ Các báo cáo cũ ([BAO_CAO.md](BAO_CAO.md), [EXPERIMENT_SUMMARY.md](EXPERIMENT
 
 ### 3.1. So khớp ảnh: hiệu chỉnh và vùng thật của query
 
-[register_queries.py](register_queries.py) so khớp phần giữa của mỗi query với orthomosaic bằng tương quan chuẩn hóa (NCC), dò tỉ lệ và góc quanh vị trí GPS: dò thô ở 0,4 m/px, rồi dò mịn ở 0,2 m/px với bước 0,01 về tỉ lệ và 0,5° về góc.
+[register_queries.py](../register_queries.py) so khớp phần giữa của mỗi query với orthomosaic bằng tương quan chuẩn hóa (NCC), dò tỉ lệ và góc quanh vị trí GPS: dò thô ở 0,4 m/px, rồi dò mịn ở 0,2 m/px với bước 0,01 về tỉ lệ và 0,5° về góc.
 
 - Cả 48 ảnh so khớp được, NCC từ 0,54 đến 0,84 (trung vị 0,77). Hai giá trị thấp nhất thuộc hai ảnh ở hai đầu tuyến.
 - **Hiệu chỉnh** là trung vị trên 8 ảnh `DJI_0284, 0290, 0296, 0302, 0308, 0314, 0320, 0326`: tỉ lệ 0,775 và góc 190,95°. Bước matching chỉ đọc hai hằng số này.
@@ -35,7 +35,7 @@ Các báo cáo cũ ([BAO_CAO.md](BAO_CAO.md), [EXPERIMENT_SUMMARY.md](EXPERIMENT
 
 ### 3.2. Gallery ảnh nhỏ
 
-[crop_gallery.py](crop_gallery.py) xoay query ở độ phân giải gốc rồi đưa về lưới 0,20 m/px, được canvas 457 × 376 px hướng bắc với mặt nạ hình chữ nhật xoay (122.938 px, khoảng 81 × 61 m). Mỗi ảnh nhỏ là cửa sổ cùng canvas và cùng mặt nạ, đặt tâm tại một đỉnh của database, rồi đi qua đúng các bước của query: Lab/Otsu trên pixel hợp lệ → convex hull → đỉnh GVD → đỉnh có đĩa `R = 80 px` nằm trọn trong vùng hợp lệ → CC medoid `τ_s = 20 px` → descriptor 128D.
+[crop_gallery.py](../crop_gallery.py) xoay query ở độ phân giải gốc rồi đưa về lưới 0,20 m/px, được canvas 457 × 376 px hướng bắc với mặt nạ hình chữ nhật xoay (122.938 px, khoảng 81 × 61 m). Mỗi ảnh nhỏ là cửa sổ cùng canvas và cùng mặt nạ, đặt tâm tại một đỉnh của database, rồi đi qua đúng các bước của query: Lab/Otsu trên pixel hợp lệ → convex hull → đỉnh GVD → đỉnh có đĩa `R = 80 px` nằm trọn trong vùng hợp lệ → CC medoid `τ_s = 20 px` → descriptor 128D.
 
 | Per image, median (min–max) | Crops (217) | Queries (48) |
 |---|---:|---:|
@@ -47,7 +47,7 @@ Các báo cáo cũ ([BAO_CAO.md](BAO_CAO.md), [EXPERIMENT_SUMMARY.md](EXPERIMENT
 
 ### 3.3. Các cách matching
 
-Phía query luôn dùng các đỉnh sau CC medoid. [crop_retrieval.py](crop_retrieval.py) cho mỗi cách một ma trận tương đồng 48 × 217.
+Phía query luôn dùng các đỉnh sau CC medoid. [crop_retrieval.py](../crop_retrieval.py) cho mỗi cách một ma trận tương đồng 48 × 217.
 
 | Method (name in the output files) | Score of a (query, crop) pair |
 |---|---|
@@ -63,7 +63,7 @@ Các cách đã cân nhắc nhưng chưa chạy: đếm cặp láng giềng gầ
 
 ### 3.4. Cách chấm
 
-Chấm theo mét không có nghĩa khi ảnh trả về không chồng lấn với query, nên [evaluate_retrieval.py](evaluate_retrieval.py) chấm theo độ chồng lấn:
+Chấm theo mét không có nghĩa khi ảnh trả về không chồng lấn với query, nên [evaluate_retrieval.py](../evaluate_retrieval.py) chấm theo độ chồng lấn:
 
 - **IoU** giữa hình chữ nhật của ảnh nhỏ và vùng thật của query. Mỗi query có 2–15 ảnh nhỏ với IoU ≥ 0,5 (trung vị 7).
 - **R(K)**: tỉ lệ query có ít nhất một ảnh nhỏ đúng trong top-K.

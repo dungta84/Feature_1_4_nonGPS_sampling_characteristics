@@ -16,8 +16,8 @@ Các đường dẫn dưới đây tính từ `experiments/algo_1/testing/06_des
 
 | Cặp tham số | Lượt chạy | SHA-256 của `reference_descriptors.npz` |
 |---|---|---|
-| [τ_s = 20 px, R = 80 px](tau_s_20px_R_80px/config.json) | `tau_s_20px_R_80px/run/` | `6e2fa79549792945214944b76383913297bb2545d3344349b32439696069234f` |
-| [τ_s = 40 px, R = 80 px](tau_s_40px_R_80px/config.json) | `tau_s_40px_R_80px/run/` | `6f1cf73fb8d539b069cff9ef86580ee19d40ac375299f5a4c963ca553f746b46` |
+| [τ_s = 20 px, R = 80 px](../tau_s_20px_R_80px/config.json) | `tau_s_20px_R_80px/run/` | `6e2fa79549792945214944b76383913297bb2545d3344349b32439696069234f` |
+| [τ_s = 40 px, R = 80 px](../tau_s_40px_R_80px/config.json) | `tau_s_40px_R_80px/run/` | `6f1cf73fb8d539b069cff9ef86580ee19d40ac375299f5a4c963ca553f746b46` |
 | [τ_s = R = 80 px](tau_s_80px_R_80px/REPORT.md) | `tau_s_80px_R_80px/run_2/` | `7f970df93e88aa67cf03a0b7d5115c2ae661b79ff653d7dd0037c17ceaae2f6c` |
 
 Hình phân bố điểm và thống kê độ phủ nằm trong `compare_tau_s_R_80px/run/`.

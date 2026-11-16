@@ -1,6 +1,6 @@
 # Rừng Sác — database tham chiếu Feature 4
 
-Mỗi cặp tham số có một thư mục riêng. `tau_s_px` là ngưỡng nối hai ứng viên khi gom cụm CC medoid. `radius_px` là bán kính tính descriptor quanh điểm đại diện. Cả hai tính theo **pixel trên lưới làm việc khoảng 0,20 m/pixel**. Cặp [`tau_s_80px_R_80px`](tau_s_80px_R_80px/) tương đương khoảng 16 m cho mỗi tham số. [Báo cáo lượt 80 px](tau_s_80px_R_80px/REPORT.md)
+Mỗi cặp tham số có một thư mục riêng. `tau_s_px` là ngưỡng nối hai ứng viên khi gom cụm CC medoid. `radius_px` là bán kính tính descriptor quanh điểm đại diện. Cả hai tính theo **pixel trên lưới làm việc khoảng 0,20 m/pixel**. Cặp [`tau_s_80px_R_80px`](tau_s_80px_R_80px/) tương đương khoảng 16 m cho mỗi tham số. [Báo cáo lượt 80 px](old_otsu/tau_s_80px_R_80px/REPORT.md)
 
 ## Build
 
@@ -10,7 +10,7 @@ Chạy từ gốc repo bằng môi trường Python 3.12 của dự án. Đổi 
 .venv312/Scripts/python.exe -B -m experiments.rung_sac.build_database --reference ../Dataset/Rung_Sac/Rung_Sac_demo.png --config experiments/rung_sac/tau_s_80px_R_80px/config.json
 ```
 
-Để giữ `R = 80 px` và thử ngưỡng gom cụm khác, đổi `--config` sang [cấu hình 20 px](tau_s_20px_R_80px/config.json) hoặc [cấu hình 40 px](tau_s_40px_R_80px/config.json). Hai tham số nhận số nguyên dương và có thể khác nhau. Mỗi lượt chạy ghi vào thư mục mới như `experiments/rung_sac/runs/database/tau_s_80px_R_80px/run/` hoặc `run_2/`. [Báo cáo so sánh ngưỡng gom cụm](COMPARE_TAU_R80.md)
+Để giữ `R = 80 px` và thử ngưỡng gom cụm khác, đổi `--config` sang [cấu hình 20 px](tau_s_20px_R_80px/config.json) hoặc [cấu hình 40 px](tau_s_40px_R_80px/config.json). Hai tham số nhận số nguyên dương và có thể khác nhau. Mỗi lượt chạy ghi vào thư mục mới như `experiments/rung_sac/runs/database/tau_s_80px_R_80px/run/` hoặc `run_2/`. [Báo cáo so sánh ngưỡng gom cụm](old_otsu/COMPARE_TAU_R80.md)
 
 Bước tìm hull và đỉnh GVD thô không phụ thuộc `τ_s` hay `R`. Lần build đầu lưu kết quả bước này vào `raw_vertices/` cạnh các thư mục database; các lần build sau trên cùng ảnh tham chiếu dùng lại nó và ghi `raw_vertices_reused: true` trong `summary.json`. Khoá lưu gồm hash ảnh, bước lưới và hash của mọi file code chạy trong bước này, nên đổi một trong số đó sẽ tính lại. Xoá file trong `raw_vertices/` để ép tính lại.
 
@@ -49,9 +49,9 @@ $run = 'experiments/algo_1/testing/08_localization/runs/trials/rung_sac/run'
 .venv312/Scripts/python.exe -B -m experiments.rung_sac.evaluate_localization --run $run --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png" --dem "$data/Rung_Sac_demo_DEM.png"
 ```
 
-[Báo cáo matching 48 query](LOCALIZATION_R80.md)
+[Báo cáo matching 48 query](old_otsu/LOCALIZATION_R80.md)
 
-Quét tỉ lệ λa / λg với cùng tham số (`--db20`, `--db40`, `--queries`, `--reference`; thêm `--baseline $run/evaluation/run/per_query.csv` để kiểm r = 0,5) bằng `-m experiments.rung_sac.lambda_sweep`. [Kết quả quét trọng số](LAMBDA_SWEEP.md)
+Quét tỉ lệ λa / λg với cùng tham số (`--db20`, `--db40`, `--queries`, `--reference`; thêm `--baseline $run/evaluation/run/per_query.csv` để kiểm r = 0,5) bằng `-m experiments.rung_sac.lambda_sweep`. [Kết quả quét trọng số](old_otsu/LAMBDA_SWEEP.md)
 
 Vẽ cặp query–tham chiếu của một số query dưới sáu cặp (λg, λa) của bảng so sánh bằng `-m experiments.rung_sac.lambda_query_figures` (`--queries`, `--reference`, `--db20`, `--run $run`, tùy chọn `--images DJI_0287 ...`). Hình và `summary.csv` nằm trong lượt mới dưới `lambda_query_figures/`. Script đọc GPS để ghi sai số lên tiêu đề hình.
 
@@ -63,7 +63,7 @@ Dùng lại cặp top 1, hướng xoay và tỉ lệ query đã lưu để đặ
 .venv312/Scripts/python.exe -B -m experiments.rung_sac.plot_query_footprints --run $run --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png"
 ```
 
-[Kết quả phác thảo và sai số tâm](FOOTPRINT_R80.md)
+[Kết quả phác thảo và sai số tâm](old_otsu/FOOTPRINT_R80.md)
 
 ## Chạy riêng cấu hình τ_s = 20 px, R = 60 px
 
@@ -75,7 +75,7 @@ $profile = 'experiments/rung_sac/tau_s_20px_R_60px/config.json'
 .venv312/Scripts/python.exe -B -m experiments.rung_sac.localize_queries --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png" --profile $profile --database "$refs/tau_s_20px_R_60px/run" --audit "$refs/query_support_R_80px/run/query_support.csv"
 ```
 
-Đặt `$run` theo đường dẫn `Frozen predictions` vừa in ra, rồi dùng hai lệnh đánh giá và phác thảo ở trên. Khi build lại database, dùng đường dẫn lượt mới mà lệnh build in ra cho `--database`. [So sánh 60 px và 80 px](tau_s_20px_R_60px/REPORT.md)
+Đặt `$run` theo đường dẫn `Frozen predictions` vừa in ra, rồi dùng hai lệnh đánh giá và phác thảo ở trên. Khi build lại database, dùng đường dẫn lượt mới mà lệnh build in ra cho `--database`. [So sánh 60 px và 80 px](old_otsu/tau_s_20px_R_60px/REPORT.md)
 
 Cặp τ_s = R = 20 px chạy cùng cách với [config 20 px](tau_s_20px_R_20px/config.json) (2026-11-13): 296 descriptor tham chiếu; trên 48 query đạt 0 / 4 / 12 ảnh trong 10 / 20 / 50 m, trung vị 149,42 m, P90 471,53 m, so với 1 / 6 / 16, 95,23 m và 399,48 m ở R = 80 px. Kết quả nằm trong `experiments/rung_sac/runs/localization/tau_s_20px_R_20px/run/`.
 
@@ -85,7 +85,7 @@ Bốn bước, chạy từ gốc repo, dùng `τ_s = 20 px`, `R = 80 px`, trọn
 
 ```powershell
 $data = '../Dataset/Rung_Sac'
-$db = 'experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac/tau_s_20px_R_80px/run'
+$db = 'experiments/rung_sac/runs/database/tau_s_20px_R_80px_valid_otsu/run'  # default database since 2026-11-16 (valid-pixel Otsu)
 # 1. So khớp từng query với orthomosaic: hiệu chỉnh tỉ lệ và góc cho cả chuyến bay, vùng thật của từng query
 .venv312/Scripts/python.exe -B -m experiments.rung_sac.register_queries --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png"
 $reg = 'experiments/rung_sac/runs/localization/query_registration/run'
@@ -99,7 +99,7 @@ $run = 'experiments/rung_sac/runs/localization/crop_retrieval/run'
 .venv312/Scripts/python.exe -B -m experiments.rung_sac.evaluate_retrieval --run $run --gallery $gallery --registration "$reg/registration.csv"
 ```
 
-Mỗi lệnh in ra thư mục lượt chạy của nó; dùng đường dẫn đó cho bước sau nếu khác `run`. Thêm `--baseline <lượt cũ>/inference/predictions.jsonl` ở bước 3 để kiểm rằng hàng `legacy` lặp lại đúng đỉnh hạng 1 của lượt matching đầu tiên. [Kết quả, cách chấm và giới hạn](CROP_RETRIEVAL.md)
+Mỗi lệnh in ra thư mục lượt chạy của nó; dùng đường dẫn đó cho bước sau nếu khác `run`. Thêm `--baseline <lượt cũ>/inference/predictions.jsonl` ở bước 3 để kiểm rằng hàng `legacy` lặp lại đúng đỉnh hạng 1 của lượt matching đầu tiên. [Kết quả, cách chấm và giới hạn](old_otsu/CROP_RETRIEVAL.md)
 
 Vẽ 217 ảnh nhỏ cùng tâm của chúng (bản đồ tổng quan và 6 trang ảnh, mỗi trang 42 ảnh) bằng `-m experiments.rung_sac.crop_gallery_figures --gallery $gallery --reference "$data/Rung_Sac_demo.png"`. Hình nằm trong lượt mới dưới `experiments/rung_sac/runs/database/crop_gallery_figures/`.
 
@@ -124,4 +124,4 @@ Vẽ đĩa descriptor (bán kính R) quanh mọi đỉnh của một database tr
 
 ## Output dùng ngưỡng Otsu cũ
 
-Ngày 2026-11-16 mọi lượt chạy dưới `runs/` phụ thuộc ngưỡng Otsu tính trên cả ảnh R (gồm pixel NoData, ngưỡng 6,94) được chuyển vào `runs/old_otsu/`, giữ nguyên cấu trúc thư mục: database `tau_s_20px_R_20px` và `tau_s_20px_R_80px`, gallery 217 ảnh nhỏ và hình của nó, `crop_retrieval`, `lambda_sweep`, `lambda_query_figures`, `localization/tau_s_20px_R_20px`, `algo1_retrieval/run_2` và `run_4`, các hình `reference_descriptor_regions` trừ `run_4`. Ở lại `runs/`: database `tau_s_20px_R_80px_valid_otsu`, `algo1_retrieval/run` và `run_3`, `query_registration`, `otsu_comparison`, cache `database/raw_vertices`. Các lượt cũ dưới `experiments/algo_1/testing/` không chuyển. Lệnh ở trên tạo lượt mới tại chỗ cũ.
+Ngày 2026-11-16 database mặc định đổi sang `runs/database/tau_s_20px_R_80px_valid_otsu/run`. Các báo cáo dựng trên Otsu cũ được chuyển vào [old_otsu/](old_otsu/README.md), và mọi lượt chạy dưới `runs/` phụ thuộc ngưỡng Otsu tính trên cả ảnh R (gồm pixel NoData, ngưỡng 6,94) được chuyển vào `runs/old_otsu/`, giữ nguyên cấu trúc thư mục: database `tau_s_20px_R_20px` và `tau_s_20px_R_80px`, gallery 217 ảnh nhỏ và hình của nó, `crop_retrieval`, `lambda_sweep`, `lambda_query_figures`, `localization/tau_s_20px_R_20px`, `algo1_retrieval/run_2` và `run_4`, các hình `reference_descriptor_regions` trừ `run_4`. Ở lại `runs/`: database `tau_s_20px_R_80px_valid_otsu`, `algo1_retrieval/run` và `run_3`, `query_registration`, `otsu_comparison`, cache `database/raw_vertices`. Các lượt cũ dưới `experiments/algo_1/testing/` không chuyển. Lệnh ở trên tạo lượt mới tại chỗ cũ.

@@ -29,7 +29,7 @@ Cả bốn database xuất phát từ **331 convex hull** và **555 đỉnh GVD 
 | 20 | 80 | 365 | 217 | 8 | Hoàn tất |
 | 20 | 60 | 411 | 244 | 9 | Hoàn tất |
 
-Với `R = 80 px`, tỷ lệ pixel bản đồ hợp lệ cách điểm tham chiếu gần nhất không quá 16 m lần lượt là **76,0%**, **72,2%** và **11,4%** cho `τ_s = 20, 40, 80 px`. Với `τ_s = 80 px`, CC medoid giảm 365 đỉnh xuống 9 điểm, tương đương **97,5%**. Năm cụm có đường kính vượt ngưỡng do nối chuỗi. [Báo cáo so sánh ngưỡng gom cụm](COMPARE_TAU_R80.md) · [Hình phân bố điểm tham chiếu](../algo_1/testing/06_descriptor/runs/trials/rung_sac/compare_tau_s_R_80px/run/representatives.png)
+Với `R = 80 px`, tỷ lệ pixel bản đồ hợp lệ cách điểm tham chiếu gần nhất không quá 16 m lần lượt là **76,0%**, **72,2%** và **11,4%** cho `τ_s = 20, 40, 80 px`. Với `τ_s = 80 px`, CC medoid giảm 365 đỉnh xuống 9 điểm, tương đương **97,5%**. Năm cụm có đường kính vượt ngưỡng do nối chuỗi. [Báo cáo so sánh ngưỡng gom cụm](COMPARE_TAU_R80.md) · [Hình phân bố điểm tham chiếu](../../algo_1/testing/06_descriptor/runs/trials/rung_sac/compare_tau_s_R_80px/run/representatives.png)
 
 | Số đỉnh hoặc descriptor trên query | Min–max mỗi ảnh | Trung vị | Tổng qua 48 ảnh |
 |---|---:|---:|---:|
@@ -41,7 +41,7 @@ Với `R = 80 px`, tỷ lệ pixel bản đồ hợp lệ cách điểm tham chi
 | Descriptor khác 0, `τ_s = 80 px, R = 80 px` | 1 | 1 | 48 |
 | Descriptor khác 0, `τ_s = 20 px, R = 60 px` | 22–50 | 36,5 | 1.737 |
 
-Ở `τ_s = 40 px, R = 80 px`, **44/48 query** chỉ còn một descriptor. Tổng qua 48 ảnh là số lượt đếm theo ảnh vì các ảnh liên tiếp có vùng phủ chồng lấn. [CSV audit query ở R = 80 px](../algo_1/testing/06_descriptor/runs/trials/rung_sac/query_support_R_80px/run/query_support.csv)
+Ở `τ_s = 40 px, R = 80 px`, **44/48 query** chỉ còn một descriptor. Tổng qua 48 ảnh là số lượt đếm theo ảnh vì các ảnh liên tiếp có vùng phủ chồng lấn. [CSV audit query ở R = 80 px](../../algo_1/testing/06_descriptor/runs/trials/rung_sac/query_support_R_80px/run/query_support.csv)
 
 ## 3. Kết quả định vị
 
@@ -63,13 +63,13 @@ Mỗi cấu hình dưới đây trả về một cặp hạng 1 duy nhất cho c
 | 40 / 80 | 1/48 (2,1%) | 2/48 (4,2%) | 7/48 (14,6%) | 271,54 | 245,79 | 562,80 |
 | 20 / 60 | 0/48 (0%) | 6/48 (12,5%) | 9/48 (18,8%) | 242,49 | 214,61 | 514,99 |
 
-Khi giữ `τ_s = 20 px` và giảm `R` từ 80 xuống 60 px, sai số tâm giảm ở 14 ảnh, bằng nhau ở 1 ảnh và tăng ở 33 ảnh. Có 3 ảnh mới đạt ngưỡng 20 m và 8 ảnh mất điều kiện này. [So sánh bán kính](tau_s_20px_R_60px/REPORT.md) · [Biểu đồ tỷ lệ và CDF sai số tâm](../algo_1/testing/08_localization/runs/trials/rung_sac/tau_s_20px_R_60px/run/footprints/run/radius_comparison.png)
+Khi giữ `τ_s = 20 px` và giảm `R` từ 80 xuống 60 px, sai số tâm giảm ở 14 ảnh, bằng nhau ở 1 ảnh và tăng ở 33 ảnh. Có 3 ảnh mới đạt ngưỡng 20 m và 8 ảnh mất điều kiện này. [So sánh bán kính](tau_s_20px_R_60px/REPORT.md) · [Biểu đồ tỷ lệ và CDF sai số tâm](../../algo_1/testing/08_localization/runs/trials/rung_sac/tau_s_20px_R_60px/run/footprints/run/radius_comparison.png)
 
 | `τ_s / R` (px) | Sai số tâm thấp nhất | Sai số tâm cao nhất |
 |---|---|---|
-| 20 / 80 | [DJI_0303.JPG · 3,94 m](../algo_1/testing/08_localization/runs/trials/rung_sac/run/footprints/run_2/figures/DJI_0303_tau_20px.png) | [DJI_0288.JPG · 485,68 m](../algo_1/testing/08_localization/runs/trials/rung_sac/run/footprints/run_2/figures/DJI_0288_tau_20px.png) |
+| 20 / 80 | [DJI_0303.JPG · 3,94 m](../../algo_1/testing/08_localization/runs/trials/rung_sac/run/footprints/run_2/figures/DJI_0303_tau_20px.png) | [DJI_0288.JPG · 485,68 m](../../algo_1/testing/08_localization/runs/trials/rung_sac/run/footprints/run_2/figures/DJI_0288_tau_20px.png) |
 | 40 / 80 | DJI_0283.JPG · 8,13 m | DJI_0329.JPG · 731,24 m |
-| 20 / 60 | [DJI_0322.JPG · 10,61 m](../algo_1/testing/08_localization/runs/trials/rung_sac/tau_s_20px_R_60px/run/footprints/run/figures/DJI_0322_tau_20px.png) | DJI_0283.JPG · 594,28 m |
+| 20 / 60 | [DJI_0322.JPG · 10,61 m](../../algo_1/testing/08_localization/runs/trials/rung_sac/tau_s_20px_R_60px/run/footprints/run/figures/DJI_0322_tau_20px.png) | DJI_0283.JPG · 594,28 m |
 
 ## 4. Chẩn đoán và giới hạn
 
@@ -93,11 +93,11 @@ Các số liệu ở mục 3 được tính lại từ CSV và đối chiếu v�
 |---|---|
 | Database đầu tiên `80 / 80` | [Báo cáo build](tau_s_80px_R_80px/REPORT.md) |
 | So sánh `τ_s = 20, 40, 80 px` | [Báo cáo và audit](COMPARE_TAU_R80.md) |
-| Matching `R = 80 px` | [Báo cáo matching](LOCALIZATION_R80.md) · [CSV sai số đỉnh](../algo_1/testing/08_localization/runs/trials/rung_sac/run/evaluation/run/per_query.csv) |
-| Khung `R = 80 px` | [Báo cáo sai số tâm](FOOTPRINT_R80.md) · [CSV sai số tâm](../algo_1/testing/08_localization/runs/trials/rung_sac/run/footprints/run_2/center_errors.csv) |
-| Lượt `τ_s = 20 px, R = 60 px` | [Cấu hình](tau_s_20px_R_60px/config.json) · [CSV sai số đỉnh](../algo_1/testing/08_localization/runs/trials/rung_sac/tau_s_20px_R_60px/run/evaluation/run/per_query.csv) · [CSV sai số tâm](../algo_1/testing/08_localization/runs/trials/rung_sac/tau_s_20px_R_60px/run/footprints/run/center_errors.csv) |
+| Matching `R = 80 px` | [Báo cáo matching](LOCALIZATION_R80.md) · [CSV sai số đỉnh](../../algo_1/testing/08_localization/runs/trials/rung_sac/run/evaluation/run/per_query.csv) |
+| Khung `R = 80 px` | [Báo cáo sai số tâm](FOOTPRINT_R80.md) · [CSV sai số tâm](../../algo_1/testing/08_localization/runs/trials/rung_sac/run/footprints/run_2/center_errors.csv) |
+| Lượt `τ_s = 20 px, R = 60 px` | [Cấu hình](../tau_s_20px_R_60px/config.json) · [CSV sai số đỉnh](../../algo_1/testing/08_localization/runs/trials/rung_sac/tau_s_20px_R_60px/run/evaluation/run/per_query.csv) · [CSV sai số tâm](../../algo_1/testing/08_localization/runs/trials/rung_sac/tau_s_20px_R_60px/run/footprints/run/center_errors.csv) |
 
-Git lưu bản chụp [database và audit](../algo_1/testing/06_descriptor/runs/trials/rung_sac/) cùng [matching, đánh giá và hình vùng phủ](../algo_1/testing/08_localization/runs/trials/rung_sac/) để đối chiếu với các bảng trong báo cáo.
+Git lưu bản chụp [database và audit](../../algo_1/testing/06_descriptor/runs/trials/rung_sac/) cùng [matching, đánh giá và hình vùng phủ](../../algo_1/testing/08_localization/runs/trials/rung_sac/) để đối chiếu với các bảng trong báo cáo.
 
 ## Phụ lục — sai số tâm của từng query
 

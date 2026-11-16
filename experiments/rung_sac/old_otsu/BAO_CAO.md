@@ -22,15 +22,15 @@ Ngày lập: 2026-11-10. Số liệu lấy từ các lượt chạy ngày 2026-1
 
 **Ví dụ phân hoạch trên một ảnh query (`DJI_0303.JPG`, `τ_s = 20 px`, `R = 80 px`, góc 0°).** (1) Tách tán Lab/Otsu cho 310 convex hull. (2) Ô Voronoi của các hull (biên đỏ, lấy mẫu 1 px) và 546 đỉnh GVD thô; 233 đỉnh có đĩa `R` nằm trọn trong ảnh (chấm xanh lá). (3) CC medoid `τ_s = 20 px` giữ 40 đỉnh để tính descriptor 128D; khung chấm trắng là vùng tâm đĩa hợp lệ, chấm đỏ là `q*` hạng 1 (ID 183).
 
-![Phân hoạch Voronoi trên DJI_0303](../algo_1/testing/08_localization/runs/trials/rung_sac/query_partition/run/DJI_0303_tau_20px_partition.png)
+![Phân hoạch Voronoi trên DJI_0303](../../algo_1/testing/08_localization/runs/trials/rung_sac/query_partition/run/DJI_0303_tau_20px_partition.png)
 
-Hình được vẽ bằng [query_partition_figure.py](query_partition_figure.py), chạy lại đúng bước tiền xử lý query của lượt định vị.
+Hình được vẽ bằng [query_partition_figure.py](../query_partition_figure.py), chạy lại đúng bước tiền xử lý query của lượt định vị.
 
 **Phân hoạch trên bản đồ tham chiếu (`τ_s = 20 px`, `R = 80 px`).** Bản đồ đã được phân hoạch và tìm đỉnh khi xây database. Hình dưới vẽ lại hình học đó từ cùng các bước, và số lượng khớp chính xác với database: 331 hull, 555 đỉnh GVD thô, 365 đỉnh đủ đĩa `R` không chạm NoData, 217 CC medoid. (1) Toàn bản đồ; các đỉnh xám nằm ngoài dải ảnh là đỉnh thô bị loại vì đĩa chạm NoData. (2) Phóng to 600 × 600 px quanh `r*` (ID 341) của DJI_0303, kèm ô Voronoi của hull (biên đỏ).
 
-![Phân hoạch bản đồ tham chiếu](../algo_1/testing/06_descriptor/runs/trials/rung_sac/reference_partition/run/reference_tau_20px_partition.png)
+![Phân hoạch bản đồ tham chiếu](../../algo_1/testing/06_descriptor/runs/trials/rung_sac/reference_partition/run/reference_tau_20px_partition.png)
 
-**Nhận xét:** cùng lưới 0,20 m/px, một ảnh query 105 × 79 m có 310 hull, trong khi cả bản đồ khoảng 230 × 760 m chỉ có 331 hull. Trên bản đồ, Lab/Otsu gộp nhiều tán thành vùng lớn, nên ô Voronoi và đỉnh GVD ở hai phía có mật độ rất khác nhau. Đây có thể là một nguyên nhân khiến descriptor query và tham chiếu khó khớp, nhưng chưa được kiểm chứng bằng thí nghiệm riêng. Hình được vẽ bằng [reference_partition_figure.py](reference_partition_figure.py).
+**Nhận xét:** cùng lưới 0,20 m/px, một ảnh query 105 × 79 m có 310 hull, trong khi cả bản đồ khoảng 230 × 760 m chỉ có 331 hull. Trên bản đồ, Lab/Otsu gộp nhiều tán thành vùng lớn, nên ô Voronoi và đỉnh GVD ở hai phía có mật độ rất khác nhau. Đây có thể là một nguyên nhân khiến descriptor query và tham chiếu khó khớp, nhưng chưa được kiểm chứng bằng thí nghiệm riêng. Hình được vẽ bằng [reference_partition_figure.py](../reference_partition_figure.py).
 
 ## 3. Database tham chiếu
 
@@ -51,7 +51,7 @@ Phương pháp định vị dùng **Top-K với K = 1**: mỗi ảnh chỉ lấy
 
 ### Cách chọn hạng 1 và cách tính hai sai số
 
-![Định nghĩa đỉnh hạng 1, khung dự đoán, e_đỉnh và e_tâm](figures/error_definitions.svg)
+![Định nghĩa đỉnh hạng 1, khung dự đoán, e_đỉnh và e_tâm](../figures/error_definitions.svg)
 
 1. **Chọn cặp hạng 1.** Xoay ảnh query theo từng góc θ ∈ {0°, 90°, 180°, 270°}, rồi tính descriptor 128D cho mỗi đỉnh query `q` trên đĩa bán kính `R`. So từng đỉnh query với mọi đỉnh tham chiếu `r` trong database bằng khoảng cách
 
@@ -67,13 +67,13 @@ Hai sai số dùng chung một cặp hạng 1 nên luôn cùng đúng hoặc cù
 
 - `DJI_0303.JPG` khớp đúng vùng. `q*` cách tâm ảnh khoảng 20 m, nên **`e_đỉnh` = 21,66 m** nhưng **`e_tâm` = 3,94 m**. Ảnh này đạt ngưỡng 20 m theo sai số tâm, nhưng không đạt nếu chấm bằng sai số đỉnh.
 
-  ![DJI_0303: e_đỉnh 21,66 m, e_tâm 3,94 m](../algo_1/testing/08_localization/runs/trials/rung_sac/error_illustration/run/DJI_0303_tau_20px_error_definitions.png)
+  ![DJI_0303: e_đỉnh 21,66 m, e_tâm 3,94 m](../../algo_1/testing/08_localization/runs/trials/rung_sac/error_illustration/run/DJI_0303_tau_20px_error_definitions.png)
 
 - `DJI_0288.JPG` khớp sai vùng. Khung bị đặt cách GPS gần 500 m, và cả hai sai số đều lớn: **`e_đỉnh` = 499,06 m**, **`e_tâm` = 485,68 m**.
 
-  ![DJI_0288: e_đỉnh 499,06 m, e_tâm 485,68 m](../algo_1/testing/08_localization/runs/trials/rung_sac/error_illustration/run_2/DJI_0288_tau_20px_error_definitions.png)
+  ![DJI_0288: e_đỉnh 499,06 m, e_tâm 485,68 m](../../algo_1/testing/08_localization/runs/trials/rung_sac/error_illustration/run_2/DJI_0288_tau_20px_error_definitions.png)
 
-Hình được vẽ bằng [error_illustration.py](error_illustration.py) từ các cặp hạng 1 đã lưu. Script tính lại hai sai số từ tọa độ và kiểm tra rằng chúng khớp với `per_query.csv` và `center_errors.csv`. Script cũng kiểm tra `ĉ = r* + (c − q*)` khớp với `footprints.jsonl`.
+Hình được vẽ bằng [error_illustration.py](../error_illustration.py) từ các cặp hạng 1 đã lưu. Script tính lại hai sai số từ tọa độ và kiểm tra rằng chúng khớp với `per_query.csv` và `center_errors.csv`. Script cũng kiểm tra `ĉ = r* + (c − q*)` khớp với `footprints.jsonl`.
 
 ### 4.1. Sai số từ đỉnh tham chiếu hạng 1 đến GPS camera
 
@@ -155,4 +155,4 @@ Phần lớn thời gian nằm ở ba lượt lấy mẫu GVD trên ba lưới: 
 - Tổng hợp chi tiết và sai số từng ảnh: [EXPERIMENT_SUMMARY.md](EXPERIMENT_SUMMARY.md)
 - So sánh `τ_s`: [COMPARE_TAU_R80.md](COMPARE_TAU_R80.md). So sánh `R`: [tau_s_20px_R_60px/REPORT.md](tau_s_20px_R_60px/REPORT.md)
 - Matching: [LOCALIZATION_R80.md](LOCALIZATION_R80.md). Khung và sai số tâm: [FOOTPRINT_R80.md](FOOTPRINT_R80.md)
-- Hình minh họa: [DJI_0303 (3,94 m)](../algo_1/testing/08_localization/runs/trials/rung_sac/run/footprints/run_2/figures/DJI_0303_tau_20px.png), [DJI_0288 (485,68 m)](../algo_1/testing/08_localization/runs/trials/rung_sac/run/footprints/run_2/figures/DJI_0288_tau_20px.png), [so sánh R](../algo_1/testing/08_localization/runs/trials/rung_sac/tau_s_20px_R_60px/run/footprints/run/radius_comparison.png)
+- Hình minh họa: [DJI_0303 (3,94 m)](../../algo_1/testing/08_localization/runs/trials/rung_sac/run/footprints/run_2/figures/DJI_0303_tau_20px.png), [DJI_0288 (485,68 m)](../../algo_1/testing/08_localization/runs/trials/rung_sac/run/footprints/run_2/figures/DJI_0288_tau_20px.png), [so sánh R](../../algo_1/testing/08_localization/runs/trials/rung_sac/tau_s_20px_R_60px/run/footprints/run/radius_comparison.png)
