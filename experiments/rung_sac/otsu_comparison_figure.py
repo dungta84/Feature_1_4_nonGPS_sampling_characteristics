@@ -80,6 +80,28 @@ def run(args):
                  fontweight='bold')
     fig.savefig(output / 'otsu_comparison.png', dpi=110)
     plt.close(fig)
+
+    shown = np.where(valid[..., None], rgb, 255).astype(np.uint8)
+    for threshold, name, label, colour in ((old, 'otsu_old', 'Old: whole-image Otsu', 'red'),
+                                           (new, 'otsu_new', 'New: valid-pixel Otsu', 'blue')):
+        canopy, hulls, _ = segment(rgb, valid, threshold)
+        mask_rgb = np.full(canopy.shape + (3,), 255, np.uint8)
+        mask_rgb[valid] = (230, 200, 150)
+        mask_rgb[canopy] = (20, 110, 40)
+        fig, (ax_mask, ax_hull) = plt.subplots(1, 2, figsize=(9, 14), layout='constrained')
+        ax_mask.imshow(mask_rgb)
+        ax_mask.set_title(f'Canopy mask: {100 * canopy[valid].mean():.1f}% canopy\n'
+                          'green = canopy, tan = gap, white = NoData')
+        ax_hull.imshow(shown)
+        for hull in hulls:  # metres, y up from the map's lower edge
+            x, y = np.asarray(hull.exterior.coords).T / ANALYSIS_GSD_M
+            ax_hull.plot(x, valid.shape[0] - y, color=colour, lw=.4)
+        ax_hull.set_title(f'{len(hulls):,} canopy hulls')
+        for ax in (ax_mask, ax_hull):
+            ax.axis('off')
+        fig.suptitle(f'Rung Sac image R, {label} = {threshold:.2f}', fontweight='bold')
+        fig.savefig(output / f'{name}.png', dpi=150)
+        plt.close(fig)
     return output
 
 
