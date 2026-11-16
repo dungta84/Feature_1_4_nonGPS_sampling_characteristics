@@ -44,6 +44,39 @@ Trên 40 ảnh query không dùng để hiệu chỉnh, kết quả tương đư
 - **Đỉnh chưa gom cụm phía ảnh nhỏ** lại cho kết quả tốt hơn ở cả ba cách, như ở các lượt trước.
 - **Chi phí:** không cần dựng đỉnh trên ảnh R (tiết kiệm 367 giây); cắt và xử lý 24 ảnh nhỏ mất 59 giây so với 475 giây cho 275 ảnh nhỏ.
 
+## 3b. Các ca sai ở R(1) ([tile_failures_figure.py](tile_failures_figure.py))
+
+Mỗi hàng là một ảnh query sai ở hạng 1: ảnh query (đã xoay về hướng Bắc và co theo hiệu chỉnh), ảnh nhỏ hạng 1 (khung đỏ), ảnh nhỏ đúng nhất theo IoU thật (khung xanh) kèm hạng và điểm của nó, và vị trí trên ảnh R.
+
+| Hình | Nội dung |
+|---|---|
+| [failure_map.png](figures/tile_retrieval/failure_map.png) | Mọi ca sai của hai cách trên ảnh R: mũi tên từ tâm thật tới ảnh nhỏ hạng 1 (cam: còn chồng lấn, đỏ: không chồng lấn) |
+| [failures_best_pair.png](figures/tile_retrieval/failures_best_pair.png) | 13 ca sai của Algorithm 1 |
+| [failures_top5_mean_raw.png](figures/tile_retrieval/failures_top5_mean_raw.png) | 3 ca sai của "trung bình 5 cặp, đỉnh chưa gom cụm" |
+
+| Query | Algorithm 1: ảnh nhỏ hạng 1 → đúng nhất (hạng của ảnh đúng) | IoU hạng 1 | Lệch (m) | Trung bình 5 cặp, chưa gom cụm |
+|---|---|---:|---:|---|
+| DJI_0284 | 0 → 1 (2) | 0.43 | 24 | đúng |
+| DJI_0286 | 1 → 2 (2) | 0.43 | 24 | đúng |
+| DJI_0288 | 4 → 3 (3) | 0.21 | 38 | đúng |
+| DJI_0291 | 5 → 4 (2) | 0.45 | 22 | đúng |
+| DJI_0303 | 0 → 10 (6) | 0 | 320 | đúng |
+| DJI_0308 | 12 → 13 (2) | 0.40 | 26 | đúng |
+| DJI_0313 | 16 → 15 (6) | 0.47 | 21 | đúng |
+| DJI_0316 | 16 → 17 (2) | 0.40 | 26 | đúng |
+| DJI_0319 | 8 → 18 (12) | 0 | 320 | sai, kề bên (19 → 18) |
+| DJI_0320 | 18 → 19 (18) | 0.40 | 25 | đúng |
+| DJI_0322 | 9 → 20 (2) | 0 | 335 | đúng |
+| DJI_0323 | 21 → 20 (2) | 0.46 | 22 | sai, kề bên (21 → 20) |
+| DJI_0324 | 20 → 21 (2) | 0.40 | 25 | đúng |
+| DJI_0292 | đúng | | | sai, kề bên (4 → 5) |
+
+- 10/13 ca sai của Algorithm 1 là ảnh nhỏ kề bên, cách tâm thật 21–38 m, tức chưa tới một bước 30 m giữa hai hàng; ảnh đúng thường đứng hạng 2.
+- 3 ca sai xa (DJI_0303, DJI_0319, DJI_0322) chọn ảnh nhỏ cách 320–335 m. Điểm Algorithm 1 chỉ lấy một cặp đỉnh giống nhất, nên một cặp trùng hợp ở nơi khác đủ để kéo cả ảnh lên hạng 1; lấy trung bình 5 cặp và dùng mọi đỉnh của ảnh nhỏ thì cả ba ca này hết sai xa.
+- Cả 3 ca sai còn lại của cách tốt nhất đều là ảnh kề bên, ảnh đúng đứng hạng 2.
+
+Hình khác đã đưa vào Git: [tile_overview.png](figures/tile_retrieval/tile_overview.png) (24 ảnh nhỏ trên ảnh R), [tile_contact_sheet.png](figures/tile_retrieval/tile_contact_sheet.png) (24 ảnh nhỏ và đỉnh Voronoi), [retrieval_curves.png](figures/tile_retrieval/retrieval_curves.png) (R(K), SDM(K)), [per_query.csv](figures/tile_retrieval/per_query.csv) (kết quả từng ảnh query, từng cách).
+
 ## 4. Giới hạn
 
 - Cùng nguồn: ảnh R nhiều khả năng ghép từ chính 48 ảnh query.
