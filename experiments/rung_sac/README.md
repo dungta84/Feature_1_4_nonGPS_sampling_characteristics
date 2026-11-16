@@ -119,3 +119,5 @@ Build database ảnh R với Otsu trên pixel hợp lệ (`--valid-otsu`, ghi v�
 ## So sánh ngưỡng Otsu trên ảnh R
 
 Vẽ histogram độ xanh (Lab −a\*) với hai ngưỡng Otsu (tính cả pixel trắng NoData so với chỉ pixel hợp lệ), kèm mặt nạ tán cây và hull của một cửa sổ 600 × 600 px, và hai hình toàn ảnh R `otsu_old.png`, `otsu_new.png`: `-m experiments.rung_sac.otsu_comparison_figure --reference "$data/Rung_Sac_demo.png"`. Hình nằm trong lượt mới dưới `experiments/rung_sac/runs/database/otsu_comparison/`.
+
+Vẽ đĩa descriptor (bán kính R) quanh mọi đỉnh của một database trên ảnh R (tâm đen viền trắng, vòng trắng): `-m experiments.rung_sac.reference_descriptor_regions_figure --database experiments/rung_sac/runs/database/tau_s_20px_R_80px_valid_otsu/run_2 --reference "$data/Rung_Sac_demo.png"`. Hình nằm trong lượt mới dưới `experiments/rung_sac/runs/database/reference_descriptor_regions/`.
