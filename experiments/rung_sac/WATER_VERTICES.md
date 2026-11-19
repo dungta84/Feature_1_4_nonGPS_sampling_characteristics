@@ -25,6 +25,23 @@ Dữ liệu `../Dataset/Rung_sac_demo2/`: ảnh R `Rung_Sac_demo_2.png` (10142 �
 3. **Đỉnh trên bờ (bản thảo, ví dụ Cần Giờ):** điểm b trên đường bờ Γ_R mà hull gần nhất đổi từ C_i sang C_j, tức b ∈ Γ_R ∩ B_ij.
 4. **Otsu bỏ nước:** tính ngưỡng tán cây trên pixel hợp lệ không phải nước, như đã làm với NoData.
 
+## Lọc đỉnh trong sông và thêm đỉnh bờ ([river_bank_vertices.py](river_bank_vertices.py), [hình](figures/water_audit/river_bank_vertices.png), [số liệu](figures/water_audit/summary.json))
+
+Theo yêu cầu của chủ repo: bỏ đỉnh trong lòng sông, giữ nguyên cách làm trên đất rừng, rồi thêm đỉnh quanh bờ sông.
+
+- **Đỉnh đất:** đỉnh thô như cũ, trừ các đỉnh trong lòng sông.
+- **Đỉnh bờ:** điểm b trên mép nước (pixel nước có láng giềng 4 là đất hợp lệ; mép giáp NoData không tính) mà hull gần nhất đổi từ C_i sang C_j, tức b ∈ Γ_R ∩ B_ij với C_i, C_j là hai hull gần nhất. Tìm giữa hai pixel bờ kề nhau có hull gần nhất khác nhau, nội suy tuyến tính d_i − d_j rồi kiểm tra lại khoảng cách chính xác tại điểm đó; các điểm cùng cặp (i, j) cách nhau dưới 3 px gộp làm một.
+- Cả hai loại đi qua cùng bước kiểm tra đĩa R = 80 px và gom cụm CC medoid τ_s = 20 px.
+
+| Step | Land | Bank | Total |
+|---|---:|---:|---:|
+| Raw (23 river-interior vertices removed) | 109 | 23 | 132 |
+| Disk R = 80 px fully valid | 56 | 12 | 68 |
+| CC medoids (database) | 32 | 4 | 36 |
+
+- Mọi đỉnh bị bỏ đều trong lòng sông; đỉnh bờ nằm đúng mép nước. Database không còn đỉnh nào giữa sông.
+- Còn ít đỉnh bờ: 11/23 bị loại vì đĩa 16 m chạm NoData (bờ Bắc nhiều lỗ trắng, đầu Tây sát mép ảnh), và gom cụm τ_s nối các đỉnh bờ gần nhau với nhau và với đỉnh rừng. Nguyên nhân gốc là chỉ có 87 hull: bờ Nam gần như là một hull lớn nên dọc bờ ít chỗ đổi hull gần nhất.
+
 ## Lệnh chạy
 
 ```powershell
@@ -32,3 +49,9 @@ Dữ liệu `../Dataset/Rung_sac_demo2/`: ảnh R `Rung_Sac_demo_2.png` (10142 �
 ```
 
 Output (Git bỏ qua): `runs/water_audit/run/` (`water_vertices.png`, `counts.json`); bản sao trong Git: [figures/water_audit/](figures/water_audit/). Đỉnh thô được cache ở `runs/database/raw_vertices/`.
+
+```powershell
+.venv312/Scripts/python.exe -B -m experiments.rung_sac.river_bank_vertices --reference ../Dataset/Rung_sac_demo2/Rung_Sac_demo_2.png
+```
+
+Output (Git bỏ qua): `runs/river_bank_vertices/run/` (`river_bank_vertices.png`, `summary.json`, `vertices.csv`).
