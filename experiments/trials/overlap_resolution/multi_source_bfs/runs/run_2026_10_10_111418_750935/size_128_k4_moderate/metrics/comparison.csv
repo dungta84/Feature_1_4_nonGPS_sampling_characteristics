@@ -1,5 +1,0 @@
-algorithm,case,policy,regions,grid_pixels,roi_pixels,median_ms,p90_ms,max_ms,original_canopy_loss_m2,hull_union_retention,unassigned_area_m2,ambiguous_expansion_loss_m2,rasterization_loss_m2,assignment_boundary_loss_m2,overlap_pairs,passed,local_junctions,matched_local_junctions,verified_exterior_ties,matched_verified_exterior_ties
-multi_source_bfs,size_128_k4_moderate,ambiguity_2px,4,16384,13778,8.9427,9.1504,9.5641,0.0,0.8485153390417359,3.7744193232039067,3.304025426465701,0.28756193384924,0.18283196288896564,0,True,0,0,6,0
-multi_source_bfs,size_128_k4_moderate,exact_ties,4,16384,13778,8.9427,9.1504,9.5641,0.0,0.9532536877102538,1.1647396064975613,0.6699999999999989,0.28756193384924,0.20717767264832232,0,True,4,0,7,0
-multi_source_bfs,size_128_k4_moderate,ambiguity_1px,4,16384,13778,8.9427,9.1504,9.5641,0.0,0.906363830394573,2.3330558069301532,1.8548103619077019,0.28756193384924,0.19068351117321147,0,True,4,0,7,0
-multi_source_bfs,size_128_k4_moderate,full_assignment,4,16384,13778,8.9427,9.1504,9.5641,0.0,0.9801336102890469,0.4949945739257829,0.0,0.28756193384924,0.20743264007654288,0,True,4,0,3,0

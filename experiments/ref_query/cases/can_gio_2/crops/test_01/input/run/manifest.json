@@ -1,9 +1,0 @@
-{
-  "files": {
-    "crop_location.png": "d899f72bf7738b197f3a0b4e2bfc5a51ffad06535d5e811a02b5fb312eb6f742",
-    "ground_truth.json": "3825b8f21447dc7bab1a628907f1950e2c40eee692857a2800e9e6c9a096960d",
-    "metadata.json": "c0725f59cdb73941af8a4b8baf53cf0ac97976faf2fae1ecfbd44b8215c0284b",
-    "query.png": "2a257201f42e5c2c31c616e8d732b744851429621e1fac673685f06dd07dd5a8",
-    "reference.png": "e37d7587e275888fc84108f6a5cb030c03c790f49012c61a6e40654a945fb730"
-  }
-}

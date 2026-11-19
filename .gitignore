@@ -54,14 +54,42 @@ CMakeCache.txt
 # ==========================================
 
 # Ignore generated crops and databases
-/experiments/ref_query/cases/*/crops/
-/experiments/ref_query/cases/*/database/
-
-# Exception: can_gio_2
-!/experiments/ref_query/cases/can_gio_2/crops/
-!/experiments/ref_query/cases/can_gio_2/crops/**
-!/experiments/ref_query/cases/can_gio_2/database/
-!/experiments/ref_query/cases/can_gio_2/database/**
+/experiments/ref_query/cases/
 
 # Rung Sac run outputs (owner rule 2026-11-12: outputs live in the dataset folder)
 /experiments/rung_sac/runs/
+
+# ==========================================
+# Only source code under experiments/ goes to Git (owner rule 2026-11-19)
+# Code, tests, configs and hand-written docs are tracked; runs, figures,
+# tables, arrays and generated reports stay on the local disk.
+# ==========================================
+/experiments/**/runs/
+/experiments/**/outputs/
+/experiments/**/output/
+/experiments/**/figures/
+/experiments/**/results/
+/experiments/**/comparisons/
+/experiments/**/*.png
+/experiments/**/*.jpg
+/experiments/**/*.jpeg
+/experiments/**/*.avif
+/experiments/**/*.tif
+/experiments/**/*.tiff
+/experiments/**/*.pdf
+/experiments/**/*.svg
+/experiments/**/*.npz
+/experiments/**/*.npy
+/experiments/**/*.geojson
+/experiments/**/*.csv
+/experiments/**/*.xml
+/experiments/**/*.jsonl
+/experiments/**/*.zip
+# JSON is output unless it is a configuration file
+/experiments/**/*.json
+!/experiments/**/configs/*.json
+!/experiments/**/config.json
+!/experiments/rung_sac/crop_retrieval.json
+!/experiments/rung_sac/old_pipeline/localization_R80.json
+!/experiments/rungvivu/localization.json
+!/experiments/hcmut_feature 4/src/compat/provenance.json

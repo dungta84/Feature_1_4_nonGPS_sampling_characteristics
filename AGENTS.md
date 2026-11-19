@@ -7,6 +7,7 @@ Rewritten 2026-11-10 to describe the current layout. Earlier dated sections (202
 - Every completed prompt or feature change ends with a Git commit of all task-related changes, after applicable validation. Do this without asking. If nothing changed, say so; never create an empty commit.
 - Use the owner's Git author and committer identity from Git configuration. Never use an assistant identity or add AI co-author trailers.
 - Review the staged diff first. Stage only intended source and docs. Preserve unrelated edits, secrets, local settings, environments and ignored outputs. Do not stage new `experiments/regression/runs/` directories.
+- Under `experiments/`, commit only source code: code, tests, configuration JSON and hand-written docs (owner rule, 2026-11-19). Runs, figures, tables, arrays, logs and generated reports stay on the local disk; `.gitignore` blocks them. Untrack with `git rm --cached` only, so local files are never deleted.
 - Report the actual commit hash and author. Push, change branch, or remove files and environments only when explicitly authorized.
 
 ## Scope and approvals
@@ -41,7 +42,7 @@ Rewritten 2026-11-10 to describe the current layout. Earlier dated sections (202
 - All new experiment scripts, configs, figures, metrics and logs go under `experiments/`, in a fresh per-run subdirectory. Never overwrite an earlier run.
 - Dataset outputs go inside that dataset's own project folder (owner rule, 2026-11-12). Rung Sac runs go under `experiments/rung_sac/runs/`, never under `experiments/algo_1/`.
 - Every exported figure and table uses English for titles, axis labels, legends, column headers and notes (owner rule, 2026-11-13). Chat replies to the owner stay in Vietnamese. Earlier outputs keep their Vietnamese labels unless the owner asks for a re-export.
-- Runs made before 2026-11-12 stay where they are under `experiments/algo_1/testing/` (Git-ignored; the tracked Rung Sac bundles there were added deliberately). Do not move them or add new runs there.
+- Runs made before 2026-11-12 stay where they are under `experiments/algo_1/testing/` (Git-ignored; the Rung Sac bundles once tracked there were untracked on 2026-11-19 and remain on disk). Do not move them or add new runs there.
 - HCMUT frozen manifests keep old source names, resolved through `experiments/hcmut_feature 4/configs/algo_1_relocation.json`. Update that file when changing a module HCMUT uses.
 
 ## Environment and tests

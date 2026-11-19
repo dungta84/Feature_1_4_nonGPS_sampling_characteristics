@@ -1,1 +1,0 @@
-image,tau_s_px,status,gps_camera_lon_deg,gps_camera_lat_deg,angle_ccw_deg,query_candidate_id,reference_candidate_id,distance,predicted_lon_deg,predicted_lat_deg,orthomosaic_col_px,orthomosaic_row_px,dem_col_px,dem_row_px,proxy_error_m,query_preprocessing_seconds,matching_seconds

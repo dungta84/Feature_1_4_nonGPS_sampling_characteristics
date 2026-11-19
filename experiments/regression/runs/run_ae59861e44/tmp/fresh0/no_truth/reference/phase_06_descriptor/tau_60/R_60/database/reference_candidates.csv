@@ -1,6 +1,0 @@
-candidate_id,reference_image_id,x_ref,y_ref,candidate_type,tau_s,descriptor_radius,georeferenced
-0,experiments/regression/runs/run_ae59861e44/tmp/fresh0/no_truth/input/reference.png,16.070707531838934,182.65842031360796,numerically_refined_interior_order_three,60.0,60.0,False
-3,experiments/regression/runs/run_ae59861e44/tmp/fresh0/no_truth/input/reference.png,126.86848284018072,64.99051191115169,numerically_refined_interior_order_three,60.0,60.0,False
-4,experiments/regression/runs/run_ae59861e44/tmp/fresh0/no_truth/input/reference.png,135.207236594421,161.31688538698236,numerically_refined_interior_order_three,60.0,60.0,False
-5,experiments/regression/runs/run_ae59861e44/tmp/fresh0/no_truth/input/reference.png,170.64420443946403,240.55148404924864,numerically_refined_interior_order_three,60.0,60.0,False
-6,experiments/regression/runs/run_ae59861e44/tmp/fresh0/no_truth/input/reference.png,264.3066345634136,150.5093340091913,numerically_refined_interior_order_three,60.0,60.0,False

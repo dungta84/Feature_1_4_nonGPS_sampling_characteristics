@@ -1,5 +1,0 @@
-algorithm,case,policy,regions,grid_pixels,roi_pixels,median_ms,p90_ms,max_ms,original_canopy_loss_m2,hull_union_retention,unassigned_area_m2,ambiguous_expansion_loss_m2,rasterization_loss_m2,assignment_boundary_loss_m2,overlap_pairs,passed,local_junctions,matched_local_junctions,verified_exterior_ties,matched_verified_exterior_ties
-multi_source_bfs,size_256_k4_dense,ambiguity_2px,4,65536,119460,70.1399,71.3577,73.0392,0.0,0.9231698825675622,18.784508038216543,17.80000000000001,0.9803541353142541,0.004153902902277906,0,True,0,0,8,0
-multi_source_bfs,size_256_k4_dense,exact_ties,4,65536,119460,70.1399,71.3577,73.0392,0.0,0.9753553427958463,6.025472520690412,5.040000000000011,0.9803541353142541,0.005118385376147394,0,True,8,0,8,0
-multi_source_bfs,size_256_k4_dense,ambiguity_1px,4,65536,119460,70.1399,71.3577,73.0392,0.0,0.963905578539367,8.82487197365343,7.840000000000064,0.9803541353142541,0.0045178383391117904,0,True,4,0,8,0
-multi_source_bfs,size_256_k4_dense,full_assignment,4,65536,119460,70.1399,71.3577,73.0392,0.0,0.9959589195262933,0.9880202084579626,0.0,0.9803541353142541,0.007666073143708485,0,True,8,0,0,0

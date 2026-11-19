@@ -1,2 +1,0 @@
-algorithm,area,closing_vertex_removed,convexity_time_us,feature_index,is_convex,is_partition_valid,is_valid,n_distinct_vertices,n_reflex_vertices,n_vertices,orientation_reversed,original_winding,partition_status,reason,reflex_time_us,region_id,validation_status,validation_time_us
-greene,,False,,0,,False,False,,,,False,,invalid_input,Polygon holes are unsupported in Step A,,42,unsupported_holes,

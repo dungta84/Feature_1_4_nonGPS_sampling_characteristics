@@ -1,5 +1,0 @@
-region_id,n_vertices,is_valid,is_convex,n_reflex_vertices,area,validation_status,convexity_time_us,validation_time_us,reflex_time_us,closing_vertex_removed,original_winding,orientation_reversed,reason
-1,4,True,True,0,6.0,valid,0.1,22.2,0.0,True,CCW,False,
-2,6,True,False,1,5.0,valid,0.05,31.9,0.2,True,CCW,False,
-3,,False,,,,invalid_coordinates,,,,False,,False,Polygon needs an exterior ring
-4,,False,,,,unsupported_multi_components,,,,False,,False,MultiPolygon is unsupported in Step A

@@ -1,8 +1,0 @@
-{
-  "interpreter": "C:\\TuanNghia\\Work\\IVS\\UAVSeg\\Feature_1_4_nonGPS_sampling_characteristics\\.venv312\\Scripts\\python.exe",
-  "argv": [
-    "C:\\TuanNghia\\Work\\IVS\\UAVSeg\\Feature_1_4_nonGPS_sampling_characteristics\\experiments\\ref_query\\database.py",
-    "--case",
-    "can_gio_2"
-  ]
-}

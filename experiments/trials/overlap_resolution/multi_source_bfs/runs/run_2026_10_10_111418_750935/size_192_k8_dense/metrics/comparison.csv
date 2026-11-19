@@ -1,5 +1,0 @@
-algorithm,case,policy,regions,grid_pixels,roi_pixels,median_ms,p90_ms,max_ms,original_canopy_loss_m2,hull_union_retention,unassigned_area_m2,ambiguous_expansion_loss_m2,rasterization_loss_m2,assignment_boundary_loss_m2,overlap_pairs,passed,local_junctions,matched_local_junctions,verified_exterior_ties,matched_verified_exterior_ties
-multi_source_bfs,size_192_k8_dense,ambiguity_2px,8,36864,135516,79.5128,80.6204,87.6505,0.0,0.8256225007315608,28.603586121679243,27.55701331836161,0.78415031641619,0.26242248690144265,0,True,4,0,16,0
-multi_source_bfs,size_192_k8_dense,exact_ties,8,36864,135516,79.5128,80.6204,87.6505,0.0,0.9680047692598278,5.24825933276313,3.9599999999999937,0.78415031641619,0.5041090163469466,0,True,20,0,20,0
-multi_source_bfs,size_192_k8_dense,ambiguity_1px,8,36864,135516,79.5128,80.6204,87.6505,0.0,0.9046265945760978,15.644343032817932,14.477013318361745,0.78415031641619,0.38317939803999757,0,True,8,0,20,0
-multi_source_bfs,size_192_k8_dense,full_assignment,8,36864,135516,79.5128,80.6204,87.6505,0.0,0.9921335961319466,1.2903462972673803,0.0,0.78415031641619,0.5061959808511902,0,True,20,0,0,0

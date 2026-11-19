@@ -1,4 +1,0 @@
-candidate_id,reference_image_id,x_ref,y_ref,candidate_type,tau_s,descriptor_radius,georeferenced
-1,experiments/regression/runs/run_ae59861e44/tmp/test_custom_non_square_crop_ru0/run/phase_01_input/crop.png,106.86230444724076,44.959280332274325,numerically_refined_interior_order_three,60.0,60.0,False
-2,experiments/regression/runs/run_ae59861e44/tmp/test_custom_non_square_crop_ru0/run/phase_01_input/crop.png,113.83565829780811,141.7055799147395,numerically_refined_interior_order_three,60.0,60.0,False
-3,experiments/regression/runs/run_ae59861e44/tmp/test_custom_non_square_crop_ru0/run/phase_01_input/crop.png,149.2006492589976,220.9318774170686,numerically_refined_interior_order_three,60.0,60.0,False
