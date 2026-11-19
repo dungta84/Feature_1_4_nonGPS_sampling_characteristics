@@ -42,6 +42,17 @@ Theo yêu cầu của chủ repo: bỏ đỉnh trong lòng sông, giữ nguyên 
 - Mọi đỉnh bị bỏ đều trong lòng sông; đỉnh bờ nằm đúng mép nước. Database không còn đỉnh nào giữa sông.
 - Còn ít đỉnh bờ: 11/23 bị loại vì đĩa 16 m chạm NoData (bờ Bắc nhiều lỗ trắng, đầu Tây sát mép ảnh), và gom cụm τ_s nối các đỉnh bờ gần nhau với nhau và với đỉnh rừng. Nguyên nhân gốc là chỉ có 87 hull: bờ Nam gần như là một hull lớn nên dọc bờ ít chỗ đổi hull gần nhất.
 
+## Otsu có và không có sông ([water_otsu_figure.py](water_otsu_figure.py), [hình](figures/water_audit/water_otsu_comparison.png))
+
+Sông tìm từ ngưỡng thứ nhất như trên; ngưỡng thứ hai là Otsu trên pixel hợp lệ trừ sông.
+
+| Otsu on | Threshold | Canopy share of land pixels | Canopy hulls |
+|---|---:|---:|---:|
+| Valid pixels, river included | 9.64 | 93.0% | 87 |
+| Valid pixels without the river | 15.96 | 56.7% | 379 |
+
+Khi có sông, histogram có hai đỉnh là nước (quanh 0) và rừng (quanh 15–20), nên Otsu cắt giữa nước và rừng: gần như mọi pixel đất thành tán cây và tán dính thành vài mảng lớn. Bỏ sông thì Otsu cắt giữa tán và khe tán; tỷ lệ tán 56,7% gần bằng ảnh R cũ (56,6%). Chưa chạy lại tìm đỉnh Voronoi với ngưỡng mới.
+
 ## Lệnh chạy
 
 ```powershell
