@@ -1,0 +1,34 @@
+# Rừng Sác demo 2: đỉnh Voronoi rơi vào sông (2026-11-19)
+
+Dữ liệu `../Dataset/Rung_sac_demo2/`: ảnh R `Rung_Sac_demo_2.png` (10142 × 7725 px, RGBA, lưới làm việc 1108 × 844 px ở 0,20 m/px, 460 419 pixel hợp lệ) có một con sông nâu cắt ngang dải rừng; 14 ảnh query `Rung_Sac_Demo_2/DJI_0027–0040.JPG`. Script chẩn đoán: [water_vertex_audit.py](water_vertex_audit.py), không đổi thuật toán. Hình và bảng dùng tiếng Anh.
+
+## Cách đo
+
+- Đỉnh thô: đúng `build_database --valid-otsu` (Otsu trên pixel hợp lệ, hull tán cây, đỉnh GVD bậc ba). Lọc đĩa R = 80 px và CC medoid τ_s = 20 px như database Rừng Sác.
+- Nước = pixel hợp lệ không phải tán cây. Lòng sông = `extract_main_river` của [river_tree_research](../algo_1/river_tree_research/docs/MAIN_RIVER.md): lõi EDT bán kính 20 px (4 m), dải bờ 10 px (2 m) được giữ là bờ.
+
+## Kết quả ([hình](figures/water_audit/water_vertices.png), [số liệu](figures/water_audit/counts.json))
+
+| Vertices | River interior | Shore band (≤ 2 m) | Land | Total |
+|---|---:|---:|---:|---:|
+| Raw order-three | 23 | 1 | 108 | 132 |
+| Disk R = 80 px fully valid | 14 | 0 | 56 | 70 |
+| CC medoids (database) | 9 | 0 | 33 | 42 |
+
+- **9/42 đỉnh database (21 %) nằm giữa lòng sông**, xếp gần như dọc đường giữa sông: đỉnh cách đều ba hull ở hai bờ đối diện thì rơi vào nước. Gần như không có đỉnh nào ở bờ (0 medoid trong dải 2 m).
+- **Otsu bị nước kéo lệch:** ngưỡng 9,64 (ảnh R cũ 12,99) và chỉ 87 hull tán cây trên 460 nghìn pixel (ảnh R cũ 2398 hull trên 1,59 triệu). Có vẻ Otsu tách nước khỏi rừng thay vì tách tán cây khỏi khe tán, nên tán cây dính thành vài vùng lớn và rừng có ít đỉnh. Chưa kiểm chứng bằng cách tính lại Otsu không có nước.
+
+## Hướng xử lý đề xuất (chưa làm; đổi bước sinh ứng viên cần chủ repo duyệt)
+
+1. **Lọc:** bỏ đỉnh trong lòng sông. Đơn giản, nhưng mất thông tin bờ sông.
+2. **Sông là một tập C_k:** thêm vùng sông (không lồi, chia mảnh lồi giữ cùng ID như Task02) vào GVD. Không đỉnh nào nằm trong một C_k, và đỉnh bậc ba có sông là một trong ba tập sẽ nằm giữa sông và hull ven bờ. Khớp với bản thảo (C_k là tập compact bất kỳ).
+3. **Đỉnh trên bờ (bản thảo, ví dụ Cần Giờ):** điểm b trên đường bờ Γ_R mà hull gần nhất đổi từ C_i sang C_j, tức b ∈ Γ_R ∩ B_ij.
+4. **Otsu bỏ nước:** tính ngưỡng tán cây trên pixel hợp lệ không phải nước, như đã làm với NoData.
+
+## Lệnh chạy
+
+```powershell
+.venv312/Scripts/python.exe -B -m experiments.rung_sac.water_vertex_audit --reference ../Dataset/Rung_sac_demo2/Rung_Sac_demo_2.png
+```
+
+Output (Git bỏ qua): `runs/water_audit/run/` (`water_vertices.png`, `counts.json`); bản sao trong Git: [figures/water_audit/](figures/water_audit/). Đỉnh thô được cache ở `runs/database/raw_vertices/`.
