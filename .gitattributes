@@ -5,3 +5,6 @@
 /experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac/** -text
 /experiments/algo_1/testing/08_localization/runs/trials/rung_sac/** -text
 /experiments/rungvivu/runs/** -text
+
+# Shell scripts run on Linux workspaces; keep LF on Windows checkouts.
+*.sh text eol=lf

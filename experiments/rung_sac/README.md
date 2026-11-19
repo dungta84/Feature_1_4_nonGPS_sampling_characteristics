@@ -139,3 +139,5 @@ Chạy lại 48 ảnh query trên database Otsu mới theo cách tính sai số 
 Thay góc và tỉ lệ hiệu chỉnh có GPS bằng flight yaw, gimbal yaw và vùng phủ từ EXIF (`exif_calibration`): [EXIF_CALIBRATION.md](EXIF_CALIBRATION.md).
 
 Định vị không dùng GPS: góc từ la bàn (flight yaw) và dò 15 tỉ lệ khi matching (`scale_search`): [SCALE_SEARCH.md](SCALE_SEARCH.md).
+
+Chạy trên workspace Linux: `-m experiments.rung_sac.workspace.make_bundle` đóng gói `code_and_runs.zip` (mã nguồn cần cho `scale_search`, database 275 đỉnh, registration) và `dataset.zip` (48 ảnh query, ảnh R) vào `runs/workspace_bundle/`. Trên workspace, giải nén cả hai vào cùng một thư mục (`python3 -m zipfile -e <zip> .`), rồi từ thư mục repo chạy `bash experiments/rung_sac/workspace/setup.sh` (cài CGAL, exiftool, môi trường `.venv`, build `gvd_uav`).
