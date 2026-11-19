@@ -53,6 +53,18 @@ Sông tìm từ ngưỡng thứ nhất như trên; ngưỡng thứ hai là Otsu 
 
 Khi có sông, histogram có hai đỉnh là nước (quanh 0) và rừng (quanh 15–20), nên Otsu cắt giữa nước và rừng: gần như mọi pixel đất thành tán cây và tán dính thành vài mảng lớn. Bỏ sông thì Otsu cắt giữa tán và khe tán; tỷ lệ tán 56,7% gần bằng ảnh R cũ (56,6%). Chưa chạy lại tìm đỉnh Voronoi với ngưỡng mới.
 
+## Lọc sông và thêm đỉnh bờ với Otsu bỏ sông ([hình](figures/water_audit/river_bank_vertices_otsu_without_river.png), [số liệu](figures/water_audit/summary_otsu_without_river.json))
+
+Cùng script, thêm `--otsu-without-river`: sông vẫn là sông tìm từ ngưỡng 9,64; chỉ ngưỡng tán cây đổi thành 15,96 (379 hull).
+
+| Otsu (hulls) | Raw | Removed in river | Bank added | Supported land / bank | Database land / bank / total |
+|---|---:|---:|---:|---:|---:|
+| Valid pixels (87) | 132 | 23 | 23 | 56 / 12 | 32 / 4 / 36 |
+| Valid pixels without the river (379) | 697 | 37 | 45 | 364 / 29 | **81 / 11 / 92** |
+
+- Database tăng từ 36 lên 92 đỉnh, không đỉnh nào trong sông; đỉnh bờ tăng từ 4 lên 11 và nằm trên cả hai bờ.
+- Đỉnh rừng phủ đều cả dải rừng phía Nam, trước đây gần như trống.
+
 ## Lệnh chạy
 
 ```powershell

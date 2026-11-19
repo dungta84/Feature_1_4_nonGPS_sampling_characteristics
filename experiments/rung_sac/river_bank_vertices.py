@@ -109,10 +109,13 @@ def bank_vertices(river, valid, hulls, gsd, first_index, merge_px=3):
 def run(args):
     grid, rgb, valid = read_reference(args.reference)
     threshold = valid_otsu(rgb, valid)
-    checked, _, _, _ = raw_vertices(sha256(args.reference), rgb, valid, RUNS_ROOT / 'raw_vertices', threshold)
     canopy, hulls = canopy_and_hulls(rgb, valid, threshold)
     river_arrays = extract_main_river(valid & ~canopy, args.core_px, args.shore_px)[0]
     interior, river = river_arrays['excluded_main_river'], river_arrays['main_river_expanded']
+    if args.otsu_without_river:  # the river stays the one found above; only the canopy threshold changes
+        threshold = valid_otsu(rgb, valid & ~river)
+        canopy, hulls = canopy_and_hulls(rgb, valid, threshold)
+    checked, _, _, _ = raw_vertices(sha256(args.reference), rgb, valid, RUNS_ROOT / 'raw_vertices', threshold)
     h = valid.shape[0]
 
     in_river = zone_of(checked, np.where(interior, 0, 2), h) == 0
@@ -130,6 +133,7 @@ def run(args):
     output = create_run(RUNS_ROOT.parent / 'river_bank_vertices')
     write_json(output / 'summary.json', dict(
         reference=str(args.reference), analysis_size_wh=list(grid.analysis_size_wh), veg_threshold=threshold,
+        otsu_pixels='valid without the river' if args.otsu_without_river else 'valid',
         tau_s_px=args.tau, radius_px=args.radius, core_px=args.core_px, shore_px=args.shore_px, counts=counts))
     with (output / 'vertices.csv').open('x', newline='', encoding='utf-8') as stream:
         writer = csv.writer(stream)
@@ -161,7 +165,8 @@ def run(args):
                 f'CC medoids ({len(medoids)})')
     b.legend(loc='lower left', framealpha=.9)
     fig.suptitle(f'{Path(args.reference).name}: river-interior vertices removed, river-bank vertices added '
-                 f'(blue: river interior)', fontweight='bold')
+                 f'(blue: river interior); Otsu on {"valid pixels without the river" if args.otsu_without_river else "valid pixels"} '
+                 f'= {threshold:.2f}, {len(hulls)} canopy hulls', fontweight='bold')
     fig.savefig(output / 'river_bank_vertices.png', dpi=130)
     plt.close(fig)
     return output, counts
@@ -174,6 +179,8 @@ def main():
     parser.add_argument('--radius', type=float, default=80)
     parser.add_argument('--core-px', type=float, default=20, help='river core clearance (20 px = 4 m)')
     parser.add_argument('--shore-px', type=float, default=10, help='shore band kept as bank (10 px = 2 m)')
+    parser.add_argument('--otsu-without-river', action='store_true',
+                        help='canopy Otsu threshold on valid pixels outside the river (default: all valid pixels)')
     output, counts = run(parser.parse_args())
     print(output)
     print(counts)
