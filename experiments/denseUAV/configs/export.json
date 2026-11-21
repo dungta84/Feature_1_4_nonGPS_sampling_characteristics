@@ -1,0 +1,20 @@
+{
+  "train": {
+    "queries": "/workspace/Feature4/Dataset/Rung_Sac_1/Rung_Sac_Demo_1",
+    "reference": "/workspace/Feature4/Dataset/Rung_Sac_1/Rung_Sac_demo.png",
+    "jitter_m": 10.0,
+    "jitter_crops": 8,
+    "seed": 0,
+    "name": "train_demo1"
+  },
+  "test": {
+    "queries": "/workspace/Feature4/Dataset/Rung_Sac_2/Rung_Sac_Demo_2",
+    "reference": "/workspace/Feature4/Dataset/Rung_Sac_2/Rung_Sac_demo_2.png",
+    "stride_m": 10.0,
+    "min_valid_fraction": 0.4,
+    "name": "test_demo2"
+  },
+  "tile_side": "EXIF footprint width of the query set (median 2 * RelativeAltitude * tan(FOV / 2)), square, north-up",
+  "query_geometry": "rotated north-up by 360 - FlightYawDegree and resampled to 0.20 m/px at the EXIF footprint scale, as rung_sac.scale_search at multiple 1.00",
+  "label": "demo1_to_demo2"
+}

@@ -10,6 +10,7 @@ Quy ước được chủ repository chốt ngày **2026-10-11**: mọi thử ng
 | [overlap_resolution](trials/overlap_resolution/) | Các thử nghiệm xử lý overlap đã có |
 | [convex_partition](trials/convex_partition/README.md) | Classification, Greene/Hertel–Mehlhorn, benchmark, validation và controls |
 | [rung_sac](rung_sac/README.md), [rungvivu](rungvivu/README.md), [hcmut_feature 4](<hcmut_feature 4/README.md>) | Thử nghiệm định vị trên từng bộ dữ liệu UAV |
+| [denseUAV](denseUAV/README.md) | So sánh Feature 4 với DenseUAV (ViT-S tự huấn luyện) trên Rừng Sác demo 1 và demo 2 |
 | [core/](../core/README.md) | Code dùng chung cho Algorithm 1, chuyển ra khỏi `algo_1/` ngày 2026-11-09 |
 | `regression/runs/` | Log pytest, JUnit XML, cache và file tạm theo từng lượt |
 
