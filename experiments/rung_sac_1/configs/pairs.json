@@ -1,0 +1,12 @@
+{
+  "tau_s_px": [20],
+  "radius_px": [80],
+  "lambda_g": 1.0,
+  "lambda_a": 0.5,
+  "river": false,
+  "river_core_px": 20,
+  "river_shore_px": 10,
+  "otsu_without_river": true,
+  "cluster_types_separately": true,
+  "white_min_rgb": 245
+}
