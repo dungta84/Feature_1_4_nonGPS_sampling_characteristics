@@ -22,7 +22,7 @@ Output (Git bỏ qua): `runs/database/run/` với `tau_s_20px_R_80px/`, `figures
 
 ## Định vị 48 ảnh query, dò tỉ lệ, không dùng GPS (2026-11-21)
 
-**Ground truth (quyết định của owner, 2026-11-21):** vị trí thật của mỗi ảnh query là GPS camera trong EXIF (`GPSLatitude`/`GPSLongitude`), đổi sang lưới ảnh R bằng georeference của ảnh R. Không dùng registration NCC cho Rừng Sác demo 1 và demo 2; các số so với tâm NCC trong [rung_sac](../rung_sac/SCALE_SEARCH.md) là lịch sử. GPS chỉ được đọc khi chấm, sau khi dự đoán đã khoá SHA-256.
+**Ground truth (quyết định của owner, 2026-11-21):** vị trí thật của mỗi ảnh query là GPS camera trong EXIF (`GPSLatitude`/`GPSLongitude`), đổi sang lưới ảnh R bằng georeference của ảnh R. GPS chỉ được đọc khi chấm, sau khi dự đoán đã khoá SHA-256.
 
 Script [scale_search.py](scale_search.py) gọi đúng `infer` / `evaluate` của [`rung_sac_2.scale_search`](../rung_sac_2/scale_search.py) (tức `search_one` của [`rung_sac.scale_search`](../rung_sac/SCALE_SEARCH.md)): xoay mỗi ảnh query 360 − `FlightYawDegree`, thử 15 bội số 0,65–1,00 của vùng phủ EXIF (rộng 104,85 m), giữ bộ (bội số, đỉnh query, đỉnh database) có D_W nhỏ nhất. Dự đoán khoá SHA-256 trước khi đọc GPS; chấm so với GPS camera. Chạy nền bằng [run_scale_search.sh](run_scale_search.sh) (`setsid nohup`, không phụ thuộc terminal):
 

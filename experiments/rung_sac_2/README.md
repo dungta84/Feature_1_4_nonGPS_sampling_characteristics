@@ -33,7 +33,7 @@ Otsu trên pixel hợp lệ 9,64; Otsu bỏ sông 15,96; 379 hull. 697 đỉnh t
 
 ## Định vị 14 ảnh query, dò tỉ lệ, không dùng GPS (2026-11-21)
 
-Script [scale_search.py](scale_search.py) gọi đúng `search_one` của [`rung_sac.scale_search`](../rung_sac/SCALE_SEARCH.md), không đổi phương pháp: xoay mỗi ảnh query 360 − `FlightYawDegree`, thử 15 bội số 0,65–1,00 của vùng phủ EXIF (rộng 104,55 m), giữ cặp (bội số, đỉnh query, đỉnh database) có D_W nhỏ nhất. Database `runs/database/run/tau_s_20px_R_80px` (98 đỉnh: 87 đất + 11 bờ), λg = 1, λa = 0,5. Khác bản 48 ảnh: số ảnh lấy từ thư mục, output ở `runs/localization/`, chỉ chấm so với GPS camera vì demo 2 chưa có registration NCC.
+Script [scale_search.py](scale_search.py) gọi đúng `search_one` của [`rung_sac.scale_search`](../rung_sac/SCALE_SEARCH.md), không đổi phương pháp: xoay mỗi ảnh query 360 − `FlightYawDegree`, thử 15 bội số 0,65–1,00 của vùng phủ EXIF (rộng 104,55 m), giữ cặp (bội số, đỉnh query, đỉnh database) có D_W nhỏ nhất. Database `runs/database/run/tau_s_20px_R_80px` (98 đỉnh: 87 đất + 11 bờ), λg = 1, λa = 0,5. Khác bản 48 ảnh: số ảnh lấy từ thư mục, output ở `runs/localization/`, chấm so với GPS camera trong EXIF.
 
 ```bash
 python -B -m experiments.rung_sac_2.scale_search --queries ../Dataset/Rung_Sac_Demo_2 --reference ../Dataset/Rung_Sac_demo_2.png
@@ -47,7 +47,7 @@ Lượt `runs/localization/scale_search_tau_s_20px_R_80px/run` (631 s, 8 tiến 
 | Đỉnh database khớp, dò tỉ lệ | 5/14 | 9/14 | 14/14 | 14,92 | 16,75 | 23,26 | 40,28 |
 
 - Mọi ảnh khớp với đỉnh đất; không ảnh nào chọn đỉnh bờ.
-- Sai số tâm đều 7–13 m và lệch có hệ thống khoảng (−5,7 m Đông, +6,9 m Bắc). Trừ độ lệch trung bình (ước lượng từ chính GPS, chỉ để chẩn đoán) thì trung vị còn 2,45 m, 11/14 trong 5 m. Có thể GPS camera và georeference của ảnh R lệch nhau; cần registration NCC để kiểm.
+- Sai số tâm đều 7–13 m và lệch có hệ thống khoảng (−5,7 m Đông, +6,9 m Bắc). Trừ độ lệch trung bình (ước lượng từ chính GPS, chỉ để chẩn đoán) thì trung vị còn 2,45 m, 11/14 trong 5 m. Có thể GPS camera và georeference của ảnh R lệch nhau.
 - Tỉ lệ cố định tốt nhất ở đây là 0,80 (7/14 trong 10 m, 14/14 trong 20 m); chọn theo bảng này là dùng đáp án.
 - Ảnh query vẫn xử lý như bản 48 ảnh (Otsu trên pixel hợp lệ, không lọc sông), còn database dùng Otsu bỏ sông và lọc đỉnh trong lòng sông: hai phía không hoàn toàn đối xứng.
 

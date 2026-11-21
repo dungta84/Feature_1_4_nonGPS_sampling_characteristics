@@ -9,8 +9,7 @@ centre (database vertex minus the query vertex's offset from the query centre). 
 results are frozen with SHA-256 before the camera GPS is read.
 
 Differences from `rung_sac.scale_search`, none in the method: the query count comes from the folder
-(14), outputs go under `rung_sac_2/runs/localization/`, and scoring is against the camera GPS only,
-because demo 2 has no NCC registration or calibration.
+(14), outputs go under `rung_sac_2/runs/localization/`, and scoring is against the camera GPS in the EXIF.
 """
 
 import argparse
@@ -93,7 +92,7 @@ def infer(args):
         database_artifact_sha256=summary['artifact_sha256'], grid=summary['grid'],
         query_seconds={Path(m['SourceFile']).name: s for m, (_, s) in zip(metadata, found)}))
     write_json(run / 'prediction_manifest.json', dict(
-        query_count=len(names), gps_position_read=False, registration_read=False,
+        query_count=len(names), gps_position_read=False,
         inference_wall_seconds=perf_counter() - started,
         artifacts={path.relative_to(inference).as_posix(): sha256(path)
                    for path in sorted(inference.rglob('*')) if path.is_file()}))
