@@ -22,6 +22,8 @@ Output (Git bỏ qua): `runs/database/run/` với `tau_s_20px_R_80px/`, `figures
 
 ## Định vị 48 ảnh query, dò tỉ lệ, không dùng GPS (2026-11-21)
 
+**Ground truth (quyết định của owner, 2026-11-21):** vị trí thật của mỗi ảnh query là GPS camera trong EXIF (`GPSLatitude`/`GPSLongitude`), đổi sang lưới ảnh R bằng georeference của ảnh R. Không dùng registration NCC cho Rừng Sác demo 1 và demo 2; các số so với tâm NCC trong [rung_sac](../rung_sac/SCALE_SEARCH.md) là lịch sử. GPS chỉ được đọc khi chấm, sau khi dự đoán đã khoá SHA-256.
+
 Script [scale_search.py](scale_search.py) gọi đúng `infer` / `evaluate` của [`rung_sac_2.scale_search`](../rung_sac_2/scale_search.py) (tức `search_one` của [`rung_sac.scale_search`](../rung_sac/SCALE_SEARCH.md)): xoay mỗi ảnh query 360 − `FlightYawDegree`, thử 15 bội số 0,65–1,00 của vùng phủ EXIF (rộng 104,85 m), giữ bộ (bội số, đỉnh query, đỉnh database) có D_W nhỏ nhất. Dự đoán khoá SHA-256 trước khi đọc GPS; chấm so với GPS camera. Chạy nền bằng [run_scale_search.sh](run_scale_search.sh) (`setsid nohup`, không phụ thuộc terminal):
 
 ```bash
@@ -52,7 +54,7 @@ Script [gps_trend.py](gps_trend.py) đọc lượt đã khoá (không suy luận
 | Trừ độ lệch Đông trung bình và xu hướng Bắc tuyến tính | 48/48 | 48/48 | 1,02 | 1,11 | 2,95 |
 
 - Sai số Đông nhỏ và ổn định (trung bình −1,32 m, độ lệch chuẩn 1,01 m). Sai số Bắc giảm tuyến tính dọc dải bay dài 733 m: từ khoảng +7 m ở đầu Nam xuống khoảng −11 m ở đầu Bắc, **−2,42 m mỗi 100 m, r = −0,99**. Đây là sai khác tỉ lệ khoảng 2,4 % theo trục Bắc–Nam giữa GPS camera và georeference của ảnh R, không phải độ lệch hằng như giả định ở demo 2.
-- Bỏ xu hướng này thì trung vị còn 1,02 m, 48/48 trong 3 m, khớp với kết quả so với tâm từ so khớp NCC trên cùng ảnh R (trung vị 0,92 m, [SCALE_SEARCH.md](../rung_sac/SCALE_SEARCH.md)). Như vậy phần lớn 5 m sai số so với GPS đến từ chênh lệch GPS–ảnh R, không phải từ matching.
+- Bỏ xu hướng này thì trung vị còn 1,02 m, 48/48 trong 3 m. Như vậy phần lớn 5 m sai số so với GPS có hệ thống (chênh lệch GPS–ảnh R), không phải sai số ngẫu nhiên của matching.
 - Độ lệch và xu hướng được ước lượng từ chính GPS, chỉ để chẩn đoán, không phải kết quả định vị. Chưa xác định bên nào sai (GPS camera, hay ảnh R bị co giãn khi ghép).
 
 ```bash
@@ -66,9 +68,9 @@ python -B -m experiments.rung_sac_1.gps_trend   # mặc định đọc runs/loca
 | Demo 1 (dải hẹp, không sông) | 48 | 275 | 45 / 48 / 48 | 5,33 | 8,87 | 10,92 | 12 / 27 / 48 | 17,02 |
 | Demo 2 (có sông) | 14 | 98 | 6 / 14 / 14 | 10,39 | 12,42 | 12,80 | 5 / 9 / 14 | 16,75 |
 
-- Cả hai dùng τ_s = 20 px, R = 80 px và cùng phương pháp. Ở cả hai, sai số so với GPS chủ yếu có hệ thống (demo 2 lệch khoảng 9 m theo một hướng, −5,7 m Đông và +6,9 m Bắc; demo 1 có xu hướng dọc tuyến), nên GPS camera chưa phải mốc chuẩn tốt; demo 2 vẫn cần registration NCC để kiểm.
+- Cả hai dùng τ_s = 20 px, R = 80 px và cùng phương pháp. Ở cả hai, sai số so với GPS chủ yếu có hệ thống (demo 2 lệch khoảng 9 m theo một hướng, −5,7 m Đông và +6,9 m Bắc; demo 1 có xu hướng dọc tuyến), nên con số so với GPS là cận trên của sai số phương pháp. So sánh giữa các biến thể (cặp τ_s, R; bội số) vẫn hợp lệ vì độ lệch này chung cho mọi biến thể.
 - Ở demo 2, 14 ảnh query chỉ trải 98 m theo hướng Bắc nên không đo được xu hướng dọc tuyến (r = −0,33). Độ lệch hằng giải thích gần hết: trừ đi thì trung vị còn 2,45 m.
-- Bội số được chọn: demo 1 tập trung ở 0,70–0,90 (36/48 ảnh trong 0,775–0,825); demo 2 phân tán ở 0,675–1,00. Chỉ demo 1 có tỉ lệ NCC để đối chiếu.
+- Bội số được chọn: demo 1 tập trung ở 0,70–0,90 (36/48 ảnh trong 0,775–0,825); demo 2 phân tán ở 0,675–1,00.
 
 ## Giới hạn
 
