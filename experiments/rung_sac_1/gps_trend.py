@@ -35,9 +35,9 @@ def components(run):
     names = [r['image'] for r in rows]
     truth = np.array([[float(r['gps_x_work_px']), float(r['gps_y_work_px'])] for r in rows])
     centre = np.array([positions(best[n], reference['centers_px'])['center'] for n in names])
-    delta = (centre - truth) * spacing  # working rows grow southward
-    northing = -truth[:, 1] * spacing[1]
-    return names, delta[:, 0], -delta[:, 1], northing - northing.min()
+    delta = (centre - truth) * spacing  # working grid: lower-left origin, +x East, +y North
+    northing = truth[:, 1] * spacing[1]
+    return names, delta[:, 0], delta[:, 1], northing - northing.min()
 
 
 def stats(error):
