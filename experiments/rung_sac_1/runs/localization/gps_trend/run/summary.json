@@ -1,0 +1,40 @@
+{
+  "scale_search_run": "/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/rung_sac_1/runs/localization/scale_search_tau_s_20px_R_80px/run",
+  "query_count": 48,
+  "northing_span_m": 732.9353917161327,
+  "mean_offset_m": {
+    "east": -1.3151968373927219,
+    "north": 2.2252459735155727
+  },
+  "std_m": {
+    "east": 1.0123499747697142,
+    "north": 5.286931405499256
+  },
+  "north_trend": {
+    "slope_m_per_100_m": -2.423344457551604,
+    "intercept_m": 11.105736699141136,
+    "pearson_r": -0.9903486587151547
+  },
+  "raw": {
+    "median_m": 5.334899101466526,
+    "mean_m": 5.321454866898397,
+    "max_m": 10.923177878803553,
+    "within_5_m": 22,
+    "within_10_m": 45
+  },
+  "minus_mean_offset": {
+    "median_m": 4.608644433561334,
+    "mean_m": 4.635470925982323,
+    "max_m": 10.514848084129845,
+    "within_5_m": 26,
+    "within_10_m": 47
+  },
+  "minus_mean_east_and_north_trend": {
+    "median_m": 1.0191656087081675,
+    "mean_m": 1.1063943743429072,
+    "max_m": 2.9487354389467026,
+    "within_5_m": 48,
+    "within_10_m": 48
+  },
+  "note": "Offsets and trend are fitted on the camera GPS: diagnostics only."
+}

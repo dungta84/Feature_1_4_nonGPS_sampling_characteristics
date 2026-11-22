@@ -1,0 +1,10 @@
+{
+  "query_count": 14,
+  "gps_position_read": false,
+  "registration_read": false,
+  "inference_wall_seconds": 86.60462778434157,
+  "artifacts": {
+    "config.json": "b09eff8020dc646fa7fcfe2a368905a2e4fdeec22c4c32ebf0ed68e8f207765c",
+    "per_scale.csv": "494ba2d1b8d0f74a6458aa54fda1cd053d1995bb2fcd4298f8583ff39fa5181c"
+  }
+}

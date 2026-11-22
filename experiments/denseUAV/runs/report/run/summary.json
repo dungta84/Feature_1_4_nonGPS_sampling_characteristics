@@ -1,0 +1,10 @@
+{
+  "demo 2 (trained on demo 1)": {
+    "dataset": "/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/denseUAV/runs/dataset/run_2",
+    "evaluation": "/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/denseUAV/runs/evaluation/run_4"
+  },
+  "demo 1 (trained on demo 2)": {
+    "dataset": "/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/denseUAV/runs/dataset/demo2_to_demo1/run",
+    "evaluation": "/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/denseUAV/runs/evaluation/run_6"
+  }
+}

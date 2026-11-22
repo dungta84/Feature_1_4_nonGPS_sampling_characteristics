@@ -1,0 +1,4 @@
+Reusing 4,625 raw vertices from 0a12b9f1534efe3d.json
+Candidates: {'alpha_valid_px': 1593768, 'white_in_alpha_px': 0, 'white_nodata_px': 2808114, 'usable_px': 1593768, 'otsu_whole_image': 6.939745892910276, 'otsu_valid': 12.99017687007576, 'otsu_used': 12.99017687007576, 'hulls': 2398, 'river_status': 'disabled_no_river', 'river_wide_cores': 0, 'raw': 4625, 'raw_reused': True, 'removed_in_river': 0, 'land': 4625, 'bank': 0, 'bank_pixels': 0, 'river_interior_px': 0, 'river_with_shore_px': 0}
+tau_s= 20 R= 80: 275 land + 0 bank
+Done: /workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/rung_sac_1/runs/database/run_2

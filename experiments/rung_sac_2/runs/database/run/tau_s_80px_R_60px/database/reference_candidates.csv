@@ -1,0 +1,8 @@
+candidate_id,reference_image_id,x_ref,y_ref,candidate_type,tau_s,descriptor_radius,georeferenced
+271,Rung_Sac_demo_2.png,505.5572656604012,334.9709461161267,land_order_three,80.0,60.0,False
+606,Rung_Sac_demo_2.png,919.3917591907049,584.6443526508418,land_order_three,80.0,60.0,False
+697,Rung_Sac_demo_2.png,620.8071017074778,616.5,riverbank_two_way,80.0,60.0,False
+700,Rung_Sac_demo_2.png,487.91833766331877,527.9183376633188,riverbank_two_way,80.0,60.0,False
+701,Rung_Sac_demo_2.png,907.1455763000076,485.1455763000077,riverbank_two_way,80.0,60.0,False
+710,Rung_Sac_demo_2.png,726.8579815477275,487.14201845227257,riverbank_two_way,80.0,60.0,False
+711,Rung_Sac_demo_2.png,795.5000000000001,536.1839353430522,riverbank_two_way,80.0,60.0,False

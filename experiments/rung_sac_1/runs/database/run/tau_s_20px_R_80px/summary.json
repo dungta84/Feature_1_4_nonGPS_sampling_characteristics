@@ -1,0 +1,102 @@
+{
+  "status": "ready",
+  "reference": "Rung_Sac_demo.png",
+  "source_sha256": "214f2c04cdd1427552d2b88688379e6ba7942e3bd93f58b33c73e6b316b571f5",
+  "config": {
+    "tau_s_px": 20.0,
+    "radius_px": 80.0,
+    "ring_edges_px": [
+      0.0,
+      20.0,
+      40.0,
+      60.0,
+      80.0
+    ],
+    "sectors": 16,
+    "pixel_area_px2": 1,
+    "normalized": false,
+    "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+    "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+    "boundary": "disk intersect image; half-open r<R; no snapping",
+    "Phi": "clip((2G-R-B-5)/87,0,1)",
+    "g": "(.299R+.587G+.114B)/255"
+  },
+  "analysis_gsd_nominal_m": 0.2,
+  "grid": {
+    "native_size_wh": [
+      11183,
+      36644
+    ],
+    "analysis_size_wh": [
+      1159,
+      3798
+    ],
+    "northwest_lon_lat": [
+      106.87797031741076,
+      10.464083709235577
+    ],
+    "native_scale_deg": [
+      1.8934999999951088e-07,
+      1.8741600000001682e-07
+    ],
+    "analysis_spacing_m": [
+      0.20002331988253338,
+      0.20001034300210146
+    ]
+  },
+  "crs": "EPSG:4326",
+  "weights": {
+    "lambda_g": 1.0,
+    "lambda_a": 0.5
+  },
+  "candidates": {
+    "alpha_valid_px": 1593768,
+    "white_in_alpha_px": 0,
+    "white_nodata_px": 2808114,
+    "usable_px": 1593768,
+    "otsu_whole_image": 6.939745892910276,
+    "otsu_valid": 12.99017687007576,
+    "otsu_used": 12.99017687007576,
+    "hulls": 2398,
+    "river_status": "disabled_no_river",
+    "river_wide_cores": 0,
+    "raw": 4625,
+    "raw_reused": true,
+    "removed_in_river": 0,
+    "land": 4625,
+    "bank": 0,
+    "bank_pixels": 0,
+    "river_interior_px": 0,
+    "river_with_shore_px": 0
+  },
+  "counts": {
+    "supported_land": 2686,
+    "supported_bank": 0,
+    "medoid_land": 275,
+    "medoid_bank": 0,
+    "medoid_total": 275,
+    "support_rejections": {
+      "image_edge": 200,
+      "nodata": 1739
+    },
+    "chained_clusters": 146
+  },
+  "descriptor_count": 275,
+  "nonzero_descriptor_count": 275,
+  "max_native_roundtrip_error_px": 3.74893716070801e-08,
+  "versions": {
+    "gvd-uav": "0.1.0",
+    "Pillow": "12.3.0",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-image": "0.26.0",
+    "shapely": "2.1.2"
+  },
+  "artifact_sha256": {
+    "database/metadata.json": "3f25e2a6a6e31b24d1f60e163895fcf56540555bab7b873c4c695d9e302b6088",
+    "database/reference_candidates.csv": "c51355d206238a3fd6c677020cd1140c93d40a7f8144b29d48fca064da12acb5",
+    "database/reference_descriptors.npz": "4dbc0a7c5acb0fc7884f233feff7cfab3613cfbcf3125c8470720bfda4b6d1eb",
+    "candidate_coordinates.csv": "7f05f0d54cf073de0dad636597ac0bcaf87ecc63bba0cb87854921929bfdb765"
+  },
+  "elapsed_seconds": 12.586568843573332
+}

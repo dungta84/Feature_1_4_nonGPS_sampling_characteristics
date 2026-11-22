@@ -1,0 +1,173 @@
+{
+  "reference": "/workspace/Feature4/Dataset/Rung_Sac_demo_2.png",
+  "source_sha256": "6305faeff9787d1ac1f0fcdd1b22390f6ea75483e124eae58ee3a8fc9d3a4b84",
+  "settings": {
+    "tau_s_px": [
+      20,
+      40,
+      80
+    ],
+    "radius_px": [
+      40,
+      60,
+      80
+    ],
+    "lambda_g": 1.0,
+    "lambda_a": 0.5,
+    "river_core_px": 20,
+    "river_shore_px": 10,
+    "otsu_without_river": true,
+    "cluster_types_separately": true
+  },
+  "candidates": {
+    "otsu_valid": 9.643748489430576,
+    "otsu_used": 15.964243997567513,
+    "hulls": 379,
+    "raw": 697,
+    "raw_reused": true,
+    "removed_in_river": 37,
+    "land": 660,
+    "bank": 15,
+    "bank_pixels": 478,
+    "river_interior_px": 57694,
+    "river_with_shore_px": 75595
+  },
+  "pairs": [
+    {
+      "tau_s_px": 20,
+      "radius_px": 40,
+      "supported_land": 497,
+      "supported_bank": 14,
+      "medoid_land": 110,
+      "medoid_bank": 13,
+      "medoid_total": 123,
+      "support_rejections": {
+        "image_edge": 19,
+        "nodata": 145
+      },
+      "chained_clusters": 42,
+      "folder": "tau_s_20px_R_40px"
+    },
+    {
+      "tau_s_px": 40,
+      "radius_px": 40,
+      "supported_land": 497,
+      "supported_bank": 14,
+      "medoid_land": 7,
+      "medoid_bank": 10,
+      "medoid_total": 17,
+      "support_rejections": {
+        "image_edge": 19,
+        "nodata": 145
+      },
+      "chained_clusters": 5,
+      "folder": "tau_s_40px_R_40px"
+    },
+    {
+      "tau_s_px": 80,
+      "radius_px": 40,
+      "supported_land": 497,
+      "supported_bank": 14,
+      "medoid_land": 2,
+      "medoid_bank": 5,
+      "medoid_total": 7,
+      "support_rejections": {
+        "image_edge": 19,
+        "nodata": 145
+      },
+      "chained_clusters": 3,
+      "folder": "tau_s_80px_R_40px"
+    },
+    {
+      "tau_s_px": 20,
+      "radius_px": 60,
+      "supported_land": 429,
+      "supported_bank": 13,
+      "medoid_land": 102,
+      "medoid_bank": 12,
+      "medoid_total": 114,
+      "support_rejections": {
+        "image_edge": 32,
+        "nodata": 201
+      },
+      "chained_clusters": 36,
+      "folder": "tau_s_20px_R_60px"
+    },
+    {
+      "tau_s_px": 40,
+      "radius_px": 60,
+      "supported_land": 429,
+      "supported_bank": 13,
+      "medoid_land": 7,
+      "medoid_bank": 9,
+      "medoid_total": 16,
+      "support_rejections": {
+        "image_edge": 32,
+        "nodata": 201
+      },
+      "chained_clusters": 6,
+      "folder": "tau_s_40px_R_60px"
+    },
+    {
+      "tau_s_px": 80,
+      "radius_px": 60,
+      "supported_land": 429,
+      "supported_bank": 13,
+      "medoid_land": 2,
+      "medoid_bank": 5,
+      "medoid_total": 7,
+      "support_rejections": {
+        "image_edge": 32,
+        "nodata": 201
+      },
+      "chained_clusters": 3,
+      "folder": "tau_s_80px_R_60px"
+    },
+    {
+      "tau_s_px": 20,
+      "radius_px": 80,
+      "supported_land": 364,
+      "supported_bank": 12,
+      "medoid_land": 87,
+      "medoid_bank": 11,
+      "medoid_total": 98,
+      "support_rejections": {
+        "image_edge": 51,
+        "nodata": 248
+      },
+      "chained_clusters": 29,
+      "folder": "tau_s_20px_R_80px"
+    },
+    {
+      "tau_s_px": 40,
+      "radius_px": 80,
+      "supported_land": 364,
+      "supported_bank": 12,
+      "medoid_land": 7,
+      "medoid_bank": 8,
+      "medoid_total": 15,
+      "support_rejections": {
+        "image_edge": 51,
+        "nodata": 248
+      },
+      "chained_clusters": 4,
+      "folder": "tau_s_40px_R_80px"
+    },
+    {
+      "tau_s_px": 80,
+      "radius_px": 80,
+      "supported_land": 364,
+      "supported_bank": 12,
+      "medoid_land": 2,
+      "medoid_bank": 5,
+      "medoid_total": 7,
+      "support_rejections": {
+        "image_edge": 51,
+        "nodata": 248
+      },
+      "chained_clusters": 3,
+      "folder": "tau_s_80px_R_80px"
+    }
+  ],
+  "elapsed_seconds": 62.318276695907116
+}

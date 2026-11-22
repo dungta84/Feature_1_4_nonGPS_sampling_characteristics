@@ -1,0 +1,1854 @@
+{
+  "config": {
+    "tau_s_px": 20.0,
+    "radius_px": 60.0,
+    "ring_edges_px": [
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0
+    ],
+    "sectors": 16,
+    "pixel_area_px2": 1,
+    "normalized": false,
+    "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+    "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+    "boundary": "disk intersect image; half-open r<R; no snapping",
+    "Phi": "clip((2G-R-B-5)/87,0,1)",
+    "g": "(.299R+.587G+.114B)/255"
+  },
+  "reference_image_id": "Rung_Sac_demo_2.png",
+  "image_size_wh": [
+    1108,
+    844
+  ],
+  "source_sha256": "6305faeff9787d1ac1f0fcdd1b22390f6ea75483e124eae58ee3a8fc9d3a4b84",
+  "schema_version": 1,
+  "complete": true,
+  "count": 114,
+  "dimension": 128,
+  "candidate_order": [
+    34,
+    42,
+    43,
+    44,
+    45,
+    50,
+    52,
+    54,
+    59,
+    62,
+    63,
+    65,
+    67,
+    68,
+    72,
+    73,
+    76,
+    78,
+    81,
+    82,
+    85,
+    108,
+    111,
+    112,
+    116,
+    122,
+    134,
+    144,
+    156,
+    158,
+    162,
+    168,
+    182,
+    195,
+    198,
+    203,
+    219,
+    226,
+    232,
+    234,
+    236,
+    247,
+    248,
+    253,
+    254,
+    263,
+    273,
+    280,
+    282,
+    292,
+    304,
+    309,
+    321,
+    339,
+    350,
+    351,
+    379,
+    387,
+    388,
+    395,
+    405,
+    411,
+    416,
+    435,
+    442,
+    446,
+    449,
+    450,
+    453,
+    471,
+    474,
+    486,
+    487,
+    493,
+    497,
+    506,
+    511,
+    526,
+    527,
+    531,
+    536,
+    537,
+    540,
+    551,
+    557,
+    558,
+    559,
+    562,
+    564,
+    570,
+    573,
+    576,
+    583,
+    585,
+    588,
+    596,
+    603,
+    604,
+    617,
+    626,
+    658,
+    674,
+    697,
+    698,
+    699,
+    700,
+    701,
+    702,
+    704,
+    705,
+    706,
+    707,
+    710,
+    711
+  ],
+  "georeferenced": false,
+  "coordinate_units": "pixels",
+  "crs": null,
+  "candidate_records": [
+    {
+      "candidate_id": 34,
+      "center_px": [
+        177.7599045763457,
+        233.27227683572022
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          1,
+          9,
+          33
+        ]
+      }
+    },
+    {
+      "candidate_id": 42,
+      "center_px": [
+        204.1546914430758,
+        317.22019404954415
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          1,
+          19,
+          22
+        ]
+      }
+    },
+    {
+      "candidate_id": 43,
+      "center_px": [
+        205.5380014595452,
+        203.77485510545753
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          9,
+          33,
+          38
+        ]
+      }
+    },
+    {
+      "candidate_id": 44,
+      "center_px": [
+        207.34453240760368,
+        175.17309700073062
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          29,
+          38,
+          87
+        ]
+      }
+    },
+    {
+      "candidate_id": 45,
+      "center_px": [
+        209.40103841040667,
+        348.07479015789653
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          19,
+          30,
+          181
+        ]
+      }
+    },
+    {
+      "candidate_id": 50,
+      "center_px": [
+        224.01130397835476,
+        364.06337519306084
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          30,
+          181,
+          259
+        ]
+      }
+    },
+    {
+      "candidate_id": 52,
+      "center_px": [
+        234.45817500471898,
+        170.59714686926355
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          20,
+          29,
+          38
+        ]
+      }
+    },
+    {
+      "candidate_id": 54,
+      "center_px": [
+        236.5842185887306,
+        127.15990815922886
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          3,
+          29,
+          106
+        ]
+      }
+    },
+    {
+      "candidate_id": 59,
+      "center_px": [
+        244.75,
+        288.2134623517914
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          1,
+          15,
+          22
+        ]
+      }
+    },
+    {
+      "candidate_id": 62,
+      "center_px": [
+        251.71605187633872,
+        197.3941103875542
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          9,
+          20,
+          31
+        ]
+      }
+    },
+    {
+      "candidate_id": 63,
+      "center_px": [
+        254.67428528562854,
+        229.54285785728575
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          9,
+          15,
+          31
+        ]
+      }
+    },
+    {
+      "candidate_id": 65,
+      "center_px": [
+        257.0248117547747,
+        307.0317371176915
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          15,
+          22,
+          30
+        ]
+      }
+    },
+    {
+      "candidate_id": 67,
+      "center_px": [
+        270.7312270344764,
+        339.2367781125442
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          4,
+          30,
+          51
+        ]
+      }
+    },
+    {
+      "candidate_id": 68,
+      "center_px": [
+        276.7752745314916,
+        180.4705355476368
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          20,
+          31,
+          36
+        ]
+      }
+    },
+    {
+      "candidate_id": 72,
+      "center_px": [
+        286.6116318529101,
+        144.00831028855808
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          7,
+          20,
+          36
+        ]
+      }
+    },
+    {
+      "candidate_id": 73,
+      "center_px": [
+        288.17912452038667,
+        312.0394861747431
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          15,
+          43,
+          51
+        ]
+      }
+    },
+    {
+      "candidate_id": 76,
+      "center_px": [
+        298.04316101014854,
+        189.6001312550898
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          31,
+          36,
+          63
+        ]
+      }
+    },
+    {
+      "candidate_id": 78,
+      "center_px": [
+        301.42705098312484,
+        240.92705098312484
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          15,
+          31,
+          53
+        ]
+      }
+    },
+    {
+      "candidate_id": 81,
+      "center_px": [
+        304.69571071623216,
+        277.74482370866497
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          15,
+          42,
+          43
+        ]
+      }
+    },
+    {
+      "candidate_id": 82,
+      "center_px": [
+        304.8016869247509,
+        81.19831307524906
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          3,
+          7,
+          12
+        ]
+      }
+    },
+    {
+      "candidate_id": 85,
+      "center_px": [
+        310.2049195583997,
+        400.5230606104685
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          4,
+          214,
+          371
+        ]
+      }
+    },
+    {
+      "candidate_id": 108,
+      "center_px": [
+        333.55133969576036,
+        192.27562690239523
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          60,
+          63,
+          99
+        ]
+      }
+    },
+    {
+      "candidate_id": 111,
+      "center_px": [
+        336.0019570314314,
+        227.41049043844384
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          53,
+          99,
+          108
+        ]
+      }
+    },
+    {
+      "candidate_id": 112,
+      "center_px": [
+        337.41506077214893,
+        355.65380480722513
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          78,
+          314,
+          333
+        ]
+      }
+    },
+    {
+      "candidate_id": 116,
+      "center_px": [
+        338.1685317161184,
+        290.9662936567763
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          28,
+          43,
+          45
+        ]
+      }
+    },
+    {
+      "candidate_id": 122,
+      "center_px": [
+        345.56214979858527,
+        143.00070040282938
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          73,
+          74,
+          75
+        ]
+      }
+    },
+    {
+      "candidate_id": 134,
+      "center_px": [
+        357.4710883491399,
+        391.5399256130924
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          130,
+          204,
+          282
+        ]
+      }
+    },
+    {
+      "candidate_id": 144,
+      "center_px": [
+        368.8601335052016,
+        167.47700127759637
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          60,
+          74,
+          95
+        ]
+      }
+    },
+    {
+      "candidate_id": 156,
+      "center_px": [
+        385.0428378378378,
+        452.54824324324323
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          326,
+          349,
+          363
+        ]
+      }
+    },
+    {
+      "candidate_id": 158,
+      "center_px": [
+        386.453952789952,
+        270.046047210048
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          50,
+          70,
+          116
+        ]
+      }
+    },
+    {
+      "candidate_id": 162,
+      "center_px": [
+        390.19387184227,
+        152.5747687826167
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          74,
+          95,
+          156
+        ]
+      }
+    },
+    {
+      "candidate_id": 168,
+      "center_px": [
+        391.9956143725216,
+        406.48684311756466
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          282,
+          317,
+          347
+        ]
+      }
+    },
+    {
+      "candidate_id": 182,
+      "center_px": [
+        408.678436061097,
+        212.3094624151571
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          76,
+          111,
+          273
+        ]
+      }
+    },
+    {
+      "candidate_id": 195,
+      "center_px": [
+        420.1969620960647,
+        159.19659022158856
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          57,
+          68,
+          91
+        ]
+      }
+    },
+    {
+      "candidate_id": 198,
+      "center_px": [
+        422.5060142686463,
+        325.64715821637986
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          133,
+          148,
+          327
+        ]
+      }
+    },
+    {
+      "candidate_id": 203,
+      "center_px": [
+        429.18975626839244,
+        372.87464127353763
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          204,
+          272,
+          348
+        ]
+      }
+    },
+    {
+      "candidate_id": 219,
+      "center_px": [
+        453.12094310271004,
+        397.62454923363447
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          204,
+          347,
+          350
+        ]
+      }
+    },
+    {
+      "candidate_id": 226,
+      "center_px": [
+        458.6117021276596,
+        343.5585106382979
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          131,
+          263,
+          348
+        ]
+      }
+    },
+    {
+      "candidate_id": 232,
+      "center_px": [
+        463.9260466684804,
+        233.75169910947264
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          69,
+          110,
+          215
+        ]
+      }
+    },
+    {
+      "candidate_id": 234,
+      "center_px": [
+        466.0162776169813,
+        296.7242682627562
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          131,
+          171,
+          246
+        ]
+      }
+    },
+    {
+      "candidate_id": 236,
+      "center_px": [
+        469.99944667042325,
+        484.16427005236625
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          230,
+          337,
+          354
+        ]
+      }
+    },
+    {
+      "candidate_id": 247,
+      "center_px": [
+        478.82049706598576,
+        259.48456144081183
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          215,
+          246,
+          276
+        ]
+      }
+    },
+    {
+      "candidate_id": 248,
+      "center_px": [
+        479.88771764999854,
+        325.4414863111011
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          131,
+          263,
+          266
+        ]
+      }
+    },
+    {
+      "candidate_id": 253,
+      "center_px": [
+        489.06607498755255,
+        430.26552155086654
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          230,
+          340,
+          350
+        ]
+      }
+    },
+    {
+      "candidate_id": 254,
+      "center_px": [
+        489.7360679774998,
+        277.7639320225002
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          216,
+          246,
+          301
+        ]
+      }
+    },
+    {
+      "candidate_id": 263,
+      "center_px": [
+        496.52827796021086,
+        311.7207371708213
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          131,
+          216,
+          266
+        ]
+      }
+    },
+    {
+      "candidate_id": 273,
+      "center_px": [
+        507.6278195488722,
+        450.8684210526316
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          230,
+          244,
+          340
+        ]
+      }
+    },
+    {
+      "candidate_id": 280,
+      "center_px": [
+        511.25792804897094,
+        417.40411065816585
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          102,
+          342,
+          350
+        ]
+      }
+    },
+    {
+      "candidate_id": 282,
+      "center_px": [
+        511.4756316831129,
+        334.26560302064763
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          266,
+          293,
+          365
+        ]
+      }
+    },
+    {
+      "candidate_id": 292,
+      "center_px": [
+        516.3851674641148,
+        240.6411483253588
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          190,
+          210,
+          343
+        ]
+      }
+    },
+    {
+      "candidate_id": 304,
+      "center_px": [
+        534.5532367127778,
+        469.5517522554749
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          66,
+          103,
+          207
+        ]
+      }
+    },
+    {
+      "candidate_id": 309,
+      "center_px": [
+        539.7853735296725,
+        317.9081308123497
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          114,
+          292,
+          293
+        ]
+      }
+    },
+    {
+      "candidate_id": 321,
+      "center_px": [
+        556.0541414444299,
+        255.93795112612662
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          157,
+          166,
+          210
+        ]
+      }
+    },
+    {
+      "candidate_id": 339,
+      "center_px": [
+        573.324247082215,
+        468.9601008699651
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          41,
+          86,
+          89
+        ]
+      }
+    },
+    {
+      "candidate_id": 350,
+      "center_px": [
+        584.5677643465432,
+        284.5242365932669
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          157,
+          205,
+          292
+        ]
+      }
+    },
+    {
+      "candidate_id": 351,
+      "center_px": [
+        585.2606874763951,
+        379.94081844094796
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          274,
+          280,
+          331
+        ]
+      }
+    },
+    {
+      "candidate_id": 379,
+      "center_px": [
+        608.2945184685157,
+        473.27810617929293
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          89,
+          141,
+          176
+        ]
+      }
+    },
+    {
+      "candidate_id": 387,
+      "center_px": [
+        622.179932704968,
+        537.2654547191624
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          65,
+          175,
+          287
+        ]
+      }
+    },
+    {
+      "candidate_id": 388,
+      "center_px": [
+        622.5000000000001,
+        369.1126026530018
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          119,
+          288,
+          334
+        ]
+      }
+    },
+    {
+      "candidate_id": 395,
+      "center_px": [
+        629.8870481927711,
+        345.8328313253012
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          199,
+          322,
+          334
+        ]
+      }
+    },
+    {
+      "candidate_id": 405,
+      "center_px": [
+        635.5290817862922,
+        440.0943450567911
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          125,
+          135,
+          147
+        ]
+      }
+    },
+    {
+      "candidate_id": 411,
+      "center_px": [
+        644.4484917472965,
+        297.7672168468981
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          205,
+          335,
+          379
+        ]
+      }
+    },
+    {
+      "candidate_id": 416,
+      "center_px": [
+        648.6365073743924,
+        498.7111505384409
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          65,
+          126,
+          254
+        ]
+      }
+    },
+    {
+      "candidate_id": 435,
+      "center_px": [
+        677.0813556887803,
+        320.3372190149925
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          237,
+          315,
+          379
+        ]
+      }
+    },
+    {
+      "candidate_id": 442,
+      "center_px": [
+        682.0280205922594,
+        441.503421783185
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          135,
+          304,
+          323
+        ]
+      }
+    },
+    {
+      "candidate_id": 446,
+      "center_px": [
+        685.9655699359644,
+        370.5091490410286
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          107,
+          315,
+          358
+        ]
+      }
+    },
+    {
+      "candidate_id": 449,
+      "center_px": [
+        690.6767308095951,
+        522.4094227136425
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          126,
+          189,
+          229
+        ]
+      }
+    },
+    {
+      "candidate_id": 450,
+      "center_px": [
+        691.3641078455894,
+        636.0126612198227
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          5,
+          11,
+          209
+        ]
+      }
+    },
+    {
+      "candidate_id": 453,
+      "center_px": [
+        693.5330074406244,
+        673.3980976361694
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          5,
+          11,
+          143
+        ]
+      }
+    },
+    {
+      "candidate_id": 471,
+      "center_px": [
+        710.0851779622525,
+        485.70318284481544
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          182,
+          194,
+          369
+        ]
+      }
+    },
+    {
+      "candidate_id": 474,
+      "center_px": [
+        715.0470476429723,
+        684.6529523570276
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          143,
+          197,
+          202
+        ]
+      }
+    },
+    {
+      "candidate_id": 486,
+      "center_px": [
+        726.2183556737355,
+        449.0427589279999
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          137,
+          223,
+          242
+        ]
+      }
+    },
+    {
+      "candidate_id": 487,
+      "center_px": [
+        726.4113082039911,
+        354.00997782705105
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          227,
+          237,
+          332
+        ]
+      }
+    },
+    {
+      "candidate_id": 493,
+      "center_px": [
+        729.8550224004543,
+        491.46709690433977
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          194,
+          223,
+          369
+        ]
+      }
+    },
+    {
+      "candidate_id": 497,
+      "center_px": [
+        736.0397634128117,
+        691.0397634128117
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          32,
+          56,
+          202
+        ]
+      }
+    },
+    {
+      "candidate_id": 506,
+      "center_px": [
+        743.345510338549,
+        670.4974160335503
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          11,
+          32,
+          202
+        ]
+      }
+    },
+    {
+      "candidate_id": 511,
+      "center_px": [
+        746.0119456663986,
+        407.114625827458
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          101,
+          150,
+          213
+        ]
+      }
+    },
+    {
+      "candidate_id": 526,
+      "center_px": [
+        768.3519908573647,
+        624.6726541913644
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          11,
+          26,
+          47
+        ]
+      }
+    },
+    {
+      "candidate_id": 527,
+      "center_px": [
+        769.0133575287126,
+        650.9022598397027
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          11,
+          32,
+          52
+        ]
+      }
+    },
+    {
+      "candidate_id": 531,
+      "center_px": [
+        773.1389253370421,
+        567.30561188452
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          47,
+          233,
+          264
+        ]
+      }
+    },
+    {
+      "candidate_id": 536,
+      "center_px": [
+        778.1040537250713,
+        346.0
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          152,
+          227,
+          297
+        ]
+      }
+    },
+    {
+      "candidate_id": 537,
+      "center_px": [
+        779.3699520521183,
+        716.6086233334443
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          13,
+          32,
+          35
+        ]
+      }
+    },
+    {
+      "candidate_id": 540,
+      "center_px": [
+        783.2162000564292,
+        669.4469560020832
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          13,
+          32,
+          52
+        ]
+      }
+    },
+    {
+      "candidate_id": 551,
+      "center_px": [
+        798.9111178033224,
+        573.9145420262896
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          21,
+          233,
+          264
+        ]
+      }
+    },
+    {
+      "candidate_id": 557,
+      "center_px": [
+        814.7793996442699,
+        741.2931617144438
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          2,
+          27,
+          35
+        ]
+      }
+    },
+    {
+      "candidate_id": 558,
+      "center_px": [
+        817.1884718434939,
+        714.7828848483451
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          2,
+          13,
+          35
+        ]
+      }
+    },
+    {
+      "candidate_id": 559,
+      "center_px": [
+        822.9493638042796,
+        663.5459536554038
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          13,
+          52,
+          97
+        ]
+      }
+    },
+    {
+      "candidate_id": 562,
+      "center_px": [
+        828.6622448979592,
+        527.9438775510204
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          21,
+          228,
+          243
+        ]
+      }
+    },
+    {
+      "candidate_id": 564,
+      "center_px": [
+        832.2141578085683,
+        635.8773980766487
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          26,
+          97,
+          105
+        ]
+      }
+    },
+    {
+      "candidate_id": 570,
+      "center_px": [
+        846.2189785632239,
+        680.4617056287276
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          2,
+          13,
+          48
+        ]
+      }
+    },
+    {
+      "candidate_id": 573,
+      "center_px": [
+        854.0650757968594,
+        655.0650757968596
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          17,
+          48,
+          97
+        ]
+      }
+    },
+    {
+      "candidate_id": 576,
+      "center_px": [
+        857.4775348654283,
+        501.82616931346945
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          140,
+          338,
+          364
+        ]
+      }
+    },
+    {
+      "candidate_id": 583,
+      "center_px": [
+        874.0766950620267,
+        681.419445825922
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          2,
+          17,
+          48
+        ]
+      }
+    },
+    {
+      "candidate_id": 585,
+      "center_px": [
+        879.857913537103,
+        607.201544669923
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          21,
+          105,
+          370
+        ]
+      }
+    },
+    {
+      "candidate_id": 588,
+      "center_px": [
+        883.8287712447076,
+        536.5
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          21,
+          83,
+          140
+        ]
+      }
+    },
+    {
+      "candidate_id": 596,
+      "center_px": [
+        898.0593235630957,
+        698.42890979515
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          2,
+          67,
+          151
+        ]
+      }
+    },
+    {
+      "candidate_id": 603,
+      "center_px": [
+        911.2436370597482,
+        480.2166450640276
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          83,
+          298,
+          305
+        ]
+      }
+    },
+    {
+      "candidate_id": 604,
+      "center_px": [
+        911.5795515679847,
+        681.9869721248399
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          17,
+          122,
+          151
+        ]
+      }
+    },
+    {
+      "candidate_id": 617,
+      "center_px": [
+        931.8858146457319,
+        528.1431938453374
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          83,
+          168,
+          245
+        ]
+      }
+    },
+    {
+      "candidate_id": 626,
+      "center_px": [
+        940.1252404272612,
+        562.6129769639791
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          168,
+          278,
+          316
+        ]
+      }
+    },
+    {
+      "candidate_id": 658,
+      "center_px": [
+        982.0047174010166,
+        602.0
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          165,
+          257,
+          299
+        ]
+      }
+    },
+    {
+      "candidate_id": 674,
+      "center_px": [
+        1018.8515151793371,
+        554.1740739720605
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          23,
+          40,
+          92
+        ]
+      }
+    },
+    {
+      "candidate_id": 697,
+      "center_px": [
+        620.8071017074778,
+        616.5
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          5,
+          8
+        ]
+      }
+    },
+    {
+      "candidate_id": 698,
+      "center_px": [
+        697.6938059172818,
+        606.5
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          11,
+          209
+        ]
+      }
+    },
+    {
+      "candidate_id": 699,
+      "center_px": [
+        772.800391412242,
+        567.199608587758
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          47,
+          264
+        ]
+      }
+    },
+    {
+      "candidate_id": 700,
+      "center_px": [
+        487.91833766331877,
+        527.9183376633188
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          66,
+          337
+        ]
+      }
+    },
+    {
+      "candidate_id": 701,
+      "center_px": [
+        907.1455763000076,
+        485.1455763000077
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          83,
+          298
+        ]
+      }
+    },
+    {
+      "candidate_id": 702,
+      "center_px": [
+        804.499916610538,
+        375.50008338946213
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          117,
+          275
+        ]
+      }
+    },
+    {
+      "candidate_id": 704,
+      "center_px": [
+        691.3515453068022,
+        516.5
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          126,
+          229
+        ]
+      }
+    },
+    {
+      "candidate_id": 705,
+      "center_px": [
+        771.2523992686315,
+        449.7476007313685
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          137,
+          145
+        ]
+      }
+    },
+    {
+      "candidate_id": 706,
+      "center_px": [
+        780.1132078477085,
+        413.88679215229143
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          145,
+          361
+        ]
+      }
+    },
+    {
+      "candidate_id": 707,
+      "center_px": [
+        651.8305957427507,
+        533.5
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          175,
+          254
+        ]
+      }
+    },
+    {
+      "candidate_id": 710,
+      "center_px": [
+        726.8579815477275,
+        487.14201845227257
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          223,
+          369
+        ]
+      }
+    },
+    {
+      "candidate_id": 711,
+      "center_px": [
+        795.5000000000001,
+        536.1839353430522
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          243,
+          264
+        ]
+      }
+    }
+  ],
+  "artifact_sha256": {
+    "reference_descriptors.npz": "5eb9dba85648b5371dbb1704e8c1a6d243ee0bebec58e588589aaa656e2afe43",
+    "reference_candidates.csv": "bb3a5e0a9a5bdd116f7fe5b2dc2490645e35edcfc5e27d3803c5d8c4cf32e6e2"
+  }
+}

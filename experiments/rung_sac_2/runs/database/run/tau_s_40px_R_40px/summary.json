@@ -1,0 +1,95 @@
+{
+  "status": "ready",
+  "reference": "Rung_Sac_demo_2.png",
+  "source_sha256": "6305faeff9787d1ac1f0fcdd1b22390f6ea75483e124eae58ee3a8fc9d3a4b84",
+  "config": {
+    "tau_s_px": 40.0,
+    "radius_px": 40.0,
+    "ring_edges_px": [
+      0.0,
+      10.0,
+      20.0,
+      30.0,
+      40.0
+    ],
+    "sectors": 16,
+    "pixel_area_px2": 1,
+    "normalized": false,
+    "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+    "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+    "boundary": "disk intersect image; half-open r<R; no snapping",
+    "Phi": "clip((2G-R-B-5)/87,0,1)",
+    "g": "(.299R+.587G+.114B)/255"
+  },
+  "analysis_gsd_nominal_m": 0.2,
+  "grid": {
+    "native_size_wh": [
+      10142,
+      7725
+    ],
+    "analysis_size_wh": [
+      1108,
+      844
+    ],
+    "northwest_lon_lat": [
+      106.87782388400397,
+      10.474720951337885
+    ],
+    "native_scale_deg": [
+      1.995850000006418e-07,
+      1.975379999999299e-07
+    ],
+    "analysis_spacing_m": [
+      0.20000168813246247,
+      0.19998845803070459
+    ]
+  },
+  "crs": "EPSG:4326",
+  "weights": {
+    "lambda_g": 1.0,
+    "lambda_a": 0.5
+  },
+  "candidates": {
+    "otsu_valid": 9.643748489430576,
+    "otsu_used": 15.964243997567513,
+    "hulls": 379,
+    "raw": 697,
+    "raw_reused": true,
+    "removed_in_river": 37,
+    "land": 660,
+    "bank": 15,
+    "bank_pixels": 478,
+    "river_interior_px": 57694,
+    "river_with_shore_px": 75595
+  },
+  "counts": {
+    "supported_land": 497,
+    "supported_bank": 14,
+    "medoid_land": 7,
+    "medoid_bank": 10,
+    "medoid_total": 17,
+    "support_rejections": {
+      "image_edge": 19,
+      "nodata": 145
+    },
+    "chained_clusters": 5
+  },
+  "descriptor_count": 17,
+  "nonzero_descriptor_count": 17,
+  "max_native_roundtrip_error_px": 3.435434337006882e-08,
+  "versions": {
+    "gvd-uav": "0.1.0",
+    "Pillow": "12.3.0",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-image": "0.26.0",
+    "shapely": "2.1.2"
+  },
+  "artifact_sha256": {
+    "database/metadata.json": "3b2fb9a2784fdb468a96a3e163de2fadf51d09e7e941f51796461ad279ccaaa1",
+    "database/reference_candidates.csv": "d8c77b20d3fff05a001f92b471e2c5b11dfcf076a73eb1f244a915b2f0f2cc05",
+    "database/reference_descriptors.npz": "0c7679732c8be51cd190eda3c466e8e7d44af7bab55c78033b03a82b202403db",
+    "candidate_coordinates.csv": "3c8e6da910a203ac0602fd249fbabaccd2d82042ec703126990f307e2714ed75"
+  },
+  "elapsed_seconds": 0.6801737844944
+}

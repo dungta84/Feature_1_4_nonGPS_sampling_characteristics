@@ -6,6 +6,8 @@
 
 Cả hai đều xếp hạng ứng viên theo khoảng cách trong một không gian descriptor, nên được so ở **đầu ra**: xếp hạng ô gallery (R@K, SDM@K) và sai số vị trí tính bằng mét. Ground truth là **GPS camera trong EXIF** (quyết định của owner, 2026-11-21).
 
+Phân tích chi tiết cách huấn luyện, cách dùng ảnh và so sánh với Feature 4 (2026-11-22): [ANALYSIS.md](ANALYSIS.md).
+
 Mọi mã và output nằm trong thư mục này; mã của repo DenseUAV không bị sửa. Hình và bảng dùng tiếng Anh.
 
 ## 1. Tái lập DenseUAV trên tập test của chính nó

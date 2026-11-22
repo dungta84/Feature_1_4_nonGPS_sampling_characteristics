@@ -1,0 +1,95 @@
+{
+  "tau_s_px": 40,
+  "radius_px": 80,
+  "weights": [
+    1.0,
+    0.5
+  ],
+  "descriptor": {
+    "tau_s_px": 40.0,
+    "radius_px": 80.0,
+    "ring_edges_px": [
+      0.0,
+      20.0,
+      40.0,
+      60.0,
+      80.0
+    ],
+    "sectors": 16,
+    "pixel_area_px2": 1,
+    "normalized": false,
+    "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+    "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+    "boundary": "disk intersect image; half-open r<R; no snapping",
+    "Phi": "clip((2G-R-B-5)/87,0,1)",
+    "g": "(.299R+.587G+.114B)/255"
+  },
+  "multiples": [
+    0.65,
+    0.675,
+    0.7,
+    0.725,
+    0.75,
+    0.775,
+    0.8,
+    0.825,
+    0.85,
+    0.875,
+    0.9,
+    0.925,
+    0.95,
+    0.975,
+    1.0
+  ],
+  "exif_width_m": 104.55011839041936,
+  "exif_px_per_native_px": 0.1306876479880242,
+  "rotation": "360 - FlightYawDegree per image",
+  "method": "rung_sac.scale_search.search_one",
+  "reference_sha256": "6305faeff9787d1ac1f0fcdd1b22390f6ea75483e124eae58ee3a8fc9d3a4b84",
+  "database": "/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/rung_sac_2/runs/database/run/tau_s_40px_R_80px",
+  "database_vertices": 15,
+  "database_artifact_sha256": {
+    "database/metadata.json": "310d466497ba8ad02eb3a55383a112dd6bfba0b16578d1d8067ef41a42f310d3",
+    "database/reference_candidates.csv": "d2419cfb3b0a3df87e2dce793928c7dfcf7758a3d83525c061b88c2d0741e27a",
+    "database/reference_descriptors.npz": "9eed05e2a44d3aee06b3120693d0a0bc92300c5005d45a87887ef2a1b070dea9",
+    "candidate_coordinates.csv": "078f5bfe08ba6bca2390171cbb2534796347453253968ad07789882207878b1f"
+  },
+  "grid": {
+    "native_size_wh": [
+      10142,
+      7725
+    ],
+    "analysis_size_wh": [
+      1108,
+      844
+    ],
+    "northwest_lon_lat": [
+      106.87782388400397,
+      10.474720951337885
+    ],
+    "native_scale_deg": [
+      1.995850000006418e-07,
+      1.975379999999299e-07
+    ],
+    "analysis_spacing_m": [
+      0.20000168813246247,
+      0.19998845803070459
+    ]
+  },
+  "query_seconds": {
+    "DJI_0027.JPG": 40.19402392953634,
+    "DJI_0028.JPG": 48.628322932869196,
+    "DJI_0029.JPG": 47.44245649501681,
+    "DJI_0030.JPG": 47.181363862007856,
+    "DJI_0031.JPG": 38.62397253513336,
+    "DJI_0032.JPG": 37.818449575454,
+    "DJI_0033.JPG": 37.561858750879765,
+    "DJI_0034.JPG": 45.3901676312089,
+    "DJI_0035.JPG": 36.34617517516017,
+    "DJI_0036.JPG": 38.21721889823675,
+    "DJI_0037.JPG": 39.682185277342796,
+    "DJI_0038.JPG": 43.16845183074474,
+    "DJI_0039.JPG": 43.61297724023461,
+    "DJI_0040.JPG": 43.45943435654044
+  }
+}

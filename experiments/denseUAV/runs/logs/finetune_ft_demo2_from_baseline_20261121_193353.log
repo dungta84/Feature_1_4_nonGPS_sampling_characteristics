@@ -1,0 +1,2167 @@
+Started 2026-11-21T19:33:53+00:00, name=ft_demo2_from_baseline, from baseline, lr 0.001, data /workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/denseUAV/runs/dataset/demo2_to_demo1/run/train_demo2
+/workspace/DenseUAV/DenseUAV/models/Backbone/cvt.py:553: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  or pretrained_layers[0] is '*'
+[2026-11-21 19:34:48,962][INFO] Epoch 0/119
+[2026-11-21 19:34:48,962][INFO] --------------------------------------------------
+Namespace(gpu_ids='0', name='ft_demo2_from_baseline', data_dir='/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/denseUAV/runs/dataset/demo2_to_demo1/run/train_demo2', num_worker=8, batchsize=16, pad=0, h=224, w=224, rr='uav', ra='satellite', re='satellite', cj='no', erasing_p=0.3, warm_epoch=0, lr=0.001, DA=False, droprate=0.5, autocast=True, block=1, cls_loss='CELoss', feature_loss='WeightedSoftTripletLoss', kl_loss='KLLoss', sample_num=1, num_epochs=120, num_bottleneck=512, load_from='checkpoints/baseline/net_119.pth', backbone='ViTS-224', head='SingleBranch', head_pool='avg')
+[<datasets.queryDataset.RotateAndCrop object at 0x7f62995ff8b0>, Resize(size=(224, 224), interpolation=bicubic, max_size=None, antialias=warn), Pad(padding=0, fill=0, padding_mode=edge), RandomHorizontalFlip(p=0.5), ToTensor(), Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])]
+[Resize(size=(224, 224), interpolation=bicubic, max_size=None, antialias=warn), Pad(padding=0, fill=0, padding_mode=edge), RandomHorizontalFlip(p=0.5), RandomAffine(degrees=[-180.0, 180.0]), <datasets.queryDataset.RandomErasing object at 0x7f62cf0ebfa0>, ToTensor(), Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])]
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959c20004df0a'
+[2026-11-21 19:34:51,008][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:34:51,009][INFO] Training complete in 0m 2s
+[2026-11-21 19:34:51,009][INFO] Epoch 1/119
+[2026-11-21 19:34:51,009][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959c50004df0b'
+[2026-11-21 19:34:52,580][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:34:52,580][INFO] Training complete in 0m 2s
+[2026-11-21 19:34:52,580][INFO] Epoch 2/119
+[2026-11-21 19:34:52,580][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959c60004df0c'
+[2026-11-21 19:34:54,162][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:34:54,162][INFO] Training complete in 0m 2s
+[2026-11-21 19:34:54,162][INFO] Epoch 3/119
+[2026-11-21 19:34:54,162][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959c70004df0d'
+[2026-11-21 19:34:55,936][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:34:55,936][INFO] Training complete in 0m 2s
+[2026-11-21 19:34:55,937][INFO] Epoch 4/119
+[2026-11-21 19:34:55,937][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959c90004df0e'
+[2026-11-21 19:34:57,408][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:34:57,408][INFO] Training complete in 0m 1s
+[2026-11-21 19:34:57,408][INFO] Epoch 5/119
+[2026-11-21 19:34:57,408][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959ca0004df0f'
+[2026-11-21 19:34:58,929][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:34:58,929][INFO] Training complete in 0m 2s
+[2026-11-21 19:34:58,930][INFO] Epoch 6/119
+[2026-11-21 19:34:58,930][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959cb0004df10'
+[2026-11-21 19:35:00,324][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:00,325][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:00,325][INFO] Epoch 7/119
+[2026-11-21 19:35:00,325][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959cc0004df11'
+[2026-11-21 19:35:01,884][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:01,884][INFO] Training complete in 0m 2s
+[2026-11-21 19:35:01,884][INFO] Epoch 8/119
+[2026-11-21 19:35:01,884][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959cd0004df12'
+[2026-11-21 19:35:03,797][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:03,797][INFO] Training complete in 0m 2s
+[2026-11-21 19:35:03,797][INFO] Epoch 9/119
+[2026-11-21 19:35:03,797][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959ce0004df13'
+[2026-11-21 19:35:05,117][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:05,117][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:05,117][INFO] Epoch 10/119
+[2026-11-21 19:35:05,117][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959cf0004df14'
+[2026-11-21 19:35:06,523][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:06,523][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:06,523][INFO] Epoch 11/119
+[2026-11-21 19:35:06,523][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959d00004df15'
+[2026-11-21 19:35:07,775][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:07,775][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:07,776][INFO] Epoch 12/119
+[2026-11-21 19:35:07,776][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959d10004df16'
+[2026-11-21 19:35:09,186][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:09,187][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:09,187][INFO] Epoch 13/119
+[2026-11-21 19:35:09,187][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959d20004df17'
+[2026-11-21 19:35:10,546][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:10,546][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:10,546][INFO] Epoch 14/119
+[2026-11-21 19:35:10,546][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959d30004df18'
+[2026-11-21 19:35:11,895][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:11,895][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:11,895][INFO] Epoch 15/119
+[2026-11-21 19:35:11,895][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959d40004df19'
+[2026-11-21 19:35:13,220][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:13,221][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:13,221][INFO] Epoch 16/119
+[2026-11-21 19:35:13,221][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959d50004df1a'
+[2026-11-21 19:35:14,628][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:14,629][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:14,629][INFO] Epoch 17/119
+[2026-11-21 19:35:14,629][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959d60004df1b'
+[2026-11-21 19:35:15,870][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:15,870][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:15,871][INFO] Epoch 18/119
+[2026-11-21 19:35:15,871][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959d70004df1c'
+[2026-11-21 19:35:17,277][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:17,277][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:17,277][INFO] Epoch 19/119
+[2026-11-21 19:35:17,277][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959d90004df1d'
+[2026-11-21 19:35:18,581][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:18,582][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:18,582][INFO] Epoch 20/119
+[2026-11-21 19:35:18,582][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959d90004df1e'
+[2026-11-21 19:35:20,008][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:20,008][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:20,008][INFO] Epoch 21/119
+[2026-11-21 19:35:20,008][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959da0004df1f'
+[2026-11-21 19:35:21,264][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:21,264][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:21,264][INFO] Epoch 22/119
+[2026-11-21 19:35:21,264][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959db0004df20'
+[2026-11-21 19:35:22,627][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:22,627][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:22,627][INFO] Epoch 23/119
+[2026-11-21 19:35:22,627][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959db0004df21'
+[2026-11-21 19:35:24,106][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:24,106][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:24,106][INFO] Epoch 24/119
+[2026-11-21 19:35:24,106][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959dd0004df22'
+[2026-11-21 19:35:25,400][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:25,401][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:25,401][INFO] Epoch 25/119
+[2026-11-21 19:35:25,401][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959de0004df23'
+[2026-11-21 19:35:26,758][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:26,758][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:26,758][INFO] Epoch 26/119
+[2026-11-21 19:35:26,758][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959df0004df24'
+[2026-11-21 19:35:27,947][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:27,947][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:27,947][INFO] Epoch 27/119
+[2026-11-21 19:35:27,947][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959e00004df25'
+[2026-11-21 19:35:29,196][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:29,196][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:29,196][INFO] Epoch 28/119
+[2026-11-21 19:35:29,196][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959e10004df26'
+[2026-11-21 19:35:30,556][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:30,556][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:30,557][INFO] Epoch 29/119
+[2026-11-21 19:35:30,557][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959e20004df27'
+[2026-11-21 19:35:31,777][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:31,778][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:31,778][INFO] Epoch 30/119
+[2026-11-21 19:35:31,778][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959e40004df28'
+[2026-11-21 19:35:33,170][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:33,170][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:33,171][INFO] Epoch 31/119
+[2026-11-21 19:35:33,171][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959e40004df29'
+[2026-11-21 19:35:34,550][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:34,551][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:34,551][INFO] Epoch 32/119
+[2026-11-21 19:35:34,551][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959e50004df2a'
+[2026-11-21 19:35:35,789][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:35,789][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:35,789][INFO] Epoch 33/119
+[2026-11-21 19:35:35,789][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959e60004df2b'
+[2026-11-21 19:35:37,038][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:37,039][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:37,039][INFO] Epoch 34/119
+[2026-11-21 19:35:37,039][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959e70004df2c'
+[2026-11-21 19:35:38,468][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:38,468][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:38,468][INFO] Epoch 35/119
+[2026-11-21 19:35:38,468][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959e80004df2d'
+[2026-11-21 19:35:39,702][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:39,702][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:39,702][INFO] Epoch 36/119
+[2026-11-21 19:35:39,702][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959e90004df2e'
+[2026-11-21 19:35:40,958][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:40,958][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:40,958][INFO] Epoch 37/119
+[2026-11-21 19:35:40,958][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959ea0004df2f'
+[2026-11-21 19:35:42,207][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:42,208][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:42,208][INFO] Epoch 38/119
+[2026-11-21 19:35:42,208][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959eb0004df30'
+[2026-11-21 19:35:43,386][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:43,386][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:43,386][INFO] Epoch 39/119
+[2026-11-21 19:35:43,386][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959ec0004df31'
+[2026-11-21 19:35:44,590][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:44,590][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:44,590][INFO] Epoch 40/119
+[2026-11-21 19:35:44,590][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959ed0004df32'
+[2026-11-21 19:35:45,794][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:45,794][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:45,794][INFO] Epoch 41/119
+[2026-11-21 19:35:45,794][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959ee0004df33'
+[2026-11-21 19:35:47,022][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:47,022][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:47,022][INFO] Epoch 42/119
+[2026-11-21 19:35:47,023][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959ef0004df34'
+[2026-11-21 19:35:48,389][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:48,389][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:48,390][INFO] Epoch 43/119
+[2026-11-21 19:35:48,390][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959f00004df35'
+[2026-11-21 19:35:49,794][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:49,794][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:49,794][INFO] Epoch 44/119
+[2026-11-21 19:35:49,794][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959f10004df36'
+[2026-11-21 19:35:51,040][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:51,040][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:51,040][INFO] Epoch 45/119
+[2026-11-21 19:35:51,040][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959f30004df37'
+[2026-11-21 19:35:52,419][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:52,419][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:52,420][INFO] Epoch 46/119
+[2026-11-21 19:35:52,420][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959f50004df38'
+[2026-11-21 19:35:53,858][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:53,858][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:53,858][INFO] Epoch 47/119
+[2026-11-21 19:35:53,858][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959f60004df39'
+[2026-11-21 19:35:55,161][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:55,162][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:55,162][INFO] Epoch 48/119
+[2026-11-21 19:35:55,162][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959f70004df3a'
+[2026-11-21 19:35:56,396][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:56,397][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:56,397][INFO] Epoch 49/119
+[2026-11-21 19:35:56,397][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959f90004df3b'
+[2026-11-21 19:35:57,576][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:57,576][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:57,576][INFO] Epoch 50/119
+[2026-11-21 19:35:57,576][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959fa0004df3c'
+[2026-11-21 19:35:59,073][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:35:59,073][INFO] Training complete in 0m 1s
+[2026-11-21 19:35:59,073][INFO] Epoch 51/119
+[2026-11-21 19:35:59,074][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959fa0004df3d'
+[2026-11-21 19:36:00,385][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:00,386][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:00,386][INFO] Epoch 52/119
+[2026-11-21 19:36:00,386][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959fc0004df3e'
+[2026-11-21 19:36:01,704][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:01,705][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:01,705][INFO] Epoch 53/119
+[2026-11-21 19:36:01,705][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959fd0004df3f'
+[2026-11-21 19:36:02,937][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:02,938][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:02,938][INFO] Epoch 54/119
+[2026-11-21 19:36:02,938][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959fe0004df40'
+[2026-11-21 19:36:04,379][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:04,380][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:04,380][INFO] Epoch 55/119
+[2026-11-21 19:36:04,380][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959ff0004df41'
+[2026-11-21 19:36:05,674][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:05,674][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:05,674][INFO] Epoch 56/119
+[2026-11-21 19:36:05,674][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a959ff0004df42'
+[2026-11-21 19:36:07,041][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:07,042][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:07,042][INFO] Epoch 57/119
+[2026-11-21 19:36:07,042][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a010004df43'
+[2026-11-21 19:36:08,290][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:08,290][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:08,290][INFO] Epoch 58/119
+[2026-11-21 19:36:08,291][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a020004df44'
+[2026-11-21 19:36:09,548][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:09,548][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:09,548][INFO] Epoch 59/119
+[2026-11-21 19:36:09,548][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a030004df45'
+[2026-11-21 19:36:10,861][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:10,862][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:10,862][INFO] Epoch 60/119
+[2026-11-21 19:36:10,862][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a040004df46'
+[2026-11-21 19:36:12,262][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:12,262][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:12,262][INFO] Epoch 61/119
+[2026-11-21 19:36:12,262][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a050004df47'
+[2026-11-21 19:36:13,740][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:13,740][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:13,740][INFO] Epoch 62/119
+[2026-11-21 19:36:13,740][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a060004df48'
+[2026-11-21 19:36:15,015][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:15,015][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:15,015][INFO] Epoch 63/119
+[2026-11-21 19:36:15,015][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a070004df49'
+[2026-11-21 19:36:16,320][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:16,320][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:16,320][INFO] Epoch 64/119
+[2026-11-21 19:36:16,320][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a080004df4a'
+[2026-11-21 19:36:17,568][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:17,568][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:17,568][INFO] Epoch 65/119
+[2026-11-21 19:36:17,568][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a090004df4b'
+[2026-11-21 19:36:18,841][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:18,841][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:18,842][INFO] Epoch 66/119
+[2026-11-21 19:36:18,842][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a0a0004df4c'
+[2026-11-21 19:36:20,186][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:20,186][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:20,186][INFO] Epoch 67/119
+[2026-11-21 19:36:20,186][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a0b0004df4d'
+[2026-11-21 19:36:21,357][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:21,357][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:21,357][INFO] Epoch 68/119
+[2026-11-21 19:36:21,357][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a0c0004df4e'
+[2026-11-21 19:36:22,611][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:22,611][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:22,611][INFO] Epoch 69/119
+[2026-11-21 19:36:22,611][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a0d0004df4f'
+[2026-11-21 19:36:23,884][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000300 lr_other 0.001000
+[2026-11-21 19:36:23,884][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:23,884][INFO] Epoch 70/119
+[2026-11-21 19:36:23,884][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a0e0004df50'
+[2026-11-21 19:36:25,227][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:25,227][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:25,227][INFO] Epoch 71/119
+[2026-11-21 19:36:25,227][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a0f0004df51'
+[2026-11-21 19:36:26,595][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:26,595][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:26,595][INFO] Epoch 72/119
+[2026-11-21 19:36:26,595][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a100004df52'
+[2026-11-21 19:36:28,023][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:28,023][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:28,023][INFO] Epoch 73/119
+[2026-11-21 19:36:28,023][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a110004df53'
+[2026-11-21 19:36:29,367][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:29,367][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:29,367][INFO] Epoch 74/119
+[2026-11-21 19:36:29,368][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a120004df54'
+[2026-11-21 19:36:30,600][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:30,601][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:30,601][INFO] Epoch 75/119
+[2026-11-21 19:36:30,601][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a130004df55'
+[2026-11-21 19:36:31,821][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:31,822][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:31,822][INFO] Epoch 76/119
+[2026-11-21 19:36:31,822][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a140004df56'
+[2026-11-21 19:36:33,164][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:33,164][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:33,164][INFO] Epoch 77/119
+[2026-11-21 19:36:33,164][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a150004df57'
+[2026-11-21 19:36:34,390][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:34,390][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:34,390][INFO] Epoch 78/119
+[2026-11-21 19:36:34,390][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a150004df58'
+[2026-11-21 19:36:35,635][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:35,635][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:35,635][INFO] Epoch 79/119
+[2026-11-21 19:36:35,635][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a170004df59'
+[2026-11-21 19:36:36,897][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:36,897][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:36,897][INFO] Epoch 80/119
+[2026-11-21 19:36:36,897][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a180004df5a'
+[2026-11-21 19:36:38,115][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:38,116][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:38,116][INFO] Epoch 81/119
+[2026-11-21 19:36:38,116][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a190004df5b'
+[2026-11-21 19:36:39,379][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:39,380][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:39,380][INFO] Epoch 82/119
+[2026-11-21 19:36:39,380][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a1a0004df5c'
+[2026-11-21 19:36:40,691][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:40,692][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:40,692][INFO] Epoch 83/119
+[2026-11-21 19:36:40,692][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a1b0004df5d'
+[2026-11-21 19:36:42,072][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:42,072][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:42,073][INFO] Epoch 84/119
+[2026-11-21 19:36:42,073][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a1c0004df5e'
+[2026-11-21 19:36:43,464][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:43,464][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:43,464][INFO] Epoch 85/119
+[2026-11-21 19:36:43,464][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a1d0004df5f'
+[2026-11-21 19:36:44,834][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:44,835][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:44,835][INFO] Epoch 86/119
+[2026-11-21 19:36:44,835][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003aa25170004df60'
+[2026-11-21 19:36:46,170][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:46,170][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:46,170][INFO] Epoch 87/119
+[2026-11-21 19:36:46,170][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003aa25190004df61'
+[2026-11-21 19:36:47,413][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:47,413][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:47,413][INFO] Epoch 88/119
+[2026-11-21 19:36:47,413][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003aa251a0004df62'
+[2026-11-21 19:36:48,683][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:48,683][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:48,683][INFO] Epoch 89/119
+[2026-11-21 19:36:48,683][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003aa251b0004df63'
+[2026-11-21 19:36:50,087][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:50,087][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:50,087][INFO] Epoch 90/119
+[2026-11-21 19:36:50,088][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003aa251e0004df64'
+[2026-11-21 19:36:51,554][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:51,554][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:51,554][INFO] Epoch 91/119
+[2026-11-21 19:36:51,554][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003aa251e0004df65'
+[2026-11-21 19:36:52,755][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:52,755][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:52,755][INFO] Epoch 92/119
+[2026-11-21 19:36:52,755][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003aa25200004df66'
+[2026-11-21 19:36:54,189][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:54,189][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:54,189][INFO] Epoch 93/119
+[2026-11-21 19:36:54,189][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003aa25210004df67'
+[2026-11-21 19:36:55,416][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:55,416][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:55,416][INFO] Epoch 94/119
+[2026-11-21 19:36:55,416][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003aa25220004df68'
+[2026-11-21 19:36:56,969][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:56,969][INFO] Training complete in 0m 2s
+[2026-11-21 19:36:56,970][INFO] Epoch 95/119
+[2026-11-21 19:36:56,970][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003aa25240004df69'
+[2026-11-21 19:36:58,230][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:58,231][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:58,231][INFO] Epoch 96/119
+[2026-11-21 19:36:58,231][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003aa25250004df6a'
+[2026-11-21 19:36:59,417][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:36:59,417][INFO] Training complete in 0m 1s
+[2026-11-21 19:36:59,417][INFO] Epoch 97/119
+[2026-11-21 19:36:59,417][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003aa25260004df6b'
+[2026-11-21 19:37:00,956][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:37:00,956][INFO] Training complete in 0m 2s
+[2026-11-21 19:37:00,956][INFO] Epoch 98/119
+[2026-11-21 19:37:00,956][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003aa25270004df6c'
+[2026-11-21 19:37:02,270][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:37:02,270][INFO] Training complete in 0m 1s
+[2026-11-21 19:37:02,271][INFO] Epoch 99/119
+[2026-11-21 19:37:02,271][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003aa25280004df6d'
+[2026-11-21 19:37:03,637][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:37:03,637][INFO] Training complete in 0m 1s
+[2026-11-21 19:37:03,637][INFO] Epoch 100/119
+[2026-11-21 19:37:03,637][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003aa25290004df6e'
+[2026-11-21 19:37:04,812][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:37:04,812][INFO] Training complete in 0m 1s
+[2026-11-21 19:37:04,812][INFO] Epoch 101/119
+[2026-11-21 19:37:04,812][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003aa252a0004df6f'
+[2026-11-21 19:37:05,979][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:37:05,979][INFO] Training complete in 0m 1s
+[2026-11-21 19:37:05,979][INFO] Epoch 102/119
+[2026-11-21 19:37:05,979][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003aa252b0004df70'
+[2026-11-21 19:37:07,357][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:37:07,357][INFO] Training complete in 0m 1s
+[2026-11-21 19:37:07,357][INFO] Epoch 103/119
+[2026-11-21 19:37:07,357][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a9013a0004df71'
+[2026-11-21 19:37:08,573][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:37:08,573][INFO] Training complete in 0m 1s
+[2026-11-21 19:37:08,573][INFO] Epoch 104/119
+[2026-11-21 19:37:08,573][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a901610004df72'
+[2026-11-21 19:37:09,792][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:37:09,793][INFO] Training complete in 0m 1s
+[2026-11-21 19:37:09,793][INFO] Epoch 105/119
+[2026-11-21 19:37:09,793][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a901cd0004df73'
+[2026-11-21 19:37:10,985][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:37:10,985][INFO] Training complete in 0m 1s
+[2026-11-21 19:37:10,985][INFO] Epoch 106/119
+[2026-11-21 19:37:10,985][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a902110004df74'
+[2026-11-21 19:37:12,253][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:37:12,253][INFO] Training complete in 0m 1s
+[2026-11-21 19:37:12,253][INFO] Epoch 107/119
+[2026-11-21 19:37:12,253][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a958440004df75'
+[2026-11-21 19:37:13,485][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:37:13,485][INFO] Training complete in 0m 1s
+[2026-11-21 19:37:13,485][INFO] Epoch 108/119
+[2026-11-21 19:37:13,485][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a9584c0004df76'
+[2026-11-21 19:37:15,849][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:37:15,849][INFO] Training complete in 0m 2s
+[2026-11-21 19:37:15,849][INFO] Epoch 109/119
+[2026-11-21 19:37:15,849][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a958550004df77'
+[2026-11-21 19:37:18,185][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000030 lr_other 0.000100
+[2026-11-21 19:37:18,185][INFO] Training complete in 0m 2s
+[2026-11-21 19:37:18,185][INFO] Epoch 110/119
+[2026-11-21 19:37:18,185][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a958890004df78'
+[2026-11-21 19:37:21,040][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000003 lr_other 0.000010
+[2026-11-21 19:37:21,040][INFO] Training complete in 0m 3s
+[2026-11-21 19:37:21,040][INFO] Epoch 111/119
+[2026-11-21 19:37:21,040][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a9588d0004df79'
+[2026-11-21 19:37:23,950][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000003 lr_other 0.000010
+[2026-11-21 19:37:23,951][INFO] Training complete in 0m 3s
+[2026-11-21 19:37:23,951][INFO] Epoch 112/119
+[2026-11-21 19:37:23,951][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a9588f0004df7a'
+[2026-11-21 19:37:26,175][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000003 lr_other 0.000010
+[2026-11-21 19:37:26,175][INFO] Training complete in 0m 2s
+[2026-11-21 19:37:26,176][INFO] Epoch 113/119
+[2026-11-21 19:37:26,176][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a1b0004df7b'
+[2026-11-21 19:37:28,619][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000003 lr_other 0.000010
+[2026-11-21 19:37:28,619][INFO] Training complete in 0m 2s
+[2026-11-21 19:37:28,619][INFO] Epoch 114/119
+[2026-11-21 19:37:28,619][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a1d0004df7c'
+[2026-11-21 19:37:31,452][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000003 lr_other 0.000010
+[2026-11-21 19:37:31,452][INFO] Training complete in 0m 3s
+[2026-11-21 19:37:31,452][INFO] Epoch 115/119
+[2026-11-21 19:37:31,452][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a1e0004df7d'
+[2026-11-21 19:37:34,484][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000003 lr_other 0.000010
+[2026-11-21 19:37:34,484][INFO] Training complete in 0m 3s
+[2026-11-21 19:37:34,484][INFO] Epoch 116/119
+[2026-11-21 19:37:34,485][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a1f0004df7e'
+[2026-11-21 19:37:36,478][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000003 lr_other 0.000010
+[2026-11-21 19:37:36,478][INFO] Training complete in 0m 2s
+[2026-11-21 19:37:36,478][INFO] Epoch 117/119
+[2026-11-21 19:37:36,478][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a200004df7f'
+[2026-11-21 19:37:37,714][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000003 lr_other 0.000010
+[2026-11-21 19:37:37,715][INFO] Training complete in 0m 1s
+[2026-11-21 19:37:37,715][INFO] Epoch 118/119
+[2026-11-21 19:37:37,715][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a210004df80'
+[2026-11-21 19:37:38,942][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000003 lr_other 0.000010
+[2026-11-21 19:37:38,942][INFO] Training complete in 0m 1s
+[2026-11-21 19:37:38,942][INFO] Epoch 119/119
+[2026-11-21 19:37:38,942][INFO] --------------------------------------------------
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000003a95a220004df81'
+[2026-11-21 19:37:41,428][INFO] Loss: 0.0000 Cls_Loss:0.0000 KL_Loss:0.0000 Triplet_Loss 0.0000 Satellite_Acc: 0.0000  Drone_Acc: 0.0000 lr_backbone:0.000003 lr_other 0.000010
+[2026-11-21 19:37:49,069][INFO] Training complete in 0m 10s
+Finished 2026-11-21T19:37:50+00:00

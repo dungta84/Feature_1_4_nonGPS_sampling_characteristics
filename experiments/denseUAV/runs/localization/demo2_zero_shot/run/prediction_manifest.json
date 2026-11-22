@@ -1,0 +1,16 @@
+{
+  "gps_position_read": false,
+  "artifacts": {
+    "inference_time.txt": "4eba699e42ea63d25199f6b6249a19a1409a8917f49d4a7691b9930b5ba49127",
+    "opts.yaml": "2c19c3af8acc925e61e0a503712ba9195539aa506e9923cfc335b7c62f06e8ae",
+    "pytorch_result_1.mat": "200e6ea2da38967719fe2f58d0387bf41b22b8808ee5819595f86831bf3b9213",
+    "rankings.csv": "724752913c7bac2a84dd923d26f5c0b6df8065e8cadaf486dc3eacb79aa9026e",
+    "test_stdout.log": "441bbf462c24f66e9b29cede529c75c67929621e72e0ea9ea27776edd8af8f6f"
+  },
+  "query_count": 14,
+  "gallery_tiles": 194,
+  "checkpoint": "/workspace/DenseUAV/DenseUAV/checkpoints/baseline/net_119.pth",
+  "checkpoint_sha256": "1ac7228db345487b67563daba8d71744d580d3111d274ab7e7fff7159aabb9f4",
+  "dataset": "/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/denseUAV/runs/dataset/run_2",
+  "dataset_summary_sha256": "c3d7f06b3394f07f6a7bc1b508ba50db7ff953dc64f4ab273c09df2e7a720fd1"
+}

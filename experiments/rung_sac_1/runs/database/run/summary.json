@@ -1,0 +1,80 @@
+{
+  "reference": "/workspace/Feature4/Dataset/Rung_Sac_1/Rung_Sac_demo.png",
+  "source_sha256": "214f2c04cdd1427552d2b88688379e6ba7942e3bd93f58b33c73e6b316b571f5",
+  "settings": {
+    "tau_s_px": [
+      20
+    ],
+    "radius_px": [
+      80
+    ],
+    "lambda_g": 1.0,
+    "lambda_a": 0.5,
+    "river": false,
+    "river_core_px": 20,
+    "river_shore_px": 10,
+    "otsu_without_river": true,
+    "cluster_types_separately": true,
+    "white_min_rgb": 245
+  },
+  "candidates": {
+    "alpha_valid_px": 1593768,
+    "white_in_alpha_px": 0,
+    "white_nodata_px": 2808114,
+    "usable_px": 1593768,
+    "otsu_whole_image": 6.939745892910276,
+    "otsu_valid": 12.99017687007576,
+    "otsu_used": 12.99017687007576,
+    "hulls": 2398,
+    "river_status": "disabled_no_river",
+    "river_wide_cores": 0,
+    "raw": 4625,
+    "raw_reused": true,
+    "removed_in_river": 0,
+    "land": 4625,
+    "bank": 0,
+    "bank_pixels": 0,
+    "river_interior_px": 0,
+    "river_with_shore_px": 0
+  },
+  "grid": {
+    "native_size_wh": [
+      11183,
+      36644
+    ],
+    "analysis_size_wh": [
+      1159,
+      3798
+    ],
+    "northwest_lon_lat": [
+      106.87797031741076,
+      10.464083709235577
+    ],
+    "native_scale_deg": [
+      1.8934999999951088e-07,
+      1.8741600000001682e-07
+    ],
+    "analysis_spacing_m": [
+      0.20002331988253338,
+      0.20001034300210146
+    ]
+  },
+  "pairs": [
+    {
+      "tau_s_px": 20,
+      "radius_px": 80,
+      "supported_land": 2686,
+      "supported_bank": 0,
+      "medoid_land": 275,
+      "medoid_bank": 0,
+      "medoid_total": 275,
+      "support_rejections": {
+        "image_edge": 200,
+        "nodata": 1739
+      },
+      "chained_clusters": 146,
+      "folder": "tau_s_20px_R_80px"
+    }
+  ],
+  "elapsed_seconds": 150.9550589285791
+}

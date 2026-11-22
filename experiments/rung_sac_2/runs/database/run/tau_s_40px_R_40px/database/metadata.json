@@ -1,0 +1,304 @@
+{
+  "config": {
+    "tau_s_px": 40.0,
+    "radius_px": 40.0,
+    "ring_edges_px": [
+      0.0,
+      10.0,
+      20.0,
+      30.0,
+      40.0
+    ],
+    "sectors": 16,
+    "pixel_area_px2": 1,
+    "normalized": false,
+    "ordering": "ring-major; CCW from +x; S=[W_geom,W_app]",
+    "pixel_centers": "(col+.5,H-row-.5); lower-left origin; +y up",
+    "boundary": "disk intersect image; half-open r<R; no snapping",
+    "Phi": "clip((2G-R-B-5)/87,0,1)",
+    "g": "(.299R+.587G+.114B)/255"
+  },
+  "reference_image_id": "Rung_Sac_demo_2.png",
+  "image_size_wh": [
+    1108,
+    844
+  ],
+  "source_sha256": "6305faeff9787d1ac1f0fcdd1b22390f6ea75483e124eae58ee3a8fc9d3a4b84",
+  "schema_version": 1,
+  "complete": true,
+  "count": 17,
+  "dimension": 128,
+  "candidate_order": [
+    25,
+    30,
+    45,
+    56,
+    271,
+    497,
+    606,
+    697,
+    698,
+    700,
+    701,
+    702,
+    703,
+    706,
+    707,
+    708,
+    711
+  ],
+  "georeferenced": false,
+  "coordinate_units": "pixels",
+  "crs": null,
+  "candidate_records": [
+    {
+      "candidate_id": 25,
+      "center_px": [
+        156.88436062155384,
+        238.423853398551
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          1,
+          6,
+          33
+        ]
+      }
+    },
+    {
+      "candidate_id": 30,
+      "center_px": [
+        161.68265959456662,
+        322.07701823982137
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          16,
+          19,
+          367
+        ]
+      }
+    },
+    {
+      "candidate_id": 45,
+      "center_px": [
+        209.40103841040667,
+        348.07479015789653
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          19,
+          30,
+          181
+        ]
+      }
+    },
+    {
+      "candidate_id": 56,
+      "center_px": [
+        240.46461147105197,
+        430.9931805441972
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          4,
+          180,
+          300
+        ]
+      }
+    },
+    {
+      "candidate_id": 271,
+      "center_px": [
+        505.5572656604012,
+        334.9709461161267
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          263,
+          266,
+          365
+        ]
+      }
+    },
+    {
+      "candidate_id": 497,
+      "center_px": [
+        736.0397634128117,
+        691.0397634128117
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          32,
+          56,
+          202
+        ]
+      }
+    },
+    {
+      "candidate_id": 606,
+      "center_px": [
+        919.3917591907049,
+        584.6443526508418
+      ],
+      "source_properties": {
+        "candidate_type": "land_order_three",
+        "active_region_ids": [
+          160,
+          306,
+          316
+        ]
+      }
+    },
+    {
+      "candidate_id": 697,
+      "center_px": [
+        620.8071017074778,
+        616.5
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          5,
+          8
+        ]
+      }
+    },
+    {
+      "candidate_id": 698,
+      "center_px": [
+        697.6938059172818,
+        606.5
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          11,
+          209
+        ]
+      }
+    },
+    {
+      "candidate_id": 700,
+      "center_px": [
+        487.91833766331877,
+        527.9183376633188
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          66,
+          337
+        ]
+      }
+    },
+    {
+      "candidate_id": 701,
+      "center_px": [
+        907.1455763000076,
+        485.1455763000077
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          83,
+          298
+        ]
+      }
+    },
+    {
+      "candidate_id": 702,
+      "center_px": [
+        804.499916610538,
+        375.50008338946213
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          117,
+          275
+        ]
+      }
+    },
+    {
+      "candidate_id": 703,
+      "center_px": [
+        822.8447291016734,
+        339.1552708983267
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          117,
+          353
+        ]
+      }
+    },
+    {
+      "candidate_id": 706,
+      "center_px": [
+        780.1132078477085,
+        413.88679215229143
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          145,
+          361
+        ]
+      }
+    },
+    {
+      "candidate_id": 707,
+      "center_px": [
+        651.8305957427507,
+        533.5
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          175,
+          254
+        ]
+      }
+    },
+    {
+      "candidate_id": 708,
+      "center_px": [
+        710.1494535410985,
+        509.8505464589014
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          194,
+          229
+        ]
+      }
+    },
+    {
+      "candidate_id": 711,
+      "center_px": [
+        795.5000000000001,
+        536.1839353430522
+      ],
+      "source_properties": {
+        "candidate_type": "riverbank_two_way",
+        "active_region_ids": [
+          243,
+          264
+        ]
+      }
+    }
+  ],
+  "artifact_sha256": {
+    "reference_descriptors.npz": "0c7679732c8be51cd190eda3c466e8e7d44af7bab55c78033b03a82b202403db",
+    "reference_candidates.csv": "d8c77b20d3fff05a001f92b471e2c5b11dfcf076a73eb1f244a915b2f0f2cc05"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "config": {
+    "train": {
+      "queries": "/workspace/Feature4/Dataset/Rung_Sac_1/Rung_Sac_Demo_1",
+      "reference": "/workspace/Feature4/Dataset/Rung_Sac_1/Rung_Sac_demo.png",
+      "jitter_m": 10.0,
+      "jitter_crops": 8,
+      "seed": 0
+    },
+    "test": {
+      "queries": "/workspace/Feature4/Dataset/Rung_Sac_2/Rung_Sac_Demo_2",
+      "reference": "/workspace/Feature4/Dataset/Rung_Sac_2/Rung_Sac_demo_2.png",
+      "stride_m": 10.0,
+      "min_valid_fraction": 0.4
+    },
+    "tile_side": "EXIF footprint width of the query set (median 2 * RelativeAltitude * tan(FOV / 2)), square, north-up",
+    "query_geometry": "rotated north-up by 360 - FlightYawDegree and resampled to 0.20 m/px at the EXIF footprint scale, as rung_sac.scale_search at multiple 1.00"
+  },
+  "train": {
+    "queries": 48,
+    "tile_side_px": 524,
+    "exif_width_m": 104.85011873013362,
+    "exif_px_per_native_px": 0.13106264841266702,
+    "satellite_crops_per_class": 9,
+    "reference_sha256": "214f2c04cdd1427552d2b88688379e6ba7942e3bd93f58b33c73e6b316b571f5"
+  },
+  "test": {
+    "queries": 14,
+    "tiles": 194,
+    "tile_side_px": 523,
+    "exif_width_m": 104.55011839041936,
+    "exif_px_per_native_px": 0.1306876479880242,
+    "stride_px": 50.0,
+    "reference_sha256": "6305faeff9787d1ac1f0fcdd1b22390f6ea75483e124eae58ee3a8fc9d3a4b84",
+    "grid": {
+      "analysis_size_wh": [
+        1108,
+        844
+      ],
+      "analysis_spacing_m": [
+        0.20000168813246247,
+        0.19998845803070459
+      ]
+    }
+  }
+}

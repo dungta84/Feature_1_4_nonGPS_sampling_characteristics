@@ -1,0 +1,70 @@
+{
+  "results": {
+    "Feature 4 (scale search, estimated centre)": {
+      "within_10_m": 6,
+      "within_20_m": 14,
+      "within_50_m": 14,
+      "mean_m": 10.076313944453924,
+      "median_m": 10.389092585487969,
+      "p90_m": 12.418720014597818,
+      "max_m": 12.804795130020743,
+      "query_count": 14,
+      "R@1": 0.6428571428571429,
+      "R@3": 0.7857142857142857,
+      "R@5": 0.7857142857142857,
+      "R@10": 0.7857142857142857,
+      "SDM@1": 0.5623461954672831,
+      "SDM@3": 0.4922309282905675,
+      "SDM@5": 0.43075319028598197,
+      "SDM@10": 0.29805527768036527,
+      "source": "/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/rung_sac_2/runs/localization/scale_search_tau_s_20px_R_80px/run"
+    },
+    "Feature 4, snapped to the nearest tile": {
+      "within_10_m": 5,
+      "within_20_m": 12,
+      "within_50_m": 14,
+      "mean_m": 13.302042268255743,
+      "median_m": 12.436751797823053,
+      "p90_m": 19.983418945787612,
+      "max_m": 25.453261752763346,
+      "query_count": 14,
+      "R@1": 0.6428571428571429,
+      "R@3": 0.7857142857142857,
+      "R@5": 0.7857142857142857,
+      "R@10": 0.7857142857142857,
+      "SDM@1": 0.5623461954672831,
+      "SDM@3": 0.4922309282905675,
+      "SDM@5": 0.43075319028598197,
+      "SDM@10": 0.29805527768036527,
+      "source": "/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/rung_sac_2/runs/localization/scale_search_tau_s_20px_R_80px/run"
+    }
+  },
+  "chance": {
+    "R@1": 0.053951367781155044,
+    "R@3": 0.15129147358862977,
+    "R@5": 0.23597155601252337,
+    "R@10": 0.4020037854818693,
+    "mean_m": 59.73702288935709
+  },
+  "ceiling": {
+    "within_10_m": 10,
+    "within_20_m": 12,
+    "within_50_m": 14,
+    "mean_m": 8.228217681696835,
+    "median_m": 4.588102478159394,
+    "p90_m": 19.845461813788365,
+    "max_m": 25.453261752763346,
+    "query_count": 14,
+    "R@1": 0.7857142857142857,
+    "R@3": 0.7857142857142857,
+    "R@5": 0.7857142857142857,
+    "R@10": 0.7857142857142857,
+    "SDM@1": 0.7220047730964969,
+    "SDM@3": 0.6654512342452215,
+    "SDM@5": 0.6231707424296299,
+    "SDM@10": 0.5493928698654005
+  },
+  "correct_radius_m": 15.0,
+  "gallery_tiles": 94,
+  "dataset": "/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/denseuav_benchmark/runs/dataset/run"
+}
