@@ -275,7 +275,38 @@ Database và hình đĩa R cho từng cặp: [all_pairs.png](../rung_sac_2/runs/
 
 ![GPS trend demo 1](../rung_sac_1/runs/localization/gps_trend/run_2/centre_error_trend.png)
 
-## 9. Giới hạn
+## 9. Môi trường thực thi
+
+Mọi lượt trong tài liệu này chạy trên **cùng một máy ảo**: một container Docker trên server Linux của lab. Các lượt gồm:
+- huấn luyện và kiểm DenseUAV (Stage A, bốn biến thể, trích đặc trưng);
+- xây database và dò tỉ lệ của Feature 4 cho demo 1 và demo 2;
+- chấm điểm, vẽ hình.
+
+Thông số đọc ngày 2026-11-22 trên container đó (`lscpu`, `nvidia-smi`, cgroup, phiên bản gói).
+
+| Item | Value |
+|---|---|
+| Execution environment | Docker container on a Linux server (lab GPU server) |
+| OS | Ubuntu 22.04.5 LTS, kernel 5.4.0-216-generic, x86_64 |
+| Host CPU | 2 × Intel Xeon Silver 4208 @ 2.10 GHz (2 × 8 cores, 32 threads) |
+| CPUs available to the container | 16 (cgroup quota) |
+| RAM available to the container | 19.5 GiB (cgroup limit); host 125 GiB |
+| GPU | 1 × NVIDIA A100-PCIE-40GB (40 GB), driver 525.147.05 (CUDA 12.0) |
+| Storage | data, code and outputs on an NFS share |
+
+| Software | Feature 4 | DenseUAV |
+|---|---|---|
+| Python | 3.12.15 | 3.10.12 |
+| Main libraries | CGAL 5.6.1 via pybind11 3.1.0 (engine built with conda-forge g++ 15.3.0), NumPy 2.5.3, SciPy 1.18.1, scikit-image 0.26.0, Shapely 2.1.2, Pillow 12.3.0, Matplotlib 3.11.2, ExifTool 13.64 | PyTorch 2.1.2+cu118 (CUDA 11.8, cuDNN 8.7.0), torchvision 0.16.2, timm 0.6.13 |
+| Device used | CPU only, 8 worker processes (`rung_sac_2.scale_search.WORKERS`) | 1 GPU (A100); data-loader workers 8 for training, 4 for feature extraction |
+
+Ghi chú:
+- Thời gian ở mục 7 (DenseUAV 80 phút huấn luyện, 4–9 s suy luận; Feature 4 631 s và 2235 s) đo trên máy này.
+- Feature 4 không dùng GPU. Hai bên chạy trên phần cứng khác nhau, nên thời gian không so trực tiếp được.
+- Demo 1 của Feature 4 trước đó cũng đã chạy trên một máy Windows (2026-11-16, 4 tiến trình, 130 s mỗi ảnh). Lượt Linux ở đây cho cùng kết quả (mục 8.2), chỉ khác thời gian: 363 s mỗi ảnh với 8 tiến trình.
+- Server dùng chung với người khác, nên thời gian chạy có thể bị ảnh hưởng bởi tải của các tiến trình khác.
+
+## 10. Giới hạn
 
 - Mỗi bộ dữ liệu chỉ có một chuyến bay. Ảnh R nhiều khả năng được ghép từ chính các ảnh query, điều này có lợi cho cả hai phương pháp. Kết quả không chứng minh độ chính xác bay thực.
 - Demo 2 chỉ có 14 ảnh query, nên mỗi ảnh chiếm 7 %.
@@ -283,7 +314,7 @@ Database và hình đĩa R cho từng cặp: [all_pairs.png](../rung_sac_2/runs/
 - DenseUAV được kiểm với một kích thước ô (vùng phủ EXIF, khoảng 1,25 lần vùng phủ thật) và một cấu hình fine-tune đặt trước. Chưa thử nhiều kích thước ô, dò lr hay tăng cường riêng cho rừng.
 - Ground truth là GPS camera. GPS này lệch với ảnh R khoảng 9 m ở demo 2 và có xu hướng tuyến tính ở demo 1.
 
-## 10. Output đã đưa lên Git và cách tái tạo
+## 11. Output đã đưa lên Git và cách tái tạo
 
 Theo yêu cầu của owner ngày 2026-11-22, các output gọn sau được đưa lên Git bằng `git add -f`; `.gitignore` không đổi:
 - `runs/report/run/`: hình của tài liệu này;
