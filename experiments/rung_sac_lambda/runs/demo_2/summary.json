@@ -1,0 +1,37 @@
+{
+  "dataset": "Rung Sac demo 2 (14 queries)",
+  "queries": 14,
+  "database": "/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/rung_sac_2/runs/database/run/tau_s_20px_R_80px",
+  "database_vertices": 98,
+  "fixed_multiple": 0.8,
+  "balance_ratio": 2.699844954038493,
+  "best_in_sample_search": 3.16228,
+  "best_in_sample_fixed": 1.33352,
+  "loo_search": {
+    "n": 14,
+    "at5": 0,
+    "at10": 8,
+    "at20": 14,
+    "at50": 14,
+    "mean": 9.832398164062967,
+    "median": 9.324012202491502,
+    "p90": 12.418720014597818,
+    "max": 16.022506883592303
+  },
+  "loo_fixed": {
+    "n": 14,
+    "at5": 0,
+    "at10": 8,
+    "at20": 14,
+    "at50": 14,
+    "mean": 9.280211902924117,
+    "median": 9.067802030408856,
+    "p90": 12.396888247069171,
+    "max": 12.830575836923975
+  },
+  "loo_search_picked_ratios": [
+    2.699844954038493,
+    3.16228
+  ],
+  "seconds": 79.85637079551816
+}
