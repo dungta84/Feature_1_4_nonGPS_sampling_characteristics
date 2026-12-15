@@ -1,0 +1,42 @@
+# Python
+/.venv*/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Build
+/build/
+/build_*/
+/dist/
+CMakeFiles/
+CMakeCache.txt
+*.so
+*.pyd
+
+# Editors and OS
+/.vscode/
+/.idea/
+.DS_Store
+.env
+.env.*
+
+# Run outputs
+runs/
+/.tmp/
+*.log
+
+# Everything under experiments/ is local unless listed below.
+/experiments/*
+!/experiments/run_tests.py
+!/experiments/rung_sac/
+!/experiments/rung_sac_1/
+!/experiments/rung_sac_2/
+!/experiments/rung_sac_lambda/
+!/experiments/trials/
+/experiments/trials/*
+!/experiments/trials/overlap_resolution/
+!/experiments/algo_1/
+/experiments/algo_1/*
+!/experiments/algo_1/river_tree_research/
