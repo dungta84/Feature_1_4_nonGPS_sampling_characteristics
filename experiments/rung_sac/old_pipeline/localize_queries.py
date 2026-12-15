@@ -1,4 +1,4 @@
-"""Freeze Rung Sac Feature 4 predictions without reading query GPS."""
+"""Freeze Rung Sac predictions without reading query GPS."""
 
 import argparse
 from concurrent.futures import ProcessPoolExecutor

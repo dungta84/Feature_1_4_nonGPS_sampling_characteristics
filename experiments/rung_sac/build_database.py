@@ -1,4 +1,4 @@
-"""Build a Feature 4 reference database for one Rung Sac parameter pair."""
+"""Build a reference database for one Rung Sac parameter pair."""
 
 import argparse
 from collections import Counter
