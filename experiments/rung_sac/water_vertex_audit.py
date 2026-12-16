@@ -16,7 +16,7 @@ from matplotlib import pyplot as plt
 import numpy as np
 
 from core.common import descriptor_config, write_json
-from experiments.algo_1.river_tree_research.code.main_river import extract_main_river
+from experiments.rung_sac.main_river import extract_main_river
 from experiments.rung_sac.build_database import (RUNS_ROOT, create_run, raw_vertices, select, sha256,
                                                  valid_otsu)
 from experiments.rung_sac.reference_grid import ANALYSIS_GSD_M, read_reference

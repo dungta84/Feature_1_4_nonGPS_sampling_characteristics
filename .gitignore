@@ -34,9 +34,3 @@ runs/
 !/experiments/rung_sac_1/
 !/experiments/rung_sac_2/
 !/experiments/rung_sac_lambda/
-!/experiments/trials/
-/experiments/trials/*
-!/experiments/trials/overlap_resolution/
-!/experiments/algo_1/
-/experiments/algo_1/*
-!/experiments/algo_1/river_tree_research/

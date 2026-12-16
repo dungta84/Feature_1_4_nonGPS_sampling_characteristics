@@ -165,7 +165,7 @@ Check the build with `python -c "import gvd_uav; print('CGAL', gvd_uav.CGAL_VERS
 `exiftool -ver`. Run the tests with
 
 ```bash
-python -B experiments/run_tests.py tests core/tests experiments/rung_sac/tests experiments/algo_1/river_tree_research/tests
+python -B experiments/run_tests.py tests core/tests experiments/rung_sac/tests
 ```
 
 ## Files
@@ -175,13 +175,11 @@ python -B experiments/run_tests.py tests core/tests experiments/rung_sac/tests e
 | `cpp/` | C++17 CGAL engine: GVD of polygonal regions, convexity check, convex partition; pybind11 bindings |
 | `python/gvd_uav/` | Python package around the engine: image I/O, Lab/Otsu segmentation, canopy regions, Voronoi wrapper |
 | `core/` | Algorithm 1: hull distance, candidate clustering, 128-D descriptor, database, weighted matching |
-| `experiments/rung_sac/` | Shared Rung Sac pipeline: reference grid, database build, EXIF handling, query description, scale search, river-bank vertices |
+| `experiments/rung_sac/` | Shared Rung Sac pipeline: reference grid, database build, EXIF handling, query description, scale search, river-bank vertices, main-river mask |
 | `experiments/rung_sac_1/` | Rung Sac 1: database, localization, GPS trend, vertex figure |
 | `experiments/rung_sac_2/` | Rung Sac 2: river-aware databases, localization, comparison of the 9 (τ_s, R) pairs |
 | `experiments/rung_sac_lambda/` | Sweep of λa/λg on both data sets |
-| `experiments/trials/overlap_resolution/` | Geometry loader used by `core/filter.py` |
-| `experiments/algo_1/river_tree_research/` | Main-river extraction used by the river-aware database |
-| `tests/`, `core/tests/`, `experiments/rung_sac/tests/`, `experiments/algo_1/river_tree_research/tests/` | Tests |
+| `tests/`, `core/tests/`, `experiments/rung_sac/tests/` | Tests |
 | `data/` | The two Rung Sac data sets |
 
 ## Contact and license

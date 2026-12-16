@@ -15,11 +15,33 @@ import matplotlib.pyplot as plt
 from matplotlib.collections import LineCollection
 import numpy as np
 from scipy.sparse.csgraph import connected_components
+from numbers import Integral
+from shapely.geometry import shape
 
-from experiments.trials.overlap_resolution.common import load_geometries
 to_regions = import_module('core.geometry').to_regions
 validate_vertices = import_module('core.geometry').validate_vertices
 from gvd_uav.image_io import load_rgb
+
+
+def load_geometries(path):
+    document = json.loads(Path(path).read_text(encoding="utf-8"))
+    if document.get("type") != "FeatureCollection":
+        raise ValueError("expected a GeoJSON FeatureCollection")
+    result = {}
+    for feature in document["features"]:
+        ident = feature.get("properties", {}).get("region_id")
+        validate_id(ident)
+        if ident in result:
+            raise ValueError(f"duplicate region_id {ident}")
+        result[ident] = shape(feature["geometry"])
+    return result
+
+
+def validate_id(ident):
+    if (not isinstance(ident, Integral) or isinstance(ident, (bool, np.bool_))
+            or ident <= 0 or ident > np.iinfo(np.int64).max):
+        raise ValueError("region IDs must be positive int64 integers; zero is background")
+
 
 ROOT = Path(__file__).resolve().parents[1]
 

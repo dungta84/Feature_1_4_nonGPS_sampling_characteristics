@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from experiments.algo_1.river_tree_research.code.main_river import extract_main_river
+from experiments.rung_sac.main_river import extract_main_river
 
 
 def test_large_river_excluded_but_attached_narrow_marsh_and_separate_pond_kept():

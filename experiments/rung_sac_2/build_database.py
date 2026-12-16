@@ -31,7 +31,7 @@ from matplotlib.patches import Circle
 import numpy as np
 
 from core.common import descriptor_config, paper_example_fields, read_json, write_json
-from experiments.algo_1.river_tree_research.code.main_river import extract_main_river
+from experiments.rung_sac.main_river import extract_main_river
 from experiments.rung_sac.build_database import (PACKAGES, create_run, database, descriptor, raw_vertices,
                                                  select, sha256, valid_otsu, write_locations)
 from experiments.rung_sac.reference_grid import ANALYSIS_GSD_M, read_reference

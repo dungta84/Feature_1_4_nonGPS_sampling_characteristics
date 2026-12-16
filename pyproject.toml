@@ -9,9 +9,6 @@ description = "CGAL generalized canopy-region Voronoi + SABD for GNSS-denied UAV
 requires-python = ">=3.9"
 dependencies = ["numpy>=1.24", "scipy>=1.10", "scikit-image>=0.21", "shapely>=2.0", "pillow>=9"]
 
-[project.scripts]
-gvd-uav = "gvd_uav.cli:main"
-
 [project.optional-dependencies]
 test = ["pytest>=7"]
 plot = ["matplotlib>=3.7"]
