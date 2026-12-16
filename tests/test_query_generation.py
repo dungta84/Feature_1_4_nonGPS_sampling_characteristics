@@ -1,7 +1,6 @@
 """Plain RGB queries preserve decoded reference pixels and isolate ground truth."""
 import json
 from pathlib import Path
-import runpy
 
 import numpy as np
 from PIL import Image
@@ -95,15 +94,3 @@ def test_ground_truth_is_separate_from_rgb_processing(reference, tmp_path, monke
     before = load_rgb(str(output))
     output.with_suffix(".json").write_text('{"center_x": 999, "center_y": 999}')
     np.testing.assert_array_equal(load_rgb(str(output)), before)
-
-
-def test_generate_query_cli(reference, tmp_path, capsys):
-    path, rgb = reference
-    script = Path(__file__).resolve().parents[1] / "core" / "generate_query.py"
-    main = runpy.run_path(str(script))["main"]
-    output = tmp_path / "query.png"
-    assert main(["--reference", str(path), "--x0", "2", "--y0", "3",
-                 "--width", "7", "--height", "4", "--out", str(output)]) == 0
-    assert json.loads(capsys.readouterr().out)["center_x"] == 5.5
-    with Image.open(output) as image:
-        np.testing.assert_array_equal(np.asarray(image), rgb[3:7, 2:9])

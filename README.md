@@ -106,6 +106,9 @@ differs systematically from the georeference of image R (a linear North trend al
 on Rung Sac 1, an offset of about 9 m on Rung Sac 2), so most of the remaining error is GPS
 error, not matching error.
 
+The learned retrieval baseline in the paper is DenseUAV (Dai et al., IEEE TIP 2024). Its code is
+not part of this repository; use the authors' repository: https://github.com/Dmmm1997/DenseUAV.
+
 ## Data
 
 ```
