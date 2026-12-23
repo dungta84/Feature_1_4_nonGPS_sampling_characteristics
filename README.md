@@ -14,7 +14,9 @@ holds, in each cell of a disk of radius R around x* split into 4 rings and 16 se
 integral of the canopy occupancy Φ and of the occupancy-weighted grey level gΦ (128 values).
 Query vertices are matched against the vertices of a georeferenced orthomosaic (image R) with
 the weighted distance D_W² = λg ‖ΔW_geom‖² + λa ‖ΔW_app‖²; the matched reference vertex gives the
-map position. No GPS is used at inference.
+map position. Each query is rotated north-up by the compass heading and resampled **once**, at
+the footprint predicted from relative altitude and field of view (multiple 1.00); the paper uses
+no scale search. No GPS is used at inference.
 
 ## Quick start
 
@@ -58,12 +60,16 @@ python -B -m experiments.rung_sac_1.vertex_figure --reference data/Rung_Sac_1/Ru
    full disk) and stores the 275 cluster medoids with their descriptors and map coordinates.
 2. `scale_search` rotates each query north-up by its DJI flight yaw (`FlightYawDegree`),
    resamples it at the 15 multiples 0.65, 0.675, ..., 1.00 of the footprint predicted from
-   altitude and field of view, and keeps the (multiple, query vertex, reference vertex) with the
-   smallest D_W. It returns the matched coordinate and the estimated image centre. The
-   predictions are frozen with SHA-256 before the camera GPS is read for scoring (8 worker
-   processes, about 6 min per query). `bash experiments/rung_sac_1/run_scale_search.sh [tau_s] [R]`
+   altitude and field of view, and stores the best (query vertex, reference vertex) pair **at
+   every multiple separately**, with the matched coordinate and the estimated image centre. The
+   method of the paper is the multiple 1.00 alone: in `evaluation/run*/report.md`, section
+   "Estimated image centre", read the row **"Fixed 1.000 (sensitivity only)"**. The first row,
+   the smallest D_W over all 15 multiples, is the supplementary scale search below, not a result
+   of the paper. The predictions are frozen with SHA-256 before the camera GPS is read for
+   scoring (8 worker processes, about 6 min per query for the 15 multiples). `bash experiments/rung_sac_1/run_scale_search.sh [tau_s] [R]`
    runs it in the background with a log in `experiments/rung_sac_1/runs/logs/`.
-3. `gps_trend` splits the error into East and North components along the flight line.
+3. `gps_trend` splits the error of the scale-search run into East and North components along
+   the flight line (supplementary diagnostic, fitted on the GPS).
 4. `vertex_figure` draws the 275 reference vertices and their disks on image R.
 
 **Rung Sac 2** (14 queries, crossed by a river):
@@ -76,10 +82,12 @@ python -B -m experiments.rung_sac_2.compare_pairs
 
 `build_database` builds the river-aware databases for the 9 pairs τ_s ∈ {20, 40, 80} px ×
 R ∈ {40, 60, 80} px (98 vertices for the default pair: 87 interior, 11 on the river bank).
-`scale_search` localizes the queries as above (add `--tau` and `--radius` for other pairs), and
-`compare_pairs` tabulates every pair that has been localized.
+`scale_search` localizes the queries as above (add `--tau` and `--radius` for other pairs); the
+paper uses the row "Fixed 1.000" of the default pair. `compare_pairs` tabulates the scale-search
+row of every pair that has been localized (supplementary, not in the paper).
 
-**Weight sweep** (needs the databases of both data sets):
+**Weight sweep** (supplementary, not in the paper; needs the databases of both data sets and
+uses the 15 multiples of the scale search):
 
 ```bash
 python -B -m experiments.rung_sac_lambda.lambda_sweep --dataset 1
@@ -93,18 +101,50 @@ It re-scores both data sets for 38 values of r = λa/λg, including the geometri
 
 ## Results (as in the paper)
 
-Estimated image centre against the camera GPS, default parameters, search over 15 multiples:
+Estimated image centre against the camera GPS, default parameters, one resampling at the
+predicted footprint (row "Fixed 1.000" of the `scale_search` reports):
 
-| Data set | queries | reference vertices | ≤ 10 m | ≤ 20 m | median | max |
-|---|---:|---:|---:|---:|---:|---:|
-| Rung Sac 1 | 48 | 275 | 45/48 | 48/48 | 5.33 m | 10.92 m |
-| Rung Sac 2 | 14 | 98 | 6/14 | 14/14 | 10.39 m | 12.80 m |
+| Data set | queries | reference vertices | ≤ 10 m | ≤ 20 m | ≤ 50 m | median | max | R@1 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Rung Sac 1 | 48 | 275 | 19/48 | 22/48 | 27/48 | 34.07 m | 601.73 m | 41.7 % |
+| Rung Sac 2 | 14 | 98 | 2/14 | 10/14 | 12/14 | 14.03 m | 173.38 m | 50.0 % |
+
+R@1 is the share of queries whose top-ranked reference tile (10 m tile grid, correct within
+15 m) is correct; the code that computes it is not in this repository. On Rung Sac 1, 19 of the
+48 queries have errors above 100 m; on Rung Sac 2, 2 of the 14.
+
+**The method is sensitive to image scale.** The descriptor is not scale-invariant. On Rung Sac 1
+the predicted footprint is 23–39 % too wide (image registration, used only for evaluation, puts
+the true footprint at 0.72–0.81 of it), and this is the main cause of the failures above.
+Estimating the scale without ground truth is not solved here. The method also needs the compass
+heading, since the descriptor is not rotation-invariant.
 
 Each data set is a single flight, and image R was most likely stitched from the same flight as
 its queries, so the results do not establish accuracy on an independent flight. The camera GPS
 differs systematically from the georeference of image R (a linear North trend along the strip
-on Rung Sac 1, an offset of about 9 m on Rung Sac 2), so most of the remaining error is GPS
-error, not matching error.
+on Rung Sac 1, an offset of about 9 m on Rung Sac 2), and the reported errors include it.
+
+### Supplementary: scale search over 15 multiples (not in the paper)
+
+The row "Search over all multiples (smallest D_W)" of the same reports keeps, for each query,
+the smallest D_W over the multiples 0.65–1.00. This range was chosen **after** the true scale of
+Rung Sac 1 had been measured by registration, so these numbers are not a test of the method:
+
+| Data set | ≤ 10 m | ≤ 20 m | median | max |
+|---|---:|---:|---:|---:|
+| Rung Sac 1 | 45/48 | 48/48 | 5.33 m | 10.92 m |
+| Rung Sac 2 | 6/14 | 14/14 | 10.39 m | 12.80 m |
+
+The row "Fixed 0.800" is the diagnostic quoted in Section 4.3 of the paper (43 of 48 Rung Sac 1
+queries within 10 m); it uses the registered scale and is not part of the method.
+
+### Not reproduced by this repository
+
+- The Can Gio worked example (Section 4.2): its scripts are not included.
+- The DenseUAV comparison (Section 4.4, Table 7, Figure 3) and the R@1 of our method: the tile
+  export, DenseUAV fine-tuning and joint scoring code are not included.
+- The Rung Sac 1 run without compass (four rotation angles) and the image registration that
+  measures the true footprint.
 
 The learned retrieval baseline in the paper is DenseUAV (Dai et al., IEEE TIP 2024). Its code is
 not part of this repository; use the authors' repository: https://github.com/Dmmm1997/DenseUAV.
@@ -178,7 +218,7 @@ python -B experiments/run_tests.py tests core/tests experiments/rung_sac/tests
 | `experiments/rung_sac/` | Shared Rung Sac pipeline: reference grid, database build, EXIF handling, query description, scale search, river-bank vertices, main-river mask |
 | `experiments/rung_sac_1/` | Rung Sac 1: database, localization, GPS trend, vertex figure |
 | `experiments/rung_sac_2/` | Rung Sac 2: river-aware databases, localization, comparison of the 9 (τ_s, R) pairs |
-| `experiments/rung_sac_lambda/` | Sweep of λa/λg on both data sets |
+| `experiments/rung_sac_lambda/` | Sweep of λa/λg on both data sets (supplementary) |
 | `tests/`, `core/tests/`, `experiments/rung_sac/tests/` | Tests |
 | `data/` | The two Rung Sac data sets |
 
